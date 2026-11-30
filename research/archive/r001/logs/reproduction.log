@@ -1,0 +1,15 @@
+nominal
+monitor only 68.52 0.0 0.0
+alert-triggered 0.73 10.54 7.65
+fixed-cost Q 0.73 10.54 7.65
+adaptive-cost Q 68.52 0.0 0.0
+noisy alerts
+monitor only 69.37 0.0 0.0
+alert-triggered 1.19 24.09 21.16
+fixed-cost Q 1.19 24.09 21.16
+adaptive-cost Q 69.37 0.0 0.0
+higher incident rate
+monitor only 84.03 0.0 0.0
+alert-triggered 1.43 13.21 7.5
+fixed-cost Q 1.43 13.21 7.5
+adaptive-cost Q 84.03 0.0 0.0
