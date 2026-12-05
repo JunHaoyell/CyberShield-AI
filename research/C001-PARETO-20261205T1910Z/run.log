@@ -1,0 +1,24 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -m unittest -v
+test_each_segment_has_exact_certificate (test_frontier.FrontierTest.test_each_segment_has_exact_certificate) ... ok
+test_endpoints_match_b001 (test_frontier.FrontierTest.test_endpoints_match_b001) ... ok
+test_matching_and_interior_price_audit (test_frontier.FrontierTest.test_matching_and_interior_price_audit) ... ok
+test_one_tick_perfect_exact (test_frontier.FrontierTest.test_one_tick_perfect_exact) ... ok
+test_zero_budget (test_frontier.FrontierTest.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.734s
+
+OK
++ python frontier.py
++ python frontier.py
++ cmp - frontier.json
++ sha256sum model.py frontier.py test_frontier.py frontier.json
++ sha256sum -c checksums.sha256
+model.py: OK
+frontier.py: OK
+test_frontier.py: OK
+frontier.json: OK
