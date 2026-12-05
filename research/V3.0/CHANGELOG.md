@@ -6,3 +6,4 @@
 - 2026-12-05: D001 ran and audited the first 100-tick/5% development rule comparison with packed episode-level results.
 - 2026-12-05: E001 completed 12 developmental Q trainings and retained per-seed/Bellman and multiplier evidence.
 - 2026-12-05: F001 reproduced E001 on old validation and ran frozen exploration dual-update ablations with separate development output.
+- 2026-12-05: G001 trained a shielded policy-gradient family and estimated dev risk at approximately matched mean downtime.

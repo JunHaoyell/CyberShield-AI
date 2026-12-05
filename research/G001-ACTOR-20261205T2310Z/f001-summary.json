@@ -1,0 +1,155 @@
+{
+  "seeds": [
+    17,
+    29,
+    43,
+    59,
+    73,
+    97
+  ],
+  "q_order": [
+    "original_17",
+    "epsilon_probe_17",
+    "greedy_probe_17",
+    "original_29",
+    "epsilon_probe_29",
+    "greedy_probe_29",
+    "original_43",
+    "epsilon_probe_43",
+    "greedy_probe_43",
+    "original_59",
+    "epsilon_probe_59",
+    "greedy_probe_59",
+    "original_73",
+    "epsilon_probe_73",
+    "greedy_probe_73",
+    "original_97",
+    "epsilon_probe_97",
+    "greedy_probe_97"
+  ],
+  "q_shape": [
+    10,
+    6,
+    2,
+    10,
+    2,
+    2
+  ],
+  "final_duals": {
+    "original_17": 8.0,
+    "epsilon_probe_17": 8.0,
+    "greedy_probe_17": 1.0963541666666667,
+    "original_29": 8.0,
+    "epsilon_probe_29": 8.0,
+    "greedy_probe_29": 1.489583333333333,
+    "original_43": 8.0,
+    "epsilon_probe_43": 8.0,
+    "greedy_probe_43": 0.8203124999999997,
+    "original_59": 8.0,
+    "epsilon_probe_59": 8.0,
+    "greedy_probe_59": 0.30208333333333326,
+    "original_73": 8.0,
+    "epsilon_probe_73": 8.0,
+    "greedy_probe_73": 1.526041666666666,
+    "original_97": 8.0,
+    "epsilon_probe_97": 8.0,
+    "greedy_probe_97": 1.9609374999999996
+  },
+  "new_dev_sums_3072_episodes_each": {
+    "original_17": [
+      173930,
+      7457,
+      5278
+    ],
+    "epsilon_probe_17": [
+      172498,
+      8883,
+      6278
+    ],
+    "greedy_probe_17": [
+      165541,
+      14428,
+      10257
+    ],
+    "original_29": [
+      169024,
+      12256,
+      8652
+    ],
+    "epsilon_probe_29": [
+      169438,
+      12233,
+      8628
+    ],
+    "greedy_probe_29": [
+      169999,
+      8072,
+      5547
+    ],
+    "original_43": [
+      172126,
+      7045,
+      4959
+    ],
+    "epsilon_probe_43": [
+      169995,
+      8237,
+      5760
+    ],
+    "greedy_probe_43": [
+      167445,
+      13193,
+      9293
+    ],
+    "original_59": [
+      168412,
+      11032,
+      7770
+    ],
+    "epsilon_probe_59": [
+      167779,
+      11597,
+      8205
+    ],
+    "greedy_probe_59": [
+      166995,
+      13734,
+      9736
+    ],
+    "original_73": [
+      168869,
+      10398,
+      7142
+    ],
+    "epsilon_probe_73": [
+      169615,
+      12247,
+      8603
+    ],
+    "greedy_probe_73": [
+      167878,
+      13125,
+      9244
+    ],
+    "original_97": [
+      167059,
+      12376,
+      8552
+    ],
+    "epsilon_probe_97": [
+      168247,
+      11633,
+      8058
+    ],
+    "greedy_probe_97": [
+      169101,
+      11319,
+      7936
+    ],
+    "d001_rule": [
+      161223,
+      13954,
+      9543
+    ]
+  }
+}

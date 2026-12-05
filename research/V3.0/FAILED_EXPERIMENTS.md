@@ -4,3 +4,4 @@
 - D001: initial harness test incorrectly expected alert rule and 0.4 belief threshold to differ under its tape; both gave identical output there. Initial assertion and log preserved; comparison fixture changed to alert versus no intervention. No simulator change was made for this failure.
 - E001: both Q pilots had higher raw validation risk than the tuned adaptive rule at different mean downtime. All adaptive multipliers saturated at the ceiling; preserve as negative diagnostic evidence, not cause or dominance proof.
 - F001: replacing the dual signal with a greedy probe prevented saturation in all six pilot seeds but mean dev downtime remained above the 3.5 soft target. No matched-downtime benefit is established.
+- G001: the shielded actor had higher dev risk than its nearly matched randomized rule reference across all six seeds; the Q method had similar negative exploratory evidence. Not a general failure theorem.

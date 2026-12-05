@@ -6,3 +6,4 @@ C001-PARETO-20261205T1910Z,exploratory-fixture,"B001 known model; exact convex f
 D001-DEV100-20261205T2010Z,exploratory-dev,"T=100; cap=5; 3 regimes; train screen 17; validation select 8; keyed paired tapes",executed,../D001-DEV100-20261205T2010Z/REPORT.md
 E001-TABQ-20261205T2110Z,exploratory-training,"T=100; hard B=5; Q fixed vs adaptive; 6 training seeds per method; 3 dev regimes",executed,../E001-TABQ-20261205T2110Z/REPORT.md
 F001-DUAL-20261205T2210Z,exploratory-mechanism,"six paired seeds; frozen greedy vs epsilon; three dual-update ablations; fresh dev blocks",executed,../F001-DUAL-20261205T2210Z/REPORT.md
+G001-ACTOR-20261205T2310Z,exploratory-training,"shielded REINFORCE; 6 training seeds; frozen rule mixtures; dev calibration 210-213 and evaluation 220-223",executed,../G001-ACTOR-20261205T2310Z/REPORT.md
