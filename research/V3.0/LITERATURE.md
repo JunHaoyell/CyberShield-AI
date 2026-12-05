@@ -1,0 +1,5 @@
+# Literature crosswalk
+| Verified source | Method | Distinction and limitation |
+|---|---|---|
+| [Achiam et al., ICML 2017](https://proceedings.mlr.press/v70/achiam17a.html) | Constrained policy optimization | Expected cost is not an episode-level downtime certificate; CPO not run. |
+| [Sutton, Precup & Singh, Artificial Intelligence 112 (1999) 181–211](https://www.sciencedirect.com/science/article/pii/S0004370299000521), DOI 10.1016/S0004-3702(99)00052-1 | Temporal abstraction and SMDP options | Related to actions lasting multiple ticks; does not establish our conservative budget guarantee. A001 uses a primitive-step countdown, not learned options. |
