@@ -1,0 +1,61 @@
+seed,regime,policy,residual_incident_fraction,downtime_fraction,unnecessary_remediation_fraction,final_lambda
+0,nominal,monitor only,0.68595,0.0,0.0,
+0,nominal,alert-triggered,0.0073,0.1041,0.0761,
+0,nominal,fixed-cost Q,0.0073,0.1041,0.0761,
+0,nominal,adaptive-cost Q,0.68595,0.0,0.0,6.356499999999989
+0,noisy alerts,monitor only,0.67985,0.0,0.0,
+0,noisy alerts,alert-triggered,0.0114,0.23805,0.2081,
+0,noisy alerts,fixed-cost Q,0.0114,0.23805,0.2081,
+0,noisy alerts,adaptive-cost Q,0.67985,0.0,0.0,6.356499999999989
+0,higher incident rate,monitor only,0.8405,0.0,0.0,
+0,higher incident rate,alert-triggered,0.01425,0.13225,0.07595,
+0,higher incident rate,fixed-cost Q,0.01425,0.13225,0.07595,
+0,higher incident rate,adaptive-cost Q,0.8405,0.0,0.0,6.356499999999989
+1,nominal,monitor only,0.6819,0.0,0.0,
+1,nominal,alert-triggered,0.0083,0.10625,0.07665,
+1,nominal,fixed-cost Q,0.0083,0.10625,0.07665,
+1,nominal,adaptive-cost Q,0.6819,0.0,0.0,6.459999999999997
+1,noisy alerts,monitor only,0.67125,0.0,0.0,
+1,noisy alerts,alert-triggered,0.01205,0.23915,0.20995,
+1,noisy alerts,fixed-cost Q,0.01205,0.23915,0.20995,
+1,noisy alerts,adaptive-cost Q,0.67125,0.0,0.0,6.459999999999997
+1,higher incident rate,monitor only,0.84485,0.0,0.0,
+1,higher incident rate,alert-triggered,0.01375,0.13545000000000001,0.0801,
+1,higher incident rate,fixed-cost Q,0.01375,0.13545000000000001,0.0801,
+1,higher incident rate,adaptive-cost Q,0.84485,0.0,0.0,6.459999999999997
+2,nominal,monitor only,0.664,0.0,0.0,
+2,nominal,alert-triggered,0.00775,0.10785,0.0784,
+2,nominal,fixed-cost Q,0.00775,0.10785,0.0784,
+2,nominal,adaptive-cost Q,0.664,0.0,0.0,6.252999999999996
+2,noisy alerts,monitor only,0.6877,0.0,0.0,
+2,noisy alerts,alert-triggered,0.0133,0.2436,0.21395,
+2,noisy alerts,fixed-cost Q,0.0133,0.2436,0.21395,
+2,noisy alerts,adaptive-cost Q,0.6877,0.0,0.0,6.252999999999996
+2,higher incident rate,monitor only,0.84085,0.0,0.0,
+2,higher incident rate,alert-triggered,0.01375,0.1305,0.0728,
+2,higher incident rate,fixed-cost Q,0.01375,0.1305,0.0728,
+2,higher incident rate,adaptive-cost Q,0.84085,0.0,0.0,6.252999999999996
+3,nominal,monitor only,0.6856,0.0,0.0,
+3,nominal,alert-triggered,0.00675,0.10545,0.0767,
+3,nominal,fixed-cost Q,0.00675,0.10545,0.0767,
+3,nominal,adaptive-cost Q,0.6856,0.0,0.0,6.487000000000009
+3,noisy alerts,monitor only,0.73665,0.0,0.0,
+3,noisy alerts,alert-triggered,0.01155,0.2401,0.21025,
+3,noisy alerts,fixed-cost Q,0.01155,0.2401,0.21025,
+3,noisy alerts,adaptive-cost Q,0.73665,0.0,0.0,6.487000000000009
+3,higher incident rate,monitor only,0.8462999999999999,0.0,0.0,
+3,higher incident rate,alert-triggered,0.014750000000000001,0.13040000000000002,0.07205,
+3,higher incident rate,fixed-cost Q,0.014750000000000001,0.13040000000000002,0.07205,
+3,higher incident rate,adaptive-cost Q,0.8462999999999999,0.0,0.0,6.487000000000009
+4,nominal,monitor only,0.7083,0.0,0.0,
+4,nominal,alert-triggered,0.0066500000000000005,0.10315,0.07465000000000001,
+4,nominal,fixed-cost Q,0.0066500000000000005,0.10315,0.07465000000000001,
+4,nominal,adaptive-cost Q,0.7083,0.0,0.0,6.531999999999985
+4,noisy alerts,monitor only,0.69295,0.0,0.0,
+4,noisy alerts,alert-triggered,0.01105,0.24355,0.216,
+4,noisy alerts,fixed-cost Q,0.01105,0.24355,0.216,
+4,noisy alerts,adaptive-cost Q,0.69295,0.0,0.0,6.531999999999985
+4,higher incident rate,monitor only,0.82885,0.0,0.0,
+4,higher incident rate,alert-triggered,0.0148,0.1317,0.07425,
+4,higher incident rate,fixed-cost Q,0.0148,0.1317,0.07425,
+4,higher incident rate,adaptive-cost Q,0.82885,0.0,0.0,6.531999999999985
