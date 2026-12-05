@@ -3,3 +3,4 @@ R008-CLOUD-REPLAY-20261205,historical-reproduction,original R008 Library archive
 A001-AVAILABILITY-20261205T1710Z,exploratory-fixture,"T=100; B=5; requests=0/1/2/3/4/99; durations=1/2/3; exact paired enumeration",executed,../A001-AVAILABILITY-20261205T1710Z/REPORT.md
 B001-BELIEF-20261205T1810Z,exploratory-fixture,"T=4; B=2; exact belief planner and independent forward enumeration; three observation regimes",executed,../B001-BELIEF-20261205T1810Z/REPORT.md
 C001-PARETO-20261205T1910Z,exploratory-fixture,"B001 known model; exact convex frontier and equal expected downtime benchmark",executed,../C001-PARETO-20261205T1910Z/REPORT.md
+D001-DEV100-20261205T2010Z,exploratory-dev,"T=100; cap=5; 3 regimes; train screen 17; validation select 8; keyed paired tapes",executed,../D001-DEV100-20261205T2010Z/REPORT.md
