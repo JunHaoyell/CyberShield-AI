@@ -4,3 +4,4 @@
 - B001 uses a known-model, four-tick, 50% analytic fixture, with alerts available even during outage and no outage carryover. No trained policies, Pareto dominance, 5%-budget results or independent-test inference.
 - C001 applies to mixtures of safe policies in the 4-tick known-model setting. Mean-downtime matching is not tail/variance matching. Not a claim about the 5% primary window or learned agents.
 - D001 uses synthetic train/validation only; winner selection reuses validation, and no test conditions or training seeds exist yet. The 5% guarantee assumes bounded duration and no background outage.
+- E001: six pilot seeds per method, shared dev validation tape, no confidence intervals or confirmatory test. Mean downtime is not matched. Dual update uses exploratory behavior, not greedy deployment performance.

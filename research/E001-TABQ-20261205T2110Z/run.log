@@ -1,0 +1,36 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy;print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_fit_reproducible_separate_rng_and_eval_immutable (test_rl.TestLearner.test_fit_reproducible_separate_rng_and_eval_immutable) ... ok
+test_repeated_batch_average (test_rl.TestLearner.test_repeated_batch_average) ... ok
+test_reproduces_d001_for_rules (test_rl.TestLearner.test_reproduces_d001_for_rules) ... ok
+test_terminal_and_masked_targets (test_rl.TestLearner.test_terminal_and_masked_targets) ... ok
+test_zero_budget_and_dual_not_fixed (test_rl.TestLearner.test_zero_budget_and_dual_not_fixed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.245s
+
+OK
++ python experiment.py
++ python audit.py
+reconciled 192 block rows, 49152 episodes, 12 trained Q tables
++ sha256sum audit.py experiment.py rl.py source_sim.py test_rl.py requirements.txt summary.json training.csv evaluation.csv q_tables.f64.gz evaluation.u8.gz
++ python experiment.py
++ python audit.py
+reconciled 192 block rows, 49152 episodes, 12 trained Q tables
++ sha256sum -c checksums.sha256
+audit.py: OK
+experiment.py: OK
+rl.py: OK
+source_sim.py: OK
+test_rl.py: OK
+requirements.txt: OK
+summary.json: OK
+training.csv: OK
+evaluation.csv: OK
+q_tables.f64.gz: OK
+evaluation.u8.gz: OK

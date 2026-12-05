@@ -4,3 +4,4 @@
 - 2026-12-05: Added B001 exact belief-space planning, forward evaluation and leakage property tests.
 - 2026-12-05: Added exact C001 risk–downtime convex frontier and a matched-budget comparison.
 - 2026-12-05: D001 ran and audited the first 100-tick/5% development rule comparison with packed episode-level results.
+- 2026-12-05: E001 completed 12 developmental Q trainings and retained per-seed/Bellman and multiplier evidence.

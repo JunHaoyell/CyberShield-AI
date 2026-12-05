@@ -4,3 +4,4 @@
 - B001: Introduce a separate tiny 50% analytic fixture to cross-check planning. Preserve the 5% primary setting. Do not equate a shared hard cap with matched actual downtime; collect both risk and downtime and build a Pareto reference next.
 - C001: For performance comparisons record hard-cap feasibility and matched expected downtime separately. Do not count B001's noisy-setting apparent advantage as a Pareto gain; at the alarm rule's mean downtime its risk is already on the convex envelope.
 - D001: Use a known nominal filter but not regime labels or hidden values when comparing rules. Enforce common per-trajectory budget. Treat validation winners as development anchors, not confirmation evidence.
+- E001: Fixed-cost and Lagrangian-style pilot share the D001 mask; the latter's 3.5-tick soft target is separate from the hard 5-tick budget. Audit exploration-vs-greedy data before changing multiplier updates.
