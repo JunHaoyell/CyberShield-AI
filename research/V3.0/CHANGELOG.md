@@ -1,3 +1,4 @@
 # Changelog
 - 2026-12-05: Recovered and replayed historical R008 without overwriting original history.
 - 2026-12-05: Added A001 terminal-window availability accounting and paired exhaustive evidence.
+- 2026-12-05: Added B001 exact belief-space planning, forward evaluation and leakage property tests.

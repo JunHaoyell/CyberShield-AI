@@ -1,0 +1,24 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -m unittest -v
+test_bayes_and_normalization (test_model.Fixture.test_bayes_and_normalization) ... ok
+test_exact_validation_grid (test_model.Fixture.test_exact_validation_grid) ... ok
+test_no_current_duration_leak (test_model.Fixture.test_no_current_duration_leak) ... ok
+test_one_tick_manual (test_model.Fixture.test_one_tick_manual) ... ok
+test_public_view_and_future_mutation (test_model.Fixture.test_public_view_and_future_mutation) ... ok
+test_two_ticks_manual_perfect (test_model.Fixture.test_two_ticks_manual_perfect) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.119s
+
+OK
++ python model.py
++ python model.py
++ cmp - exact.json
++ sha256sum model.py test_model.py exact.json
++ sha256sum -c checksums.sha256
+model.py: OK
+test_model.py: OK
+exact.json: OK

@@ -1,0 +1,71 @@
+{
+  "perfect": {
+    "never": {
+      "mass": "1",
+      "risk": "182/125",
+      "downtime": "0",
+      "violations": "0",
+      "starts": "0"
+    },
+    "alarm_rule": {
+      "mass": "1",
+      "risk": "49/200",
+      "downtime": "961/1000",
+      "violations": "0",
+      "starts": "701/1000"
+    },
+    "opt": {
+      "mass": "1",
+      "risk": "49/200",
+      "downtime": "961/1000",
+      "violations": "0",
+      "starts": "701/1000"
+    }
+  },
+  "informative": {
+    "never": {
+      "mass": "1",
+      "risk": "182/125",
+      "downtime": "0",
+      "violations": "0",
+      "starts": "0"
+    },
+    "alarm_rule": {
+      "mass": "1",
+      "risk": "15217/31250",
+      "downtime": "165609/125000",
+      "violations": "0",
+      "starts": "120409/125000"
+    },
+    "opt": {
+      "mass": "1",
+      "risk": "11237/25000",
+      "downtime": "1077/625",
+      "violations": "0",
+      "starts": "851/625"
+    }
+  },
+  "uninformative": {
+    "never": {
+      "mass": "1",
+      "risk": "182/125",
+      "downtime": "0",
+      "violations": "0",
+      "starts": "0"
+    },
+    "alarm_rule": {
+      "mass": "1",
+      "risk": "6619/8000",
+      "downtime": "51/32",
+      "violations": "0",
+      "starts": "37/32"
+    },
+    "opt": {
+      "mass": "1",
+      "risk": "61/100",
+      "downtime": "2",
+      "violations": "0",
+      "starts": "3/2"
+    }
+  }
+}

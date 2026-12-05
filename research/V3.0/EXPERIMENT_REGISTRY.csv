@@ -1,3 +1,4 @@
 id,stage,input_or_config,status,evidence
 R008-CLOUD-REPLAY-20261205,historical-reproduction,original R008 Library archive and manifests,executed,../R008-cloud-replay-20261205/REPORT.md
 A001-AVAILABILITY-20261205T1710Z,exploratory-fixture,"T=100; B=5; requests=0/1/2/3/4/99; durations=1/2/3; exact paired enumeration",executed,../A001-AVAILABILITY-20261205T1710Z/REPORT.md
+B001-BELIEF-20261205T1810Z,exploratory-fixture,"T=4; B=2; exact belief planner and independent forward enumeration; three observation regimes",executed,../B001-BELIEF-20261205T1810Z/REPORT.md
