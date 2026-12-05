@@ -3,3 +3,4 @@
 - A001: Intervention count is an invalid certificate for the 5% budget under the tested variable-duration model (726 violations). This rejects the proxy in this fixture, not the complete historical algorithm under its original assumptions.
 - D001: initial harness test incorrectly expected alert rule and 0.4 belief threshold to differ under its tape; both gave identical output there. Initial assertion and log preserved; comparison fixture changed to alert versus no intervention. No simulator change was made for this failure.
 - E001: both Q pilots had higher raw validation risk than the tuned adaptive rule at different mean downtime. All adaptive multipliers saturated at the ceiling; preserve as negative diagnostic evidence, not cause or dominance proof.
+- F001: replacing the dual signal with a greedy probe prevented saturation in all six pilot seeds but mean dev downtime remained above the 3.5 soft target. No matched-downtime benefit is established.

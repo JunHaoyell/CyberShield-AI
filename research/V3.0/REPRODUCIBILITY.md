@@ -5,3 +5,4 @@
 - C001: from its directory run `python -m unittest -v`, `python frontier.py | cmp - frontier.json`, and `sha256sum -c checksums.sha256`; exact with Python 3.12.16 standard library.
 - D001: Python 3.12.16 / numpy==2.3.5. Run `python -m unittest -v`, `python audit.py` and `sha256sum -c checksums.sha256`; regenerate using `python experiment.py` in a copy. Packed raw gzip encodes three unsigned bytes per episode, in block CSV order.
 - E001: Python 3.12.16 / NumPy 2.3.5. Run `python -m unittest -v`, `python audit.py`, `sha256sum -c checksums.sha256`; regenerate with `python experiment.py` in a copy. See E001 report for Q-table and episode serialization.
+- F001: Python 3.12.16 / NumPy 2.3.5. Run `python -m unittest -v`, `python audit.py`, and `sha256sum -c checksums.sha256`; regenerate in a copy with `python diagnostic.py`. Old validation blocks 150–153 are regression checks, 170–173 are new dev only.

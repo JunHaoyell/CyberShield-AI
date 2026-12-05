@@ -5,3 +5,4 @@
 - C001: For performance comparisons record hard-cap feasibility and matched expected downtime separately. Do not count B001's noisy-setting apparent advantage as a Pareto gain; at the alarm rule's mean downtime its risk is already on the convex envelope.
 - D001: Use a known nominal filter but not regime labels or hidden values when comparing rules. Enforce common per-trajectory budget. Treat validation winners as development anchors, not confirmation evidence.
 - E001: Fixed-cost and Lagrangian-style pilot share the D001 mask; the latter's 3.5-tick soft target is separate from the hard 5-tick budget. Audit exploration-vs-greedy data before changing multiplier updates.
+- F001: Keep measured training-time exploration downtime, frozen probe downtime and independent greedy evaluation separate; absence of multiplier saturation does not certify the soft target. Retain the exploratory branch and consider matched-downtime comparisons.
