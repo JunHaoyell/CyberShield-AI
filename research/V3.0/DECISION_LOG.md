@@ -7,3 +7,4 @@
 - E001: Fixed-cost and Lagrangian-style pilot share the D001 mask; the latter's 3.5-tick soft target is separate from the hard 5-tick budget. Audit exploration-vs-greedy data before changing multiplier updates.
 - F001: Keep measured training-time exploration downtime, frozen probe downtime and independent greedy evaluation separate; absence of multiplier saturation does not certify the soft target. Retain the exploratory branch and consider matched-downtime comparisons.
 - G001: Learn the rule-mixture weight solely on calibration blocks; preserve any remaining downtime imbalance and saturation of weights. Keep separate 5% hard cap, mean-use matching and statistical conclusions.
+- H001: Freeze N=24 and the conditional seed-level ID family, Holm adjustment and separate OOD descriptive outputs. Do not create final evaluation inputs before fit and calibration artifacts are frozen.

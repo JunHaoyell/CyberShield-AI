@@ -1,0 +1,28 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ python -m unittest -v
+test_domain_collisions_and_ood_nonoverlap (test_contract.TestContract.test_domain_collisions_and_ood_nonoverlap) ... ok
+test_holm_and_bootstrap (test_contract.TestContract.test_holm_and_bootstrap) ... ok
+test_joint_hypothesis_prevents_false_success (test_contract.TestContract.test_joint_hypothesis_prevents_false_success) ... ok
+test_mixture_contract (test_contract.TestContract.test_mixture_contract) ... ok
+test_phase_and_seed_policy (test_contract.TestContract.test_phase_and_seed_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.088s
+
+OK
++ python power.py
++ cmp - design_power.json
++ python power.py
++ sha256sum contract.py power.py test_contract.py design_power.json plan.json requirements.txt
++ sha256sum -c checksums.sha256
+contract.py: OK
+power.py: OK
+test_contract.py: OK
+design_power.json: OK
+plan.json: OK
+requirements.txt: OK

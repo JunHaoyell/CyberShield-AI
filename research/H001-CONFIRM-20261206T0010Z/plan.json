@@ -1,0 +1,165 @@
+{
+  "id": "H001-CONFIRM-20261206T0010Z",
+  "version": 1,
+  "analysis_unit": "independent_training_seed_conditioned_on_fixed_batteries",
+  "horizon": 100,
+  "hard_budget": 5,
+  "soft_target": 3.5,
+  "practical_risk_ticks": 1,
+  "mean_downtime_tolerance_ticks": 0.2,
+  "alpha": 0.05,
+  "methods": [
+    "fixed_q",
+    "greedy_probe_q",
+    "shielded_actor"
+  ],
+  "training_seed_ids": [
+    76001,
+    76002,
+    76003,
+    76004,
+    76005,
+    76006,
+    76007,
+    76008,
+    76009,
+    76010,
+    76011,
+    76012,
+    76013,
+    76014,
+    76015,
+    76016,
+    76017,
+    76018,
+    76019,
+    76020,
+    76021,
+    76022,
+    76023,
+    76024
+  ],
+  "train_batches": 24,
+  "train_episodes_per_batch": 64,
+  "probe_episodes": 96,
+  "scenarios_per_block": 256,
+  "partitions": {
+    "train": {
+      "domain": "study-v1-fit",
+      "blocks": [
+        0,
+        23
+      ]
+    },
+    "dual_probe": {
+      "domain": "study-v1-fit-probe",
+      "blocks": [
+        0,
+        23
+      ]
+    },
+    "calibration": {
+      "domain": "study-v1-mix-cal",
+      "blocks": [
+        0,
+        7
+      ]
+    },
+    "id": {
+      "domain": "study-v1-fixed-id",
+      "blocks": [
+        0,
+        11
+      ]
+    },
+    "ood": {
+      "domain": "study-v1-fixed-ood",
+      "blocks": [
+        0,
+        11
+      ]
+    }
+  },
+  "rates": {
+    "nominal": [
+      0.2,
+      0.8,
+      0.8,
+      0.2
+    ],
+    "noisy": [
+      0.2,
+      0.8,
+      0.6,
+      0.4
+    ],
+    "higher_risk": [
+      0.35,
+      0.9,
+      0.8,
+      0.2
+    ],
+    "shifted_sensor": [
+      0.25,
+      0.86,
+      0.52,
+      0.35
+    ],
+    "shifted_hazard": [
+      0.45,
+      0.94,
+      0.74,
+      0.24
+    ],
+    "joint_shift": [
+      0.31,
+      0.72,
+      0.56,
+      0.43
+    ]
+  },
+  "regimes": {
+    "train": [
+      "nominal",
+      "noisy",
+      "higher_risk"
+    ],
+    "dual_probe": [
+      "nominal",
+      "noisy",
+      "higher_risk"
+    ],
+    "calibration": [
+      "nominal",
+      "noisy",
+      "higher_risk"
+    ],
+    "id": [
+      "nominal",
+      "noisy",
+      "higher_risk"
+    ],
+    "ood": [
+      "shifted_sensor",
+      "shifted_hazard",
+      "joint_shift"
+    ]
+  },
+  "paired": true,
+  "baseline": {
+    "family": "nominal_belief",
+    "threshold": 0.8,
+    "pressure": 0.5,
+    "comparator": "mixture_with_no_intervention",
+    "match_calibration_only": true
+  },
+  "test_family": "three_ID_IUT_Holm",
+  "bootstraps": 10000,
+  "analysis_seed": 304281,
+  "stop": "exact_n24_once_or_preserve_failure_no_replacement",
+  "anchors": {
+    "fixed_q": "6003dc1e51567dcd6ce7df26f64d1286f76381c5",
+    "greedy_probe_q": "f6d69619e19a9f85a451959e9cc8333e7484ecbd",
+    "shielded_actor": "dfe3c22ef26e2e63891258f5ec38a28ef3552e89"
+  }
+}
