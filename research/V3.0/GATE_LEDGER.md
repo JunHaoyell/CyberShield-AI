@@ -18,10 +18,10 @@ PASS denotes evidence for a named gate, not overall project sign-off. UNVERIFIED
 | G12 | PASS | J001 strict constraint and excess analysis, zero excess under bounded model plus differentiated downtime-match gate. |
 | G13 | PASS | I001 & J001 code, pinned dependencies, immutable config, commands and raw evidence; no external targets, files or credentials required. |
 | G14 | PASS | K001 full internal repeatability from committed source object and all formal hashes; no third-party independent replication alleged. |
-| G15 | UNVERIFIED | Key current references checked in reports; final-paper bibliography review pending. |
+| G15 | PASS | N001 manuscript's nine references checked against original or official scholarly sources; precise meaning bounded with the reference crosswalk. |
 | G16 | PASS | LITERATURE crosswalk and M001 claim audit limit contribution to reproducible synthetic methods and negative evidence; no novelty or SOTA claim. |
-| G17 | UNVERIFIED | English paper needs full draft, not just run reports. |
-| G18 | UNVERIFIED | M001 generated and byte-checked canonical SVG/TSV outputs; pending manuscript artifact/number cross-check. |
+| G17 | PASS | N001 private English manuscript v0.1 contains all 21 requested elements, including negative results and reproducibility appendix. |
+| G18 | PASS | M001 canonical SVG/TSV reproduced byte-for-byte; N001 verifies all linked artifact objects and three figure links and checks Table 1/stress counts and workload against committed tables. |
 | G19 | PASS | FAILED_EXPERIMENTS.md, LIMITATIONS.md, retained dry failure logs and J001 negative ID evidence; no omitted bad seeds in confirmatory run. |
 | G20 | UNVERIFIED | Per-round defensive boundary complied with, but formal final cross-check and safety audit not yet completed. |
 

@@ -1,5 +1,5 @@
 # V3.0 defense research state
 
-Latest [M001 publication figures and fairness audit](../M001-FIGURES-20261206T0510Z/REPORT.md); figure CSV counterparts and source hashes verified. J001 negative confirmatory evidence, K001 exact replay and L001 developmental stress remain unchanged. Main untouched; historical H source unverified.
+Latest [N001 private English manuscript](../N001-MANUSCRIPT-20261206T0610Z/MANUSCRIPT.md) and [audit](../N001-MANUSCRIPT-20261206T0610Z/REPORT.md). Bibliography, figure/table traceability and 21 manuscript elements checked. Formal J001 negative data, K001 exact repeatability, L001 separate stress tests and M001 plots remain unchanged. Main untouched; historical H source unverified.
 
-Next: complete English paper in private branch, verify each cited source and align its numbers and linked SVG/TSV with M001/J001/L001, then run final safety and integrity checks. G15, G17, G18 and G20 remain open. Do not use opened final batteries for tuning.
+Next: G20 final internal audit in three roles (research methods/claims, statistics/reporting, reproducibility/integrity) and explicit synthetic-only no-external-target safety review. Do not declare overall PASS or pause until evidence is checked. After all applicable gates verified, freeze and deliver the draft/source report then pause the hourly schedule. No external submission or disclosures authorized.

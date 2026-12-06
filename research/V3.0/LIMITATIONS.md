@@ -13,3 +13,4 @@
 - K001: internal clean workspace replay under matching local stack; compressed-byte portability across OS, library and zlib versions and independent external reproduction unverified.
 - L001 gates act on the duration support supplied to the model. Understating it yields observed violations; no generalized guarantee for unmodeled outage. Sensitivity used fixed rules on development paths, not a fresh confirmatory battery.
 - M001: Q greedy-probe uses additional simulation calls, not equal compute. No general joint cost superiority, purported algorithmic novelty, or real-world operational claim.
+- N001: Full draft is internal and unreviewed. Its traceability auditor does not replace methodological/safety review or third-party research replication.

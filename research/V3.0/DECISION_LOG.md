@@ -13,3 +13,4 @@
 - K001: Record exact same-condition repeatability as G14 evidence, not additional scientific N or independently collected data. No external lab replication claim.
 - L001: Preserve unsafe-budget ablations only in offline synthetic fixtures; never move them into final policies. Record zero violations with correct bound and nonzero with an underestimated bound.
 - M001: Label probe sample asymmetry, tiny exact planning as a diagnostic, and fixed-battery negative evidence instead of any claim about state of the art or real-world security.
+- N001: Keep the manuscript private, distinguish simulated outcomes from deployment, no new claims about superiority or novelty, and no external submission inferred.

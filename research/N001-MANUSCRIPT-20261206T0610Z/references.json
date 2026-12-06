@@ -1,0 +1,65 @@
+[
+  [
+    "R1",
+    "Kaelbling, L. P., Littman, M. L., & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. Artificial Intelligence, 101(1–2), 99–134.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S000437029800023X",
+    "10.1016/S0004-3702(98)00023-X",
+    "Belief-state formulation, not proof of this nominal filter under mismatch."
+  ],
+  [
+    "R2",
+    "Achiam, J., Held, D., Tamar, A., & Abbeel, P. (2017). Constrained Policy Optimization. ICML, PMLR 70, 22–31.",
+    "https://proceedings.mlr.press/v70/achiam17a.html",
+    "",
+    "Expected-cost context, not our episode-level hard bound."
+  ],
+  [
+    "R3",
+    "Alshiekh, M., Bloem, R., Ehlers, R., Könighofer, B., Niekum, S., & Topcu, U. (2018). Safe Reinforcement Learning via Shielding. AAAI.",
+    "https://cdn.aaai.org/ojs/11797/11797-13-15325-1-2-20201228.pdf#page=1",
+    "10.1609/aaai.v32i1.11797",
+    "Shielding context, not an implementation of their temporal-logic synthesis."
+  ],
+  [
+    "R4",
+    "Watkins, C. J. C. H., & Dayan, P. (1992). Technical note: Q-learning. Machine Learning, 8, 279–292.",
+    "https://doi.org/10.1023/A:1022676722315",
+    "10.1023/A:1022676722315",
+    "Tabular Q method; convergence hypotheses not assumed here."
+  ],
+  [
+    "R5",
+    "Sutton, R. S., McAllester, D., Singh, S., & Mansour, Y. (1999). Policy Gradient Methods for Reinforcement Learning with Function Approximation. Advances in Neural Information Processing Systems 12.",
+    "https://proceedings.neurips.cc/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html",
+    "",
+    "Likelihood-ratio policy-gradient context, not convergence proof for the pilot."
+  ],
+  [
+    "R6",
+    "Roijers, D. M., Vamplew, P., Whiteson, S., & Dazeley, R. (2013). A Survey of Multi-Objective Sequential Decision-Making. Journal of Artificial Intelligence Research, 48, 67–113.",
+    "https://www.jair.org/index.php/jair/article/download/10836/25862#page=1",
+    "10.1613/JAIR.3987",
+    "Scalarization and convex coverage concept, not our numeric frontier."
+  ],
+  [
+    "R7",
+    "Schuirmann, D. J. (1987). A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability. Journal of Pharmacokinetics and Biopharmaceutics, 15, 657–680.",
+    "https://link.springer.com/article/10.1007/BF01068419",
+    "10.1007/BF01068419",
+    "Equivalence testing; our equivalence margin is project-specific."
+  ],
+  [
+    "R8",
+    "Holm, S. (1979). A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics, 6, 65–70.",
+    "https://www.jstor.org/stable/4615739",
+    "",
+    "Step-down familywise adjustment across the fixed family."
+  ],
+  [
+    "R9",
+    "Agarwal, R., Schwarzer, M., Castro, P. S., Courville, A. C., & Bellemare, M. G. (2021). Deep Reinforcement Learning at the Edge of the Statistical Precipice. Advances in Neural Information Processing Systems 34.",
+    "https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html",
+    "",
+    "Uncertainty reporting over finite training runs, not our primary t-test."
+  ]
+]

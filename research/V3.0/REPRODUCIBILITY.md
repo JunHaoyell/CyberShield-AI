@@ -13,3 +13,4 @@
 - K001: clean I001+J001 source workspace and K001 `replay.sh` regenerated both sealed manifests and all eight J001 checksums. See report for copy-only procedure; same dependency versions and executor class.
 - L001: `python -m unittest -v`, `python audit.py`, `python bridge.py`, then both checksum manifests. Copy before rerunning `python stress.py`; only NumPy 2.3.5.
 - M001: From its directory run `python render.py data figures`, `python -W error::ResourceWarning -m unittest -v`, `sha256sum -c checksums.sha256`; exact SVG/TSV generated from committed input object copies.
+- N001: Run `python audit_manuscript.py` from its evidence folder; this reproduces the structure and traceability audit. Use M001 for exact figure regeneration and K001 for final simulation repeatability.
