@@ -1,0 +1,77 @@
+{
+  "checks": [
+    "distinct split domains",
+    "24 seed IDs distinct from historical and tuning",
+    "binding selected tuning scores",
+    "equal rollout calls inclusive of probes",
+    "all valid binary process parameters",
+    "new OOD combinations",
+    "finite calibrated t threshold",
+    "design at stated base assumptions is informative"
+  ],
+  "alpha": 0.016666666666666666,
+  "t_critical": 2.263728355255026,
+  "replicates_per_scenario": 20000,
+  "assumed_mean_risk_delta": -2,
+  "scenarios": [
+    {
+      "sdR": 1,
+      "sdD": 0.15,
+      "rho": 0,
+      "muD": 0,
+      "risk": 0.99515,
+      "equiv": 0.9999,
+      "joint": 0.99505
+    },
+    {
+      "sdR": 1.5,
+      "sdD": 0.2,
+      "rho": 0,
+      "muD": 0,
+      "risk": 0.8333,
+      "equiv": 0.98945,
+      "joint": 0.8244
+    },
+    {
+      "sdR": 1.5,
+      "sdD": 0.2,
+      "rho": 0.5,
+      "muD": 0,
+      "risk": 0.8344,
+      "equiv": 0.9878,
+      "joint": 0.82655
+    },
+    {
+      "sdR": 1.5,
+      "sdD": 0.2,
+      "rho": -0.5,
+      "muD": 0,
+      "risk": 0.8369,
+      "equiv": 0.98805,
+      "joint": 0.8287
+    },
+    {
+      "sdR": 2,
+      "sdD": 0.3,
+      "rho": 0,
+      "muD": 0,
+      "risk": 0.57965,
+      "equiv": 0.66745,
+      "joint": 0.3852
+    },
+    {
+      "sdR": 1.5,
+      "sdD": 0.2,
+      "rho": 0,
+      "muD": 0.1,
+      "risk": 0.83375,
+      "equiv": 0.58215,
+      "joint": 0.48655
+    }
+  ],
+  "counts": {
+    "training_policy_episodes": 276480,
+    "calibration_episodes_per_policy": 6144,
+    "heldout_episodes_per_policy_per_split": 9216
+  }
+}
