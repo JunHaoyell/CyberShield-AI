@@ -1,0 +1,13 @@
+{
+  "tuning_commit": "007d3929761bede7c6c54965b836ca7aa34ce8b6",
+  "tuning_script_git_blob": "e01a89138d01c085c43107bec5a627980d811c0c",
+  "summary_sha256": "9fcafc2a8b5e8fcd56a1632964c3945239c560835f872f546bcd93e336e5fff4",
+  "tuning_keys_sha256": "af018665f35bcec097f1ef622aed9cb85e365ab1624faba378a297c9a0e1b21e",
+  "archive_sha256": "57586f952d855d5b70d70843d648589afbba9a620aae7927449e747f807164e4",
+  "selected": {
+    "adaptive_rules": "belief:0.80:0.50",
+    "fixed_q": 0.25,
+    "greedy_probe_q": 0.25,
+    "shielded_actor": 0.12
+  }
+}
