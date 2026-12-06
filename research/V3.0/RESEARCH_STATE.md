@@ -1,5 +1,5 @@
 # V3.0 defense research state
 
-Latest [K001 clean internal repeatability](../K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md) reproduced all model/calibration seals and all 8 formal J001 output hashes from committed sources. Scientific results remain [J001](../J001-FINAL-EVAL-20261206T0210Z/REPORT.md): no preregistered practical ID advantage of three synthetic RL methods; OOD descriptive. No third-party reproduction or overall sign-off. The [interim gates](GATE_LEDGER.md) identify pending G03, G06, G11, G15, G16, G17, G18 and G20. Main untouched; historical H source remains unverified.
+Latest [L001 shield and recovery assumption ablations](../L001-STRESS-20261206T0410Z/REPORT.md): with true duration exceeding its declared bound, the time gate exceeded budget in 283/1,024 synthetic adaptive-rule episodes; with correct bound, none. Separate developmental paths; no J001 retuning. [J001](../J001-FINAL-EVAL-20261206T0210Z/REPORT.md) confirmation negative and [K001](../K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md) repeatability remain unchanged. Main untouched; historical H source unverified.
 
-Next: unused development-only sensitivity and shield/duration/noise boundary ablations with reproducible raw data, then plots/paper and formal checks. Do not re-tune or repurpose opened J001 batteries.
+Next: final baseline fairness audit (G06), literature/contribution review (G15–16), reproducible generators and English paper (G17–18), and final safety/integrity audit (G20). Do not declare overall PASS yet. See [interim ledger](GATE_LEDGER.md).

@@ -14,3 +14,4 @@
 | [Henderson et al., AAAI 2018](https://ojs.aaai.org/index.php/AAAI/article/download/11694/11553#page=1) | Reproducibility in RL | I001 records independent training IDs and immutable phase inputs. The paper does not certify this pipeline. |
 | [Schuirmann 1987](https://pubmed.ncbi.nlm.nih.gov/3450848/) | Two one-sided equivalence tests | J001 applies to seed-level mean downtime differences with a preregistered, project-specific margin; not a real-world equivalence assertion. |
 | [Peng, Science (2011)](https://www.science.org/doi/10.1126/science.1213847) | Reproducibility vs independent replication | K001 is an internal rerun from preserved code; does not represent outside replication. |
+| [Alshiekh et al., AAAI 2018](https://cdn.aaai.org/ojs/11797/11797-13-15325-1-2-20201228.pdf#page=1) | Safe RL shielding | L001 tests our simpler analytical gate; its duration-model assumption is explicit and its failure is retained. |

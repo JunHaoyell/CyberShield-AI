@@ -1,0 +1,21 @@
+# CyberShield AI — Research Update / L001-STRESS-20261206T0410Z
+
+2026-12-06 UTC · Synthetic development-only ablation and assumption stress test. No ID/OOD paths or fit from the [J001 confirmation experiment](../J001-FINAL-EVAL-20261206T0210Z/REPORT.md) were opened or re-used. [K001](../K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md) remains independently readable; historical H source still unverified. Source parent 7425643fdc754138d2a68c6437b4040cfc50007e.
+
+## Controlled design and results
+Twelve regimes × five fixed policy variants × three gates, four blocks of 256 exogenous paths per cell. All contrasts reuse time-indexed common tapes in a distinctly labelled development namespace. This round ablates the resource mechanism on identical non-learning policies, not on trained policy weights. "No gate" still disallows overlapping active recovery. The matched-parameter filter knows the model rates, never sees true state, and is a diagnostic reference rather than a fair nominal-policy competitor. All simulations are abstract only.
+
+| Adaptive rule condition | Mean risk tick | Mean actual downtime tick | Over hard budget (of 1,024) | Max excess tick |
+|---|---:|---:|---:|---:|
+| Reference; time gate | 42.979 | 4.479 | 0 | 0 |
+| Reference; count gate only | 40.047 | 6.408 | 953 | 3 |
+| Reference; no resource gate | 39.932 | 6.506 | 979 | 3 |
+| True max 4, declared max 2; time gate | 45.062 | 5.049 | 283 | 2 |
+| True and declared max 4; time gate | 46.343 | 3.735 | 0 | 0 |
+
+Removing the availability gate reduces observable risk in this setup only by consuming more downtime; the risk and service constraints must be interpreted together. In the underdeclared case the failing episodes exceeded the budget by 1.445 ticks on average; a correct upper duration bound is a necessary model assumption for the proof, not an implementation detail. Across all hard-gate cases with valid bound the audit found zero violations. With unit-duration recovery the action count and time gate coincide (also an exact per-trajectory test). Configurations with perfect, false-positive, false-negative, uninformative alerts and budgets 0/2/5/10 are in the raw summary. At TPR=.8/FPR=.6 the adaptive rule started recovery while latent risk was low for 45.0% of its starts versus 12.6% in the reference; this is a low-state-intervention proxy, not a causal judgment of unnecessary action. At zero hazard the alarm-only rule still consumes 4.438 downtime ticks on average while the correctly specified filter makes zero interventions. The aggregate is descriptive across a shared synthetic grid, not independent seed inference or out-of-domain deployment evidence.
+
+## Execution and archive
+Linux x86_64, Python 3.12.16, NumPy 2.3.5. The initial zero-hazard fixture failed because an integer prior caused a NumPy division output dtype error; [original source](stress.initial.txt) and [first log](first-test-failure.log) are preserved. Explicit float initialization fixed fractional Bayes updates, after which 5 unittest cases passed (exact count mismatch, duration-one equality, zero hazard, horizon clipping/invalid bound and degenerate alert/invalid rate). Beyond the standalone stress runner, [bridge test](bridge.py) separately compared 4,096 policy–episode risk/down/action vectors with the unchanged I001 simulator, exactly matching. Two complete stress runs produced byte-identical checksummed output. [Audit](audit.py) reconciled all 720 blocks and 184,320 policy–episode rows against raw counts. Raw [gzip](episodes.u8.gz) is four u8 per episode (risk, down, starts, low-state starts) in [CSV](blocks.csv) order. See [log](run.log), [bridge log](bridge.log), [checksums](checksums.sha256), [summary](summary.json).
+
+Alshiekh et al. (AAAI 2018), [official paper](https://cdn.aaai.org/ojs/11797/11797-13-15325-1-2-20201228.pdf#page=1), provides shielding context. Our arithmetic reservation rule is not their temporal-logic synthesis algorithm: its proof excludes unmodeled outages and underdeclared recovery duration. It does not support real-world deployment. Evidence for G03 and G11 added and assessed in the interim ledger; no overall PASS. Next: quantitative baseline fairness and research-contribution review, generate paper plots from locked raw sources, complete English draft and final safety/integrity audit.

@@ -1,0 +1,29 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy;print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_boundary_underdeclared_and_clipping (test_stress.TestStress.test_boundary_underdeclared_and_clipping) ... ok
+test_duration_one_count_equals_hard (test_stress.TestStress.test_duration_one_count_equals_hard) ... ok
+test_invalid_and_immutability (test_stress.TestStress.test_invalid_and_immutability) ... ok
+test_start_count_fails_exact_case (test_stress.TestStress.test_start_count_fails_exact_case) ... ok
+test_zero_hazard_and_no_optimal_recovery_need (test_stress.TestStress.test_zero_hazard_and_no_optimal_recovery_need) ... ERROR
+
+======================================================================
+ERROR: test_zero_hazard_and_no_optimal_recovery_need (test_stress.TestStress.test_zero_hazard_and_no_optimal_recovery_need)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/717051c87ec1/l001-0410/test_stress.py", line 16, in test_zero_hazard_and_no_optimal_recovery_need
+    a=simulate(c,"oracle_filter","hard",d)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/717051c87ec1/l001-0410/stress.py", line 52, in simulate
+    b=np.divide(h,h+low,out=prediction.copy(),where=(h+low)>0)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'divide' output from dtype('float64') to dtype('int64') with casting rule 'same_kind'
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.057s
+
+FAILED (errors=1)

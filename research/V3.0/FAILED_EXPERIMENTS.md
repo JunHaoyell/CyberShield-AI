@@ -7,3 +7,4 @@
 - G001: the shielded actor had higher dev risk than its nearly matched randomized rule reference across all six seeds; the Q method had similar negative exploratory evidence. Not a general failure theorem.
 - I001: initial dry evaluator's output writer had the wrong call arity and failed before outcomes serialization. Preserve source/log; fixed and passed tests before formal training/calibration. No formal ID/OOD tape created.
 - J001: no candidate showed preregistered practical ID superiority. Preserve all negative results and report OOD separately; do not re-tune on these batteries.
+- L001: initial exact zero-hazard check exposed integer-prior casting; original failure files retained. Count and unbounded variants exceeded hard service constraint; a time gate with an underestimated recovery bound also violated the constraint.

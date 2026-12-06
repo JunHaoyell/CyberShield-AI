@@ -11,3 +11,4 @@
 - I001: frozen training and calibration are complete, not evidence of generalization or formal effect. The staged code is an integrity control, not a hostile-access security barrier.
 - J001: conclusions conditional on fixed batteries and abstract bounded recovery. Positive cost deltas are not a preregistered reverse-direction test; unequal OOD mean downtime precludes a matched-budget OOD superiority claim.
 - K001: internal clean workspace replay under matching local stack; compressed-byte portability across OS, library and zlib versions and independent external reproduction unverified.
+- L001 gates act on the duration support supplied to the model. Understating it yields observed violations; no generalized guarantee for unmodeled outage. Sensitivity used fixed rules on development paths, not a fresh confirmatory battery.
