@@ -1,0 +1,9 @@
+# Reproduce P014 in a blank workspace
+
+No earlier fit, calibration, raw scenario, model, or outcome files are needed. For each group, use the files exactly as stored in Git and leave other outputs absent. The historical output manifests are expectations, never used as training or evaluation inputs.
+
+- From immutable P010 (commit `440d9b77cfa1db7c6f52d7f2d9091e4abbcccea5`, folder `research/P010-STAGED-DRY-20261206T1710Z/`): stage.py, test_stage.py, actor.py, rl.py, source_sim.py, mix_exact.py, plan.json, tuning-summary.json. The last file is the prescribed configuration-binding metadata, not a learned model.
+- From immutable P012 (commit `d3ca157b61477644ed0fcecc8c3108daac5e0bc2`, folder `research/P012-EVAL-DRY-20261206T1910Z/`): evaluate.py, analyze.py, frozen-inputs.json.
+- Create `tune-inputs/`. Copy tune.py and actor.py from P007 (commit `007d3929761bede7c6c54965b836ca7aa34ce8b6`, folder `research/P007-MATCHED-TUNING-20261206T1410Z/`) into it. Copy rl.py and source_sim.py from frozen I001 (commit `468ceb1e7a98421e3ab36a539a5678ecd4ae580a`, folder `research/I001-STAGED-20261206T0110Z/`) into it. These inputs must not be replaced by P010's extended actor or Q scorer.
+- Copy P014 replay.sh, diagnostics.py and the five *.sha256 input/expectation manifests into the new working directory. On Linux x86_64, Python 3.12.16 / NumPy 2.3.5 / SciPy 1.17.0 / zlib 1.3.2, run `sha256sum -c tuning-sources.sha256 && bash replay.sh`. This reproduces the same fixed data and hypotheses; it is not another confirmatory experiment. Wall times and peak resource logs are measured again, not compared byte-for-byte.
+- Optionally run `OPENBLAS_NUM_THREADS=1 python diagnostics.py fit diagnostics` afterward. The learning CSV depends on original simulation and model code, whereas both timing CSVs are environment-sensitive and retain their first observed values in the evidence bundle.
