@@ -1,0 +1,23 @@
++ python --version
+Python 3.12.16
++ python -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ python -m unittest -v
+test_dry_namespace_distinct (test_staged.ExecutorTest.test_dry_namespace_distinct) ... ok
+test_end_to_end_and_tamper (test_staged.ExecutorTest.test_end_to_end_and_tamper) ... ERROR
+test_wrong_phase_stops_before_tape (test_staged.ExecutorTest.test_wrong_phase_stops_before_tape) ... ok
+
+======================================================================
+ERROR: test_end_to_end_and_tamper (test_staged.ExecutorTest.test_end_to_end_and_tamper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/717051c87ec1/i001-0110/test_staged.py", line 33, in test_end_to_end_and_tamper
+    evaluate(root,True)
+  File "/workspace/scratch/717051c87ec1/i001-0110/staged.py", line 200, in evaluate
+    write(root,"outcomes.json",report)
+TypeError: write() takes 2 positional arguments but 3 were given
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.745s
+
+FAILED (errors=1)

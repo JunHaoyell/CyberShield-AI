@@ -8,3 +8,4 @@
 - F001: Keep measured training-time exploration downtime, frozen probe downtime and independent greedy evaluation separate; absence of multiplier saturation does not certify the soft target. Retain the exploratory branch and consider matched-downtime comparisons.
 - G001: Learn the rule-mixture weight solely on calibration blocks; preserve any remaining downtime imbalance and saturation of weights. Keep separate 5% hard cap, mean-use matching and statistical conclusions.
 - H001: Freeze N=24 and the conditional seed-level ID family, Holm adjustment and separate OOD descriptive outputs. Do not create final evaluation inputs before fit and calibration artifacts are frozen.
+- I001: Separate eval behind a validated and committed model/calibration seal, tested using an alternate dry namespace. Preserve clinical separation of dev, final calibration and evaluation.

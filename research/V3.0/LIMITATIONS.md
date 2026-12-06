@@ -8,3 +8,4 @@
 - F001 holds noise tapes fixed for frozen-policy contrasts, but the feedback ablations yield different learned Q states. Small development seed count; no matched mean downtime, and no confirmation/OOD or real-world effects claimed.
 - G001: approximate rather than exact out-of-calibration downtime matching; six exploratory actor seeds, no OOD, inference-latency characterization, or confirmatory uncertainty.
 - H001: primary inference is conditional on fixed batteries and approximated t behavior at seed level; power is component-only under assumptions. Contract tests do not yet verify real staged executor isolation.
+- I001: frozen training and calibration are complete, not evidence of generalization or formal effect. The staged code is an integrity control, not a hostile-access security barrier.

@@ -5,3 +5,4 @@
 - E001: both Q pilots had higher raw validation risk than the tuned adaptive rule at different mean downtime. All adaptive multipliers saturated at the ceiling; preserve as negative diagnostic evidence, not cause or dominance proof.
 - F001: replacing the dual signal with a greedy probe prevented saturation in all six pilot seeds but mean dev downtime remained above the 3.5 soft target. No matched-downtime benefit is established.
 - G001: the shielded actor had higher dev risk than its nearly matched randomized rule reference across all six seeds; the Q method had similar negative exploratory evidence. Not a general failure theorem.
+- I001: initial dry evaluator's output writer had the wrong call arity and failed before outcomes serialization. Preserve source/log; fixed and passed tests before formal training/calibration. No formal ID/OOD tape created.

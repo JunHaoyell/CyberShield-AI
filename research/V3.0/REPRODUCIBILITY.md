@@ -8,3 +8,4 @@
 - F001: Python 3.12.16 / NumPy 2.3.5. Run `python -m unittest -v`, `python audit.py`, and `sha256sum -c checksums.sha256`; regenerate in a copy with `python diagnostic.py`. Old validation blocks 150–153 are regression checks, 170–173 are new dev only.
 - G001: Python 3.12.16 / NumPy 2.3.5, bundled F001 tables. Run `python -m unittest -v`, `python audit.py` and `sha256sum -c checksums.sha256`; regenerate with `python experiment.py` in a copy. Wall-clock logs are excluded from deterministic hashes.
 - H001: From its directory run `python -m unittest -v`, `python power.py | cmp - design_power.json`, and `sha256sum -c checksums.sha256`. Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0. No final simulation data used.
+- I001: `python -m unittest -v` and `python audit_prefreeze.py frozen final` reproduce structural and raw aggregate checks against committed model/calibration artifacts. No formal evaluation tape has yet been materialized.
