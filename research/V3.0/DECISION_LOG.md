@@ -9,3 +9,4 @@
 - G001: Learn the rule-mixture weight solely on calibration blocks; preserve any remaining downtime imbalance and saturation of weights. Keep separate 5% hard cap, mean-use matching and statistical conclusions.
 - H001: Freeze N=24 and the conditional seed-level ID family, Holm adjustment and separate OOD descriptive outputs. Do not create final evaluation inputs before fit and calibration artifacts are frozen.
 - I001: Separate eval behind a validated and committed model/calibration seal, tested using an alternate dry namespace. Preserve clinical separation of dev, final calibration and evaluation.
+- J001: Preserve the primary failed superiority claim and separate OOD descriptions. No parameter adjustment or seed selection is permitted based on these final batteries.

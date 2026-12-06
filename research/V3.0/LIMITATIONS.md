@@ -9,3 +9,4 @@
 - G001: approximate rather than exact out-of-calibration downtime matching; six exploratory actor seeds, no OOD, inference-latency characterization, or confirmatory uncertainty.
 - H001: primary inference is conditional on fixed batteries and approximated t behavior at seed level; power is component-only under assumptions. Contract tests do not yet verify real staged executor isolation.
 - I001: frozen training and calibration are complete, not evidence of generalization or formal effect. The staged code is an integrity control, not a hostile-access security barrier.
+- J001: conclusions conditional on fixed batteries and abstract bounded recovery. Positive cost deltas are not a preregistered reverse-direction test; unequal OOD mean downtime precludes a matched-budget OOD superiority claim.

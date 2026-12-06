@@ -9,3 +9,4 @@
 - 2026-12-05: G001 trained a shielded policy-gradient family and estimated dev risk at approximately matched mean downtime.
 - 2026-12-06: Frozen H001 confirmation preregistration and exercised statistical/phase contracts on keys and toy data only.
 - 2026-12-06: I001 completed 72 preregistered training runs and separate calibration, then froze both before formal evaluation.
+- 2026-12-06: J001 opened final independent ID/OOD batteries once after verifying the I001 seal and preserved all negative outcomes.

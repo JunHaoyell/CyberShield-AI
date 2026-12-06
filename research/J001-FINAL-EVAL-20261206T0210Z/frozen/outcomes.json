@@ -1,0 +1,880 @@
+{
+  "ID_Holm": {
+    "fixed_q": 1.0,
+    "greedy_probe_q": 1.0,
+    "shielded_actor": 1.0
+  },
+  "ID_raw_composite": {
+    "fixed_q": 1.0,
+    "greedy_probe_q": 1.0,
+    "shielded_actor": 1.0
+  },
+  "id": {
+    "fixed_q:76001": {
+      "down_delta": 0.22905815972222232,
+      "risk_delta": 0.8268229166666714,
+      "violations": 0,
+      "worst_five_pct_risk": 82.10845986984816
+    },
+    "fixed_q:76002": {
+      "down_delta": -0.017082107685888026,
+      "risk_delta": 0.731080446922725,
+      "violations": 0,
+      "worst_five_pct_risk": 85.0650759219089
+    },
+    "fixed_q:76003": {
+      "down_delta": -0.05723397451200363,
+      "risk_delta": 1.3907640315650696,
+      "violations": 0,
+      "worst_five_pct_risk": 82.66811279826464
+    },
+    "fixed_q:76004": {
+      "down_delta": 0.3009982638888893,
+      "risk_delta": 1.0327690972222214,
+      "violations": 0,
+      "worst_five_pct_risk": 82.22776572668113
+    },
+    "fixed_q:76005": {
+      "down_delta": 0.05510621107022917,
+      "risk_delta": 0.6803401424996238,
+      "violations": 0,
+      "worst_five_pct_risk": 83.99566160520607
+    },
+    "fixed_q:76006": {
+      "down_delta": -0.0435645007614367,
+      "risk_delta": 1.406711995728294,
+      "violations": 0,
+      "worst_five_pct_risk": 84.32754880694144
+    },
+    "fixed_q:76007": {
+      "down_delta": 0.012841571126469553,
+      "risk_delta": 1.2075121448824149,
+      "violations": 0,
+      "worst_five_pct_risk": 83.57266811279827
+    },
+    "fixed_q:76008": {
+      "down_delta": -0.004764498510946069,
+      "risk_delta": 1.903610098234573,
+      "violations": 0,
+      "worst_five_pct_risk": 83.55097613882863
+    },
+    "fixed_q:76009": {
+      "down_delta": 0.005613359613104496,
+      "risk_delta": 1.0412944652335199,
+      "violations": 0,
+      "worst_five_pct_risk": 86.73969631236443
+    },
+    "fixed_q:76010": {
+      "down_delta": -0.010532400672512043,
+      "risk_delta": 1.1763276780101464,
+      "violations": 0,
+      "worst_five_pct_risk": 84.19088937093275
+    },
+    "fixed_q:76011": {
+      "down_delta": 0.4143880208333339,
+      "risk_delta": 1.2655164930555571,
+      "violations": 0,
+      "worst_five_pct_risk": 82.24078091106291
+    },
+    "fixed_q:76012": {
+      "down_delta": 0.2874348958333339,
+      "risk_delta": 1.1154513888888928,
+      "violations": 0,
+      "worst_five_pct_risk": 82.85683297180043
+    },
+    "fixed_q:76013": {
+      "down_delta": 0.3208550347222223,
+      "risk_delta": 1.7339409722222214,
+      "violations": 0,
+      "worst_five_pct_risk": 82.59652928416486
+    },
+    "fixed_q:76014": {
+      "down_delta": 0.2322048611111116,
+      "risk_delta": 1.41612413194445,
+      "violations": 0,
+      "worst_five_pct_risk": 82.86767895878525
+    },
+    "fixed_q:76015": {
+      "down_delta": 0.42545572916666696,
+      "risk_delta": 1.4559461805555571,
+      "violations": 0,
+      "worst_five_pct_risk": 82.64208242950109
+    },
+    "fixed_q:76016": {
+      "down_delta": -0.002535385246822841,
+      "risk_delta": 1.027082332424186,
+      "violations": 0,
+      "worst_five_pct_risk": 82.99783080260303
+    },
+    "fixed_q:76017": {
+      "down_delta": -0.0032670591598229493,
+      "risk_delta": 1.1075490168834108,
+      "violations": 0,
+      "worst_five_pct_risk": 83.49891540130152
+    },
+    "fixed_q:76018": {
+      "down_delta": 0.130859375,
+      "risk_delta": 1.9731987847222214,
+      "violations": 0,
+      "worst_five_pct_risk": 82.96963123644251
+    },
+    "fixed_q:76019": {
+      "down_delta": 0.2839626736111116,
+      "risk_delta": 1.4077690972222214,
+      "violations": 0,
+      "worst_five_pct_risk": 82.40347071583514
+    },
+    "fixed_q:76020": {
+      "down_delta": 0.4253472222222223,
+      "risk_delta": 1.4730902777777786,
+      "violations": 0,
+      "worst_five_pct_risk": 82.5704989154013
+    },
+    "fixed_q:76021": {
+      "down_delta": 0.12358940972222232,
+      "risk_delta": 2.2008463541666714,
+      "violations": 0,
+      "worst_five_pct_risk": 83.08459869848156
+    },
+    "fixed_q:76022": {
+      "down_delta": 0.017260654957646615,
+      "risk_delta": 1.3388887521186987,
+      "violations": 0,
+      "worst_five_pct_risk": 85.15184381778742
+    },
+    "fixed_q:76023": {
+      "down_delta": 0.0691189236111116,
+      "risk_delta": 1.8833550347222214,
+      "violations": 0,
+      "worst_five_pct_risk": 84.2885032537961
+    },
+    "fixed_q:76024": {
+      "down_delta": 0.22894965277777768,
+      "risk_delta": 0.9858940972222214,
+      "violations": 0,
+      "worst_five_pct_risk": 82.45119305856834
+    },
+    "greedy_probe_q:76001": {
+      "down_delta": 0.04731609941850312,
+      "risk_delta": 0.9593288377281297,
+      "violations": 0,
+      "worst_five_pct_risk": 84.58351409978307
+    },
+    "greedy_probe_q:76002": {
+      "down_delta": 0.2058376736111116,
+      "risk_delta": 1.4437934027777786,
+      "violations": 0,
+      "worst_five_pct_risk": 82.66377440347071
+    },
+    "greedy_probe_q:76003": {
+      "down_delta": 0.3138020833333339,
+      "risk_delta": 2.6276041666666714,
+      "violations": 0,
+      "worst_five_pct_risk": 84.05206073752711
+    },
+    "greedy_probe_q:76004": {
+      "down_delta": 0.023392886495162024,
+      "risk_delta": 1.090541926871964,
+      "violations": 0,
+      "worst_five_pct_risk": 84.1822125813449
+    },
+    "greedy_probe_q:76005": {
+      "down_delta": -0.04087037660792037,
+      "risk_delta": 1.0973903912783882,
+      "violations": 0,
+      "worst_five_pct_risk": 84.53145336225596
+    },
+    "greedy_probe_q:76006": {
+      "down_delta": -0.010829347414695434,
+      "risk_delta": 1.1395312308832644,
+      "violations": 0,
+      "worst_five_pct_risk": 83.20390455531454
+    },
+    "greedy_probe_q:76007": {
+      "down_delta": 0.12243377929120225,
+      "risk_delta": 0.9281731625359626,
+      "violations": 0,
+      "worst_five_pct_risk": 84.77223427331887
+    },
+    "greedy_probe_q:76008": {
+      "down_delta": 0.2119140625,
+      "risk_delta": 1.1806640625,
+      "violations": 0,
+      "worst_five_pct_risk": 82.41431670281996
+    },
+    "greedy_probe_q:76009": {
+      "down_delta": 0.0024727895698548608,
+      "risk_delta": 1.778107918490683,
+      "violations": 0,
+      "worst_five_pct_risk": 83.78741865509761
+    },
+    "greedy_probe_q:76010": {
+      "down_delta": 0.2829861111111116,
+      "risk_delta": 1.0143229166666714,
+      "violations": 0,
+      "worst_five_pct_risk": 82.25813449023862
+    },
+    "greedy_probe_q:76011": {
+      "down_delta": 0.030900870766092048,
+      "risk_delta": 1.5595070757127516,
+      "violations": 0,
+      "worst_five_pct_risk": 83.09327548806941
+    },
+    "greedy_probe_q:76012": {
+      "down_delta": -0.019777071111051203,
+      "risk_delta": 1.637118243303739,
+      "violations": 0,
+      "worst_five_pct_risk": 84.58351409978307
+    },
+    "greedy_probe_q:76013": {
+      "down_delta": -0.04205043916909368,
+      "risk_delta": 1.2775364910649287,
+      "violations": 0,
+      "worst_five_pct_risk": 83.84598698481562
+    },
+    "greedy_probe_q:76014": {
+      "down_delta": -0.011352019374616162,
+      "risk_delta": 1.0611571653656142,
+      "violations": 0,
+      "worst_five_pct_risk": 82.33622559652929
+    },
+    "greedy_probe_q:76015": {
+      "down_delta": 0.13107638888888928,
+      "risk_delta": 1.23838975694445,
+      "violations": 0,
+      "worst_five_pct_risk": 82.44468546637744
+    },
+    "greedy_probe_q:76016": {
+      "down_delta": -0.009865327363190346,
+      "risk_delta": 1.1187883096422553,
+      "violations": 0,
+      "worst_five_pct_risk": 84.68763557483732
+    },
+    "greedy_probe_q:76017": {
+      "down_delta": 0.3586154513888893,
+      "risk_delta": 0.7722439236111143,
+      "violations": 0,
+      "worst_five_pct_risk": 81.97180043383948
+    },
+    "greedy_probe_q:76018": {
+      "down_delta": 0.11382378472222232,
+      "risk_delta": 1.9051649305555571,
+      "violations": 0,
+      "worst_five_pct_risk": 83.36008676789588
+    },
+    "greedy_probe_q:76019": {
+      "down_delta": 0.008897569444444642,
+      "risk_delta": 1.3704427083333357,
+      "violations": 0,
+      "worst_five_pct_risk": 82.6182212581345
+    },
+    "greedy_probe_q:76020": {
+      "down_delta": 0.12272135416666696,
+      "risk_delta": 1.61729600694445,
+      "violations": 0,
+      "worst_five_pct_risk": 83.04989154013015
+    },
+    "greedy_probe_q:76021": {
+      "down_delta": 0.010842426064519906,
+      "risk_delta": 0.6951818456093335,
+      "violations": 0,
+      "worst_five_pct_risk": 84.17136659436008
+    },
+    "greedy_probe_q:76022": {
+      "down_delta": -0.05394716138435296,
+      "risk_delta": 1.4770845813613604,
+      "violations": 0,
+      "worst_five_pct_risk": 83.1648590021692
+    },
+    "greedy_probe_q:76023": {
+      "down_delta": -0.00508823977754691,
+      "risk_delta": 1.547909724802203,
+      "violations": 0,
+      "worst_five_pct_risk": 84.02603036876356
+    },
+    "greedy_probe_q:76024": {
+      "down_delta": -0.04879630261673684,
+      "risk_delta": 1.3897608027627086,
+      "violations": 0,
+      "worst_five_pct_risk": 84.48590021691975
+    },
+    "shielded_actor:76001": {
+      "down_delta": 0.012912326388889284,
+      "risk_delta": 1.9858940972222214,
+      "violations": 0,
+      "worst_five_pct_risk": 83.14533622559652
+    },
+    "shielded_actor:76002": {
+      "down_delta": -0.018360458282106862,
+      "risk_delta": 1.3923775857026968,
+      "violations": 0,
+      "worst_five_pct_risk": 82.80260303687636
+    },
+    "shielded_actor:76003": {
+      "down_delta": -0.02291760229913198,
+      "risk_delta": 1.657386816758283,
+      "violations": 0,
+      "worst_five_pct_risk": 83.12147505422993
+    },
+    "shielded_actor:76004": {
+      "down_delta": -0.002316638417405592,
+      "risk_delta": 2.2743239223938545,
+      "violations": 0,
+      "worst_five_pct_risk": 83.3644251626898
+    },
+    "shielded_actor:76005": {
+      "down_delta": 0.012369791666666963,
+      "risk_delta": 2.09190538194445,
+      "violations": 0,
+      "worst_five_pct_risk": 83.24078091106291
+    },
+    "shielded_actor:76006": {
+      "down_delta": -0.013508520099249743,
+      "risk_delta": 1.8048266636726495,
+      "violations": 0,
+      "worst_five_pct_risk": 83.15184381778742
+    },
+    "shielded_actor:76007": {
+      "down_delta": -0.00876173954528614,
+      "risk_delta": 1.4149959915453678,
+      "violations": 0,
+      "worst_five_pct_risk": 84.09978308026031
+    },
+    "shielded_actor:76008": {
+      "down_delta": -0.017810805292957532,
+      "risk_delta": 2.125120796834352,
+      "violations": 0,
+      "worst_five_pct_risk": 83.35140997830803
+    },
+    "shielded_actor:76009": {
+      "down_delta": -0.0261119789801616,
+      "risk_delta": 1.6983948727713951,
+      "violations": 0,
+      "worst_five_pct_risk": 84.03253796095444
+    },
+    "shielded_actor:76010": {
+      "down_delta": -0.00715434006640514,
+      "risk_delta": 2.3155340097427626,
+      "violations": 0,
+      "worst_five_pct_risk": 83.45336225596529
+    },
+    "shielded_actor:76011": {
+      "down_delta": 0.001015378813650436,
+      "risk_delta": 2.189839990373862,
+      "violations": 0,
+      "worst_five_pct_risk": 83.3232104121475
+    },
+    "shielded_actor:76012": {
+      "down_delta": -0.025361561333722804,
+      "risk_delta": 1.4308969215267382,
+      "violations": 0,
+      "worst_five_pct_risk": 83.18872017353578
+    },
+    "shielded_actor:76013": {
+      "down_delta": -0.00987765999377288,
+      "risk_delta": 1.8598770826059692,
+      "violations": 0,
+      "worst_five_pct_risk": 83.28416485900217
+    },
+    "shielded_actor:76014": {
+      "down_delta": -0.030184964280598692,
+      "risk_delta": 1.6430204949825225,
+      "violations": 0,
+      "worst_five_pct_risk": 84.21908893709328
+    },
+    "shielded_actor:76015": {
+      "down_delta": -0.018792838600727002,
+      "risk_delta": 1.9479840570714657,
+      "violations": 0,
+      "worst_five_pct_risk": 83.31236442516268
+    },
+    "shielded_actor:76016": {
+      "down_delta": -0.012143569102766705,
+      "risk_delta": 1.872765396500526,
+      "violations": 0,
+      "worst_five_pct_risk": 83.32971800433839
+    },
+    "shielded_actor:76017": {
+      "down_delta": -0.0102390752320618,
+      "risk_delta": 1.818273155380389,
+      "violations": 0,
+      "worst_five_pct_risk": 83.23644251626898
+    },
+    "shielded_actor:76018": {
+      "down_delta": -0.02144608711664553,
+      "risk_delta": 1.9376606855506537,
+      "violations": 0,
+      "worst_five_pct_risk": 83.16919739696313
+    },
+    "shielded_actor:76019": {
+      "down_delta": -0.019168505914937572,
+      "risk_delta": 1.7491696456147494,
+      "violations": 0,
+      "worst_five_pct_risk": 83.97180043383948
+    },
+    "shielded_actor:76020": {
+      "down_delta": -0.009693991610764563,
+      "risk_delta": 1.7754507417171936,
+      "violations": 0,
+      "worst_five_pct_risk": 83.1648590021692
+    },
+    "shielded_actor:76021": {
+      "down_delta": 0.0005305440171241571,
+      "risk_delta": 2.118577598061748,
+      "violations": 0,
+      "worst_five_pct_risk": 83.33622559652929
+    },
+    "shielded_actor:76022": {
+      "down_delta": -0.0025679769624282756,
+      "risk_delta": 1.4546519032256384,
+      "violations": 0,
+      "worst_five_pct_risk": 82.84598698481562
+    },
+    "shielded_actor:76023": {
+      "down_delta": -0.01077202826965351,
+      "risk_delta": 1.415734181470178,
+      "violations": 0,
+      "worst_five_pct_risk": 83.34924078091106
+    },
+    "shielded_actor:76024": {
+      "down_delta": -0.023574433385952442,
+      "risk_delta": 1.642951511515804,
+      "violations": 0,
+      "worst_five_pct_risk": 84.22125813449024
+    }
+  },
+  "ood": {
+    "fixed_q:76001": {
+      "down_delta": 0.32020399305555536,
+      "risk_delta": 0.1656901041666643,
+      "violations": 0,
+      "worst_five_pct_risk": 89.66811279826464
+    },
+    "fixed_q:76002": {
+      "down_delta": 0.2537613590754728,
+      "risk_delta": 0.10292739659924166,
+      "violations": 0,
+      "worst_five_pct_risk": 92.3470715835141
+    },
+    "fixed_q:76003": {
+      "down_delta": -0.024592368869711834,
+      "risk_delta": 0.5454927662244273,
+      "violations": 0,
+      "worst_five_pct_risk": 90.04338394793926
+    },
+    "fixed_q:76004": {
+      "down_delta": 0.33235677083333304,
+      "risk_delta": 0.21202256944444287,
+      "violations": 0,
+      "worst_five_pct_risk": 89.78308026030369
+    },
+    "fixed_q:76005": {
+      "down_delta": 0.18107023112173382,
+      "risk_delta": 0.17744144588226618,
+      "violations": 0,
+      "worst_five_pct_risk": 91.76572668112799
+    },
+    "fixed_q:76006": {
+      "down_delta": 0.2091292037562562,
+      "risk_delta": 0.3393807595793845,
+      "violations": 0,
+      "worst_five_pct_risk": 91.74620390455532
+    },
+    "fixed_q:76007": {
+      "down_delta": 0.05169699638976333,
+      "risk_delta": 0.47267600396782683,
+      "violations": 0,
+      "worst_five_pct_risk": 91.09544468546638
+    },
+    "fixed_q:76008": {
+      "down_delta": 0.14700329355061292,
+      "risk_delta": 0.6859275818296027,
+      "violations": 0,
+      "worst_five_pct_risk": 90.67895878524946
+    },
+    "fixed_q:76009": {
+      "down_delta": 0.3352049712732854,
+      "risk_delta": 0.1660059889181298,
+      "violations": 0,
+      "worst_five_pct_risk": 93.91973969631236
+    },
+    "fixed_q:76010": {
+      "down_delta": 0.021334976875889478,
+      "risk_delta": 0.5465708028833163,
+      "violations": 0,
+      "worst_five_pct_risk": 91.77440347071584
+    },
+    "fixed_q:76011": {
+      "down_delta": 0.4609375,
+      "risk_delta": 0.2985026041666643,
+      "violations": 0,
+      "worst_five_pct_risk": 89.67895878524946
+    },
+    "fixed_q:76012": {
+      "down_delta": 0.34657118055555536,
+      "risk_delta": 0.5451388888888857,
+      "violations": 0,
+      "worst_five_pct_risk": 90.43383947939263
+    },
+    "fixed_q:76013": {
+      "down_delta": 0.3390842013888884,
+      "risk_delta": 0.5045572916666643,
+      "violations": 0,
+      "worst_five_pct_risk": 89.79609544468546
+    },
+    "fixed_q:76014": {
+      "down_delta": 0.3014322916666661,
+      "risk_delta": 0.6504991319444429,
+      "violations": 0,
+      "worst_five_pct_risk": 90.36659436008676
+    },
+    "fixed_q:76015": {
+      "down_delta": 0.4556206597222223,
+      "risk_delta": 0.42296006944444287,
+      "violations": 0,
+      "worst_five_pct_risk": 89.88720173535792
+    },
+    "fixed_q:76016": {
+      "down_delta": 0.1563843534027427,
+      "risk_delta": 0.2039170548453484,
+      "violations": 0,
+      "worst_five_pct_risk": 90.32971800433839
+    },
+    "fixed_q:76017": {
+      "down_delta": 0.20333796518029779,
+      "risk_delta": 0.2461823864111068,
+      "violations": 0,
+      "worst_five_pct_risk": 90.88503253796095
+    },
+    "fixed_q:76018": {
+      "down_delta": 0.23177083333333304,
+      "risk_delta": 0.6912977430555571,
+      "violations": 0,
+      "worst_five_pct_risk": 90.25813449023862
+    },
+    "fixed_q:76019": {
+      "down_delta": 0.36512586805555536,
+      "risk_delta": 0.42371961805555713,
+      "violations": 0,
+      "worst_five_pct_risk": 89.87852494577007
+    },
+    "fixed_q:76020": {
+      "down_delta": 0.4613715277777777,
+      "risk_delta": 0.390625,
+      "violations": 0,
+      "worst_five_pct_risk": 89.9522776572668
+    },
+    "fixed_q:76021": {
+      "down_delta": 0.22113715277777768,
+      "risk_delta": 0.71484375,
+      "violations": 0,
+      "worst_five_pct_risk": 90.33622559652929
+    },
+    "fixed_q:76022": {
+      "down_delta": 0.3598482792693187,
+      "risk_delta": 0.30420264966140564,
+      "violations": 0,
+      "worst_five_pct_risk": 92.27548806941432
+    },
+    "fixed_q:76023": {
+      "down_delta": 0.20562065972222232,
+      "risk_delta": 0.5419921875,
+      "violations": 0,
+      "worst_five_pct_risk": 91.31887201735358
+    },
+    "fixed_q:76024": {
+      "down_delta": 0.2966579861111107,
+      "risk_delta": 0.48318142361110716,
+      "violations": 0,
+      "worst_five_pct_risk": 89.97396963123644
+    },
+    "greedy_probe_q:76001": {
+      "down_delta": 0.046473983573650735,
+      "risk_delta": 0.41654137817479864,
+      "violations": 0,
+      "worst_five_pct_risk": 92.03253796095444
+    },
+    "greedy_probe_q:76002": {
+      "down_delta": 0.28135850694444464,
+      "risk_delta": 0.37131076388888573,
+      "violations": 0,
+      "worst_five_pct_risk": 90.13882863340564
+    },
+    "greedy_probe_q:76003": {
+      "down_delta": 0.3786892361111107,
+      "risk_delta": 1.353515625,
+      "violations": 0,
+      "worst_five_pct_risk": 91.21908893709328
+    },
+    "greedy_probe_q:76004": {
+      "down_delta": 0.06771422377692593,
+      "risk_delta": 0.36555350415806487,
+      "violations": 0,
+      "worst_five_pct_risk": 91.62689804772235
+    },
+    "greedy_probe_q:76005": {
+      "down_delta": 0.08115966639511507,
+      "risk_delta": 0.31089454716507703,
+      "violations": 0,
+      "worst_five_pct_risk": 91.86550976138828
+    },
+    "greedy_probe_q:76006": {
+      "down_delta": 0.05552022843606519,
+      "risk_delta": 0.4445285853125185,
+      "violations": 0,
+      "worst_five_pct_risk": 90.79175704989154
+    },
+    "greedy_probe_q:76007": {
+      "down_delta": 0.43120988436950425,
+      "risk_delta": 0.053874210804892186,
+      "violations": 0,
+      "worst_five_pct_risk": 91.94360086767895
+    },
+    "greedy_probe_q:76008": {
+      "down_delta": 0.23687065972222232,
+      "risk_delta": 0.3356119791666643,
+      "violations": 0,
+      "worst_five_pct_risk": 90.03253796095444
+    },
+    "greedy_probe_q:76009": {
+      "down_delta": 0.19064820896943857,
+      "risk_delta": 0.4773149730848729,
+      "violations": 0,
+      "worst_five_pct_risk": 90.91973969631236
+    },
+    "greedy_probe_q:76010": {
+      "down_delta": 0.33528645833333304,
+      "risk_delta": 0.20627170138888573,
+      "violations": 0,
+      "worst_five_pct_risk": 89.57483731019522
+    },
+    "greedy_probe_q:76011": {
+      "down_delta": 0.19012249853531493,
+      "risk_delta": 0.41503999890957033,
+      "violations": 0,
+      "worst_five_pct_risk": 90.21475054229936
+    },
+    "greedy_probe_q:76012": {
+      "down_delta": 0.03405379675302589,
+      "risk_delta": 0.6410301506163094,
+      "violations": 0,
+      "worst_five_pct_risk": 91.57917570498915
+    },
+    "greedy_probe_q:76013": {
+      "down_delta": -0.05021898462305163,
+      "risk_delta": 0.558484089057032,
+      "violations": 0,
+      "worst_five_pct_risk": 91.0173535791757
+    },
+    "greedy_probe_q:76014": {
+      "down_delta": 0.10813317326247152,
+      "risk_delta": 0.28392205441762286,
+      "violations": 0,
+      "worst_five_pct_risk": 89.78958785249458
+    },
+    "greedy_probe_q:76015": {
+      "down_delta": 0.22298177083333304,
+      "risk_delta": 0.37109375,
+      "violations": 0,
+      "worst_five_pct_risk": 89.9826464208243
+    },
+    "greedy_probe_q:76016": {
+      "down_delta": 0.07958050685293205,
+      "risk_delta": 0.3629127164947761,
+      "violations": 0,
+      "worst_five_pct_risk": 92.13449023861172
+    },
+    "greedy_probe_q:76017": {
+      "down_delta": 0.4284939236111107,
+      "risk_delta": 0.03559027777777857,
+      "violations": 0,
+      "worst_five_pct_risk": 89.5531453362256
+    },
+    "greedy_probe_q:76018": {
+      "down_delta": 0.25010850694444464,
+      "risk_delta": 0.5651041666666643,
+      "violations": 0,
+      "worst_five_pct_risk": 90.46637744034707
+    },
+    "greedy_probe_q:76019": {
+      "down_delta": 0.16351996527777768,
+      "risk_delta": 0.47146267361110716,
+      "violations": 0,
+      "worst_five_pct_risk": 89.78524945770064
+    },
+    "greedy_probe_q:76020": {
+      "down_delta": 0.2189670138888884,
+      "risk_delta": 0.5254991319444429,
+      "violations": 0,
+      "worst_five_pct_risk": 90.2885032537961
+    },
+    "greedy_probe_q:76021": {
+      "down_delta": 0.04456777230448283,
+      "risk_delta": 0.2542781017366309,
+      "violations": 0,
+      "worst_five_pct_risk": 91.90021691973969
+    },
+    "greedy_probe_q:76022": {
+      "down_delta": 0.07202952545218677,
+      "risk_delta": 0.45971939822854324,
+      "violations": 0,
+      "worst_five_pct_risk": 90.60086767895879
+    },
+    "greedy_probe_q:76023": {
+      "down_delta": 0.05854100022281106,
+      "risk_delta": 0.6915369238182478,
+      "violations": 0,
+      "worst_five_pct_risk": 91.20390455531454
+    },
+    "greedy_probe_q:76024": {
+      "down_delta": 0.15770063441476267,
+      "risk_delta": 0.4079919743560865,
+      "violations": 0,
+      "worst_five_pct_risk": 91.84381778741866
+    },
+    "shielded_actor:76001": {
+      "down_delta": 0.033203125,
+      "risk_delta": 1.1518012152777786,
+      "violations": 0,
+      "worst_five_pct_risk": 90.5227765726681
+    },
+    "shielded_actor:76002": {
+      "down_delta": 0.006093081069413309,
+      "risk_delta": 0.6233980868709565,
+      "violations": 0,
+      "worst_five_pct_risk": 90.25379609544468
+    },
+    "shielded_actor:76003": {
+      "down_delta": 0.0053301676006825005,
+      "risk_delta": 0.6974416233726757,
+      "violations": 0,
+      "worst_five_pct_risk": 90.31453362255965
+    },
+    "shielded_actor:76004": {
+      "down_delta": 0.014903203070913307,
+      "risk_delta": 1.306212872331983,
+      "violations": 0,
+      "worst_five_pct_risk": 90.66377440347071
+    },
+    "shielded_actor:76005": {
+      "down_delta": 0.026692708333333037,
+      "risk_delta": 1.2042100694444429,
+      "violations": 0,
+      "worst_five_pct_risk": 90.58134490238612
+    },
+    "shielded_actor:76006": {
+      "down_delta": 0.008401451106893276,
+      "risk_delta": 0.8224367820186487,
+      "violations": 0,
+      "worst_five_pct_risk": 90.47505422993493
+    },
+    "shielded_actor:76007": {
+      "down_delta": 0.01262659324842641,
+      "risk_delta": 0.526132910259598,
+      "violations": 0,
+      "worst_five_pct_risk": 91.46420824295011
+    },
+    "shielded_actor:76008": {
+      "down_delta": 0.006953109147090686,
+      "risk_delta": 0.9530728680200014,
+      "violations": 0,
+      "worst_five_pct_risk": 90.5704989154013
+    },
+    "shielded_actor:76009": {
+      "down_delta": -0.003000598183095171,
+      "risk_delta": 0.6458699815285627,
+      "violations": 0,
+      "worst_five_pct_risk": 91.35574837310195
+    },
+    "shielded_actor:76010": {
+      "down_delta": 0.015508465577677377,
+      "risk_delta": 1.331410892260152,
+      "violations": 0,
+      "worst_five_pct_risk": 90.72885032537961
+    },
+    "shielded_actor:76011": {
+      "down_delta": 0.01775574751873954,
+      "risk_delta": 1.2436165697960675,
+      "violations": 0,
+      "worst_five_pct_risk": 90.63991323210412
+    },
+    "shielded_actor:76012": {
+      "down_delta": -0.005145395730879798,
+      "risk_delta": 0.5639835136586129,
+      "violations": 0,
+      "worst_five_pct_risk": 90.54663774403471
+    },
+    "shielded_actor:76013": {
+      "down_delta": 0.014751683454585773,
+      "risk_delta": 0.7690321436999668,
+      "violations": 0,
+      "worst_five_pct_risk": 90.36008676789588
+    },
+    "shielded_actor:76014": {
+      "down_delta": -0.010868140415244643,
+      "risk_delta": 0.6386225949893856,
+      "violations": 0,
+      "worst_five_pct_risk": 91.5119305856833
+    },
+    "shielded_actor:76015": {
+      "down_delta": 0.001966537804276136,
+      "risk_delta": 0.802918082238179,
+      "violations": 0,
+      "worst_five_pct_risk": 90.31887201735358
+    },
+    "shielded_actor:76016": {
+      "down_delta": -0.006748831982541503,
+      "risk_delta": 0.7642029901881031,
+      "violations": 0,
+      "worst_five_pct_risk": 90.52711496746204
+    },
+    "shielded_actor:76017": {
+      "down_delta": 0.005347201706691784,
+      "risk_delta": 0.7380797470944955,
+      "violations": 0,
+      "worst_five_pct_risk": 90.38611713665944
+    },
+    "shielded_actor:76018": {
+      "down_delta": 0.0028852061027357934,
+      "risk_delta": 0.9208672562270195,
+      "violations": 0,
+      "worst_five_pct_risk": 90.54446854663775
+    },
+    "shielded_actor:76019": {
+      "down_delta": -0.007227364470684616,
+      "risk_delta": 0.6892062042876645,
+      "violations": 0,
+      "worst_five_pct_risk": 91.27331887201736
+    },
+    "shielded_actor:76020": {
+      "down_delta": 0.008275910056438462,
+      "risk_delta": 0.7691033457968288,
+      "violations": 0,
+      "worst_five_pct_risk": 90.3470715835141
+    },
+    "shielded_actor:76021": {
+      "down_delta": 0.019650317779328574,
+      "risk_delta": 1.2026372122106395,
+      "violations": 0,
+      "worst_five_pct_risk": 90.72885032537961
+    },
+    "shielded_actor:76022": {
+      "down_delta": 0.01872934925487524,
+      "risk_delta": 0.6613528376644666,
+      "violations": 0,
+      "worst_five_pct_risk": 90.31019522776573
+    },
+    "shielded_actor:76023": {
+      "down_delta": 0.010422836867474139,
+      "risk_delta": 0.5428642839931044,
+      "violations": 0,
+      "worst_five_pct_risk": 90.82429501084599
+    },
+    "shielded_actor:76024": {
+      "down_delta": -0.003372644195572594,
+      "risk_delta": 0.6296447818502955,
+      "violations": 0,
+      "worst_five_pct_risk": 91.49023861171366
+    }
+  }
+}
