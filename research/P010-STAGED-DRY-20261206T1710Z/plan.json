@@ -1,0 +1,164 @@
+{
+  "id": "study-v2-matched-confirm-20261206",
+  "parent_tuning_commit": "8c16520a5a7a788f210ec4c10bfea26c384d4ddd",
+  "tuning_summary_sha256": "9fcafc2a8b5e8fcd56a1632964c3945239c560835f872f546bcd93e336e5fff4",
+  "selected": {
+    "adaptive_rules": "belief:0.80:0.50",
+    "fixed_q": 0.25,
+    "greedy_probe_q": 0.25,
+    "shielded_actor": 0.12
+  },
+  "training_seed_ids": [
+    88001,
+    88002,
+    88003,
+    88004,
+    88005,
+    88006,
+    88007,
+    88008,
+    88009,
+    88010,
+    88011,
+    88012,
+    88013,
+    88014,
+    88015,
+    88016,
+    88017,
+    88018,
+    88019,
+    88020,
+    88021,
+    88022,
+    88023,
+    88024
+  ],
+  "training_episodes_per_batch_by_arm": {
+    "fixed_q": [
+      160,
+      0
+    ],
+    "greedy_probe_q": [
+      64,
+      96
+    ],
+    "shielded_actor": [
+      160,
+      0
+    ]
+  },
+  "horizon": 100,
+  "hard_budget_ticks": 5,
+  "training_batches": 24,
+  "regimes": {
+    "id": [
+      "nominal",
+      "noisy",
+      "higher_risk"
+    ],
+    "ood": [
+      "sensor_drift_v2",
+      "high_hazard_v2",
+      "joint_shift_v2"
+    ]
+  },
+  "rates": {
+    "nominal": [
+      0.2,
+      0.8,
+      0.8,
+      0.2
+    ],
+    "noisy": [
+      0.2,
+      0.8,
+      0.6,
+      0.4
+    ],
+    "higher_risk": [
+      0.35,
+      0.9,
+      0.8,
+      0.2
+    ],
+    "sensor_drift_v2": [
+      0.2,
+      0.8,
+      0.54,
+      0.43
+    ],
+    "high_hazard_v2": [
+      0.42,
+      0.92,
+      0.77,
+      0.24
+    ],
+    "joint_shift_v2": [
+      0.33,
+      0.72,
+      0.59,
+      0.36
+    ]
+  },
+  "partitions": {
+    "train": {
+      "domain": "study-v2-final-fit",
+      "blocks": 24
+    },
+    "dual_probe": {
+      "domain": "study-v2-final-probe",
+      "blocks": 24
+    },
+    "calibration": {
+      "domain": "study-v2-final-cal",
+      "blocks": 8,
+      "paths_per_block": 256
+    },
+    "id": {
+      "domain": "study-v2-final-id",
+      "blocks": 12,
+      "paths_per_block": 256
+    },
+    "ood": {
+      "domain": "study-v2-final-ood",
+      "blocks": 12,
+      "paths_per_block": 256
+    },
+    "learning_diagnostic": {
+      "domain": "study-v2-learning-diagnostic",
+      "blocks": 3,
+      "paths_per_block": 128,
+      "checkpoints": [
+        6,
+        12,
+        18,
+        24
+      ]
+    }
+  },
+  "rule_library": [
+    "never",
+    "fixed_belief_0.80",
+    "selected_adaptive",
+    "alert_only",
+    "always_request"
+  ],
+  "analysis": {
+    "alpha": 0.05,
+    "risk_practical_ticks": 1,
+    "downtime_equivalence_ticks": 0.2,
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 901206,
+    "tail_fraction": 0.05
+  },
+  "selection": {
+    "rescore": false,
+    "reason": "Bind untouched P008 choices, each learned policy starts from scratch."
+  },
+  "dependencies": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
