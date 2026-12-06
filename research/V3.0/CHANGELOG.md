@@ -12,3 +12,4 @@
 - 2026-12-06: J001 opened final independent ID/OOD batteries once after verifying the I001 seal and preserved all negative outcomes.
 - 2026-12-06: K001 replayed fit/calibration and J001 scoring byte-for-byte from committed sources; added interim quality-gate ledger.
 - 2026-12-06: L001 stress-tested count, time and no resource gate and verified the modeled guarantee's duration-bound limit.
+- 2026-12-06: M001 generated and tested three paper figures plus baseline workload and contribution audit.

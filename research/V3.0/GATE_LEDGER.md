@@ -9,7 +9,7 @@ PASS denotes evidence for a named gate, not overall project sign-off. UNVERIFIED
 | G03 | PASS | A001/B001/D001/I001 exact/unit fixtures plus L001 degenerate alerts, zero hazard, clip, invalid-bound tests and 4,096 exact I001 bridge comparisons. |
 | G04 | PASS | R008 historic V0.1 training CSV byte-identical; R008 numeric comparison and seven direct fixture test calls recorded; not described as formal Pytest. |
 | G05 | PASS | A001 exact hard-budget proof under modeled assumptions, K/I/J complete held-out evidence, no-intervention witness feasible. Not a real-world guarantee. |
-| G06 | UNVERIFIED | G001/H001/J001 strong rules, three learning methods and tiny exact planner. Training/probe resource asymmetry is disclosed; articulate the sensitivity and fairness audit centrally. |
+| G06 | PASS | G001/H001/J001 strong fixed/adaptive rules, three learning families and tiny planner. See M001 fairness audit for identical information/guard and measured probe asymmetry; not a compute-matched claim. |
 | G07 | PASS | I001/J001 24 independent final training IDs per candidate on common evaluation batteries, not only evaluation seeds. |
 | G08 | PASS | Distinct dev, final fit, calibration, ID/OOD, I001 seal tamper tests and J001 nonoverlapping actual channel key sets; no retuning after test. |
 | G09 | PASS | J001 fixed ID and separate regimes/keys for descriptive OOD; no OOD formal superiority claim. |
@@ -19,9 +19,9 @@ PASS denotes evidence for a named gate, not overall project sign-off. UNVERIFIED
 | G13 | PASS | I001 & J001 code, pinned dependencies, immutable config, commands and raw evidence; no external targets, files or credentials required. |
 | G14 | PASS | K001 full internal repeatability from committed source object and all formal hashes; no third-party independent replication alleged. |
 | G15 | UNVERIFIED | Key current references checked in reports; final-paper bibliography review pending. |
-| G16 | UNVERIFIED | Crosswalk in LITERATURE.md; final contribution/novelty audit still required. |
+| G16 | PASS | LITERATURE crosswalk and M001 claim audit limit contribution to reproducible synthetic methods and negative evidence; no novelty or SOTA claim. |
 | G17 | UNVERIFIED | English paper needs full draft, not just run reports. |
-| G18 | UNVERIFIED | Tables reported inline with tracked values; canonical generators, figures and number cross-checks needed for paper. |
+| G18 | UNVERIFIED | M001 generated and byte-checked canonical SVG/TSV outputs; pending manuscript artifact/number cross-check. |
 | G19 | PASS | FAILED_EXPERIMENTS.md, LIMITATIONS.md, retained dry failure logs and J001 negative ID evidence; no omitted bad seeds in confirmatory run. |
 | G20 | UNVERIFIED | Per-round defensive boundary complied with, but formal final cross-check and safety audit not yet completed. |
 

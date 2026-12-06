@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" role="img">
+<title>id_risk</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#183047" font-size="15">
+<text x="28" y="43" text-anchor="start" style="font-size:24px;font-weight:bold">Formal held-out test: no learner improved risk</text>
+<text x="28" y="69" text-anchor="start" style="">Candidate minus downtime-calibrated rules, per 100-tick synthetic run</text>
+<line x1="275.5882" y1="99.0000" x2="275.5882" y2="248.0000" stroke="#ae483d" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="276" y="271" text-anchor="middle" style="">-1</text>
+<line x1="428.5294" y1="99.0000" x2="428.5294" y2="248.0000" stroke="#526c80" stroke-width="1"/>
+<text x="429" y="271" text-anchor="middle" style="">0</text>
+<line x1="581.4706" y1="99.0000" x2="581.4706" y2="248.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="581" y="271" text-anchor="middle" style="">1</text>
+<line x1="734.4118" y1="99.0000" x2="734.4118" y2="248.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="734" y="271" text-anchor="middle" style="">2</text>
+<text x="28" y="128" text-anchor="start" style="">Fixed-cost Q</text>
+<line x1="607.9320" y1="123.0000" x2="655.3983" y2="123.0000" stroke="#216687" stroke-width="4"/>
+<circle cx="631.0610" cy="123" r="6" fill="#216687"/>
+<text x="28" y="176" text-anchor="start" style="">Greedy-probe Q</text>
+<line x1="609.0056" y1="171.0000" x2="658.6562" y2="171.0000" stroke="#216687" stroke-width="4"/>
+<circle cx="631.9860" cy="171" r="6" fill="#216687"/>
+<text x="28" y="224" text-anchor="start" style="">Shielded policy gradient</text>
+<line x1="689.4922" y1="219.0000" x2="723.2720" y2="219.0000" stroke="#216687" stroke-width="4"/>
+<circle cx="706.4848" cy="219" r="6" fill="#216687"/>
+<text x="505" y="300" text-anchor="middle" style="">Risk difference (ticks); positive means higher risk</text>
+<text x="28" y="324" text-anchor="start" style="font-size:13px">Bars: 95% descriptive seed-bootstrap intervals. Dashed line: benefit threshold (−1 tick).</text>
+</g>
+</svg>

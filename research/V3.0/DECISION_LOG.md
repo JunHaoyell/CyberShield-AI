@@ -12,3 +12,4 @@
 - J001: Preserve the primary failed superiority claim and separate OOD descriptions. No parameter adjustment or seed selection is permitted based on these final batteries.
 - K001: Record exact same-condition repeatability as G14 evidence, not additional scientific N or independently collected data. No external lab replication claim.
 - L001: Preserve unsafe-budget ablations only in offline synthetic fixtures; never move them into final policies. Record zero violations with correct bound and nonzero with an underestimated bound.
+- M001: Label probe sample asymmetry, tiny exact planning as a diagnostic, and fixed-battery negative evidence instead of any claim about state of the art or real-world security.

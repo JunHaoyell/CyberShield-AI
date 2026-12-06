@@ -12,3 +12,4 @@
 - J001: Use exact I001 staged scorer/calibration seal with fresh output directory. Verify stored split parts and original file hashes; regenerate postprocessing with `python analyze.py frozen analyzed.json`. A separate clean rerun is pending.
 - K001: clean I001+J001 source workspace and K001 `replay.sh` regenerated both sealed manifests and all eight J001 checksums. See report for copy-only procedure; same dependency versions and executor class.
 - L001: `python -m unittest -v`, `python audit.py`, `python bridge.py`, then both checksum manifests. Copy before rerunning `python stress.py`; only NumPy 2.3.5.
+- M001: From its directory run `python render.py data figures`, `python -W error::ResourceWarning -m unittest -v`, `sha256sum -c checksums.sha256`; exact SVG/TSV generated from committed input object copies.

@@ -12,3 +12,4 @@ I001-STAGED-20261206T0110Z,confirmatory-training,"72 frozen models and mixture w
 J001-FINAL-EVAL-20261206T0210Z,confirmatory-evaluation,"I001 frozen models/weights; H001 fixed ID family; OOD descriptive; no benefit observed",executed,../J001-FINAL-EVAL-20261206T0210Z/REPORT.md
 K001-CLEAN-REPLAY-20261206T0310Z,repeatability,"committed sources; independent clean directory; exact seals and outputs; same scientific experiment",executed,../K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md
 L001-STRESS-20261206T0410Z,exploratory-ablation,"12 regimes; 5 fixed policies; 3 masks; independent development tapes; simulator bridge",executed,../L001-STRESS-20261206T0410Z/REPORT.md
+M001-FIGURES-20261206T0510Z,paper-artifact-audit,"3 reproducible figures; 4 data sources; quantitative fairness and bounded contribution audit",executed,../M001-FIGURES-20261206T0510Z/REPORT.md

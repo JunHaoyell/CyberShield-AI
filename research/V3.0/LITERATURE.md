@@ -15,3 +15,4 @@
 | [Schuirmann 1987](https://pubmed.ncbi.nlm.nih.gov/3450848/) | Two one-sided equivalence tests | J001 applies to seed-level mean downtime differences with a preregistered, project-specific margin; not a real-world equivalence assertion. |
 | [Peng, Science (2011)](https://www.science.org/doi/10.1126/science.1213847) | Reproducibility vs independent replication | K001 is an internal rerun from preserved code; does not represent outside replication. |
 | [Alshiekh et al., AAAI 2018](https://cdn.aaai.org/ojs/11797/11797-13-15325-1-2-20201228.pdf#page=1) | Safe RL shielding | L001 tests our simpler analytical gate; its duration-model assumption is explicit and its failure is retained. |
+| [Altman, Constrained Markov Decision Processes (1999)](https://www.routledge.com/Constrained-Markov-Decision-Processes/Altman/p/book/9781315140223) | CMDP cost/optimization context | The formal and stress work separates expected cost from pathwise service constraints. |
