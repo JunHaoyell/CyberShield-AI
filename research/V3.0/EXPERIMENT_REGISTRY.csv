@@ -1,0 +1,17 @@
+id,stage,input_or_config,status,evidence
+R008-CLOUD-REPLAY-20261205,historical-reproduction,original R008 Library archive and manifests,executed,../R008-cloud-replay-20261205/REPORT.md
+A001-AVAILABILITY-20261205T1710Z,exploratory-fixture,"T=100; B=5; requests=0/1/2/3/4/99; durations=1/2/3; exact paired enumeration",executed,../A001-AVAILABILITY-20261205T1710Z/REPORT.md
+B001-BELIEF-20261205T1810Z,exploratory-fixture,"T=4; B=2; exact belief planner and independent forward enumeration; three observation regimes",executed,../B001-BELIEF-20261205T1810Z/REPORT.md
+C001-PARETO-20261205T1910Z,exploratory-fixture,"B001 known model; exact convex frontier and equal expected downtime benchmark",executed,../C001-PARETO-20261205T1910Z/REPORT.md
+D001-DEV100-20261205T2010Z,exploratory-dev,"T=100; cap=5; 3 regimes; train screen 17; validation select 8; keyed paired tapes",executed,../D001-DEV100-20261205T2010Z/REPORT.md
+E001-TABQ-20261205T2110Z,exploratory-training,"T=100; hard B=5; Q fixed vs adaptive; 6 training seeds per method; 3 dev regimes",executed,../E001-TABQ-20261205T2110Z/REPORT.md
+F001-DUAL-20261205T2210Z,exploratory-mechanism,"six paired seeds; frozen greedy vs epsilon; three dual-update ablations; fresh dev blocks",executed,../F001-DUAL-20261205T2210Z/REPORT.md
+G001-ACTOR-20261205T2310Z,exploratory-training,"shielded REINFORCE; 6 training seeds; frozen rule mixtures; dev calibration 210-213 and evaluation 220-223",executed,../G001-ACTOR-20261205T2310Z/REPORT.md
+H001-CONFIRM-20261206T0010Z,preregistration,"24 final seed IDs per candidate; fixed T100/B5; matched downtime; IUT Holm",contract_tested_no_confirmatory_data,../H001-CONFIRM-20261206T0010Z/REPORT.md
+I001-STAGED-20261206T0110Z,confirmatory-training,"72 frozen models and mixture weights; separate fit/calibrate keys; dry evaluator only",train_calibration_complete_no_final_ID_OOD,../I001-STAGED-20261206T0110Z/REPORT.md
+J001-FINAL-EVAL-20261206T0210Z,confirmatory-evaluation,"I001 frozen models/weights; H001 fixed ID family; OOD descriptive; no benefit observed",executed,../J001-FINAL-EVAL-20261206T0210Z/REPORT.md
+K001-CLEAN-REPLAY-20261206T0310Z,repeatability,"committed sources; independent clean directory; exact seals and outputs; same scientific experiment",executed,../K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md
+L001-STRESS-20261206T0410Z,exploratory-ablation,"12 regimes; 5 fixed policies; 3 masks; independent development tapes; simulator bridge",executed,../L001-STRESS-20261206T0410Z/REPORT.md
+M001-FIGURES-20261206T0510Z,paper-artifact-audit,"3 reproducible figures; 4 data sources; quantitative fairness and bounded contribution audit",executed,../M001-FIGURES-20261206T0510Z/REPORT.md
+N001-MANUSCRIPT-20261206T0610Z,manuscript-audit,"English manuscript; 21 elements; 9 sources; 3 figures; quant traceability",executed,../N001-MANUSCRIPT-20261206T0610Z/REPORT.md
+O001-FINAL-AUDIT-20261206T0710Z,final-internal-audit,"three review roles and safety; held-out evidence frozen; all scoped gates verified",executed,../O001-FINAL-AUDIT-20261206T0710Z/REPORT.md

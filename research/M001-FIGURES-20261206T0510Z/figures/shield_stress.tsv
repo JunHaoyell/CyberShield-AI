@@ -1,0 +1,6 @@
+cell	label	episodes	violations	fraction	max_excess
+reference/adaptive/hard	Correct bound; time gate	1024	0	0.0	0
+reference/adaptive/count	Count gate only	1024	953	0.9306640625	3
+reference/adaptive/none	No resource gate	1024	979	0.9560546875	3
+slow_underdeclared/adaptive/hard	True max 4; declared max 2	1024	283	0.2763671875	2
+slow_correct_bound/adaptive/hard	True and declared max 4	1024	0	0.0	0

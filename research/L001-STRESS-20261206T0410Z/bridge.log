@@ -1,0 +1,15 @@
++ sha256sum -c checksums.sha256
+audit.py: OK
+stress.py: OK
+test_stress.py: OK
+study.json: OK
+summary.json: OK
+blocks.csv: OK
+episodes.u8.gz: OK
+requirements.txt: OK
++ python bridge.py
+4096 policy–episode risk/down/action vectors exactly match unmodified I001 simulation
++ sha256sum source_sim.py bridge.py
++ sha256sum -c bridge.sha256
+source_sim.py: OK
+bridge.py: OK

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380" role="img">
+<title>exact_frontier</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#183047" font-size="15">
+<text x="28" y="43" text-anchor="start" style="font-size:24px;font-weight:bold">Exact risk and downtime trade-off in a four-tick model</text>
+<text x="28" y="69" text-anchor="start" style="">Episode-level mixtures under the toy model&#x27;s 2-tick hard cap</text>
+<line x1="105.0000" y1="100.0000" x2="105.0000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="105" y="295" text-anchor="middle" style="">0</text>
+<line x1="267.5000" y1="100.0000" x2="267.5000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="268" y="295" text-anchor="middle" style="">0.5</text>
+<line x1="430.0000" y1="100.0000" x2="430.0000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="430" y="295" text-anchor="middle" style="">1</text>
+<line x1="592.5000" y1="100.0000" x2="592.5000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="592" y="295" text-anchor="middle" style="">1.5</text>
+<line x1="755.0000" y1="100.0000" x2="755.0000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="755" y="295" text-anchor="middle" style="">2</text>
+<line x1="105.0000" y1="275.0000" x2="755.0000" y2="275.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="80" y="280" text-anchor="end" style="">0</text>
+<line x1="105.0000" y1="220.0000" x2="755.0000" y2="220.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="80" y="225" text-anchor="end" style="">0.5</text>
+<line x1="105.0000" y1="165.0000" x2="755.0000" y2="165.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="80" y="170" text-anchor="end" style="">1</text>
+<line x1="105.0000" y1="110.0000" x2="755.0000" y2="110.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="80" y="115" text-anchor="end" style="">1.5</text>
+<line x1="105.0000" y1="114.8400" x2="226.8750" y2="174.6800" stroke="#216687" stroke-width="2"/>
+<line x1="226.8750" y1="174.6800" x2="300.0000" y2="207.0200" stroke="#216687" stroke-width="2"/>
+<line x1="300.0000" y1="207.0200" x2="358.5000" y2="228.1400" stroke="#216687" stroke-width="2"/>
+<line x1="358.5000" y1="228.1400" x2="417.3250" y2="248.0500" stroke="#216687" stroke-width="2"/>
+<line x1="115.0000" y1="357.0000" x2="147.0000" y2="357.0000" stroke="#216687" stroke-width="3"/>
+<text x="153" y="362" text-anchor="start" style="">perfect</text>
+<line x1="105.0000" y1="114.8400" x2="194.7000" y2="147.6112" stroke="#8b4d24" stroke-width="2"/>
+<line x1="194.7000" y1="147.6112" x2="218.4328" y2="154.8483" stroke="#8b4d24" stroke-width="2"/>
+<line x1="218.4328" y1="154.8483" x2="252.4200" y2="164.7888" stroke="#8b4d24" stroke-width="2"/>
+<line x1="252.4200" y1="164.7888" x2="264.6088" y2="168.3299" stroke="#8b4d24" stroke-width="2"/>
+<line x1="264.6088" y1="168.3299" x2="289.6520" y2="175.3136" stroke="#8b4d24" stroke-width="2"/>
+<line x1="289.6520" y1="175.3136" x2="294.4360" y2="176.6090" stroke="#8b4d24" stroke-width="2"/>
+<line x1="294.4360" y1="176.6090" x2="308.4812" y2="179.7910" stroke="#8b4d24" stroke-width="2"/>
+<line x1="308.4812" y1="179.7910" x2="328.8574" y2="184.1347" stroke="#8b4d24" stroke-width="2"/>
+<line x1="328.8574" y1="184.1347" x2="340.4846" y2="186.4720" stroke="#8b4d24" stroke-width="2"/>
+<line x1="340.4846" y1="186.4720" x2="384.7704" y2="195.3002" stroke="#8b4d24" stroke-width="2"/>
+<line x1="384.7704" y1="195.3002" x2="415.9912" y2="201.2701" stroke="#8b4d24" stroke-width="2"/>
+<line x1="415.9912" y1="201.2701" x2="431.4482" y2="204.1565" stroke="#8b4d24" stroke-width="2"/>
+<line x1="431.4482" y1="204.1565" x2="434.9218" y2="204.7443" stroke="#8b4d24" stroke-width="2"/>
+<line x1="434.9218" y1="204.7443" x2="481.2122" y2="212.4813" stroke="#8b4d24" stroke-width="2"/>
+<line x1="481.2122" y1="212.4813" x2="535.5834" y2="221.4362" stroke="#8b4d24" stroke-width="2"/>
+<line x1="535.5834" y1="221.4362" x2="539.1506" y2="221.8550" stroke="#8b4d24" stroke-width="2"/>
+<line x1="539.1506" y1="221.8550" x2="545.5024" y2="222.3294" stroke="#8b4d24" stroke-width="2"/>
+<line x1="545.5024" y1="222.3294" x2="551.3784" y2="222.7271" stroke="#8b4d24" stroke-width="2"/>
+<line x1="551.3784" y1="222.7271" x2="556.9112" y2="222.9242" stroke="#8b4d24" stroke-width="2"/>
+<line x1="556.9112" y1="222.9242" x2="615.6504" y2="224.4167" stroke="#8b4d24" stroke-width="2"/>
+<line x1="615.6504" y1="224.4167" x2="632.3216" y2="224.8356" stroke="#8b4d24" stroke-width="2"/>
+<line x1="632.3216" y1="224.8356" x2="648.7744" y2="225.2334" stroke="#8b4d24" stroke-width="2"/>
+<line x1="648.7744" y1="225.2334" x2="665.0400" y2="225.5572" stroke="#8b4d24" stroke-width="2"/>
+<line x1="325.0000" y1="357.0000" x2="357.0000" y2="357.0000" stroke="#8b4d24" stroke-width="3"/>
+<text x="363" y="362" text-anchor="start" style="">informative</text>
+<line x1="105.0000" y1="114.8400" x2="592.5000" y2="190.3000" stroke="#6955a8" stroke-width="2"/>
+<line x1="592.5000" y1="190.3000" x2="755.0000" y2="207.9000" stroke="#6955a8" stroke-width="2"/>
+<line x1="535.0000" y1="357.0000" x2="567.0000" y2="357.0000" stroke="#6955a8" stroke-width="3"/>
+<text x="573" y="362" text-anchor="start" style="">uninformative</text>
+<text x="28" y="96" text-anchor="start" style="">Risk</text>
+<text x="430" y="319" text-anchor="middle" style="">Expected downtime (ticks)</text>
+</g>
+</svg>

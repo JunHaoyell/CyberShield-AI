@@ -1,0 +1,23 @@
++ python --version
+Python 3.12.16
++ python audit_manuscript.py
++ tee audit.json
+{
+  "title_plus_sections": 21,
+  "verified_bibliographic_entries": 9,
+  "existing_artifact_paths": 11,
+  "traced_primary_and_stress_rows": 6,
+  "figure_links": 3
+}
++ python audit_manuscript.py
++ cmp - audit.json
++ sha256sum MANUSCRIPT.md references.json artifact-links.json fairness_workload.tsv id_risk.tsv shield_stress.tsv audit_manuscript.py audit.json
++ sha256sum -c checksums.sha256
+MANUSCRIPT.md: OK
+references.json: OK
+artifact-links.json: OK
+fairness_workload.tsv: OK
+id_risk.tsv: OK
+shield_stress.tsv: OK
+audit_manuscript.py: OK
+audit.json: OK

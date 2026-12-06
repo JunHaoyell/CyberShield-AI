@@ -1,0 +1,33 @@
++ export PYTHONHASHSEED=0
++ PYTHONHASHSEED=0
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -m unittest -v
+test_action_proxy_can_miscertify (test_availability.AvailabilityTest.test_action_proxy_can_miscertify) ... ok
+test_does_not_peek_at_duration (test_availability.AvailabilityTest.test_does_not_peek_at_duration) ... ok
+test_endpoint_clipping (test_availability.AvailabilityTest.test_endpoint_clipping) ... ok
+test_exhaustive_against_interval_reference (test_availability.AvailabilityTest.test_exhaustive_against_interval_reference) ... ok
+test_invalid_inputs (test_availability.AvailabilityTest.test_invalid_inputs) ... ok
+test_no_overlap_and_closed_open_boundary (test_availability.AvailabilityTest.test_no_overlap_and_closed_open_boundary) ... ok
+test_no_request_keeps_service_up (test_availability.AvailabilityTest.test_no_request_keeps_service_up) ... ok
+test_same_tape_for_diverging_policies (test_availability.AvailabilityTest.test_same_tape_for_diverging_policies) ... ok
+test_zero_budget (test_availability.AvailabilityTest.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.113s
+
+OK
++ python experiment.py
++ python summarize.py
++ python experiment.py
++ cmp - raw.csv
++ sha256sum availability.py experiment.py test_availability.py summarize.py raw.csv summary.json
++ sha256sum -c checksums.sha256
+availability.py: OK
+experiment.py: OK
+test_availability.py: OK
+summarize.py: OK
+raw.csv: OK
+summary.json: OK

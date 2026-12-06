@@ -1,0 +1,96 @@
++ python --version
+Python 3.12.16
++ python -c 'import numpy,scipy;print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ printf '%s  frozen/calibration-seal.json\n' cbf6d54e44667c2c831431b491c440c33c0b3ecd28d1fdb7c8dca88dc3c376aa
++ sha256sum -c
+frozen/calibration-seal.json: OK
++ python audit_prefreeze.py frozen final
+{
+  "dry": false,
+  "models": 72,
+  "training": 110592,
+  "dual_probe": 55296,
+  "calibration": 466944,
+  "fit_keys": 5784,
+  "calibration_keys": 120,
+  "id_ood_generated": false
+}
++ python staged.py evaluate frozen --seal cbf6d54e44667c2c831431b491c440c33c0b3ecd28d1fdb7c8dca88dc3c376aa
+
+real	0m24.604s
+user	0m26.017s
+sys	0m0.212s
++ python analyze.py frozen analyzed.json
+{
+  "data_audit": {
+    "fit_keys": 5784,
+    "cal_keys": 120,
+    "ID_keys": 180,
+    "OOD_keys": 180,
+    "id_episode_rows": 700416,
+    "id_violations": 0,
+    "id_max_excess": 0,
+    "ood_episode_rows": 700416,
+    "ood_violations": 0,
+    "ood_max_excess": 0
+  },
+  "ID_Holm": {
+    "fixed_q": 1.0,
+    "greedy_probe_q": 1.0,
+    "shielded_actor": 1.0
+  },
+  "id": {
+    "fixed_q": {
+      "risk": 54.41006130642361,
+      "down": 4.315994827835648,
+      "risk_delta": 1.324245247120482,
+      "down_delta": 0.14266933718501015
+    },
+    "greedy_probe_q": {
+      "risk": 54.57982494212964,
+      "down": 4.1161928530092595,
+      "risk_delta": 1.330293315933888,
+      "down_delta": 0.07268571024803333
+    },
+    "shielded_actor": {
+      "risk": 54.75601761429399,
+      "down": 4.2782163266782405,
+      "risk_delta": 1.8174005626743945,
+      "down_delta": -0.01183069724585023
+    }
+  },
+  "ood": {
+    "fixed_q": {
+      "risk": 63.52621799045139,
+      "down": 4.405983253761574,
+      "risk_delta": 0.4098231341144369,
+      "down_delta": 0.2596695785844025
+    },
+    "greedy_probe_q": {
+      "risk": 63.68505407262732,
+      "down": 4.1874819155092595,
+      "risk_delta": 0.432461778157478,
+      "down_delta": 0.17014634001509588
+    },
+    "shielded_actor": {
+      "risk": 63.83552607783565,
+      "down": 4.270326967592593,
+      "risk_delta": 0.8415882860449845,
+      "down_delta": 0.008047238321731542
+    }
+  }
+}
++ du -b frozen/id.u8.gz frozen/ood.u8.gz
+815919	frozen/id.u8.gz
+792512	frozen/ood.u8.gz
++ sha256sum analyze.py analyzed.json frozen/id.csv frozen/ood.csv frozen/id.u8.gz frozen/ood.u8.gz frozen/outcomes.json frozen/evaluate-keys.json
++ sha256sum -c checksums.sha256
+analyze.py: OK
+analyzed.json: OK
+frozen/id.csv: OK
+frozen/ood.csv: OK
+frozen/id.u8.gz: OK
+frozen/ood.u8.gz: OK
+frozen/outcomes.json: OK
+frozen/evaluate-keys.json: OK

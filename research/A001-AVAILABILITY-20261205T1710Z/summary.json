@@ -1,0 +1,26 @@
+{
+  "count": {
+    "scenarios": 729,
+    "mean_downtime_ticks_exact": "538/81",
+    "mean_starts_exact": "103/27",
+    "downtime_tick_histogram": {
+      "5": 3,
+      "6": 363,
+      "7": 255,
+      "8": 108
+    },
+    "violations": 726,
+    "max_excess_ticks": 3
+  },
+  "time": {
+    "scenarios": 729,
+    "mean_downtime_ticks_exact": "119/27",
+    "mean_starts_exact": "71/27",
+    "downtime_tick_histogram": {
+      "4": 432,
+      "5": 297
+    },
+    "violations": 0,
+    "max_excess_ticks": 0
+  }
+}

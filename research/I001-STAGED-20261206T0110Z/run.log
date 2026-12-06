@@ -1,0 +1,72 @@
++ python --version
+Python 3.12.16
++ python -c 'import numpy,scipy; print(numpy.__version__,scipy.__version__)'
+2.3.5 1.17.0
++ python -m unittest -v
+test_dry_namespace_distinct (test_staged.ExecutorTest.test_dry_namespace_distinct) ... ok
+test_end_to_end_and_tamper (test_staged.ExecutorTest.test_end_to_end_and_tamper) ... ok
+test_wrong_phase_stops_before_tape (test_staged.ExecutorTest.test_wrong_phase_stops_before_tape) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.773s
+
+OK
++ python staged.py fit dry_run --dry
++ python staged.py calibrate dry_run --dry
++ python audit_prefreeze.py dry_run dry
++ tee dry-prefreeze.json
+{
+  "dry": true,
+  "models": 6,
+  "training": 288,
+  "dual_probe": 128,
+  "calibration": 960,
+  "fit_keys": 82,
+  "calibration_keys": 30,
+  "id_ood_generated": false
+}
++ python staged.py evaluate dry_run --dry
++ python -c 'import json;from pathlib import Path; p=Path("dry_run"); d={k:json.loads((p/(k+"-keys.json")).read_text()) for k in ("fit","calibrate","evaluate")}; assert all(not ({x[2] for x in d[a]}&{x[2] for x in d[b]}) for a,b in (("fit","calibrate"),("fit","evaluate"),("calibrate","evaluate"))); print({k:len(v) for k,v in d.items()})'
+{'fit': 82, 'calibrate': 30, 'evaluate': 60}
++ python staged.py fit frozen
+
+real	0m14.647s
+user	0m16.056s
+sys	0m0.162s
++ python staged.py calibrate frozen
+
+real	0m8.609s
+user	0m10.008s
+sys	0m0.226s
++ python audit_prefreeze.py frozen final
++ tee final-prefreeze.json
+{
+  "dry": false,
+  "models": 72,
+  "training": 110592,
+  "dual_probe": 55296,
+  "calibration": 466944,
+  "fit_keys": 5784,
+  "calibration_keys": 120,
+  "id_ood_generated": false
+}
++ sha256sum frozen/calibration-seal.json
+cbf6d54e44667c2c831431b491c440c33c0b3ecd28d1fdb7c8dca88dc3c376aa  frozen/calibration-seal.json
++ du -b frozen/calibrate-keys.json frozen/calibration-seal.json frozen/calibration.csv frozen/calibration.u8.gz frozen/fit-keys.json frozen/fit-seal.json frozen/fixed_q-train.csv frozen/fixed_q-train.u8.gz frozen/fixed_q.f64.gz frozen/greedy_probe_q-train.csv frozen/greedy_probe_q-train.u8.gz frozen/greedy_probe_q.f64.gz frozen/models.json frozen/shielded_actor-train.csv frozen/shielded_actor-train.u8.gz frozen/shielded_actor.f64.gz frozen/weights.json
+13923	frozen/calibrate-keys.json
+1049	frozen/calibration-seal.json
+93761	frozen/calibration.csv
+545416	frozen/calibration.u8.gz
+613059	frozen/fit-keys.json
+1637	frozen/fit-seal.json
+26135	frozen/fixed_q-train.csv
+48121	frozen/fixed_q-train.u8.gz
+118523	frozen/fixed_q.f64.gz
+85452	frozen/greedy_probe_q-train.csv
+129160	frozen/greedy_probe_q-train.u8.gz
+125119	frozen/greedy_probe_q.f64.gz
+5691	frozen/models.json
+26135	frozen/shielded_actor-train.csv
+51841	frozen/shielded_actor-train.u8.gz
+1560	frozen/shielded_actor.f64.gz
+2774	frozen/weights.json

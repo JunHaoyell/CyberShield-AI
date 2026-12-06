@@ -1,0 +1,35 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy;print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_anchor_same_tables_as_previous_trainer (test_diagnostic.DiagnosticTest.test_anchor_same_tables_as_previous_trainer) ... ok
+test_diagnostic_freezes_q_and_dual (test_diagnostic.DiagnosticTest.test_diagnostic_freezes_q_and_dual) ... ok
+test_zero_epsilon_policy_identical (test_diagnostic.DiagnosticTest.test_zero_epsilon_policy_identical) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.561s
+
+OK
++ python diagnostic.py
++ python audit.py
+audited 432 probes, 456 validation blocks, 116736 episode rows, 18 tables; original six matched E001
++ sha256sum audit.py diagnostic.py rl.py source_sim.py test_diagnostic.py e001-summary.json summary.json diagnostics.csv evaluation.csv q_tables.f64.gz validation.u8.gz requirements.txt
++ python diagnostic.py
++ python audit.py
+audited 432 probes, 456 validation blocks, 116736 episode rows, 18 tables; original six matched E001
++ sha256sum -c checksums.sha256
+audit.py: OK
+diagnostic.py: OK
+rl.py: OK
+source_sim.py: OK
+test_diagnostic.py: OK
+e001-summary.json: OK
+summary.json: OK
+diagnostics.csv: OK
+evaluation.csv: OK
+q_tables.f64.gz: OK
+validation.u8.gz: OK
+requirements.txt: OK

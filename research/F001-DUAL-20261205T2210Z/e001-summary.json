@@ -1,0 +1,124 @@
+{
+  "train_seeds": [
+    17,
+    29,
+    43,
+    59,
+    73,
+    97
+  ],
+  "train_episodes_per_agent": 1536,
+  "eval_episodes_per_policy": 3072,
+  "q_table_order": [
+    "q_fixed_17",
+    "q_adaptive_17",
+    "q_fixed_29",
+    "q_adaptive_29",
+    "q_fixed_43",
+    "q_adaptive_43",
+    "q_fixed_59",
+    "q_adaptive_59",
+    "q_fixed_73",
+    "q_adaptive_73",
+    "q_fixed_97",
+    "q_adaptive_97"
+  ],
+  "q_table_shape": [
+    10,
+    6,
+    2,
+    10,
+    2,
+    2
+  ],
+  "final_adaptive_duals": {
+    "q_adaptive_17": 8.0,
+    "q_adaptive_29": 8.0,
+    "q_adaptive_43": 8.0,
+    "q_adaptive_59": 8.0,
+    "q_adaptive_73": 8.0,
+    "q_adaptive_97": 8.0
+  },
+  "validation_sums": {
+    "never": [
+      179365,
+      0,
+      0
+    ],
+    "alarm": [
+      166840,
+      14418,
+      9980
+    ],
+    "d001_fixed": [
+      162555,
+      14003,
+      9596
+    ],
+    "d001_adaptive": [
+      161434,
+      13968,
+      9653
+    ],
+    "q_fixed_17": [
+      164144,
+      15258,
+      10880
+    ],
+    "q_adaptive_17": [
+      174181,
+      7632,
+      5358
+    ],
+    "q_fixed_29": [
+      169799,
+      11163,
+      7798
+    ],
+    "q_adaptive_29": [
+      169702,
+      11982,
+      8492
+    ],
+    "q_fixed_43": [
+      167449,
+      15150,
+      10804
+    ],
+    "q_adaptive_43": [
+      172394,
+      7147,
+      5040
+    ],
+    "q_fixed_59": [
+      168812,
+      11322,
+      8036
+    ],
+    "q_adaptive_59": [
+      169299,
+      11013,
+      7795
+    ],
+    "q_fixed_73": [
+      167882,
+      12490,
+      8790
+    ],
+    "q_adaptive_73": [
+      169545,
+      10455,
+      7133
+    ],
+    "q_fixed_97": [
+      164046,
+      14377,
+      10240
+    ],
+    "q_adaptive_97": [
+      167120,
+      12339,
+      8513
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "A001-AVAILABILITY-20261205T1710Z/availability.py",
+    "git_blob": "94fdecf82f2f278f141715441e983e8028115e4a"
+  },
+  {
+    "path": "A001-AVAILABILITY-20261205T1710Z/experiment.py",
+    "git_blob": "de42ecde86c80b45676e494b3e9a4e6dcb718e08"
+  },
+  {
+    "path": "B001-BELIEF-20261205T1810Z/model.py",
+    "git_blob": "76306f0992981d1cb7f4efddd11b1a4bf8463aa6"
+  },
+  {
+    "path": "C001-PARETO-20261205T1910Z/frontier.py",
+    "git_blob": "9d4211ebadb887a4bc0a4a010955583641d38721"
+  },
+  {
+    "path": "D001-DEV100-20261205T2010Z/sim.py",
+    "git_blob": "6812b773a41aa415e6da7c8329fef63f0e07e034"
+  },
+  {
+    "path": "E001-TABQ-20261205T2110Z/rl.py",
+    "git_blob": "e8f8c065cccfe3be4a077f2e19ea9852090db301"
+  },
+  {
+    "path": "F001-DUAL-20261205T2210Z/diagnostic.py",
+    "git_blob": "226d9dff78b5c9909db792dba46eef139315758e"
+  },
+  {
+    "path": "G001-ACTOR-20261205T2310Z/actor.py",
+    "git_blob": "aaeacb45747660b91d3a70fad2adca0b0dea6631"
+  },
+  {
+    "path": "H001-CONFIRM-20261206T0010Z/contract.py",
+    "git_blob": "f1a3229591b105f46189a88c6e46a8960b3767a3"
+  },
+  {
+    "path": "I001-STAGED-20261206T0110Z/staged.py",
+    "git_blob": "4a9c766a198cc1dd23febd09ccf5b0233c1f7ef5"
+  },
+  {
+    "path": "I001-STAGED-20261206T0110Z/source_sim.py",
+    "git_blob": "6812b773a41aa415e6da7c8329fef63f0e07e034"
+  },
+  {
+    "path": "J001-FINAL-EVAL-20261206T0210Z/analyze.py",
+    "git_blob": "9edc30383d1a8ab55e693b130a3bec513d3bcff3"
+  },
+  {
+    "path": "L001-STRESS-20261206T0410Z/stress.py",
+    "git_blob": "dc882f3fef3476e492a8831696a212d58d7f9b5f"
+  },
+  {
+    "path": "M001-FIGURES-20261206T0510Z/render.py",
+    "git_blob": "3b0816c589e46a3735001ab849b59689cb0b6360"
+  },
+  {
+    "path": "N001-MANUSCRIPT-20261206T0610Z/audit_manuscript.py",
+    "git_blob": "7e91e03bb5221590dfa42498de82002549684ab4"
+  }
+]

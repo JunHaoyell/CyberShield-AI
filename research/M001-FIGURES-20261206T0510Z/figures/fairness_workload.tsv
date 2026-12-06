@@ -1,0 +1,4 @@
+method	seeds	learning_trajectories_per_seed	additional_probe_trajectories_per_seed	all_learning_trajectories	all_probe_trajectories
+fixed_q	24	1536	0	36864	0
+greedy_probe_q	24	1536	2304	36864	55296
+shielded_actor	24	1536	0	36864	0

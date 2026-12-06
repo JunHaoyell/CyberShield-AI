@@ -1,0 +1,9 @@
++ python --version
+Python 3.12.16
++ python final_audit.py
++ tee final-audit.json
+Traceback (most recent call last):
+  File "/workspace/scratch/717051c87ec1/o001-0710/final_audit.py", line 35, in <module>
+    assert name not in disallowed_calls,(row["path"],name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('D001-DEV100-20261205T2010Z/sim.py', 'spawn')

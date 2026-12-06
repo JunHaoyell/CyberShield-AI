@@ -1,0 +1,11 @@
+{
+  "n": 24,
+  "conservative_one_sided_alpha": 0.016666666666666666,
+  "risk_null_boundary_ticks": -1.0,
+  "assumed_true_risk_difference_ticks": -2.0,
+  "component_power_by_seed_sd": {
+    "1.0": 0.9941337505364295,
+    "1.5": 0.8350929443377597,
+    "2.0": 0.579369550648851
+  }
+}

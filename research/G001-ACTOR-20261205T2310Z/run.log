@@ -1,0 +1,48 @@
++ git hash-object f001-tables.f64.gz
+2836e183b00490883fcdf8af31c9a21165abd6fd
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy;print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_action_randomness_not_tape (test_actor.TestActor.test_action_randomness_not_tape) ... ok
+test_one_decision_scripted_gradient (test_actor.TestActor.test_one_decision_scripted_gradient) ... ok
+test_repeat_training_and_eval_no_update (test_actor.TestActor.test_repeat_training_and_eval_no_update) ... ok
+test_unsafe_gradient_zero (test_actor.TestActor.test_unsafe_gradient_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.112s
+
+OK
++ python experiment.py
+
+real	0m2.329s
+user	0m3.097s
+sys	0m0.059s
++ python audit.py
+480 block rows, 122880 episodes, 6 actors; audit passed
++ sha256sum actor.py audit.py experiment.py rl.py source_sim.py test_actor.py actor_params.json f001-summary.json summary.json evaluation.csv training.csv evaluation.u8.gz f001-tables.f64.gz requirements.txt
++ python experiment.py
+
+real	0m2.461s
+user	0m3.234s
+sys	0m0.052s
++ python audit.py
+480 block rows, 122880 episodes, 6 actors; audit passed
++ sha256sum -c checksums.sha256
+actor.py: OK
+audit.py: OK
+experiment.py: OK
+rl.py: OK
+source_sim.py: OK
+test_actor.py: OK
+actor_params.json: OK
+f001-summary.json: OK
+summary.json: OK
+evaluation.csv: OK
+training.csv: OK
+evaluation.u8.gz: OK
+f001-tables.f64.gz: OK
+requirements.txt: OK

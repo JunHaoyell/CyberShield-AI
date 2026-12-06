@@ -1,0 +1,168 @@
+{
+  "cal": {
+    "never": {
+      "down": 0,
+      "risk": 58.841145833333336,
+      "min": 0,
+      "max": 0
+    },
+    "fixed": {
+      "down": 4.548828125,
+      "risk": 53.320638020833336,
+      "min": 4,
+      "max": 5
+    },
+    "scarcity": {
+      "down": 4.559895833333333,
+      "risk": 53.033528645833336,
+      "min": 4,
+      "max": 5
+    },
+    "alert": {
+      "down": 4.694986979166667,
+      "risk": 54.657552083333336,
+      "min": 4,
+      "max": 5
+    },
+    "always": {
+      "down": 5,
+      "risk": 56.46484375,
+      "min": 5,
+      "max": 5
+    },
+    "holdout-rule": {
+      "down": 4.579427083333333,
+      "risk": 53.092447916666664,
+      "min": 4,
+      "max": 5
+    }
+  },
+  "fresh": {
+    "never": {
+      "down": 0,
+      "risk": 58.482096354166664,
+      "min": 0,
+      "max": 0
+    },
+    "fixed": {
+      "down": 4.544596354166667,
+      "risk": 52.947265625,
+      "min": 4,
+      "max": 5
+    },
+    "scarcity": {
+      "down": 4.546549479166667,
+      "risk": 52.634765625,
+      "min": 4,
+      "max": 5
+    },
+    "alert": {
+      "down": 4.694010416666667,
+      "risk": 54.317057291666664,
+      "min": 4,
+      "max": 5
+    },
+    "always": {
+      "down": 5,
+      "risk": 56.145182291666664,
+      "min": 5,
+      "max": 5
+    },
+    "holdout-rule": {
+      "down": 4.582682291666667,
+      "risk": 52.655924479166664,
+      "min": 4,
+      "max": 5
+    }
+  },
+  "check": [
+    "always spends exactly B",
+    "never spends zero",
+    "always spends exactly B",
+    "never spends zero",
+    "exact always support",
+    "convex hull rejects outside support",
+    "brackets exact endpoints",
+    "501 targets match within tolerance",
+    "never-plus-fixed clips high target",
+    "holdout policy calibrates"
+  ],
+  "targets": [
+    {
+      "d": 4.697916666666667,
+      "leftoverNeverFixed": 0.14908854166666696,
+      "newMatch": {
+        "down": 4.697916666666667,
+        "risk": 54.109621548323474
+      },
+      "chosen": {
+        "i": "scarcity",
+        "j": "always",
+        "w": 0.31360946745562246,
+        "r": 54.109621548323474
+      }
+    },
+    {
+      "d": 4.833333333333333,
+      "leftoverNeverFixed": 0.28450520833333304,
+      "newMatch": {
+        "down": 4.833333333333333,
+        "risk": 55.165410811143985
+      },
+      "chosen": {
+        "i": "scarcity",
+        "j": "always",
+        "w": 0.6213017751479286,
+        "r": 55.165410811143985
+      }
+    },
+    {
+      "d": 4.96875,
+      "leftoverNeverFixed": 0.419921875,
+      "newMatch": {
+        "down": 4.96875,
+        "risk": 56.221200073964496
+      },
+      "chosen": {
+        "i": "scarcity",
+        "j": "always",
+        "w": 0.9289940828402368,
+        "r": 56.221200073964496
+      }
+    },
+    {
+      "d": 4.864583333333333,
+      "leftoverNeverFixed": 0.31575520833333304,
+      "newMatch": {
+        "down": 4.864583333333333,
+        "risk": 55.40905448717949
+      },
+      "chosen": {
+        "i": "scarcity",
+        "j": "always",
+        "w": 0.6923076923076918,
+        "r": 55.40905448717949
+      }
+    }
+  ],
+  "holdout": {
+    "target": 4.579427083333333,
+    "fitted": {
+      "i": "scarcity",
+      "j": "always",
+      "w": 0.04437869822485204,
+      "r": 53.18580594335552
+    },
+    "calMatch": {
+      "down": 4.579427083333333,
+      "risk": 53.18580594335552
+    },
+    "freshMatch": {
+      "down": 4.566673022990631,
+      "risk": 52.79055334689349
+    },
+    "freshTarget": 4.582682291666667,
+    "freshResidual": 0.016009268676035582
+  },
+  "rows": 36864
+}

@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "fit-keys.json": "0550740f6ebdf3bbf084cfb0f254668ebc6eb7ade60a5a14fd596be297974637",
+    "fixed_q-train.csv": "16bbd48a65157949db686b35b4de5e044d27cd9740ffb66c9b74c1b7fa0e82f4",
+    "fixed_q-train.u8.gz": "5293f8db30967309b28436604cabdaeea2ec3b7e29a33fd30fae2a99dc13b8cc",
+    "fixed_q.f64.gz": "9441a045bd45e45adb196c873cd31d150e047d8110b0e2b14ea8539d314a4266",
+    "greedy_probe_q-train.csv": "6891d39a6b4a3d03b91deffc5e3f0b7777cb574a37a7efda466c18989a7173b3",
+    "greedy_probe_q-train.u8.gz": "814c6a98395978f9b815529b162915dcefa56b78406c7556239a8d602837d50f",
+    "greedy_probe_q.f64.gz": "ff540ab5cec72fffce5e256c8eb00455190c1e960f5f70c7df3da16b85a1d15a",
+    "models.json": "ed9b4967026de320b19a7bbcda0e1e9370fca397bf405f587861512ab770da97",
+    "shielded_actor-train.csv": "c77fba601acf17d59f0c5c784098444ae922d3d8761d202f688448c517f496e7",
+    "shielded_actor-train.u8.gz": "741d93925a770258069d94d3d7c76dad42bf01eb4744e272063ecf3231767c46",
+    "shielded_actor.f64.gz": "07cc5e573cd8910f1101d161ba634279f3326451c9843acfc0c6f8ae332ff3b8"
+  },
+  "code": {
+    "actor.py": "0af253ced64bc67dd65c6ce96aceff8c8baf05e34e8067ce47144e777051d1a2",
+    "contract.py": "d9e804d69702ff49b61fe88da5bb6109081ed184b9de406ff78b6260ebf76875",
+    "plan.json": "b7346c4d75446348f92911abebdfbdd15f3692bdb8586912280cf9cd87615353",
+    "rl.py": "a8be951624a1a3058a1a38307c93f2412092701e58ced90e3aa2b30948dfbef5",
+    "source_sim.py": "6e2456eba40cf6384112e2d0408ab399542ee3fd2133ce6f5ee72521429ce624",
+    "staged.py": "1775052cec5444e6fb9c2d8fb5a30de7bde744eeb833666c2cbd31af35d1835a"
+  },
+  "dry": false,
+  "stage": "fit"
+}

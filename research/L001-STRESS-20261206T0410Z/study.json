@@ -1,0 +1,152 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "perfect_alert",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "high_false_positive",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.6,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "high_false_negative",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.4,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "uninformative",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.5,
+      "fpr": 0.5,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "zero_hazard",
+      "arrival": 0.0,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.0,
+      "budget": 5,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "zero_budget",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 0,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "tight_budget",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 2,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "relaxed_budget",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 10,
+      "durations": 2,
+      "declared": 2
+    },
+    {
+      "name": "fast_recovery",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 1,
+      "declared": 1
+    },
+    {
+      "name": "slow_correct_bound",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 4,
+      "declared": 4
+    },
+    {
+      "name": "slow_underdeclared",
+      "arrival": 0.2,
+      "stay": 0.8,
+      "tpr": 0.8,
+      "fpr": 0.2,
+      "init": 0.25,
+      "budget": 5,
+      "durations": 4,
+      "declared": 2
+    }
+  ],
+  "policies": [
+    "never",
+    "alarm",
+    "fixed",
+    "adaptive",
+    "oracle_filter"
+  ],
+  "guards": [
+    "hard",
+    "count",
+    "none"
+  ],
+  "n": 256,
+  "horizon": 100,
+  "blocks": 4,
+  "namespace": "L001-dev-only"
+}

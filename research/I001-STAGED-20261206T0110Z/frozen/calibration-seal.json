@@ -1,0 +1,19 @@
+{
+  "artifacts": {
+    "calibrate-keys.json": "8d2bfb12389378888e0aefd429b93f111354c2cb889f56882b7766897a767b1f",
+    "calibration.csv": "0c84769877b05363b574c782dbd8b664dd6b9635505f7dd0f6b26dd3ea346f43",
+    "calibration.u8.gz": "8a89f68eb41aebc9490fef16b7bd5c6979636487f81ef4d423c08371b193f773",
+    "fit-seal.json": "b757241cd85a019350cef985f192c0c1a4c3bc2d2b440bfa82d626b8a0286491",
+    "weights.json": "65c2fc190d7422733358b1010e345251a0c996c5d56894b21bae4468360be911"
+  },
+  "code": {
+    "actor.py": "0af253ced64bc67dd65c6ce96aceff8c8baf05e34e8067ce47144e777051d1a2",
+    "contract.py": "d9e804d69702ff49b61fe88da5bb6109081ed184b9de406ff78b6260ebf76875",
+    "plan.json": "b7346c4d75446348f92911abebdfbdd15f3692bdb8586912280cf9cd87615353",
+    "rl.py": "a8be951624a1a3058a1a38307c93f2412092701e58ced90e3aa2b30948dfbef5",
+    "source_sim.py": "6e2456eba40cf6384112e2d0408ab399542ee3fd2133ce6f5ee72521429ce624",
+    "staged.py": "1775052cec5444e6fb9c2d8fb5a30de7bde744eeb833666c2cbd31af35d1835a"
+  },
+  "dry": false,
+  "stage": "calibration"
+}

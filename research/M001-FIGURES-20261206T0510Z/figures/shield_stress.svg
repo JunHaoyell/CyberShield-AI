@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="359" viewBox="0 0 820 359" role="img">
+<title>shield_stress</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#183047" font-size="15">
+<text x="28" y="43" text-anchor="start" style="font-size:24px;font-weight:bold">The hard gate depends on the recovery bound</text>
+<text x="28" y="70" text-anchor="start" style="">Budget exceedance in separate developmental simulations (adaptive rule)</text>
+<line x1="275.0000" y1="96.0000" x2="275.0000" y2="285.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="275" y="308" text-anchor="middle" style="">0%</text>
+<line x1="397.5000" y1="96.0000" x2="397.5000" y2="285.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="398" y="308" text-anchor="middle" style="">25%</text>
+<line x1="520.0000" y1="96.0000" x2="520.0000" y2="285.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="520" y="308" text-anchor="middle" style="">50%</text>
+<line x1="642.5000" y1="96.0000" x2="642.5000" y2="285.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="642" y="308" text-anchor="middle" style="">75%</text>
+<line x1="765.0000" y1="96.0000" x2="765.0000" y2="285.0000" stroke="#d9e3eb" stroke-width="1"/>
+<text x="765" y="308" text-anchor="middle" style="">100%</text>
+<text x="28" y="122" text-anchor="start" style="">Correct bound; time gate</text>
+<rect x="275" y="105" width="0.0000" height="23" fill="#216687"/>
+<text x="282" y="123" text-anchor="start" style="font-size:13px">0/1024</text>
+<text x="28" y="157" text-anchor="start" style="">Count gate only</text>
+<rect x="275" y="140" width="456.0254" height="23" fill="#b54338"/>
+<text x="738" y="158" text-anchor="end" style="font-size:13px;fill:white">953/1024</text>
+<text x="28" y="192" text-anchor="start" style="">No resource gate</text>
+<rect x="275" y="175" width="468.4668" height="23" fill="#b54338"/>
+<text x="750" y="193" text-anchor="end" style="font-size:13px;fill:white">979/1024</text>
+<text x="28" y="227" text-anchor="start" style="">True max 4; declared max 2</text>
+<rect x="275" y="210" width="135.4199" height="23" fill="#b54338"/>
+<text x="417" y="228" text-anchor="start" style="font-size:13px">283/1024</text>
+<text x="28" y="262" text-anchor="start" style="">True and declared max 4</text>
+<rect x="275" y="245" width="0.0000" height="23" fill="#216687"/>
+<text x="282" y="263" text-anchor="start" style="font-size:13px">0/1024</text>
+<text x="28" y="339" text-anchor="start" style="font-size:13px">Bounds 2 and 4 are in ticks; a correct bound is a modeling assumption.</text>
+</g>
+</svg>

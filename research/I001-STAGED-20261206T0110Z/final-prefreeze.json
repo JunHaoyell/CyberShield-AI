@@ -1,0 +1,10 @@
+{
+  "dry": false,
+  "models": 72,
+  "training": 110592,
+  "dual_probe": 55296,
+  "calibration": 466944,
+  "fit_keys": 5784,
+  "calibration_keys": 120,
+  "id_ood_generated": false
+}

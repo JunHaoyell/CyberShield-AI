@@ -1,0 +1,24 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy; print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_crosscheck_scalar_fixture (test_sim.BenchmarkTest.test_crosscheck_scalar_fixture) ... ok
+test_hard_cap_and_order_invariance (test_sim.BenchmarkTest.test_hard_cap_and_order_invariance) ... FAIL
+test_recovery_horizon_clip (test_sim.BenchmarkTest.test_recovery_horizon_clip) ... ok
+test_tapes_deterministic_disjoint_and_read_only (test_sim.BenchmarkTest.test_tapes_deterministic_disjoint_and_read_only) ... ok
+
+======================================================================
+FAIL: test_hard_cap_and_order_invariance (test_sim.BenchmarkTest.test_hard_cap_and_order_invariance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/717051c87ec1/d001-2010/test_sim.py", line 43, in test_hard_cap_and_order_invariance
+    self.assertTrue(np.any(xa!=xb))
+AssertionError: np.False_ is not true
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.133s
+
+FAILED (failures=1)

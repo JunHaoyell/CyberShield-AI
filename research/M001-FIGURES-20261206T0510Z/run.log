@@ -1,0 +1,44 @@
++ python --version
+Python 3.12.16
++ read -r sha path
+++ git hash-object data/j001.json
++ test 1d780932209a1998d42948f9cab452e4cb6e0099 = 1d780932209a1998d42948f9cab452e4cb6e0099
++ read -r sha path
+++ git hash-object data/l001.json
++ test 663b2ce0d45612bb3f4f1f98e5174b398ef128af = 663b2ce0d45612bb3f4f1f98e5174b398ef128af
++ read -r sha path
+++ git hash-object data/c001.json
++ test 37825a7bda34ab0c90e453dd3bcaf7b57d319b46 = 37825a7bda34ab0c90e453dd3bcaf7b57d319b46
++ read -r sha path
+++ git hash-object data/prefreeze.json
++ test a4fed4ee4d542d0cb58f8fbb67c55c163a023bc1 = a4fed4ee4d542d0cb58f8fbb67c55c163a023bc1
++ read -r sha path
++ python render.py data figures
++ python -W error::ResourceWarning -m unittest -v
+test_figures_are_svg_and_probe_cost_is_present (test_render.Traceability.test_figures_are_svg_and_probe_cost_is_present) ... ok
+test_frontier_preserves_rationals (test_render.Traceability.test_frontier_preserves_rationals) ... ok
+test_primary_rows_exact (test_render.Traceability.test_primary_rows_exact) ... ok
+test_shield_rows_exact (test_render.Traceability.test_shield_rows_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK
++ python render.py data repeat
++ diff -r figures repeat
++ sha256sum render.py test_render.py inputs.gitsha figures/exact_frontier.svg figures/exact_frontier.tsv figures/fairness_workload.tsv figures/id_risk.svg figures/id_risk.tsv figures/shield_stress.svg figures/shield_stress.tsv data/c001.json data/j001.json data/l001.json data/prefreeze.json
++ sha256sum -c checksums.sha256
+render.py: OK
+test_render.py: OK
+inputs.gitsha: OK
+figures/exact_frontier.svg: OK
+figures/exact_frontier.tsv: OK
+figures/fairness_workload.tsv: OK
+figures/id_risk.svg: OK
+figures/id_risk.tsv: OK
+figures/shield_stress.svg: OK
+figures/shield_stress.tsv: OK
+data/c001.json: OK
+data/j001.json: OK
+data/l001.json: OK
+data/prefreeze.json: OK

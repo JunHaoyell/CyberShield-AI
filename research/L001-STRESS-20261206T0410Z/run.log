@@ -1,0 +1,43 @@
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy;print(numpy.__version__)'
+2.3.5
++ python -m unittest -v
+test_boundary_underdeclared_and_clipping (test_stress.TestStress.test_boundary_underdeclared_and_clipping) ... ok
+test_duration_one_count_equals_hard (test_stress.TestStress.test_duration_one_count_equals_hard) ... ok
+test_invalid_and_immutability (test_stress.TestStress.test_invalid_and_immutability) ... ok
+test_start_count_fails_exact_case (test_stress.TestStress.test_start_count_fails_exact_case) ... ok
+test_zero_hazard_and_no_optimal_recovery_need (test_stress.TestStress.test_zero_hazard_and_no_optimal_recovery_need) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.047s
+
+OK
++ python stress.py
+
+real	0m2.966s
+user	0m3.763s
+sys	0m0.029s
++ python audit.py
+audited 720 block rows and 184320 policy-episode rows
++ sha256sum audit.py stress.py test_stress.py study.json summary.json blocks.csv episodes.u8.gz requirements.txt
++ python stress.py
+
+real	0m2.930s
+user	0m3.724s
+sys	0m0.029s
++ python audit.py
+audited 720 block rows and 184320 policy-episode rows
++ sha256sum -c checksums.sha256
+audit.py: OK
+stress.py: OK
+test_stress.py: OK
+study.json: OK
+summary.json: OK
+blocks.csv: OK
+episodes.u8.gz: OK
+requirements.txt: OK
++ wc -c episodes.u8.gz
+210238 episodes.u8.gz

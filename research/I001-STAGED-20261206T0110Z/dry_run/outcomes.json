@@ -1,0 +1,78 @@
+{
+  "id": {
+    "fixed_q:76001": {
+      "down_delta": 0.24218154080854326,
+      "risk_delta": 1.6943649885583483,
+      "violations": 0,
+      "worst_five_pct_risk": 85.6
+    },
+    "fixed_q:76002": {
+      "down_delta": 0.42958619374523277,
+      "risk_delta": 0.7625381388253203,
+      "violations": 0,
+      "worst_five_pct_risk": 82.8
+    },
+    "greedy_probe_q:76001": {
+      "down_delta": 0.4895833333333339,
+      "risk_delta": 1.8645833333333286,
+      "violations": 0,
+      "worst_five_pct_risk": 83.0
+    },
+    "greedy_probe_q:76002": {
+      "down_delta": 0.541666666666667,
+      "risk_delta": 2.75,
+      "violations": 0,
+      "worst_five_pct_risk": 82.8
+    },
+    "shielded_actor:76001": {
+      "down_delta": 0.1740799008390539,
+      "risk_delta": 2.012037566742947,
+      "violations": 0,
+      "worst_five_pct_risk": 82.4
+    },
+    "shielded_actor:76002": {
+      "down_delta": 0.060783752860412044,
+      "risk_delta": 2.404200038138825,
+      "violations": 0,
+      "worst_five_pct_risk": 82.4
+    }
+  },
+  "ood": {
+    "fixed_q:76001": {
+      "down_delta": 0.438358123569794,
+      "risk_delta": 0.6255959191456881,
+      "violations": 0,
+      "worst_five_pct_risk": 92.0
+    },
+    "fixed_q:76002": {
+      "down_delta": 0.285421434019832,
+      "risk_delta": -0.07320270785659488,
+      "violations": 0,
+      "worst_five_pct_risk": 90.2
+    },
+    "greedy_probe_q:76001": {
+      "down_delta": 0.4583333333333339,
+      "risk_delta": 0.6979166666666714,
+      "violations": 0,
+      "worst_five_pct_risk": 89.8
+    },
+    "greedy_probe_q:76002": {
+      "down_delta": 0.5833333333333339,
+      "risk_delta": 1.5208333333333357,
+      "violations": 0,
+      "worst_five_pct_risk": 91.6
+    },
+    "shielded_actor:76001": {
+      "down_delta": 0.1616609458428684,
+      "risk_delta": 0.6961765827612538,
+      "violations": 0,
+      "worst_five_pct_risk": 89.4
+    },
+    "shielded_actor:76002": {
+      "down_delta": 0.09088958810068615,
+      "risk_delta": 0.8278747139588205,
+      "violations": 0,
+      "worst_five_pct_risk": 89.6
+    }
+  }
+}
