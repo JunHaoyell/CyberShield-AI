@@ -1,0 +1,117 @@
++ set -euo pipefail
++ test '!' -e frozen
++ python --version
+Python 3.12.16
++ uname -sm
+Linux x86_64
++ python -c 'import numpy, scipy, zlib; print(numpy.__version__, scipy.__version__,zlib.ZLIB_RUNTIME_VERSION)'
+2.3.5 1.17.0 1.3.2
++ python -m unittest -v
+test_dry_namespace_distinct (test_staged.ExecutorTest.test_dry_namespace_distinct) ... ok
+test_end_to_end_and_tamper (test_staged.ExecutorTest.test_end_to_end_and_tamper) ... ok
+test_wrong_phase_stops_before_tape (test_staged.ExecutorTest.test_wrong_phase_stops_before_tape) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.798s
+
+OK
++ python staged.py fit frozen
+
+real	0m15.473s
+user	0m16.935s
+sys	0m0.176s
++ cmp expected-fit-seal.json frozen/fit-seal.json
++ python staged.py calibrate frozen
+
+real	0m9.403s
+user	0m10.822s
+sys	0m0.232s
++ cmp expected-calibration-seal.json frozen/calibration-seal.json
++ python audit_prefreeze.py frozen final
+{
+  "dry": false,
+  "models": 72,
+  "training": 110592,
+  "dual_probe": 55296,
+  "calibration": 466944,
+  "fit_keys": 5784,
+  "calibration_keys": 120,
+  "id_ood_generated": false
+}
+++ sha256sum expected-calibration-seal.json
+++ cut '-d ' -f1
++ seal=cbf6d54e44667c2c831431b491c440c33c0b3ecd28d1fdb7c8dca88dc3c376aa
++ python staged.py evaluate frozen --seal cbf6d54e44667c2c831431b491c440c33c0b3ecd28d1fdb7c8dca88dc3c376aa
+
+real	0m26.482s
+user	0m27.864s
+sys	0m0.155s
++ python analyze.py frozen analyzed.json
+{
+  "data_audit": {
+    "fit_keys": 5784,
+    "cal_keys": 120,
+    "ID_keys": 180,
+    "OOD_keys": 180,
+    "id_episode_rows": 700416,
+    "id_violations": 0,
+    "id_max_excess": 0,
+    "ood_episode_rows": 700416,
+    "ood_violations": 0,
+    "ood_max_excess": 0
+  },
+  "ID_Holm": {
+    "fixed_q": 1.0,
+    "greedy_probe_q": 1.0,
+    "shielded_actor": 1.0
+  },
+  "id": {
+    "fixed_q": {
+      "risk": 54.41006130642361,
+      "down": 4.315994827835648,
+      "risk_delta": 1.324245247120482,
+      "down_delta": 0.14266933718501015
+    },
+    "greedy_probe_q": {
+      "risk": 54.57982494212964,
+      "down": 4.1161928530092595,
+      "risk_delta": 1.330293315933888,
+      "down_delta": 0.07268571024803333
+    },
+    "shielded_actor": {
+      "risk": 54.75601761429399,
+      "down": 4.2782163266782405,
+      "risk_delta": 1.8174005626743945,
+      "down_delta": -0.01183069724585023
+    }
+  },
+  "ood": {
+    "fixed_q": {
+      "risk": 63.52621799045139,
+      "down": 4.405983253761574,
+      "risk_delta": 0.4098231341144369,
+      "down_delta": 0.2596695785844025
+    },
+    "greedy_probe_q": {
+      "risk": 63.68505407262732,
+      "down": 4.1874819155092595,
+      "risk_delta": 0.432461778157478,
+      "down_delta": 0.17014634001509588
+    },
+    "shielded_actor": {
+      "risk": 63.83552607783565,
+      "down": 4.270326967592593,
+      "risk_delta": 0.8415882860449845,
+      "down_delta": 0.008047238321731542
+    }
+  }
+}
++ sha256sum -c expected-output.sha256
+analyze.py: OK
+analyzed.json: OK
+frozen/id.csv: OK
+frozen/ood.csv: OK
+frozen/id.u8.gz: OK
+frozen/ood.u8.gz: OK
+frozen/outcomes.json: OK
+frozen/evaluate-keys.json: OK

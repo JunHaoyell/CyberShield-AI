@@ -10,3 +10,4 @@
 - H001: Freeze N=24 and the conditional seed-level ID family, Holm adjustment and separate OOD descriptive outputs. Do not create final evaluation inputs before fit and calibration artifacts are frozen.
 - I001: Separate eval behind a validated and committed model/calibration seal, tested using an alternate dry namespace. Preserve clinical separation of dev, final calibration and evaluation.
 - J001: Preserve the primary failed superiority claim and separate OOD descriptions. No parameter adjustment or seed selection is permitted based on these final batteries.
+- K001: Record exact same-condition repeatability as G14 evidence, not additional scientific N or independently collected data. No external lab replication claim.
