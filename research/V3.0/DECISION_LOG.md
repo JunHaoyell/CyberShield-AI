@@ -14,3 +14,4 @@
 - L001: Preserve unsafe-budget ablations only in offline synthetic fixtures; never move them into final policies. Record zero violations with correct bound and nonzero with an underestimated bound.
 - M001: Label probe sample asymmetry, tiny exact planning as a diagnostic, and fixed-battery negative evidence instead of any claim about state of the art or real-world security.
 - N001: Keep the manuscript private, distinguish simulated outcomes from deployment, no new claims about superiority or novelty, and no external submission inferred.
+- O001: Stop hourly research at scoped sign-off. Preserve same-condition results and synthetic safety limits; no external release or automatic follow-on study.

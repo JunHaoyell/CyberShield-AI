@@ -14,3 +14,4 @@ K001-CLEAN-REPLAY-20261206T0310Z,repeatability,"committed sources; independent c
 L001-STRESS-20261206T0410Z,exploratory-ablation,"12 regimes; 5 fixed policies; 3 masks; independent development tapes; simulator bridge",executed,../L001-STRESS-20261206T0410Z/REPORT.md
 M001-FIGURES-20261206T0510Z,paper-artifact-audit,"3 reproducible figures; 4 data sources; quantitative fairness and bounded contribution audit",executed,../M001-FIGURES-20261206T0510Z/REPORT.md
 N001-MANUSCRIPT-20261206T0610Z,manuscript-audit,"English manuscript; 21 elements; 9 sources; 3 figures; quant traceability",executed,../N001-MANUSCRIPT-20261206T0610Z/REPORT.md
+O001-FINAL-AUDIT-20261206T0710Z,final-internal-audit,"three review roles and safety; held-out evidence frozen; all scoped gates verified",executed,../O001-FINAL-AUDIT-20261206T0710Z/REPORT.md

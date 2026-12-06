@@ -1,6 +1,6 @@
-# V3.0 gate ledger (interim internal audit)
+# V3.0 gate ledger (final internal audit)
 
-PASS denotes evidence for a named gate, not overall project sign-off. UNVERIFIED denotes an open verification task, not proof that the work failed. IDs below refer to EXPERIMENT_REGISTRY.csv and immutable run reports.
+All 20 applicable gates passed for the stated synthetic research scope. PASS is an internal evidence judgment, not external validation, peer review, or deployability. IDs refer to the experiment registry and immutable run reports.
 
 | Gate | Status | Evidence and remaining verification |
 |---|---|---|
@@ -23,6 +23,6 @@ PASS denotes evidence for a named gate, not overall project sign-off. UNVERIFIED
 | G17 | PASS | N001 private English manuscript v0.1 contains all 21 requested elements, including negative results and reproducibility appendix. |
 | G18 | PASS | M001 canonical SVG/TSV reproduced byte-for-byte; N001 verifies all linked artifact objects and three figure links and checks Table 1/stress counts and workload against committed tables. |
 | G19 | PASS | FAILED_EXPERIMENTS.md, LIMITATIONS.md, retained dry failure logs and J001 negative ID evidence; no omitted bad seeds in confirmatory run. |
-| G20 | UNVERIFIED | Per-round defensive boundary complied with, but formal final cross-check and safety audit not yet completed. |
+| G20 | PASS | O001 final internal research-methods, statistics, artifact-integrity and synthetic-safety reviews; 15 key scripts matched Git objects, bounded hypotheses reconciled and private visibility confirmed. |
 
 This is an internal project ledger. No external peer review, badge or independent laboratory reproduction is claimed.

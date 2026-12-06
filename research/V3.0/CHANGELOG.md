@@ -14,3 +14,4 @@
 - 2026-12-06: L001 stress-tested count, time and no resource gate and verified the modeled guarantee's duration-bound limit.
 - 2026-12-06: M001 generated and tested three paper figures plus baseline workload and contribution audit.
 - 2026-12-06: N001 completed the English manuscript and validated its bibliography and linked data/plots.
+- 2026-12-06: O001 completed G20 and froze the indexed V3.0 delivery after all 20 scoped internal gates passed.

@@ -1,0 +1,76 @@
+{
+  "source_scripts_checked": 15,
+  "allowlisted_imports": [
+    "actor",
+    "argparse",
+    "availability",
+    "collections",
+    "contract",
+    "csv",
+    "dataclasses",
+    "fractions",
+    "functools",
+    "gzip",
+    "hashlib",
+    "html",
+    "itertools",
+    "json",
+    "model",
+    "numpy",
+    "pathlib",
+    "random",
+    "re",
+    "rl",
+    "scipy",
+    "source_sim",
+    "staged",
+    "sys",
+    "typing"
+  ],
+  "prior_gates_passing": 19,
+  "unique_replay_hash_checks": 8,
+  "seed_and_metric_reconciliation": {
+    "id": {
+      "fixed_q": {
+        "seed_count": 24,
+        "risk_delta": 1.324245247120482,
+        "downtime_delta": 0.14266933718501015
+      },
+      "greedy_probe_q": {
+        "seed_count": 24,
+        "risk_delta": 1.330293315933888,
+        "downtime_delta": 0.07268571024803333
+      },
+      "shielded_actor": {
+        "seed_count": 24,
+        "risk_delta": 1.8174005626743945,
+        "downtime_delta": -0.01183069724585023
+      }
+    },
+    "ood": {
+      "fixed_q": {
+        "seed_count": 24,
+        "risk_delta": 0.4098231341144369,
+        "downtime_delta": 0.2596695785844025
+      },
+      "greedy_probe_q": {
+        "seed_count": 24,
+        "risk_delta": 0.432461778157478,
+        "downtime_delta": 0.17014634001509588
+      },
+      "shielded_actor": {
+        "seed_count": 24,
+        "risk_delta": 0.8415882860449845,
+        "downtime_delta": 0.008047238321731542
+      }
+    }
+  },
+  "stress_bound_failure_preserved": true,
+  "manuscript_traceability": {
+    "title_plus_sections": 21,
+    "verified_bibliographic_entries": 9,
+    "existing_artifact_paths": 11,
+    "traced_primary_and_stress_rows": 6,
+    "figure_links": 3
+  }
+}
