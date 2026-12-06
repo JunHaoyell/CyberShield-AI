@@ -1,0 +1,39 @@
+{
+  "all_phase_key_sets_disjoint_including_p008": true,
+  "cal_seal": "5c26b30981c9d74c7263799ffd3f28a79341e941ca71d8e9e247b61b20bf50af",
+  "exact_matches": 72,
+  "fit_seal": "e70b108a07d236e92233f815d874250c1ae4b7ae310d843c5e39e1d8423ae7f5",
+  "models": 72,
+  "pair_counts": {
+    "always_request + selected_adaptive": 34,
+    "never + selected_adaptive": 38
+  },
+  "stats": {
+    "cal": {
+      "events": 1848,
+      "key_counts": {
+        "calibration": 672
+      },
+      "max_downtime": 5,
+      "partition_rows": {
+        "calibration": 473088
+      },
+      "raw_sha256": "2554bad9b8f1cb1b4184db9e3e675d767f8b0014910fb1a047d7321b44572d0d"
+    },
+    "fit": {
+      "events": 3168,
+      "key_counts": {
+        "dual_probe": 2304,
+        "learning_diagnostic": 84,
+        "train": 3480
+      },
+      "max_downtime": 5,
+      "partition_rows": {
+        "dual_probe": 55296,
+        "learning_diagnostic": 110592,
+        "train": 221184
+      },
+      "raw_sha256": "37a94f04dbb4d5d493c2fbc3c5c3dca8d6775eccfaaa46c28241b2906d3ce2af"
+    }
+  }
+}

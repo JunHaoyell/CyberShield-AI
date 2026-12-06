@@ -1,0 +1,506 @@
+{
+  "fixed_q:88001": {
+    "calibration_risk": "480184331/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "282/1409",
+    "target": "2513/512"
+  },
+  "fixed_q:88002": {
+    "calibration_risk": "456698111/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1380/1409",
+    "target": "1165/256"
+  },
+  "fixed_q:88003": {
+    "calibration_risk": "236503993/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1235/2818",
+    "target": "29485/6144"
+  },
+  "fixed_q:88004": {
+    "calibration_risk": "469938521/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "761/1409",
+    "target": "14599/3072"
+  },
+  "fixed_q:88005": {
+    "calibration_risk": "464270171/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1026/1409",
+    "target": "2389/512"
+  },
+  "fixed_q:88006": {
+    "calibration_risk": "239391643/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "695/2818",
+    "target": "30025/6144"
+  },
+  "fixed_q:88007": {
+    "calibration_risk": "477596141/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "403/1409",
+    "target": "14957/3072"
+  },
+  "fixed_q:88008": {
+    "calibration_risk": "241060063/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "383/2818",
+    "target": "30337/6144"
+  },
+  "fixed_q:88009": {
+    "calibration_risk": "2302917275/42857472",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "11454/13951",
+    "target": "1909/512"
+  },
+  "fixed_q:88010": {
+    "calibration_risk": "473745941/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "583/1409",
+    "target": "14777/3072"
+  },
+  "fixed_q:88011": {
+    "calibration_risk": "479072051/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "334/1409",
+    "target": "7513/1536"
+  },
+  "fixed_q:88012": {
+    "calibration_risk": "29639201/541056",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1121/2818",
+    "target": "29599/6144"
+  },
+  "fixed_q:88013": {
+    "calibration_risk": "60144697/1082112",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "473/2818",
+    "target": "30247/6144"
+  },
+  "fixed_q:88014": {
+    "calibration_risk": "234878353/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1539/2818",
+    "target": "9727/2048"
+  },
+  "fixed_q:88015": {
+    "calibration_risk": "118139699/2164224",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1277/2818",
+    "target": "29443/6144"
+  },
+  "fixed_q:88016": {
+    "calibration_risk": "236054803/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1319/2818",
+    "target": "29401/6144"
+  },
+  "fixed_q:88017": {
+    "calibration_risk": "9052234577/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27329/27902",
+    "target": "27329/6144"
+  },
+  "fixed_q:88018": {
+    "calibration_risk": "467307551/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "884/1409",
+    "target": "3619/768"
+  },
+  "fixed_q:88019": {
+    "calibration_risk": "479350121/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "321/1409",
+    "target": "5013/1024"
+  },
+  "fixed_q:88020": {
+    "calibration_risk": "474130961/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "565/1409",
+    "target": "14795/3072"
+  },
+  "fixed_q:88021": {
+    "calibration_risk": "9036294731/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27771/27902",
+    "target": "9257/2048"
+  },
+  "fixed_q:88022": {
+    "calibration_risk": "2358959177/42857472",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "8346/13951",
+    "target": "1391/512"
+  },
+  "fixed_q:88023": {
+    "calibration_risk": "119273369/2164224",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "853/2818",
+    "target": "29867/6144"
+  },
+  "fixed_q:88024": {
+    "calibration_risk": "2316476963/42857472",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "10702/13951",
+    "target": "5351/1536"
+  },
+  "greedy_probe_q:88001": {
+    "calibration_risk": "9386538587/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "18059/27902",
+    "target": "18059/6144"
+  },
+  "greedy_probe_q:88002": {
+    "calibration_risk": "471286091/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "698/1409",
+    "target": "7331/1536"
+  },
+  "greedy_probe_q:88003": {
+    "calibration_risk": "1305046247/24489984",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "3575/3986",
+    "target": "25025/6144"
+  },
+  "greedy_probe_q:88004": {
+    "calibration_risk": "9089451593/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "26297/27902",
+    "target": "26297/6144"
+  },
+  "greedy_probe_q:88005": {
+    "calibration_risk": "9162659483/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "24267/27902",
+    "target": "8089/2048"
+  },
+  "greedy_probe_q:88006": {
+    "calibration_risk": "9291765023/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "20687/27902",
+    "target": "20687/6144"
+  },
+  "greedy_probe_q:88007": {
+    "calibration_risk": "1358852243/24489984",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "2083/3986",
+    "target": "14581/6144"
+  },
+  "greedy_probe_q:88008": {
+    "calibration_risk": "9051801821/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27341/27902",
+    "target": "27341/6144"
+  },
+  "greedy_probe_q:88009": {
+    "calibration_risk": "231862363/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "2103/2818",
+    "target": "9539/2048"
+  },
+  "greedy_probe_q:88010": {
+    "calibration_risk": "467906471/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "856/1409",
+    "target": "1813/384"
+  },
+  "greedy_probe_q:88011": {
+    "calibration_risk": "1141956037/21428736",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "12508/13951",
+    "target": "3127/768"
+  },
+  "greedy_probe_q:88012": {
+    "calibration_risk": "171997771/3061248",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "804/1993",
+    "target": "469/256"
+  },
+  "greedy_probe_q:88013": {
+    "calibration_risk": "466109711/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "940/1409",
+    "target": "3605/768"
+  },
+  "greedy_probe_q:88014": {
+    "calibration_risk": "229937263/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "2463/2818",
+    "target": "9419/2048"
+  },
+  "greedy_probe_q:88015": {
+    "calibration_risk": "30216731/541056",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "257/2818",
+    "target": "30463/6144"
+  },
+  "greedy_probe_q:88016": {
+    "calibration_risk": "9114190811/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "25611/27902",
+    "target": "8537/2048"
+  },
+  "greedy_probe_q:88017": {
+    "calibration_risk": "9105896321/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "25841/27902",
+    "target": "25841/6144"
+  },
+  "greedy_probe_q:88018": {
+    "calibration_risk": "4593464941/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "11797/13951",
+    "target": "11797/3072"
+  },
+  "greedy_probe_q:88019": {
+    "calibration_risk": "4703673469/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "8741/13951",
+    "target": "8741/3072"
+  },
+  "greedy_probe_q:88020": {
+    "calibration_risk": "9119816639/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "25455/27902",
+    "target": "8485/2048"
+  },
+  "greedy_probe_q:88021": {
+    "calibration_risk": "9077045921/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "26641/27902",
+    "target": "26641/6144"
+  },
+  "greedy_probe_q:88022": {
+    "calibration_risk": "4815901525/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "5629/13951",
+    "target": "5629/3072"
+  },
+  "greedy_probe_q:88023": {
+    "calibration_risk": "4621233451/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "11027/13951",
+    "target": "11027/3072"
+  },
+  "greedy_probe_q:88024": {
+    "calibration_risk": "9124793333/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "25317/27902",
+    "target": "8439/2048"
+  },
+  "shielded_actor:88001": {
+    "calibration_risk": "230600353/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "2339/2818",
+    "target": "28381/6144"
+  },
+  "shielded_actor:88002": {
+    "calibration_risk": "457147301/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1359/1409",
+    "target": "4667/1024"
+  },
+  "shielded_actor:88003": {
+    "calibration_risk": "9035212841/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27801/27902",
+    "target": "9267/2048"
+  },
+  "shielded_actor:88004": {
+    "calibration_risk": "4542760363/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "13203/13951",
+    "target": "4401/1024"
+  },
+  "shielded_actor:88005": {
+    "calibration_risk": "4720406701/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "8277/13951",
+    "target": "2759/1024"
+  },
+  "shielded_actor:88006": {
+    "calibration_risk": "3642067/67632",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1873/2818",
+    "target": "28847/6144"
+  },
+  "shielded_actor:88007": {
+    "calibration_risk": "7230659/135264",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "2193/2818",
+    "target": "9509/2048"
+  },
+  "shielded_actor:88008": {
+    "calibration_risk": "9103588289/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "25905/27902",
+    "target": "8635/2048"
+  },
+  "shielded_actor:88009": {
+    "calibration_risk": "9052667333/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27317/27902",
+    "target": "27317/6144"
+  },
+  "shielded_actor:88010": {
+    "calibration_risk": "1295958371/24489984",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "3827/3986",
+    "target": "26789/6144"
+  },
+  "shielded_actor:88011": {
+    "calibration_risk": "2260074431/42857472",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "13830/13951",
+    "target": "2305/512"
+  },
+  "shielded_actor:88012": {
+    "calibration_risk": "4535187133/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "13413/13951",
+    "target": "4471/1024"
+  },
+  "shielded_actor:88013": {
+    "calibration_risk": "461788931/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1142/1409",
+    "target": "7109/1536"
+  },
+  "shielded_actor:88014": {
+    "calibration_risk": "472227251/8656896",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "654/1409",
+    "target": "2451/512"
+  },
+  "shielded_actor:88015": {
+    "calibration_risk": "228204673/4328448",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "2787/2818",
+    "target": "9311/2048"
+  },
+  "shielded_actor:88016": {
+    "calibration_risk": "9095510177/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "26129/27902",
+    "target": "26129/6144"
+  },
+  "shielded_actor:88017": {
+    "calibration_risk": "4605221479/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "11471/13951",
+    "target": "11471/3072"
+  },
+  "shielded_actor:88018": {
+    "calibration_risk": "1340099483/24489984",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "2603/3986",
+    "target": "18221/6144"
+  },
+  "shielded_actor:88019": {
+    "calibration_risk": "9062764973/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "27037/27902",
+    "target": "27037/6144"
+  },
+  "shielded_actor:88020": {
+    "calibration_risk": "9721780235/171429888",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "8763/27902",
+    "target": "2921/2048"
+  },
+  "shielded_actor:88021": {
+    "calibration_risk": "119080859/2164224",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "925/2818",
+    "target": "29795/6144"
+  },
+  "shielded_actor:88022": {
+    "calibration_risk": "4709227171/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "8587/13951",
+    "target": "8587/3072"
+  },
+  "shielded_actor:88023": {
+    "calibration_risk": "4605870613/85714944",
+    "left": "never",
+    "right": "selected_adaptive",
+    "right_weight": "11453/13951",
+    "target": "11453/3072"
+  },
+  "shielded_actor:88024": {
+    "calibration_risk": "116706569/2164224",
+    "left": "always_request",
+    "right": "selected_adaptive",
+    "right_weight": "1813/2818",
+    "target": "28907/6144"
+  }
+}
