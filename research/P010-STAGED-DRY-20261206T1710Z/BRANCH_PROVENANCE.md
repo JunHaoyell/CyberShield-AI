@@ -1,0 +1,2 @@
+# P010 分支核对
+本轮向 `research/dot-v3` 提交 `63c1cf00a4020a0bb97e1d720ef7c3a8caa6c336`。随后核实 [PR #1](https://github.com/JunHaoyell/CyberShield-AI/pull/1) 已把此前研究分支头 `9de0d8befefb440e7003a249ddab1c03f099f457` 合并进 `main`，合并提交为 `e1f6adc4beb901f6b85656577b6cc3dde871e500`。合并不包含 P010。本轮未创建或执行该 PR 合并，未写 `main`，不回滚外部变更，后续仍只更新研究分支。历史 `main` 值 `d21a7c9cb6dec55d4423460c2b01d804fe6fa6c4` 不再是当前对照基准；以后以每轮开始/结束实查的主分支值记证据。合并不是 V3.0 新严格验收通过的证据。

@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "events.json": "b9c41cb4774619babf85d88c427db31c161506dc46631f62d106ded7b798f3f9",
+    "keys.json": "960241f77a999d42368e9a456706a7f6821f67be66d82db0f6f542f331573b05",
+    "models.gz": "765fee61dadcb2a86057473cd6e1fabd7db84373a18809e45fdb93e7597a144c",
+    "models.json": "a474f3283a88a0f07fbef7a2d1f420c75e9f78c17069faaa76843ba8509575be",
+    "raw.gz": "86180a86079fc6872492c916941df0f578cc2308c05afd2bdd96c072b16614ca",
+    "summary.json": "3dd313152fa6304309f47a0277f841c006a2fc6d6d5b37e6a9e106f9589c0305"
+  },
+  "dry": false,
+  "source": {
+    "actor.py": "28b1589abbdbff7e7644827089970242f7e3e843f3e87098e947a3f5cf801730",
+    "mix_exact.py": "0ee349694d81585f249b20fd6a17dd437586fbf8abb5c858efc7de7b8d5d9f9a",
+    "plan.json": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5",
+    "rl.py": "eb9a424b8bcfed27edf652b93a7774b3a563b2f9a262e493fc17e2709bf71bb4",
+    "source_sim.py": "6e2456eba40cf6384112e2d0408ab399542ee3fd2133ce6f5ee72521429ce624",
+    "stage.py": "ce7443c87fe2f5a68b94644890b5a3af439b97b138bb7d671423d3cec535a81e",
+    "tuning-summary.json": "9fcafc2a8b5e8fcd56a1632964c3945239c560835f872f546bcd93e336e5fff4"
+  },
+  "stage": "fit",
+  "upstream": null
+}
