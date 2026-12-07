@@ -1,0 +1,20 @@
+{
+  "domains": {
+    "id": "study-v3-s07-single-verify-20261207-id",
+    "ood": "study-v3-s07-single-verify-20261207-ood"
+  },
+  "keys_per_split": {
+    "id": 1008,
+    "ood": 1008
+  },
+  "mode": "formal",
+  "models": 72,
+  "score_seal_sha256": "f0133b2c8012b72a30cbf2a2e8969c4ed819004dbb123f8adaa31757e9ef8b1b",
+  "source": {
+    "analyze.py": "9f6550a3dd042298b2f4b04a81b9f67d94538c1d0efab4a0bba218cf45b180b3",
+    "evaluate.py": "2464f8d82002aa4e5dea766f036089f90ecfc9bc76f72ee351a862e18fe0cba1",
+    "guarded.py": "d6e78ec44dc7a1cfefbf3ba604a606d1b0be71ab34563df1cc55a8c8c95c39c7",
+    "plan.json": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5",
+    "preflight.py": "31827508bdf98cb246557e75d45473b75e8d24720e6fa25c21cea1e1b2113995"
+  }
+}
