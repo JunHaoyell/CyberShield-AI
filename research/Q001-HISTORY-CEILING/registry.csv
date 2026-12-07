@@ -1,0 +1,2 @@
+id,stage,inputs,hypothesis_checked,key_artifacts,status
+Q001,exploratory-analytic,synthetic two-state finite model,history value versus latest-only and full-history ceiling,study.mjs;results.json;REPORT.md,executed
