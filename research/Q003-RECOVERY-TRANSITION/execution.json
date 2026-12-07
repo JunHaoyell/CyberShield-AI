@@ -1,0 +1,17 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Read Q002 Git blob; execute Function(q003Source + ';return run()')() twice and Function(q002Source + ';return run()')() once",
+  "status": "pass",
+  "exact_points": 80,
+  "rule_evaluations": 5184,
+  "matched_points": 80,
+  "q002_zero_effect_regression_points": 20,
+  "q002_regression_matched_fields": [
+    "dp_risk",
+    "dp_downtime",
+    "gap_at_matched_downtime"
+  ],
+  "tolerance": 1e-10,
+  "independent_known_m0_scalar_reference": 1.109375,
+  "formal_trajectories": 0
+}

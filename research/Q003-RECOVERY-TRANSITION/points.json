@@ -1,0 +1,2508 @@
+{
+  "horizon_decisions": 5,
+  "budget_ticks": 2,
+  "accounting_horizon": 40,
+  "cfgs": [
+    {
+      "id": "persistent/m0",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "persistent/m1",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "persistent/m2",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "persistent/m3",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "calibration_drift/m0",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "calibration_drift/m1",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "calibration_drift/m2",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "calibration_drift/m3",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "independent_known/m0",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "independent_known/m1",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "independent_known/m2",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "independent_known/m3",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "uninformative/m0",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "uninformative/m1",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "uninformative/m2",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "uninformative/m3",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "scenario": "persistent/m0",
+      "price": 0,
+      "dp_risk": 1.8803701208960002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.8807190016960003,
+      "rule_risk_at_dp_downtime": 1.8807190016960003,
+      "gap_at_matched_downtime": 0.00034888080000006205,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.1,
+      "dp_risk": 1.88780817682896,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 2.025287606858736,
+      "rule_risk_at_dp_downtime": 1.8881570576289601,
+      "gap_at_matched_downtime": 0.00034888080000006205,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.2,
+      "dp_risk": 1.9012087076811204,
+      "dp_downtime": 1.2861876391512,
+      "downtime_fraction": 0.03215469097878,
+      "best_rule_price_cost": 2.1597029907301124,
+      "rule_risk_at_dp_downtime": 1.905331318549686,
+      "gap_at_matched_downtime": 0.00412261086856569,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.7686215035335501
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.35,
+      "dp_risk": 1.9842258870518399,
+      "dp_downtime": 1.02559839669408,
+      "downtime_fraction": 0.025639959917352,
+      "best_rule_price_cost": 2.3441274198858,
+      "rule_risk_at_dp_downtime": 1.9858164232887774,
+      "gap_at_matched_downtime": 0.001590536236937501,
+      "mixture": {
+        "lo": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.22741660501169939
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.5,
+      "dp_risk": 2.20925421124832,
+      "dp_downtime": 0.49038181787616003,
+      "downtime_fraction": 0.012259545446904,
+      "best_rule_price_cost": 2.4576404090104003,
+      "rule_risk_at_dp_downtime": 2.2135680777264297,
+      "gap_at_matched_downtime": 0.004313866478109496,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "high_weight": 0.21151918791790617
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0,
+      "dp_risk": 1.6514067798944003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6514067798944003,
+      "rule_risk_at_dp_downtime": 1.6514067798944003,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.1,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.795975385057136,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.2,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.933105934286912,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.35,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 2.138801758131576,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.5,
+      "dp_risk": 1.79437425069072,
+      "dp_downtime": 1.0546062231624,
+      "downtime_fraction": 0.026365155579060003,
+      "best_rule_price_cost": 2.3216773622719202,
+      "rule_risk_at_dp_downtime": 1.79437425069072,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0,
+      "dp_risk": 1.07415180168,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.0781262253904,
+      "rule_risk_at_dp_downtime": 1.0781262253904,
+      "gap_at_matched_downtime": 0.003974423710400021,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.1,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.222694830553136,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.2,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.3598253797829118,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.35,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.5655212036275759,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.5,
+      "dp_risk": 1.1110517219823999,
+      "dp_downtime": 1.312519950576,
+      "downtime_fraction": 0.0328129987644,
+      "best_rule_price_cost": 1.7673116972704,
+      "rule_risk_at_dp_downtime": 1.1110517219823999,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0,
+      "dp_risk": 1.3751707782902,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3751707782902,
+      "rule_risk_at_dp_downtime": 1.3751707782902,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.1,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.5197393834529362,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.2,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.656869932682712,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.35,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.862565756527376,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.5,
+      "dp_risk": 1.4080962748822001,
+      "dp_downtime": 1.312519950576,
+      "downtime_fraction": 0.0328129987644,
+      "best_rule_price_cost": 2.0643562501702,
+      "rule_risk_at_dp_downtime": 1.4080962748822001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0,
+      "dp_risk": 1.8761277728000003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.8900020527040002,
+      "rule_risk_at_dp_downtime": 1.8900020527040002,
+      "gap_at_matched_downtime": 0.01387427990399992,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.1,
+      "dp_risk": 1.8883914443440002,
+      "dp_downtime": 1.3258299930687358,
+      "downtime_fraction": 0.0331457498267184,
+      "best_rule_price_cost": 2.024799097711165,
+      "rule_risk_at_dp_downtime": 1.8953926525910105,
+      "gap_at_matched_downtime": 0.007001208247010338,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.20894320796293134
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.2,
+      "dp_risk": 1.8955412771259201,
+      "dp_downtime": 1.279826165852448,
+      "downtime_fraction": 0.0319956541463112,
+      "best_rule_price_cost": 2.1527817142964096,
+      "rule_risk_at_dp_downtime": 1.8968164811259203,
+      "gap_at_matched_downtime": 0.0012752040000001408,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.35,
+      "dp_risk": 1.95277547862784,
+      "dp_downtime": 1.0625253290265597,
+      "downtime_fraction": 0.026563133225663994,
+      "best_rule_price_cost": 2.3246593437871357,
+      "rule_risk_at_dp_downtime": 1.95277547862784,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.5,
+      "dp_risk": 2.12986886852016,
+      "dp_downtime": 0.659802198546912,
+      "downtime_fraction": 0.0164950549636728,
+      "best_rule_price_cost": 2.4607789100760002,
+      "rule_risk_at_dp_downtime": 2.1314357467099145,
+      "gap_at_matched_downtime": 0.0015668781897546502,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.9695531245877421
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0,
+      "dp_risk": 1.6583543730656003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6583543730656003,
+      "rule_risk_at_dp_downtime": 1.6583543730656003,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.1,
+      "dp_risk": 1.6664154022276803,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.806009970740509,
+      "rule_risk_at_dp_downtime": 1.6664154022276803,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.2,
+      "dp_risk": 1.6664154022276803,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.9456045392533379,
+      "rule_risk_at_dp_downtime": 1.6664154022276803,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.35,
+      "dp_risk": 1.7275495556468803,
+      "dp_downtime": 1.187623568318112,
+      "downtime_fraction": 0.0296905892079528,
+      "best_rule_price_cost": 2.1432374764248,
+      "rule_risk_at_dp_downtime": 1.7280295880445689,
+      "gap_at_matched_downtime": 0.00048003239768856787,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 0.40477087433767117
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.5,
+      "dp_risk": 1.7737991816512002,
+      "dp_downtime": 1.076166955872,
+      "downtime_fraction": 0.0269041738968,
+      "best_rule_price_cost": 2.3118826595872,
+      "rule_risk_at_dp_downtime": 1.7737991816512002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0,
+      "dp_risk": 1.07418387768,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.07418387768,
+      "rule_risk_at_dp_downtime": 1.07418387768,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.1,
+      "dp_risk": 1.07418387768,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.2241838776799998,
+      "rule_risk_at_dp_downtime": 1.07418387768,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.2,
+      "dp_risk": 1.08729620313168,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.3664853401573376,
+      "rule_risk_at_dp_downtime": 1.08729620313168,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.35,
+      "dp_risk": 1.1054230853776001,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.57585752106,
+      "rule_risk_at_dp_downtime": 1.1054230853776001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.5,
+      "dp_risk": 1.1054230853776001,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.7774722792096003,
+      "rule_risk_at_dp_downtime": 1.1054230853776001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0,
+      "dp_risk": 1.3707104265878,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3707104265878,
+      "rule_risk_at_dp_downtime": 1.3707104265878,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.1,
+      "dp_risk": 1.37877145574988,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.5183660242627088,
+      "rule_risk_at_dp_downtime": 1.37877145574988,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.2,
+      "dp_risk": 1.37877145574988,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.6579605927755376,
+      "rule_risk_at_dp_downtime": 1.37877145574988,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.35,
+      "dp_risk": 1.3968983379958,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.8673327736782,
+      "rule_risk_at_dp_downtime": 1.3968983379958,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.5,
+      "dp_risk": 1.4853642587154001,
+      "dp_downtime": 1.157428257936,
+      "downtime_fraction": 0.0289357064484,
+      "best_rule_price_cost": 2.0653493651036,
+      "rule_risk_at_dp_downtime": 1.4912459211288844,
+      "gap_at_matched_downtime": 0.005881662413484312,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 0.4523820668762471
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.125,
+      "rule_risk_at_dp_downtime": 1.15625,
+      "gap_at_matched_downtime": 0.046875,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.1,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.31875,
+      "rule_risk_at_dp_downtime": 1.15625,
+      "gap_at_matched_downtime": 0.046875,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.2,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.5125,
+      "rule_risk_at_dp_downtime": 1.15625,
+      "gap_at_matched_downtime": 0.046875,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.35,
+      "dp_risk": 1.1640625,
+      "dp_downtime": 1.78125,
+      "downtime_fraction": 0.04453125,
+      "best_rule_price_cost": 1.7875,
+      "rule_risk_at_dp_downtime": 1.1640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.5,
+      "dp_risk": 1.1640625,
+      "dp_downtime": 1.78125,
+      "downtime_fraction": 0.04453125,
+      "best_rule_price_cost": 2.0546875,
+      "rule_risk_at_dp_downtime": 1.1640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0,
+      "dp_risk": 0.9925,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.013125,
+      "rule_risk_at_dp_downtime": 1.013125,
+      "gap_at_matched_downtime": 0.020625000000000004,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.1,
+      "dp_risk": 0.9925,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.2046875,
+      "rule_risk_at_dp_downtime": 1.013125,
+      "gap_at_matched_downtime": 0.020625000000000004,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.2,
+      "dp_risk": 1.005,
+      "dp_downtime": 1.93125,
+      "downtime_fraction": 0.04828125,
+      "best_rule_price_cost": 1.395,
+      "rule_risk_at_dp_downtime": 1.0140120967741937,
+      "gap_at_matched_downtime": 0.00901209677419379,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.2903225806451607
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.35,
+      "dp_risk": 1.0559375000000002,
+      "dp_downtime": 1.7406249999999999,
+      "downtime_fraction": 0.043515624999999995,
+      "best_rule_price_cost": 1.6670312499999997,
+      "rule_risk_at_dp_downtime": 1.0644921875,
+      "gap_at_matched_downtime": 0.008554687499999769,
+      "mixture": {
+        "lo": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.75
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.5,
+      "dp_risk": 1.0559375000000002,
+      "dp_downtime": 1.7406249999999999,
+      "downtime_fraction": 0.043515624999999995,
+      "best_rule_price_cost": 1.9323437499999998,
+      "rule_risk_at_dp_downtime": 1.0644921875,
+      "gap_at_matched_downtime": 0.008554687499999769,
+      "mixture": {
+        "lo": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.75
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.65921875,
+      "rule_risk_at_dp_downtime": 0.7215625000000001,
+      "gap_at_matched_downtime": 0.10906250000000006,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.1,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.8507812499999999,
+      "rule_risk_at_dp_downtime": 0.7215625000000001,
+      "gap_at_matched_downtime": 0.10906250000000006,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.2,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.0378906250000002,
+      "rule_risk_at_dp_downtime": 0.7215625000000001,
+      "gap_at_matched_downtime": 0.10906250000000006,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.35,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.3128125000000002,
+      "rule_risk_at_dp_downtime": 0.7215625000000001,
+      "gap_at_matched_downtime": 0.10906250000000006,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.5,
+      "dp_risk": 0.741640625,
+      "dp_downtime": 1.6765625,
+      "downtime_fraction": 0.0419140625,
+      "best_rule_price_cost": 1.5799218750000001,
+      "rule_risk_at_dp_downtime": 0.741640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.4,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.8420507812500001,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.1,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.0420507812500002,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.2,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.2290625,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.35,
+      "dp_risk": 0.86890625,
+      "dp_downtime": 1.758984375,
+      "downtime_fraction": 0.043974609375,
+      "best_rule_price_cost": 1.48822265625,
+      "rule_risk_at_dp_downtime": 0.8781830849198398,
+      "gap_at_matched_downtime": 0.009276834919839771,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 0.1603206412825652
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.5,
+      "dp_risk": 0.8882421875,
+      "dp_downtime": 1.70390625,
+      "downtime_fraction": 0.04259765625,
+      "best_rule_price_cost": 1.74453125,
+      "rule_risk_at_dp_downtime": 0.8944791666666667,
+      "gap_at_matched_downtime": 0.006236979166666767,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.6666666666666656
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.1,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.15,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.2,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.3,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.35,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.5,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.7616904000000004,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.1,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9116904000000003,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.2,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.0616904000000007,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.35,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.2866904000000003,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.5,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.1659164000000002,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.1,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3159164000000003,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.2,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.4659164000000002,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.35,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6909164,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.5,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9159164000000002,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.4340147,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.1,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.5840147,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.2,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.7340147000000001,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.35,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9590147,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.5,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.1840147,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    }
+  ],
+  "summary": [
+    {
+      "case": "persistent/m0",
+      "matched": 5,
+      "maxGap": 0.004313866478109496,
+      "gaps": [
+        0.00034888080000006205,
+        0.00034888080000006205,
+        0.00412261086856569,
+        0.001590536236937501,
+        0.004313866478109496
+      ]
+    },
+    {
+      "case": "persistent/m1",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "persistent/m2",
+      "matched": 5,
+      "maxGap": 0.003974423710400021,
+      "gaps": [
+        0.003974423710400021,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "persistent/m3",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "calibration_drift/m0",
+      "matched": 5,
+      "maxGap": 0.01387427990399992,
+      "gaps": [
+        0.01387427990399992,
+        0.007001208247010338,
+        0.0012752040000001408,
+        0,
+        0.0015668781897546502
+      ]
+    },
+    {
+      "case": "calibration_drift/m1",
+      "matched": 5,
+      "maxGap": 0.00048003239768856787,
+      "gaps": [
+        0,
+        0,
+        0,
+        0.00048003239768856787,
+        0
+      ]
+    },
+    {
+      "case": "calibration_drift/m2",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "calibration_drift/m3",
+      "matched": 5,
+      "maxGap": 0.005881662413484312,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0.005881662413484312
+      ]
+    },
+    {
+      "case": "independent_known/m0",
+      "matched": 5,
+      "maxGap": 0.046875,
+      "gaps": [
+        0.046875,
+        0.046875,
+        0.046875,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "independent_known/m1",
+      "matched": 5,
+      "maxGap": 0.020625000000000004,
+      "gaps": [
+        0.020625000000000004,
+        0.020625000000000004,
+        0.00901209677419379,
+        0.008554687499999769,
+        0.008554687499999769
+      ]
+    },
+    {
+      "case": "independent_known/m2",
+      "matched": 5,
+      "maxGap": 0.10906250000000006,
+      "gaps": [
+        0.10906250000000006,
+        0.10906250000000006,
+        0.10906250000000006,
+        0.10906250000000006,
+        0
+      ]
+    },
+    {
+      "case": "independent_known/m3",
+      "matched": 5,
+      "maxGap": 0.03306640625000001,
+      "gaps": [
+        0.03306640625000001,
+        0.03306640625000001,
+        0.03306640625000001,
+        0.009276834919839771,
+        0.006236979166666767
+      ]
+    },
+    {
+      "case": "uninformative/m0",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "uninformative/m1",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "uninformative/m2",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "uninformative/m3",
+      "matched": 5,
+      "maxGap": 0,
+      "gaps": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "independent_scalar_reference": 1.109375
+}
