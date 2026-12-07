@@ -1,0 +1,12 @@
+{
+  "runtime": "hosted V8",
+  "command": "Function(source + ';return run()')() twice, compare serialized results",
+  "status": "pass",
+  "test_configurations": 40,
+  "checked_prices": 200,
+  "rule_points": 1680,
+  "deterministic_tree_count_per_fixture": 19,
+  "exact_planner_positive_vs_no_sensing": 93,
+  "positive_vs_matched_best_rules": 0,
+  "formal_trajectories": 0
+}
