@@ -1,0 +1,44 @@
+{
+  "title_plus_sections": 21,
+  "valid_section_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "citation_records": 11,
+  "source_files": 7,
+  "held_out_rows_in_tables": 12,
+  "figures": 2,
+  "hosted_generation_repeated_identically": true,
+  "svg_point_counts": {
+    "id": 6,
+    "ablation": 4
+  },
+  "explicit_numeric_assertions": [
+    "24 seed IDs",
+    "zero hard violations per battery",
+    "5 tick window constraint",
+    "Holm p=1 for all three methods per battery",
+    "frozen matched supports",
+    "P020=14793/18432",
+    "L001=283/1024, correct bound=0"
+  ],
+  "no_new_train_or_evaluation": true
+}
