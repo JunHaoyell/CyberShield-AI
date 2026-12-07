@@ -10,6 +10,8 @@
 
 [P023 英文稿与结果图](../P023-STRICT-MANUSCRIPT-20261207T0610Z/MANUSCRIPT.md)已归档，尚待独立引文、统计、复现与安全末审。
 
+[P024 引文与图表末核](../P024-ARTIFACT-CITATION-AUDIT-20261207T0710Z/REPORT.md)确认七份锁定输入及四项 CLI 渲染产物；提供核查后的引用库与英文稿 v0.2.1。下一步为分项末审与交付冻结。
+
 ## 历史内部冻结记录（原文保留）
 
 # V3.0 defense research state

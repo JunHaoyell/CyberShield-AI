@@ -1,2 +1,3 @@
-# Literature status
-[Historical references and contribution audit](../../../N001-MANUSCRIPT-20261206T0610Z/REPORT.md), P013/P019/P020 source notes, and final primary-source bibliography to be reconciled with the new paper. No submission or third-party assessment.
+# Verified bibliography
+
+[P024 audited references](../../../P024-ARTIFACT-CITATION-AUDIT-20261207T0710Z/references-verified.json) and [contribution matrix](../../../P024-ARTIFACT-CITATION-AUDIT-20261207T0710Z/LITERATURE_MATRIX.md). These are primary-source checks, not a claim of novelty or a systematic review.

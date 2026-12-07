@@ -1,2 +1,3 @@
-# Manuscript status
-[Historical English manuscript](../../../N001-MANUSCRIPT-20261206T0610Z/MANUSCRIPT.md) is a private draft and does not include P013/P019/P020. The updated paper is still in preparation.
+# Private English manuscript
+
+[Version 0.2.1](../../../P024-ARTIFACT-CITATION-AUDIT-20261207T0710Z/MANUSCRIPT-v0.2.1.md) is the current draft. No submission, external review, or publication is claimed. [The P023 draft](../../../P023-STRICT-MANUSCRIPT-20261207T0610Z/MANUSCRIPT.md) remains unchanged as history.

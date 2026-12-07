@@ -4,7 +4,7 @@
 
 1. [Current status](../RESEARCH_STATE.md), [full protocol](../RESEARCH_PROTOCOL.md), [registry](../EXPERIMENT_REGISTRY.csv), [configuration](configs/README.md) and [verified strict-run Git objects](experiments/registry.csv).
 2. [Results](results/processed/README.md), [raw evidence](results/raw/README.md), [logs](logs/README.md) and [reproduction](../REPRODUCIBILITY.md).
-3. [Figure status](figures/README.md), [references status](literature/README.md), [paper status](paper/README.md).
+3. [Figures](figures/README.md), [Verified references](literature/README.md), [English draft](paper/README.md).
 
 ## Offline inputs and dry check
 
@@ -16,4 +16,4 @@ python src/materialize.py src/source-manifest.json /tmp/cybershield-dry --tree .
 (cd /tmp/cybershield-dry/bench && sha256sum -c source.sha256 && sha256sum -c tuning-sources.sha256 && bash run.sh && python guarded.py check)
 ```
 
-Use a nonexisting destination. The manifest binds each staged file to an immutable commit, a Git blob SHA-1 and a SHA-256. The footprint is small because large raw archives remain in their immutable run directories. Dry tests and read-only analysis from archived data are allowed. Do not run the locked P019 collection again or change its protocol. Paper and figure updates are still pending at this checkpoint.
+Use a nonexisting destination. The manifest binds each staged file to an immutable commit, a Git blob SHA-1 and a SHA-256. The footprint is small because large raw archives remain in their immutable run directories. Dry tests and read-only analysis from archived data are allowed. Do not run the locked P019 collection again or change its protocol. The private manuscript, reference audit, and CLI-verified figures are linked above. The strict gate review remains separate.

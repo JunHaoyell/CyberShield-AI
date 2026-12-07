@@ -1,0 +1,11 @@
+Environment: Node v24.22.3; Python 3.12.16; Git 2.56.1
+Command exit status: 0
+0ebb2741b2e756efdd4c248029e3aa1bc8e28ae9
+Manifest blob identity: 7/7
+39f9fe877e93621a7e9bd85ae972406491ceff440e5ffc3d1dfda9df47cb1245  derived-values.json
+1201305f46db276a51444f2dee8d0d10cb84956a8a65e6a5689133f24324d85f  results-tables.md
+9fd2835a77507c3d01df7c0228988d84618594451a4ee5e2f3b7bd5ad5ba405b  figures/actor-ablation.svg
+e38650e041e6edc1a9d040d8b19294f7d7bbf5116f93e0b296a858e682283d2c  figures/id-risk.svg
+id-risk.svg: valid XML, 6 distinct data markers
+actor-ablation.svg: valid XML, 4 distinct data markers
+Result table: 12 data rows
