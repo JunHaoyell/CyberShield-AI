@@ -1,0 +1,109 @@
+{
+  "review": "retrospective/read-only; not a simulation or a replay",
+  "report_count": 8,
+  "checks": {
+    "R008": true,
+    "I001": true,
+    "J001": true,
+    "K001": true,
+    "L001": true,
+    "M001": true,
+    "N001": true,
+    "O001": true
+  },
+  "reconciled_j001_k001_seed_aggregate": {
+    "id": {
+      "fixed_q": {
+        "seed_count": 24,
+        "risk_delta": 1.324245247120482,
+        "downtime_delta": 0.14266933718501015
+      },
+      "greedy_probe_q": {
+        "seed_count": 24,
+        "risk_delta": 1.330293315933888,
+        "downtime_delta": 0.07268571024803333
+      },
+      "shielded_actor": {
+        "seed_count": 24,
+        "risk_delta": 1.8174005626743945,
+        "downtime_delta": -0.01183069724585023
+      }
+    },
+    "ood": {
+      "fixed_q": {
+        "seed_count": 24,
+        "risk_delta": 0.4098231341144369,
+        "downtime_delta": 0.2596695785844025
+      },
+      "greedy_probe_q": {
+        "seed_count": 24,
+        "risk_delta": 0.432461778157478,
+        "downtime_delta": 0.17014634001509588
+      },
+      "shielded_actor": {
+        "seed_count": 24,
+        "risk_delta": 0.8415882860449845,
+        "downtime_delta": 0.008047238321731542
+      }
+    }
+  },
+  "identical_replay_checks": 8,
+  "source_pairs": [
+    {
+      "id": "R008",
+      "outline_path": "research/R008-cloud-replay-20261205/REPORT.md",
+      "outline_blob": "14a9bcda749196257c7c7f1b088aaa449292c53f",
+      "audit_path": "research/R008-cloud-replay-20261205/run.log",
+      "audit_blob": "ef6633fb70d793deb0c3963fb64157b74b3598a8"
+    },
+    {
+      "id": "I001",
+      "outline_path": "research/I001-STAGED-20261206T0110Z/REPORT.md",
+      "outline_blob": "3921e2d52420a9745b6d558e16821054f7bd150c",
+      "audit_path": "research/I001-STAGED-20261206T0110Z/run.log",
+      "audit_blob": "35e705f05e72c708cf120d7ca581213e01c01501"
+    },
+    {
+      "id": "J001",
+      "outline_path": "research/J001-FINAL-EVAL-20261206T0210Z/REPORT.md",
+      "outline_blob": "e0078dac16aab485a90039187bac42ba426d9f72",
+      "audit_path": "research/J001-FINAL-EVAL-20261206T0210Z/run.log",
+      "audit_blob": "4423b69e560b65ebb0e7fb99d9218900bc2cf006"
+    },
+    {
+      "id": "K001",
+      "outline_path": "research/K001-CLEAN-REPLAY-20261206T0310Z/REPORT.md",
+      "outline_blob": "769a421ba49b2938c0a1706e139941948161d146",
+      "audit_path": "research/K001-CLEAN-REPLAY-20261206T0310Z/replay.log",
+      "audit_blob": "53d53f946028467c822e003211f49530f6500f4b"
+    },
+    {
+      "id": "L001",
+      "outline_path": "research/L001-STRESS-20261206T0410Z/REPORT.md",
+      "outline_blob": "6da6b2634a99e61261cf477127543caa99a4e54d",
+      "audit_path": "research/L001-STRESS-20261206T0410Z/run.log",
+      "audit_blob": "f55d3f5f21df99058fd20b3cc271c10db5c8b168"
+    },
+    {
+      "id": "M001",
+      "outline_path": "research/M001-FIGURES-20261206T0510Z/REPORT.md",
+      "outline_blob": "fe7689c061e5377a80891d641384e14e687da5b6",
+      "audit_path": "research/M001-FIGURES-20261206T0510Z/run.log",
+      "audit_blob": "fd76bc6c029dc712b9a469d4aedaab4447640d7d"
+    },
+    {
+      "id": "N001",
+      "outline_path": "research/N001-MANUSCRIPT-20261206T0610Z/REPORT.md",
+      "outline_blob": "7c4c04716aa103996e09bbc8e22e46e9453e0cec",
+      "audit_path": "research/N001-MANUSCRIPT-20261206T0610Z/audit.json",
+      "audit_blob": "3002ae05df2b228df36f58b4040fb1143953bdb1"
+    },
+    {
+      "id": "O001",
+      "outline_path": "research/O001-FINAL-AUDIT-20261206T0710Z/REPORT.md",
+      "outline_blob": "3582b20c42a1d47ec354297774e806dc25ede986",
+      "audit_path": "research/O001-FINAL-AUDIT-20261206T0710Z/final-audit.json",
+      "audit_blob": "625fbd40b48402add99530f04ad886267e04a36b"
+    }
+  ]
+}

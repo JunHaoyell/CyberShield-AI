@@ -6,6 +6,8 @@
 
 [P021 交付入口](delivery/README.md)已通过干跑；登记已追溯 P001–P020。后续补录、更新英文稿图表并末审。
 
+[P022 中文补录索引](../P022-HISTORICAL-ZH-20261207T0510Z/HISTORICAL_REPORTS.md)记录旧英文报告对应的八份补录与读档核对。未消除历史交付语言偏差；继续完成英文稿、图表与末审。
+
 ## 历史内部冻结记录（原文保留）
 
 # V3.0 defense research state
