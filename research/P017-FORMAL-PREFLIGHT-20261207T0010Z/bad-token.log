@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/tmp/cs-p017/preflight.py", line 59, in <module>
+    raise ValueError("plan digest mismatch")
+ValueError: plan digest mismatch
