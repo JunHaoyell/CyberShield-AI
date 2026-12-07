@@ -1,0 +1,2 @@
+# Locked configurations
+[P009 preregistration](../../../P009-FORMAL-PREREG-20261206T1610Z/PREREGISTRATION.md) defines the primary hypotheses and 24 training seeds. [P010 machine plan](../../../P010-STAGED-DRY-20261206T1710Z/plan.json) binds chosen settings. [P018 verification](../../../P018-S07-VERIFICATION-LOCK-20261207T0110Z/VERIFICATION_LOCK.md) changes only the evaluation key namespace. All source coordinates are in [the manifest](../src/source-manifest.json).

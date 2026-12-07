@@ -4,6 +4,8 @@
 
 [P016 中期严格验收交叉表](../P016-STRICT-AUDIT-20261206T2310Z/CROSSWALK.md)列明尚未通过的条款。[P019](../P019-S07-FORMAL-VERIFY-20261207T0210Z/REPORT.md) 已按 §7 顺序完成单次新电池验证；[P020](../P020-ACTOR-DEV-ABLATION-20261207T0310Z/REPORT.md) 已补新版 actor 开发消融。正式取样止于 P019。当前优先为历史补录、登记/复现交付、英文稿、图表与末审。
 
+[P021 交付入口](delivery/README.md)已通过干跑；登记已追溯 P001–P020。后续补录、更新英文稿图表并末审。
+
 ## 历史内部冻结记录（原文保留）
 
 # V3.0 defense research state

@@ -15,3 +15,23 @@ L001-STRESS-20261206T0410Z,exploratory-ablation,"12 regimes; 5 fixed policies; 3
 M001-FIGURES-20261206T0510Z,paper-artifact-audit,"3 reproducible figures; 4 data sources; quantitative fairness and bounded contribution audit",executed,../M001-FIGURES-20261206T0510Z/REPORT.md
 N001-MANUSCRIPT-20261206T0610Z,manuscript-audit,"English manuscript; 21 elements; 9 sources; 3 figures; quant traceability",executed,../N001-MANUSCRIPT-20261206T0610Z/REPORT.md
 O001-FINAL-AUDIT-20261206T0710Z,final-internal-audit,"three review roles and safety; held-out evidence frozen; all scoped gates verified",executed,../O001-FINAL-AUDIT-20261206T0710Z/REPORT.md
+P001,audit,Formal fairness reopened,executed_or_frozen_see_report,P001-STRICT-REOPEN-ZH.md
+P002,development-contract,Rollout budget fixture,executed_or_frozen_see_report,../P002-BUDGET-CONTRACT-20261206T0910Z/REPORT.md
+P003,development-measurement,Measured learner budgets,executed_or_frozen_see_report,../P003-MEASURED-DEV-20261206T1010Z/REPORT.md
+P004,development-measurement,Cost and clipping diagnostic,executed_or_frozen_see_report,../P004-DECISION-COST-20261206T1110Z/REPORT.md
+P005,development-measurement,Safe rule support,executed_or_frozen_see_report,../P005-MIXTURE-SUPPORT-20261206T1210Z/REPORT.md
+P006,development-mathematics,Exact Fraction comparator,executed_or_frozen_see_report,../P006-EXACT-COMPARATOR-20261206T1310Z/REPORT.md
+P007,preregistration,Four tunable configurations per family,executed_or_frozen_see_report,../P007-MATCHED-TUNING-20261206T1410Z/REPORT.md
+P008,development-tuning,Matched tuning and validation,executed_or_frozen_see_report,../P008-TUNING-RUN-20261206T1510Z/REPORT.md
+P009,preregistration,P009 v2 full protocol,executed_or_frozen_see_report,../P009-FORMAL-PREREG-20261206T1610Z/REPORT.md
+P010,dry,Fit/calibration preflight,executed_or_frozen_see_report,../P010-STAGED-DRY-20261206T1710Z/REPORT.md
+P011,fit/calibration,P009 stage execution,executed_or_frozen_see_report,../P011-FIT-CAL-20261206T1810Z/REPORT.md
+P012,dry,Scoring preflight and frozen analyzer,executed_or_frozen_see_report,../P012-EVAL-DRY-20261206T1910Z/REPORT.md
+P013,confirmation,P009 one-time ID/OOD evaluation,executed_or_frozen_see_report,../P013-FORMAL-RESULTS-20261206T2010Z/REPORT.md
+P014,reproducibility,Clean internal replay,executed_or_frozen_see_report,../P014-CLEAN-REPLAY-20261206T2110Z/REPORT.md
+P015,posthoc-validation,Explicit edge and overflow tests,executed_or_frozen_see_report,../P015-ENV-EDGES-20261206T2210Z/REPORT.md
+P016,audit,Strict clauses and gate audit,executed_or_frozen_see_report,../P016-STRICT-AUDIT-20261206T2310Z/REPORT.md
+P017,preflight,P017 22-test suite,executed_or_frozen_see_report,../P017-FORMAL-PREFLIGHT-20261207T0010Z/REPORT.md
+P018,prereg/dry,P018 one-time verification contract,executed_or_frozen_see_report,../P018-S07-VERIFICATION-LOCK-20261207T0110Z/REPORT.md
+P019,verification,P018 locked fresh ID/OOD,executed_or_frozen_see_report,../P019-S07-FORMAL-VERIFY-20261207T0210Z/REPORT.md
+P020,development-ablation,Frozen actor factorial feature/mask test,executed_or_frozen_see_report,../P020-ACTOR-DEV-ABLATION-20261207T0310Z/REPORT.md

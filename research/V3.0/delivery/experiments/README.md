@@ -1,0 +1,2 @@
+# Experiment registry
+[Full canonical registry](../../EXPERIMENT_REGISTRY.csv) preserves 16 historical rows and appends P001–P020. [Strict register](registry.csv) binds each verified P run through P020 to a report blob and commit. P021's own report belongs to the commit containing this package; index it by that commit in the next revision, not a circular in-file self-hash. No placeholder completion entries.
