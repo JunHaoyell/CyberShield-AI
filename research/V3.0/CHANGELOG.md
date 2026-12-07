@@ -15,3 +15,7 @@
 - 2026-12-06: M001 generated and tested three paper figures plus baseline workload and contribution audit.
 - 2026-12-06: N001 completed the English manuscript and validated its bibliography and linked data/plots.
 - 2026-12-06: O001 completed G20 and froze the indexed V3.0 delivery after all 20 scoped internal gates passed.
+
+## P025 严格验收补记
+
+P019 按 P018 事前锁定做一次 §7 时序修复验证；P020 完成冻结 actor 开发消融；P021 物化交付；P022 补录历史中文；P023–P024 私有英文稿与图表、引文核验；P025 分项末审冻结。原条目未覆写。 [当前交付](STRICT_FINAL_DELIVERY.md)。

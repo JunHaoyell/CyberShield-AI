@@ -1,0 +1,110 @@
+[
+  {
+    "battery": "P013",
+    "split": "id",
+    "method": "fixed_q",
+    "n": 24,
+    "risk_delta": -0.1643664088117728,
+    "down_delta": 0.0022382831287530527,
+    "paired_standardized_risk": -0.1431975435753593
+  },
+  {
+    "battery": "P013",
+    "split": "id",
+    "method": "greedy_probe_q",
+    "n": 24,
+    "risk_delta": 0.9888687260396489,
+    "down_delta": 0.0023880188505791913,
+    "paired_standardized_risk": 1.1214141960936987
+  },
+  {
+    "battery": "P013",
+    "split": "id",
+    "method": "shielded_actor",
+    "n": 24,
+    "risk_delta": 1.1760474915126873,
+    "down_delta": -0.007444206086291076,
+    "paired_standardized_risk": 2.468280077172027
+  },
+  {
+    "battery": "P013",
+    "split": "ood",
+    "method": "fixed_q",
+    "n": 24,
+    "risk_delta": -0.41310538565464733,
+    "down_delta": 0.04114269669351942,
+    "paired_standardized_risk": -0.563636446712752
+  },
+  {
+    "battery": "P013",
+    "split": "ood",
+    "method": "greedy_probe_q",
+    "n": 24,
+    "risk_delta": 0.2766938119549766,
+    "down_delta": 0.11231424726894679,
+    "paired_standardized_risk": 0.5321332508871465
+  },
+  {
+    "battery": "P013",
+    "split": "ood",
+    "method": "shielded_actor",
+    "n": 24,
+    "risk_delta": 0.5465627436473399,
+    "down_delta": 0.009394171475735763,
+    "paired_standardized_risk": 1.8625175438102386
+  },
+  {
+    "battery": "P019",
+    "split": "id",
+    "method": "fixed_q",
+    "n": 24,
+    "risk_delta": -0.18193832543705865,
+    "down_delta": -0.0027621358830920797,
+    "paired_standardized_risk": -0.15693132373443305
+  },
+  {
+    "battery": "P019",
+    "split": "id",
+    "method": "greedy_probe_q",
+    "n": 24,
+    "risk_delta": 0.9777608257973496,
+    "down_delta": -0.0025172685568872386,
+    "paired_standardized_risk": 1.1175452936384656
+  },
+  {
+    "battery": "P019",
+    "split": "id",
+    "method": "shielded_actor",
+    "n": 24,
+    "risk_delta": 1.1823551851405802,
+    "down_delta": -0.010645804703300973,
+    "paired_standardized_risk": 2.3925135058913023
+  },
+  {
+    "battery": "P019",
+    "split": "ood",
+    "method": "fixed_q",
+    "n": 24,
+    "risk_delta": -0.44039008466002666,
+    "down_delta": 0.03065115793552886,
+    "paired_standardized_risk": -0.5847955673942451
+  },
+  {
+    "battery": "P019",
+    "split": "ood",
+    "method": "greedy_probe_q",
+    "n": 24,
+    "risk_delta": 0.2835445897460378,
+    "down_delta": 0.09618608985357464,
+    "paired_standardized_risk": 0.5361799888104772
+  },
+  {
+    "battery": "P019",
+    "split": "ood",
+    "method": "shielded_actor",
+    "n": 24,
+    "risk_delta": 0.5491971003444824,
+    "down_delta": -0.003630067491846356,
+    "paired_standardized_risk": 1.8620322135068212
+  }
+]

@@ -15,3 +15,7 @@
 - M001: Q greedy-probe uses additional simulation calls, not equal compute. No general joint cost superiority, purported algorithmic novelty, or real-world operational claim.
 - N001: Full draft is internal and unreviewed. Its traceability auditor does not replace methodological/safety review or third-party research replication.
 - O001: Sign-off is internal and limited to the bounded synthetic study. No universal guarantees, real-traffic validation or production deployment, independent lab replication, or journal acceptance.
+
+## P025 严格验收补记
+
+两套独立模拟评估使用同一模型队列，不是 48 独立训练种子。条件于固定路径、合成风险、恢复时长上界、无背景停机和 100 步模型；基线只在有限规则集内校准，OOD 仅描述。无现实部署、第三方复现、正式出版、普遍优劣或等效性主张。内部产物可验收与历史逐轮 §18 合规是不同问题。 [当前交付](STRICT_FINAL_DELIVERY.md)。
