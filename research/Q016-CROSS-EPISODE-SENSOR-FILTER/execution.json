@@ -1,0 +1,19 @@
+{
+  "runtime": "hosted V8",
+  "actual": "new Function('CFG','uniform', exact saved study body with final console output replaced by return); run twice",
+  "prior": "76e58f1969f760370e93abe3ce4409a4e4d39258",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q015_source_blob": "e0603e3267a0d0c38ccbd659d46b871adbe25012",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "checks": [
+    "manual Bayes posterior and next-step hazard",
+    "iid latent mode resets to half",
+    "uninformative prefix preserves predicted regime",
+    "each filtering step agrees with exhaustive latent mode paths",
+    "first prediction independent of observed prefix"
+  ],
+  "identical": true,
+  "elapsed_ms_two_runs": 1260,
+  "prefixes": 38400,
+  "formal_episodes": 0
+}
