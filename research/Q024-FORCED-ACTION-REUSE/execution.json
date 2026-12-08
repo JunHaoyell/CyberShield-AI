@@ -1,0 +1,20 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', exact Q024 study body with return instead of console); two repeated runs",
+  "identical": true,
+  "elapsed_ms_two_runs": 31041,
+  "checks": [
+    "cached policy matches exact two-tick POMDP across prices",
+    "terminal action and ties equal full search",
+    "cached policy only sees the prefix of the tape",
+    "three versions give the same full traces and hard cap in all pairs"
+  ],
+  "groups": 360,
+  "episodes": 1080,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "parent": "f90b88c06cd1f710936f2583b61b8959945ffadd",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q023_study_blob": "9808ad8b6138d7d0c433ebd8bc06eb7e553dd401",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}

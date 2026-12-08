@@ -1,0 +1,258 @@
+{
+  "totals": {
+    "plain": {
+      "moves": 1089940,
+      "branches": 260752
+    },
+    "previous": {
+      "moves": 1109170,
+      "branches": 256928
+    },
+    "cached": {
+      "moves": 1075860,
+      "branches": 256928
+    }
+  },
+  "comparisons": [
+    {
+      "scene": "staggered",
+      "price": 0.25,
+      "tapes": 30,
+      "plain": {
+        "moves": 88883,
+        "branches": 21184
+      },
+      "previous": {
+        "moves": 89966,
+        "branches": 20744
+      },
+      "cached": {
+        "moves": 87259,
+        "branches": 20744,
+        "forced": 7267,
+        "pruned": 55,
+        "expanded": 2593
+      }
+    },
+    {
+      "scene": "staggered",
+      "price": 0.85,
+      "tapes": 30,
+      "plain": {
+        "moves": 91631,
+        "branches": 21800
+      },
+      "previous": {
+        "moves": 93006,
+        "branches": 21424
+      },
+      "cached": {
+        "moves": 90223,
+        "branches": 21424,
+        "forced": 7522,
+        "pruned": 47,
+        "expanded": 2678
+      }
+    },
+    {
+      "scene": "staggered",
+      "price": 1.45,
+      "tapes": 30,
+      "plain": {
+        "moves": 94618,
+        "branches": 22232
+      },
+      "previous": {
+        "moves": 96106,
+        "branches": 21880
+      },
+      "cached": {
+        "moves": 93274,
+        "branches": 21880,
+        "forced": 7815,
+        "pruned": 44,
+        "expanded": 2735
+      }
+    },
+    {
+      "scene": "overlap",
+      "price": 0.25,
+      "tapes": 30,
+      "plain": {
+        "moves": 84444,
+        "branches": 21424
+      },
+      "previous": {
+        "moves": 85588,
+        "branches": 20976
+      },
+      "cached": {
+        "moves": 82852,
+        "branches": 20976,
+        "forced": 6742,
+        "pruned": 56,
+        "expanded": 2622
+      }
+    },
+    {
+      "scene": "overlap",
+      "price": 0.85,
+      "tapes": 30,
+      "plain": {
+        "moves": 86232,
+        "branches": 21728
+      },
+      "previous": {
+        "moves": 87395,
+        "branches": 21288
+      },
+      "cached": {
+        "moves": 84624,
+        "branches": 21288,
+        "forced": 6916,
+        "pruned": 55,
+        "expanded": 2661
+      }
+    },
+    {
+      "scene": "overlap",
+      "price": 1.45,
+      "tapes": 30,
+      "plain": {
+        "moves": 92332,
+        "branches": 22416
+      },
+      "previous": {
+        "moves": 93723,
+        "branches": 22032
+      },
+      "cached": {
+        "moves": 90868,
+        "branches": 22032,
+        "forced": 7530,
+        "pruned": 48,
+        "expanded": 2754
+      }
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.25,
+      "tapes": 30,
+      "plain": {
+        "moves": 83532,
+        "branches": 20344
+      },
+      "previous": {
+        "moves": 84510,
+        "branches": 19880
+      },
+      "cached": {
+        "moves": 81916,
+        "branches": 19880,
+        "forced": 6773,
+        "pruned": 58,
+        "expanded": 2485
+      }
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.85,
+      "tapes": 30,
+      "plain": {
+        "moves": 86015,
+        "branches": 20624
+      },
+      "previous": {
+        "moves": 87014,
+        "branches": 20184
+      },
+      "cached": {
+        "moves": 84391,
+        "branches": 20184,
+        "forced": 7029,
+        "pruned": 55,
+        "expanded": 2523
+      }
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1.45,
+      "tapes": 30,
+      "plain": {
+        "moves": 88499,
+        "branches": 21088
+      },
+      "previous": {
+        "moves": 89784,
+        "branches": 20712
+      },
+      "cached": {
+        "moves": 87099,
+        "branches": 20712,
+        "forced": 7263,
+        "pruned": 47,
+        "expanded": 2589
+      }
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.25,
+      "tapes": 30,
+      "plain": {
+        "moves": 94929,
+        "branches": 22032
+      },
+      "previous": {
+        "moves": 97535,
+        "branches": 21968
+      },
+      "cached": {
+        "moves": 94689,
+        "branches": 21968,
+        "forced": 7847,
+        "pruned": 8,
+        "expanded": 2746
+      }
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.85,
+      "tapes": 30,
+      "plain": {
+        "moves": 97988,
+        "branches": 22696
+      },
+      "previous": {
+        "moves": 100776,
+        "branches": 22664
+      },
+      "cached": {
+        "moves": 97860,
+        "branches": 22664,
+        "forced": 8135,
+        "pruned": 4,
+        "expanded": 2833
+      }
+    },
+    {
+      "scene": "uncertain",
+      "price": 1.45,
+      "tapes": 30,
+      "plain": {
+        "moves": 100837,
+        "branches": 23184
+      },
+      "previous": {
+        "moves": 103767,
+        "branches": 23176
+      },
+      "cached": {
+        "moves": 100805,
+        "branches": 23176,
+        "forced": 8403,
+        "pruned": 1,
+        "expanded": 2897
+      }
+    }
+  ]
+}
