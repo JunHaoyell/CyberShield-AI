@@ -1,0 +1,28 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(source + ';return run()')() twice; confirm identical JSON",
+  "status": "pass",
+  "tapes": [
+    30,
+    30,
+    60
+  ],
+  "episodes": [
+    18000,
+    18000,
+    36000
+  ],
+  "offline_train_audit_labels": 4500,
+  "validation_audit_labels": 4500,
+  "configurations_per_family": 4,
+  "logistic_fits": 4,
+  "epochs_per_fit": 48,
+  "comparison_rows": 180,
+  "prior_q007_blobs": [
+    "61c91573365df27ef9cc822cac2351d0f952ae98",
+    "e7cc036227e4cff281628084e3ee2466517f495d",
+    "7b2602f36e655675b620044391f5d3cbd8fd2f37",
+    "36764edc4e5f1b117f87161d4993bbc15c12f819"
+  ],
+  "formal_trajectories": 0
+}

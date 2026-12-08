@@ -1,0 +1,188 @@
+[
+  {
+    "cfg": "pooled",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 60,
+        "risk": 0.27222222222222214,
+        "brier": 0.1696958908449302,
+        "nll": 0.509451028772818
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 60,
+        "risk": 0.20713888888888887,
+        "brier": 0.14801597046892787,
+        "nll": 0.46406942702249393
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 60,
+        "risk": 0.20505555555555555,
+        "brier": 0.14808778203497278,
+        "nll": 0.46294659079703776
+      }
+    ],
+    "logistic_minus_mw_risk": -0.0020833333333333303,
+    "logistic_lower_risk_tapes": 33
+  },
+  {
+    "cfg": "stationary",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 12,
+        "risk": 0.30694444444444446,
+        "brier": 0.160424012430157,
+        "nll": 0.47658527669563333
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 12,
+        "risk": 0.16222222222222224,
+        "brier": 0.12371722174016726,
+        "nll": 0.40166362847696996
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 12,
+        "risk": 0.17125,
+        "brier": 0.12580225548141144,
+        "nll": 0.40542484005323504
+      }
+    ],
+    "logistic_minus_mw_risk": 0.009027777777777779,
+    "logistic_lower_risk_tapes": 2
+  },
+  {
+    "cfg": "swap",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 12,
+        "risk": 0.2552777777777778,
+        "brier": 0.16672768520342704,
+        "nll": 0.5046811605428371
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 12,
+        "risk": 0.22444444444444445,
+        "brier": 0.16075820055115403,
+        "nll": 0.4986492449271121
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 12,
+        "risk": 0.21666666666666667,
+        "brier": 0.15701273512348524,
+        "nll": 0.48768675252450394
+      }
+    ],
+    "logistic_minus_mw_risk": -0.007777777777777772,
+    "logistic_lower_risk_tapes": 10
+  },
+  {
+    "cfg": "wide_swap",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 12,
+        "risk": 0.24875000000000003,
+        "brier": 0.15337729104371436,
+        "nll": 0.46617690888445074
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 12,
+        "risk": 0.14416666666666667,
+        "brier": 0.11545109830826851,
+        "nll": 0.3845233076725347
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 12,
+        "risk": 0.1463888888888889,
+        "brier": 0.1203994434924373,
+        "nll": 0.3958468571267084
+      }
+    ],
+    "logistic_minus_mw_risk": 0.002222222222222225,
+    "logistic_lower_risk_tapes": 4
+  },
+  {
+    "cfg": "fast_swap",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 12,
+        "risk": 0.2830555555555556,
+        "brier": 0.17344313801237454,
+        "nll": 0.5182828642372512
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 12,
+        "risk": 0.27611111111111114,
+        "brier": 0.17384665596439133,
+        "nll": 0.5238394530178776
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 12,
+        "risk": 0.2670833333333334,
+        "brier": 0.17112324807305054,
+        "nll": 0.5166417044927374
+      }
+    ],
+    "logistic_minus_mw_risk": -0.009027777777777768,
+    "logistic_lower_risk_tapes": 11
+  },
+  {
+    "cfg": "inversion_stress",
+    "values": [
+      {
+        "id": "static3",
+        "family": "fixed",
+        "n": 12,
+        "risk": 0.2670833333333333,
+        "brier": 0.19450732753497812,
+        "nll": 0.5815289335039183
+      },
+      {
+        "id": "mw0.65",
+        "family": "multiwindow",
+        "n": 12,
+        "risk": 0.22874999999999998,
+        "brier": 0.1663066757806581,
+        "nll": 0.5116715010179752
+      },
+      {
+        "id": "logit0",
+        "family": "logistic",
+        "n": 12,
+        "risk": 0.2238888888888889,
+        "brier": 0.16610122800447963,
+        "nll": 0.5091327997880039
+      }
+    ],
+    "logistic_minus_mw_risk": -0.004861111111111112,
+    "logistic_lower_risk_tapes": 6
+  }
+]

@@ -1,0 +1,728 @@
+{
+  "train": [
+    {
+      "cfg": "stationary",
+      "tape": 0,
+      "stage": 0,
+      "seed": 180070003
+    },
+    {
+      "cfg": "stationary",
+      "tape": 1,
+      "stage": 0,
+      "seed": 180070044
+    },
+    {
+      "cfg": "stationary",
+      "tape": 2,
+      "stage": 0,
+      "seed": 180070085
+    },
+    {
+      "cfg": "stationary",
+      "tape": 3,
+      "stage": 0,
+      "seed": 180070126
+    },
+    {
+      "cfg": "stationary",
+      "tape": 4,
+      "stage": 0,
+      "seed": 180070167
+    },
+    {
+      "cfg": "stationary",
+      "tape": 5,
+      "stage": 0,
+      "seed": 180070208
+    },
+    {
+      "cfg": "swap",
+      "tape": 0,
+      "stage": 0,
+      "seed": 180080010
+    },
+    {
+      "cfg": "swap",
+      "tape": 1,
+      "stage": 0,
+      "seed": 180080051
+    },
+    {
+      "cfg": "swap",
+      "tape": 2,
+      "stage": 0,
+      "seed": 180080092
+    },
+    {
+      "cfg": "swap",
+      "tape": 3,
+      "stage": 0,
+      "seed": 180080133
+    },
+    {
+      "cfg": "swap",
+      "tape": 4,
+      "stage": 0,
+      "seed": 180080174
+    },
+    {
+      "cfg": "swap",
+      "tape": 5,
+      "stage": 0,
+      "seed": 180080215
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 0,
+      "stage": 0,
+      "seed": 180090017
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 1,
+      "stage": 0,
+      "seed": 180090058
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 2,
+      "stage": 0,
+      "seed": 180090099
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 3,
+      "stage": 0,
+      "seed": 180090140
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 4,
+      "stage": 0,
+      "seed": 180090181
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 5,
+      "stage": 0,
+      "seed": 180090222
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 0,
+      "stage": 0,
+      "seed": 180100024
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 1,
+      "stage": 0,
+      "seed": 180100065
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 2,
+      "stage": 0,
+      "seed": 180100106
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 3,
+      "stage": 0,
+      "seed": 180100147
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 4,
+      "stage": 0,
+      "seed": 180100188
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 5,
+      "stage": 0,
+      "seed": 180100229
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 0,
+      "stage": 0,
+      "seed": 180110031
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 1,
+      "stage": 0,
+      "seed": 180110072
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 2,
+      "stage": 0,
+      "seed": 180110113
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 3,
+      "stage": 0,
+      "seed": 180110154
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 4,
+      "stage": 0,
+      "seed": 180110195
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 5,
+      "stage": 0,
+      "seed": 180110236
+    }
+  ],
+  "validation": [
+    {
+      "cfg": "stationary",
+      "tape": 0,
+      "stage": 1,
+      "seed": 181070006
+    },
+    {
+      "cfg": "stationary",
+      "tape": 1,
+      "stage": 1,
+      "seed": 181070047
+    },
+    {
+      "cfg": "stationary",
+      "tape": 2,
+      "stage": 1,
+      "seed": 181070088
+    },
+    {
+      "cfg": "stationary",
+      "tape": 3,
+      "stage": 1,
+      "seed": 181070129
+    },
+    {
+      "cfg": "stationary",
+      "tape": 4,
+      "stage": 1,
+      "seed": 181070170
+    },
+    {
+      "cfg": "stationary",
+      "tape": 5,
+      "stage": 1,
+      "seed": 181070211
+    },
+    {
+      "cfg": "swap",
+      "tape": 0,
+      "stage": 1,
+      "seed": 181080013
+    },
+    {
+      "cfg": "swap",
+      "tape": 1,
+      "stage": 1,
+      "seed": 181080054
+    },
+    {
+      "cfg": "swap",
+      "tape": 2,
+      "stage": 1,
+      "seed": 181080095
+    },
+    {
+      "cfg": "swap",
+      "tape": 3,
+      "stage": 1,
+      "seed": 181080136
+    },
+    {
+      "cfg": "swap",
+      "tape": 4,
+      "stage": 1,
+      "seed": 181080177
+    },
+    {
+      "cfg": "swap",
+      "tape": 5,
+      "stage": 1,
+      "seed": 181080218
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 0,
+      "stage": 1,
+      "seed": 181090020
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 1,
+      "stage": 1,
+      "seed": 181090061
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 2,
+      "stage": 1,
+      "seed": 181090102
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 3,
+      "stage": 1,
+      "seed": 181090143
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 4,
+      "stage": 1,
+      "seed": 181090184
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 5,
+      "stage": 1,
+      "seed": 181090225
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 0,
+      "stage": 1,
+      "seed": 181100027
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 1,
+      "stage": 1,
+      "seed": 181100068
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 2,
+      "stage": 1,
+      "seed": 181100109
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 3,
+      "stage": 1,
+      "seed": 181100150
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 4,
+      "stage": 1,
+      "seed": 181100191
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 5,
+      "stage": 1,
+      "seed": 181100232
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 0,
+      "stage": 1,
+      "seed": 181110034
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 1,
+      "stage": 1,
+      "seed": 181110075
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 2,
+      "stage": 1,
+      "seed": 181110116
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 3,
+      "stage": 1,
+      "seed": 181110157
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 4,
+      "stage": 1,
+      "seed": 181110198
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 5,
+      "stage": 1,
+      "seed": 181110239
+    }
+  ],
+  "development_comparison": [
+    {
+      "cfg": "stationary",
+      "tape": 0,
+      "stage": 2,
+      "seed": 182070009
+    },
+    {
+      "cfg": "stationary",
+      "tape": 1,
+      "stage": 2,
+      "seed": 182070050
+    },
+    {
+      "cfg": "stationary",
+      "tape": 2,
+      "stage": 2,
+      "seed": 182070091
+    },
+    {
+      "cfg": "stationary",
+      "tape": 3,
+      "stage": 2,
+      "seed": 182070132
+    },
+    {
+      "cfg": "stationary",
+      "tape": 4,
+      "stage": 2,
+      "seed": 182070173
+    },
+    {
+      "cfg": "stationary",
+      "tape": 5,
+      "stage": 2,
+      "seed": 182070214
+    },
+    {
+      "cfg": "stationary",
+      "tape": 6,
+      "stage": 2,
+      "seed": 182070255
+    },
+    {
+      "cfg": "stationary",
+      "tape": 7,
+      "stage": 2,
+      "seed": 182070296
+    },
+    {
+      "cfg": "stationary",
+      "tape": 8,
+      "stage": 2,
+      "seed": 182070337
+    },
+    {
+      "cfg": "stationary",
+      "tape": 9,
+      "stage": 2,
+      "seed": 182070378
+    },
+    {
+      "cfg": "stationary",
+      "tape": 10,
+      "stage": 2,
+      "seed": 182070419
+    },
+    {
+      "cfg": "stationary",
+      "tape": 11,
+      "stage": 2,
+      "seed": 182070460
+    },
+    {
+      "cfg": "swap",
+      "tape": 0,
+      "stage": 2,
+      "seed": 182080016
+    },
+    {
+      "cfg": "swap",
+      "tape": 1,
+      "stage": 2,
+      "seed": 182080057
+    },
+    {
+      "cfg": "swap",
+      "tape": 2,
+      "stage": 2,
+      "seed": 182080098
+    },
+    {
+      "cfg": "swap",
+      "tape": 3,
+      "stage": 2,
+      "seed": 182080139
+    },
+    {
+      "cfg": "swap",
+      "tape": 4,
+      "stage": 2,
+      "seed": 182080180
+    },
+    {
+      "cfg": "swap",
+      "tape": 5,
+      "stage": 2,
+      "seed": 182080221
+    },
+    {
+      "cfg": "swap",
+      "tape": 6,
+      "stage": 2,
+      "seed": 182080262
+    },
+    {
+      "cfg": "swap",
+      "tape": 7,
+      "stage": 2,
+      "seed": 182080303
+    },
+    {
+      "cfg": "swap",
+      "tape": 8,
+      "stage": 2,
+      "seed": 182080344
+    },
+    {
+      "cfg": "swap",
+      "tape": 9,
+      "stage": 2,
+      "seed": 182080385
+    },
+    {
+      "cfg": "swap",
+      "tape": 10,
+      "stage": 2,
+      "seed": 182080426
+    },
+    {
+      "cfg": "swap",
+      "tape": 11,
+      "stage": 2,
+      "seed": 182080467
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 0,
+      "stage": 2,
+      "seed": 182090023
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 1,
+      "stage": 2,
+      "seed": 182090064
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 2,
+      "stage": 2,
+      "seed": 182090105
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 3,
+      "stage": 2,
+      "seed": 182090146
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 4,
+      "stage": 2,
+      "seed": 182090187
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 5,
+      "stage": 2,
+      "seed": 182090228
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 6,
+      "stage": 2,
+      "seed": 182090269
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 7,
+      "stage": 2,
+      "seed": 182090310
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 8,
+      "stage": 2,
+      "seed": 182090351
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 9,
+      "stage": 2,
+      "seed": 182090392
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 10,
+      "stage": 2,
+      "seed": 182090433
+    },
+    {
+      "cfg": "wide_swap",
+      "tape": 11,
+      "stage": 2,
+      "seed": 182090474
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 0,
+      "stage": 2,
+      "seed": 182100030
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 1,
+      "stage": 2,
+      "seed": 182100071
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 2,
+      "stage": 2,
+      "seed": 182100112
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 3,
+      "stage": 2,
+      "seed": 182100153
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 4,
+      "stage": 2,
+      "seed": 182100194
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 5,
+      "stage": 2,
+      "seed": 182100235
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 6,
+      "stage": 2,
+      "seed": 182100276
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 7,
+      "stage": 2,
+      "seed": 182100317
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 8,
+      "stage": 2,
+      "seed": 182100358
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 9,
+      "stage": 2,
+      "seed": 182100399
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 10,
+      "stage": 2,
+      "seed": 182100440
+    },
+    {
+      "cfg": "fast_swap",
+      "tape": 11,
+      "stage": 2,
+      "seed": 182100481
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 0,
+      "stage": 2,
+      "seed": 182110037
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 1,
+      "stage": 2,
+      "seed": 182110078
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 2,
+      "stage": 2,
+      "seed": 182110119
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 3,
+      "stage": 2,
+      "seed": 182110160
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 4,
+      "stage": 2,
+      "seed": 182110201
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 5,
+      "stage": 2,
+      "seed": 182110242
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 6,
+      "stage": 2,
+      "seed": 182110283
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 7,
+      "stage": 2,
+      "seed": 182110324
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 8,
+      "stage": 2,
+      "seed": 182110365
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 9,
+      "stage": 2,
+      "seed": 182110406
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 10,
+      "stage": 2,
+      "seed": 182110447
+    },
+    {
+      "cfg": "inversion_stress",
+      "tape": 11,
+      "stage": 2,
+      "seed": 182110488
+    }
+  ]
+}
