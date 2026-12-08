@@ -1,0 +1,3443 @@
+{
+  "cfgs": [
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0,
+      "case": "blind/0.64/0"
+    },
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0.012,
+      "case": "blind/0.64/0.012"
+    },
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0,
+      "case": "blind/0.88/0"
+    },
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0.012,
+      "case": "blind/0.88/0.012"
+    },
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0,
+      "case": "blind/0.98/0"
+    },
+    {
+      "id": "blind",
+      "acc": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "cal": 0.5,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0.012,
+      "case": "blind/0.98/0.012"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.64,
+      "delay": 0,
+      "case": "quality_known/0.64/0"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.64,
+      "delay": 0.012,
+      "case": "quality_known/0.64/0.012"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.88,
+      "delay": 0,
+      "case": "quality_known/0.88/0"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.88,
+      "delay": 0.012,
+      "case": "quality_known/0.88/0.012"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.98,
+      "delay": 0,
+      "case": "quality_known/0.98/0"
+    },
+    {
+      "id": "quality_known",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 1,
+      "stay": 0.98,
+      "delay": 0.012,
+      "case": "quality_known/0.98/0.012"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0,
+      "case": "cross_quality/0.64/0"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0.012,
+      "case": "cross_quality/0.64/0.012"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0,
+      "case": "cross_quality/0.88/0"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0.012,
+      "case": "cross_quality/0.88/0.012"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0,
+      "case": "cross_quality/0.98/0"
+    },
+    {
+      "id": "cross_quality",
+      "acc": [
+        [
+          0.91,
+          0.55
+        ],
+        [
+          0.55,
+          0.91
+        ]
+      ],
+      "cal": 0.95,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0.012,
+      "case": "cross_quality/0.98/0.012"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0,
+      "case": "soft_cross_quality/0.64/0"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.64,
+      "delay": 0.012,
+      "case": "soft_cross_quality/0.64/0.012"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0,
+      "case": "soft_cross_quality/0.88/0"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.88,
+      "delay": 0.012,
+      "case": "soft_cross_quality/0.88/0.012"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0,
+      "case": "soft_cross_quality/0.98/0"
+    },
+    {
+      "id": "soft_cross_quality",
+      "acc": [
+        [
+          0.82,
+          0.63
+        ],
+        [
+          0.63,
+          0.82
+        ]
+      ],
+      "cal": 0.78,
+      "z": 0.5,
+      "stay": 0.98,
+      "delay": 0.012,
+      "case": "soft_cross_quality/0.98/0.012"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.64,
+      "delay": 0,
+      "case": "asymmetric_quality/0.64/0"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.64,
+      "delay": 0.012,
+      "case": "asymmetric_quality/0.64/0.012"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.88,
+      "delay": 0,
+      "case": "asymmetric_quality/0.88/0"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.88,
+      "delay": 0.012,
+      "case": "asymmetric_quality/0.88/0.012"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.98,
+      "delay": 0,
+      "case": "asymmetric_quality/0.98/0"
+    },
+    {
+      "id": "asymmetric_quality",
+      "acc": [
+        [
+          0.97,
+          0.56
+        ],
+        [
+          0.59,
+          0.84
+        ]
+      ],
+      "cal": 0.9,
+      "z": 0.67,
+      "stay": 0.98,
+      "delay": 0.012,
+      "case": "asymmetric_quality/0.98/0.012"
+    }
+  ],
+  "rows": [
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.64/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.88/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0.01,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "blind/0.98/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0,
+      "mean_probes": 1.797068,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.39790269612,
+      "rule_risk_cost": 0.39790269612,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.39790269612,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0.01,
+      "mean_probes": 1.797068,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.39790269612,
+      "rule_risk_cost": 0.39790269612,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.39790269612,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0.025,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.41408999999999996,
+      "rule_risk_cost": 0.41408999999999996,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.41408999999999996,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.41408999999999996,
+      "rule_risk_cost": 0.41408999999999996,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.41408999999999996,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0,
+      "mean_probes": 1.797068,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.41946751212,
+      "rule_risk_cost": 0.41946751212,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.41946751212,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0.01,
+      "mean_probes": 1.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.4199697,
+      "rule_risk_cost": 0.4199697,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.4199697,
+        "lo": "forced_",
+        "hi": "fixed_11_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0.025,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.42608999999999997,
+      "rule_risk_cost": 0.42608999999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.42608999999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.42608999999999997,
+      "rule_risk_cost": 0.42608999999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.42608999999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "quality_known/0.64/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0,
+      "mean_probes": 2.244488,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.16083025463999998,
+      "rule_risk_cost": 0.16083025463999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.16083025463999998,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0.01,
+      "mean_probes": 2.244488,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.16083025463999998,
+      "rule_risk_cost": 0.16083025463999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.16083025463999998,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0.025,
+      "mean_probes": 2.244488,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.16083025463999998,
+      "rule_risk_cost": 0.16083025463999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.16083025463999998,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.20253,
+      "rule_risk_cost": 0.20253,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.20253,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.20253,
+      "rule_risk_cost": 0.20253,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.20253,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.20253,
+      "rule_risk_cost": 0.20253,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.20253,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0,
+      "mean_probes": 2.244488,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.18776411063999998,
+      "rule_risk_cost": 0.18776411063999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.18776411063999998,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.244488,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.18776411063999998,
+      "rule_risk_cost": 0.18776411063999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.18776411063999998,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0.025,
+      "mean_probes": 1.622244,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.19788097332,
+      "rule_risk_cost": 0.19788097332,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.19788097332,
+        "lo": "forced_",
+        "hi": "rolling_1_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21452999999999997,
+      "rule_risk_cost": 0.21452999999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.21452999999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21452999999999997,
+      "rule_risk_cost": 0.21452999999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.21452999999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.88/0.012",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21452999999999997,
+      "rule_risk_cost": 0.21452999999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.21452999999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.04784522624000001,
+      "rule_risk_cost": 0.04784522624000001,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.04784522624000001,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0.01,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.04784522624000001,
+      "rule_risk_cost": 0.04784522624000001,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.04784522624000001,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0.025,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.04784522624000001,
+      "rule_risk_cost": 0.04784522624000001,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.04784522624000001,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0.05,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.04784522624000001,
+      "rule_risk_cost": 0.04784522624000001,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.04784522624000001,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.11437999999999998,
+      "rule_risk_cost": 0.11437999999999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.11437999999999998,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.11437999999999998,
+      "rule_risk_cost": 0.11437999999999998,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.11437999999999998,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.07397220224,
+      "rule_risk_cost": 0.07397220224,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.07397220224,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.07397220224,
+      "rule_risk_cost": 0.07397220224,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.07397220224,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2.177248,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.07397220224,
+      "rule_risk_cost": 0.07397220224,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.07397220224,
+        "lo": "forced_",
+        "hi": "fixed_111_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.12638,
+      "rule_risk_cost": 0.12638,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.12638,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.12638,
+      "rule_risk_cost": 0.12638,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.12638,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "quality_known/0.98/0.012",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.12638,
+      "rule_risk_cost": 0.12638,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.12638,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.40707773999999997,
+      "rule_risk_cost": 0.40707773999999997,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.40707773999999997,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.40707773999999997,
+      "rule_risk_cost": 0.40707773999999997,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.40707773999999997,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.419508,
+      "rule_risk_cost": 0.419508,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.419508,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.43707774,
+      "rule_risk_cost": 0.43707774,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.43707774,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.43707774,
+      "rule_risk_cost": 0.43707774,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.43707774,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.443508,
+      "rule_risk_cost": 0.443508,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.443508,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.64/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21027701999999998,
+      "rule_risk_cost": 0.21027701999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.21027701999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21027701999999998,
+      "rule_risk_cost": 0.21027701999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.21027701999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21723599999999998,
+      "rule_risk_cost": 0.21723599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.21723599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21723599999999998,
+      "rule_risk_cost": 0.21723599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.21723599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0.1,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21723599999999998,
+      "rule_risk_cost": 0.21723599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.21723599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24027702,
+      "rule_risk_cost": 0.24027702,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24027702,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24123599999999995,
+      "rule_risk_cost": 0.24123599999999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24123599999999995,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24123599999999995,
+      "rule_risk_cost": 0.24123599999999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24123599999999995,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24123599999999995,
+      "rule_risk_cost": 0.24123599999999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24123599999999995,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0.1,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24123599999999995,
+      "rule_risk_cost": 0.24123599999999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24123599999999995,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.88/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.12627752,
+      "rule_risk_cost": 0.12627752,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.12627752,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.12627752,
+      "rule_risk_cost": 0.12627752,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.12627752,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.132956,
+      "rule_risk_cost": 0.132956,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.132956,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.132956,
+      "rule_risk_cost": 0.132956,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.132956,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0.1,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.132956,
+      "rule_risk_cost": 0.132956,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.132956,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.15627752,
+      "rule_risk_cost": 0.15627752,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.15627752,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.15695599999999998,
+      "rule_risk_cost": 0.15695599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.15695599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.15695599999999998,
+      "rule_risk_cost": 0.15695599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.15695599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.15695599999999998,
+      "rule_risk_cost": 0.15695599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.15695599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0.1,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.15695599999999998,
+      "rule_risk_cost": 0.15695599999999998,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.15695599999999998,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "cross_quality/0.98/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.43887038199999995,
+      "rule_risk_cost": 0.43887038199999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.43887038199999995,
+        "lo": "forced_",
+        "hi": "calibrate_0.6_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.43887038199999995,
+      "rule_risk_cost": 0.43887038199999995,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.43887038199999995,
+        "lo": "forced_",
+        "hi": "calibrate_0.6_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0.025,
+      "mean_probes": 1.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.4535996,
+      "rule_risk_cost": 0.4535996,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.4535996,
+        "lo": "forced_",
+        "hi": "fixed_01_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.468870382,
+      "rule_risk_cost": 0.468870382,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.468870382,
+        "lo": "forced_",
+        "hi": "calibrate_0.6_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0.01,
+      "mean_probes": 1.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.4715996,
+      "rule_risk_cost": 0.4715996,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.4715996,
+        "lo": "forced_",
+        "hi": "fixed_01_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0.025,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.64/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0,
+      "mean_probes": 2.42305,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2944162724,
+      "rule_risk_cost": 0.2954451224,
+      "gap": 0.00102884999999997,
+      "first": 0,
+      "mix": {
+        "r": 0.2954451224,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0.01,
+      "mean_probes": 2.42305,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2944162724,
+      "rule_risk_cost": 0.2954451224,
+      "gap": 0.00102884999999997,
+      "first": 0,
+      "mix": {
+        "r": 0.2954451224,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0.025,
+      "mean_probes": 2.42305,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2944162724,
+      "rule_risk_cost": 0.2954451224,
+      "gap": 0.00102884999999997,
+      "first": 0,
+      "mix": {
+        "r": 0.2954451224,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0.05,
+      "mean_probes": 1.718384,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.31692601220000005,
+      "rule_risk_cost": 0.3169260122,
+      "gap": -5.551115123125783e-17,
+      "first": 0,
+      "mix": {
+        "r": 0.3169260122,
+        "lo": "forced_",
+        "hi": "fixed_100_0.05",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.35367499999999996,
+      "rule_risk_cost": 0.35367499999999996,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.35367499999999996,
+        "lo": "forced_",
+        "hi": "forced_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0,
+      "mean_probes": 2.42305,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3234928724,
+      "rule_risk_cost": 0.3245217224,
+      "gap": 0.00102884999999997,
+      "first": 0,
+      "mix": {
+        "r": 0.3245217224,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.42305,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3234928724,
+      "rule_risk_cost": 0.3245217224,
+      "gap": 0.00102884999999997,
+      "first": 0,
+      "mix": {
+        "r": 0.3245217224,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0.025,
+      "mean_probes": 1.718384,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.33754662020000004,
+      "rule_risk_cost": 0.33754662020000004,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.33754662020000004,
+        "lo": "forced_",
+        "hi": "rolling_1_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0.05,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.365675,
+      "rule_risk_cost": 0.365675,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.365675,
+        "lo": "forced_",
+        "hi": "forced_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.365675,
+      "rule_risk_cost": 0.365675,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.365675,
+        "lo": "forced_",
+        "hi": "forced_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.88/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21109067840000006,
+      "rule_risk_cost": 0.21239027840000002,
+      "gap": 0.0012995999999999563,
+      "first": 0,
+      "mix": {
+        "r": 0.21239027840000002,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0.01,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21109067840000006,
+      "rule_risk_cost": 0.21239027840000002,
+      "gap": 0.0012995999999999563,
+      "first": 0,
+      "mix": {
+        "r": 0.21239027840000002,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0.025,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21109067840000006,
+      "rule_risk_cost": 0.21239027840000002,
+      "gap": 0.0012995999999999563,
+      "first": 0,
+      "mix": {
+        "r": 0.21239027840000002,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0.05,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.21109067840000006,
+      "rule_risk_cost": 0.21239027840000002,
+      "gap": 0.0012995999999999563,
+      "first": 0,
+      "mix": {
+        "r": 0.21239027840000002,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3053,
+      "rule_risk_cost": 0.3053,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.3053,
+        "lo": "forced_",
+        "hi": "forced_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.23992427840000002,
+      "rule_risk_cost": 0.24122387840000004,
+      "gap": 0.0012996000000000119,
+      "first": 0,
+      "mix": {
+        "r": 0.24122387840000004,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.23992427840000002,
+      "rule_risk_cost": 0.24122387840000004,
+      "gap": 0.0012996000000000119,
+      "first": 0,
+      "mix": {
+        "r": 0.24122387840000004,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2.4028,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.23992427840000002,
+      "rule_risk_cost": 0.24122387840000004,
+      "gap": 0.0012996000000000119,
+      "first": 0,
+      "mix": {
+        "r": 0.24122387840000004,
+        "lo": "fixed_001_0",
+        "hi": "fixed_010_0",
+        "w": 0.5
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0.05,
+      "mean_probes": 1.710064,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.27109632320000004,
+      "rule_risk_cost": 0.27109632320000004,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.27109632320000004,
+        "lo": "forced_",
+        "hi": "rolling_1_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3173,
+      "rule_risk_cost": 0.3173,
+      "gap": 0,
+      "first": 0,
+      "mix": {
+        "r": 0.3173,
+        "lo": "forced_",
+        "hi": "forced_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "soft_cross_quality/0.98/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.41813267480000005,
+      "rule_risk_cost": 0.41813267480000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.41813267480000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.41813267480000005,
+      "rule_risk_cost": 0.41813267480000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.41813267480000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0.025,
+      "mean_probes": 2.318,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.42246763760000006,
+      "rule_risk_cost": 0.42246763760000006,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.42246763760000006,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.4481326748000001,
+      "rule_risk_cost": 0.4481326748000001,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.4481326748000001,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.4481326748000001,
+      "rule_risk_cost": 0.4481326748000001,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.4481326748000001,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0.025,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.47497239999999996,
+      "rule_risk_cost": 0.47497239999999996,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.47497239999999996,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0.05,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0.1,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.64/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0,
+      "mean_probes": 2.682,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2405127332,
+      "rule_risk_cost": 0.2405127332,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.2405127332,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24082198999999999,
+      "rule_risk_cost": 0.24082198999999999,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24082198999999999,
+        "lo": "forced_",
+        "hi": "calibrate_0.8_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24940946000000003,
+      "rule_risk_cost": 0.24940946000000003,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24940946000000003,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.24940946000000003,
+      "rule_risk_cost": 0.24940946000000003,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.24940946000000003,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3352108,
+      "rule_risk_cost": 0.3352108,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.3352108,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0,
+      "mean_probes": 2.318,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2706963992,
+      "rule_risk_cost": 0.2706963992,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.2706963992,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.27340946000000005,
+      "rule_risk_cost": 0.27340946000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.27340946000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.27340946000000005,
+      "rule_risk_cost": 0.27340946000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.27340946000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.27340946000000005,
+      "rule_risk_cost": 0.27340946000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.27340946000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.3472108,
+      "rule_risk_cost": 0.3472108,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.3472108,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.88/0.012",
+      "penalty": 0.2,
+      "mean_probes": 0,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.5,
+      "rule_risk_cost": 0.5,
+      "gap": 0,
+      "first": 3,
+      "mix": {
+        "r": 0.5,
+        "lo": "forced_",
+        "hi": "forced_",
+        "w": 0
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0,
+      "mean_probes": 2.682,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.16400594720000003,
+      "rule_risk_cost": 0.16400594720000003,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.16400594720000003,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0.01,
+      "mean_probes": 2.5,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.16514417600000003,
+      "rule_risk_cost": 0.16514417600000003,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.16514417600000003,
+        "lo": "forced_",
+        "hi": "calibrate_0.8_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.17359616000000005,
+      "rule_risk_cost": 0.17359616000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.17359616000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.17359616000000005,
+      "rule_risk_cost": 0.17359616000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.17359616000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0.1,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.17359616000000005,
+      "rule_risk_cost": 0.17359616000000005,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.17359616000000005,
+        "lo": "forced_",
+        "hi": "rolling_2_0.025",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.28197679999999997,
+      "rule_risk_cost": 0.28197679999999997,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.28197679999999997,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0,
+      "mean_probes": 2.318,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.19481268320000006,
+      "rule_risk_cost": 0.19481268320000006,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.19481268320000006,
+        "lo": "forced_",
+        "hi": "rolling_2_0",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0.01,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.19759616000000002,
+      "rule_risk_cost": 0.19759616000000002,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.19759616000000002,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0.025,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.19759616000000002,
+      "rule_risk_cost": 0.19759616000000002,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.19759616000000002,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0.05,
+      "mean_probes": 2,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.19759616000000002,
+      "rule_risk_cost": 0.19759616000000002,
+      "gap": 0,
+      "first": 2,
+      "mix": {
+        "r": 0.19759616000000002,
+        "lo": "forced_",
+        "hi": "rolling_2_0.01",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0.1,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2939768,
+      "rule_risk_cost": 0.2939768,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.2939768,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    },
+    {
+      "cfg": "asymmetric_quality/0.98/0.012",
+      "penalty": 0.2,
+      "mean_probes": 1,
+      "recovery_fraction": 0.05,
+      "dp_risk_cost": 0.2939768,
+      "rule_risk_cost": 0.2939768,
+      "gap": 0,
+      "first": 1,
+      "mix": {
+        "r": 0.2939768,
+        "lo": "forced_",
+        "hi": "forced_1",
+        "w": 1
+      }
+    }
+  ],
+  "positive": 12,
+  "max": {
+    "cfg": "soft_cross_quality/0.98/0.012",
+    "penalty": 0,
+    "mean_probes": 2.4028,
+    "recovery_fraction": 0.05,
+    "dp_risk_cost": 0.23992427840000002,
+    "rule_risk_cost": 0.24122387840000004,
+    "gap": 0.0012996000000000119,
+    "first": 0,
+    "mix": {
+      "r": 0.24122387840000004,
+      "lo": "fixed_001_0",
+      "hi": "fixed_010_0",
+      "w": 0.5
+    }
+  }
+}

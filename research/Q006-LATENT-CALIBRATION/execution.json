@@ -1,0 +1,13 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(source + ';return run()')() twice; compare serialized results",
+  "deterministic": true,
+  "exit": "pass",
+  "cfgs": 30,
+  "matched_points": 180,
+  "rule_points": 9120,
+  "trees_crosschecked_in_one_fixture": 7204,
+  "strictly_positive_points": 12,
+  "max_matched_gap": 0.0012996000000000119,
+  "formal_trajectories": 0
+}
