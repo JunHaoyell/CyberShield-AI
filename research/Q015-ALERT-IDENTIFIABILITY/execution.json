@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function(Q009 model body + Q015 study body + ';return runQ015()')() twice; replay saved CLI body with explicit module bindings",
+  "identical": true,
+  "elapsed_ms_two_runs": 3256,
+  "prior": "aa2270e8ce87bd2f50eb1406145b7d45cbdfc0fa",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q014_study_blob": "4a1406a19d36636739b449d5ed09691e8905aee4",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "checks": [
+    "forward likelihood agrees with exhaustive hidden path sum (short case)",
+    "no action makes efficiency exactly invisible for either service",
+    "hand conditional recovery transition and first alert marginal",
+    "schedule changes only the selected service and only after action"
+  ],
+  "synthetic_prefixes_per_run": 12288,
+  "formal_episodes": 0
+}
