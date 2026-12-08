@@ -1,0 +1,20 @@
+{
+  "runtime": "hosted V8",
+  "actual_invocation": "new Function('uniform','posterior', exact Q019 study body + ';return runQ019()'); load dependency bindings from Q009 body; execute twice",
+  "identical": true,
+  "ms": 10416,
+  "tests": [
+    "delayed risk reduction and exact duration, shared cooldown",
+    "no recovery completes after horizon and zero budget rejects all",
+    "risk-free boundary and zero effectiveness",
+    "manual weighted benefit equals deterministic realized paired gain",
+    "completion does not overwrite another service or reveal future"
+  ],
+  "episodes_per_run": 2688,
+  "training_seeds": 0,
+  "formal_episodes": 0,
+  "previous": "6a0469d746bb4532f5eb72151471e07f0f8a1d30",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q009_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "q018_source_blob": "c1d52966a2c020ffb965ad60d639c27e046d7ae5"
+}
