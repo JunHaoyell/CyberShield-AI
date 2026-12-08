@@ -1,0 +1,306 @@
+{
+  "pairs": [
+    {
+      "scenario": "balanced",
+      "price": 0.25,
+      "depth": 1,
+      "planRisk": 26.979166666666668,
+      "planD": 3.0625,
+      "pairedRiskDelta": 1.0611383442265803,
+      "pairedDowntimeDelta": 0.05977668845315915,
+      "relaxationPlugInGap": 6.284944659452709
+    },
+    {
+      "scenario": "balanced",
+      "price": 0.25,
+      "depth": 2,
+      "planRisk": 25.708333333333332,
+      "planD": 3.8125,
+      "pairedRiskDelta": 0.03418803418803299,
+      "pairedDowntimeDelta": 0.2069978632478635,
+      "relaxationPlugInGap": 5.201611326119373
+    },
+    {
+      "scenario": "balanced",
+      "price": 0.65,
+      "depth": 1,
+      "planRisk": 27.479166666666668,
+      "planD": 2.625,
+      "pairedRiskDelta": 0.09599673202614356,
+      "pairedDowntimeDelta": 0.02532679738562092,
+      "relaxationPlugInGap": 5.973518022270515
+    },
+    {
+      "scenario": "balanced",
+      "price": 0.65,
+      "depth": 2,
+      "planRisk": 25.958333333333332,
+      "planD": 3.3125,
+      "pairedRiskDelta": 0.3247863247863236,
+      "pairedDowntimeDelta": 0.1383547008547008,
+      "relaxationPlugInGap": 4.8995596889371775
+    },
+    {
+      "scenario": "balanced",
+      "price": 1.1,
+      "depth": 1,
+      "planRisk": 28.416666666666668,
+      "planD": 2.1875,
+      "pairedRiskDelta": -0.7246732026143795,
+      "pairedDowntimeDelta": 0.07148692810457517,
+      "relaxationPlugInGap": 5.6855121778064905
+    },
+    {
+      "scenario": "balanced",
+      "price": 1.1,
+      "depth": 2,
+      "planRisk": 26.625,
+      "planD": 2.7291666666666665,
+      "pairedRiskDelta": -0.6116557734204803,
+      "pairedDowntimeDelta": 0.08918845315904152,
+      "relaxationPlugInGap": 4.489678844473154
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.25,
+      "depth": 1,
+      "planRisk": 42.662500000000016,
+      "planD": 3.8125,
+      "pairedRiskDelta": -7.624737394957987,
+      "pairedDowntimeDelta": 0.21411064425770224,
+      "relaxationPlugInGap": 8.38801944683184
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.25,
+      "depth": 2,
+      "planRisk": 41.90833333333334,
+      "planD": 4.270833333333333,
+      "pairedRiskDelta": -7.443373599439781,
+      "pairedDowntimeDelta": 0.27494747899159666,
+      "relaxationPlugInGap": 7.748436113498499
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.65,
+      "depth": 1,
+      "planRisk": 43.07500000000001,
+      "planD": 3.3125,
+      "pairedRiskDelta": -8.393960084033615,
+      "pairedDowntimeDelta": 0.21621148459383743,
+      "relaxationPlugInGap": 8.137420813347234
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.65,
+      "depth": 2,
+      "planRisk": 42.13125000000001,
+      "planD": 3.5833333333333335,
+      "pairedRiskDelta": -7.9590336134453805,
+      "pairedDowntimeDelta": -0.09873949579831952,
+      "relaxationPlugInGap": 7.369712480013895
+    },
+    {
+      "scenario": "weighted",
+      "price": 1.1,
+      "depth": 1,
+      "planRisk": 44.08333333333334,
+      "planD": 2.9583333333333335,
+      "pairedRiskDelta": -8.419634103641458,
+      "pairedDowntimeDelta": 0.3013830532212887,
+      "relaxationPlugInGap": 8.16322900057704
+    },
+    {
+      "scenario": "weighted",
+      "price": 1.1,
+      "depth": 2,
+      "planRisk": 42.57916666666669,
+      "planD": 3.25,
+      "pairedRiskDelta": -8.594362745098044,
+      "pairedDowntimeDelta": 0.028186274509803932,
+      "relaxationPlugInGap": 6.979895667243717
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.25,
+      "depth": 1,
+      "planRisk": 43.020833333333336,
+      "planD": 3.0833333333333335,
+      "pairedRiskDelta": -1.4375816993464092,
+      "pairedDowntimeDelta": -0.23692810457516345,
+      "relaxationPlugInGap": 8.053314062210369
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.25,
+      "depth": 2,
+      "planRisk": 42.495833333333344,
+      "planD": 3.4583333333333335,
+      "pairedRiskDelta": -3.4771241830065445,
+      "pairedDowntimeDelta": -0.20179738562091507,
+      "relaxationPlugInGap": 7.622064062210377
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.65,
+      "depth": 1,
+      "planRisk": 43.50833333333333,
+      "planD": 2.6666666666666665,
+      "pairedRiskDelta": 0.0984477124182992,
+      "pairedDowntimeDelta": -0.4183006535947709,
+      "relaxationPlugInGap": 7.986435637111633
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.65,
+      "depth": 2,
+      "planRisk": 43.01666666666667,
+      "planD": 3.0416666666666665,
+      "pairedRiskDelta": -1.6747549019607881,
+      "pairedDowntimeDelta": -0.33088235294117635,
+      "relaxationPlugInGap": 7.7385189704449715
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 1.1,
+      "depth": 1,
+      "planRisk": 43.850000000000016,
+      "planD": 2.5,
+      "pairedRiskDelta": 1.8381535947712428,
+      "pairedDowntimeDelta": -0.2712418300653592,
+      "relaxationPlugInGap": 7.647848281363743
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 1.1,
+      "depth": 2,
+      "planRisk": 42.48750000000001,
+      "planD": 2.8333333333333335,
+      "pairedRiskDelta": -1.271895424836602,
+      "pairedDowntimeDelta": -0.3300653594771243,
+      "relaxationPlugInGap": 6.652014948030406
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.25,
+      "depth": 1,
+      "planRisk": 43.037500000000016,
+      "planD": 0.9166666666666666,
+      "pairedRiskDelta": 0.5603553921568635,
+      "pairedDowntimeDelta": 0.0759803921568628,
+      "relaxationPlugInGap": 14.610463333921519
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.25,
+      "depth": 2,
+      "planRisk": 41.45104166666667,
+      "planD": 2.375,
+      "pairedRiskDelta": 1.602342278719395,
+      "pairedDowntimeDelta": -0.1787900188323918,
+      "relaxationPlugInGap": 13.388588333921508
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.65,
+      "depth": 1,
+      "planRisk": 44.32395833333333,
+      "planD": 0.22916666666666666,
+      "pairedRiskDelta": 0.3639705882352966,
+      "pairedDowntimeDelta": -0.011029411764705892,
+      "relaxationPlugInGap": 13.972294365064574
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.65,
+      "depth": 2,
+      "planRisk": 43.240625,
+      "planD": 0.8333333333333334,
+      "pairedRiskDelta": 0.7634803921568637,
+      "pairedDowntimeDelta": -0.007352941176470534,
+      "relaxationPlugInGap": 13.281669365064577
+    },
+    {
+      "scenario": "noisy",
+      "price": 1.1,
+      "depth": 1,
+      "planRisk": 44.553124999999994,
+      "planD": 0.020833333333333332,
+      "pairedRiskDelta": 0.0988562091503254,
+      "pairedDowntimeDelta": -0.019199346405228756,
+      "relaxationPlugInGap": 12.0222512162552
+    },
+    {
+      "scenario": "noisy",
+      "price": 1.1,
+      "depth": 2,
+      "planRisk": 43.615624999999994,
+      "planD": 0.3958333333333333,
+      "pairedRiskDelta": 0.14991830065359682,
+      "pairedDowntimeDelta": -0.04452614379084962,
+      "relaxationPlugInGap": 11.4972512162552
+    }
+  ],
+  "oracleScalarLowerBounds": [
+    {
+      "scenario": "balanced",
+      "price": 0.25,
+      "full_information_scalar_lower": 21.45984700721396
+    },
+    {
+      "scenario": "balanced",
+      "price": 0.65,
+      "full_information_scalar_lower": 23.211898644396154
+    },
+    {
+      "scenario": "balanced",
+      "price": 1.1,
+      "full_information_scalar_lower": 25.137404488860177
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.25,
+      "full_information_scalar_lower": 35.227605553168175
+    },
+    {
+      "scenario": "weighted",
+      "price": 0.65,
+      "full_information_scalar_lower": 37.09070418665278
+    },
+    {
+      "scenario": "weighted",
+      "price": 1.1,
+      "full_information_scalar_lower": 39.17427099942297
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.25,
+      "full_information_scalar_lower": 35.7383526044563
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 0.65,
+      "full_information_scalar_lower": 37.255231029555034
+    },
+    {
+      "scenario": "persistent_long",
+      "price": 1.1,
+      "full_information_scalar_lower": 38.95215171863627
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.25,
+      "full_information_scalar_lower": 28.65620333274516
+    },
+    {
+      "scenario": "noisy",
+      "price": 0.65,
+      "full_information_scalar_lower": 30.50062230160209
+    },
+    {
+      "scenario": "noisy",
+      "price": 1.1,
+      "full_information_scalar_lower": 32.55379045041146
+    }
+  ]
+}
