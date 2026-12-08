@@ -1,0 +1,114 @@
+{
+  "fits": [
+    {
+      "seed": 33001,
+      "baselineEpisodes": 320,
+      "rewinds": 236,
+      "probes": 228,
+      "noop": 8,
+      "keys": 38
+    },
+    {
+      "seed": 33007,
+      "baselineEpisodes": 320,
+      "rewinds": 234,
+      "probes": 226,
+      "noop": 8,
+      "keys": 34
+    },
+    {
+      "seed": 33011,
+      "baselineEpisodes": 320,
+      "rewinds": 201,
+      "probes": 193,
+      "noop": 8,
+      "keys": 37
+    },
+    {
+      "seed": 33013,
+      "baselineEpisodes": 320,
+      "rewinds": 231,
+      "probes": 223,
+      "noop": 8,
+      "keys": 43
+    },
+    {
+      "seed": 33017,
+      "baselineEpisodes": 320,
+      "rewinds": 235,
+      "probes": 227,
+      "noop": 8,
+      "keys": 35
+    },
+    {
+      "seed": 33019,
+      "baselineEpisodes": 320,
+      "rewinds": 229,
+      "probes": 221,
+      "noop": 8,
+      "keys": 39
+    }
+  ],
+  "tapes": {
+    "fit": 320,
+    "cal": 56,
+    "comparison": 80
+  },
+  "results": [
+    {
+      "cfg": "pooled",
+      "paired": 1920,
+      "policyMeanRisk": 40.0713541666667,
+      "baseMeanRisk": 39.752656250000015,
+      "ruleMeanRisk": 38.366432291666655,
+      "policyMeanD": 4.742708333333334,
+      "baseMeanD": 4.740625,
+      "ruleMeanD": 4.738020833333334,
+      "changeRate": 0.21041666666666667
+    },
+    {
+      "cfg": "balanced",
+      "paired": 480,
+      "policyMeanRisk": 27.975,
+      "baseMeanRisk": 27.975,
+      "ruleMeanRisk": 27.975,
+      "policyMeanD": 5,
+      "baseMeanD": 5,
+      "ruleMeanD": 5,
+      "changeRate": 0
+    },
+    {
+      "cfg": "weighted",
+      "paired": 480,
+      "policyMeanRisk": 45.9320833333333,
+      "baseMeanRisk": 45.56624999999999,
+      "ruleMeanRisk": 42.095000000000006,
+      "policyMeanD": 4.979166666666667,
+      "baseMeanD": 4.975,
+      "ruleMeanD": 4.9625,
+      "changeRate": 0.22291666666666668
+    },
+    {
+      "cfg": "persistent_long",
+      "paired": 480,
+      "policyMeanRisk": 44.02125000000004,
+      "baseMeanRisk": 43.55000000000004,
+      "ruleMeanRisk": 41.165000000000006,
+      "policyMeanD": 4,
+      "baseMeanD": 4,
+      "ruleMeanD": 4,
+      "changeRate": 0.16666666666666666
+    },
+    {
+      "cfg": "noisy",
+      "paired": 480,
+      "policyMeanRisk": 42.35708333333331,
+      "baseMeanRisk": 41.91937499999998,
+      "ruleMeanRisk": 42.23072916666664,
+      "policyMeanD": 4.991666666666666,
+      "baseMeanD": 4.9875,
+      "ruleMeanD": 4.989583333333333,
+      "changeRate": 0.45208333333333334
+    }
+  ]
+}
