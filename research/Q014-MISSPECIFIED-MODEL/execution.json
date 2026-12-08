@@ -1,0 +1,20 @@
+{
+  "runtime": "hosted V8",
+  "actual_invocation": "new Function(frozen Q009 model body + Q014 study body + ';return runQ014()')() twice",
+  "pass": true,
+  "tests": [
+    "known-model byte equality on 16 full tapes",
+    "truth not exposed; generated alert can differ; nominal belief calculation",
+    "public cost mismatch rejected before decision",
+    "short-horizon mask and zero budget persist under misspecification"
+  ],
+  "total_elapsed_ms": 101995,
+  "rows_per_run": 24576,
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "prior_research": "abb960736f7326187260fb254a2e1fac851bb581",
+  "frozen_Q009_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "frozen_Q013_blob": "692d32cf19040b1f5b67064e047c7ecf0ba71572",
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "maximum_observed_episode_downtime": 5
+}
