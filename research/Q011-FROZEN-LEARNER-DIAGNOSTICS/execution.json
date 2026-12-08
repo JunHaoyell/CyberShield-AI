@@ -1,0 +1,19 @@
+{
+  "runtime": "hosted V8",
+  "command": "Function(Q009 model body + instrumented Q010 driver + Q011 diagnostics)(frozenTables, frozenCalibration), twice; serialized output identical",
+  "exit": "pass",
+  "first_attempt": "SyntaxError: Identifier 'M' has already been declared; renamed the new aggregation helper, prior to any simulation",
+  "frozen_fit_blobs": [
+    "e75b72fbee49e8112e33727847389b105a549598",
+    "61686bfe853de56a6dd1565066890d510313d24e",
+    "6dd0d594571fd3dbe7d22a6372c2af60536d45b1",
+    "6896405bec9f5f0746631c2abf80881879b11b66",
+    "2a14a06b0c08558f1fb400445250b21dab4966d3",
+    "3e069352ee220b39d247a1267977b53ea65c1533"
+  ],
+  "exact_table_replays": 6,
+  "train_decisions_recounted": 230400,
+  "unique_new_diagnostic_tapes": 384,
+  "paired_fit_tape_rows": 2304,
+  "formal_trajectories": 0
+}
