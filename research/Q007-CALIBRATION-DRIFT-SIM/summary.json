@@ -1,0 +1,341 @@
+{
+  "configurations": [
+    {
+      "id": "stationary",
+      "segment": 120,
+      "levels": [
+        [
+          0.85,
+          0.68
+        ]
+      ]
+    },
+    {
+      "id": "swap",
+      "segment": 120,
+      "levels": [
+        [
+          0.84,
+          0.6
+        ],
+        [
+          0.6,
+          0.84
+        ]
+      ]
+    },
+    {
+      "id": "wide_swap",
+      "segment": 120,
+      "levels": [
+        [
+          0.92,
+          0.54
+        ],
+        [
+          0.54,
+          0.92
+        ]
+      ]
+    },
+    {
+      "id": "fast_swap",
+      "segment": 24,
+      "levels": [
+        [
+          0.84,
+          0.6
+        ],
+        [
+          0.6,
+          0.84
+        ]
+      ]
+    },
+    {
+      "id": "inversion_stress",
+      "segment": 120,
+      "levels": [
+        [
+          0.88,
+          0.66
+        ],
+        [
+          0.26,
+          0.79
+        ]
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "cfg": "stationary",
+      "means": [
+        {
+          "mode": "nominal",
+          "loss": 0.1498611111111111,
+          "brier": 0.11821350940868952
+        },
+        {
+          "mode": "fixed_robust",
+          "loss": 0.23236111111111113,
+          "brier": 0.14056678557273153
+        },
+        {
+          "mode": "rolling_calibration",
+          "loss": 0.1723611111111111,
+          "brier": 0.12829020944041672
+        },
+        {
+          "mode": "oracle_regime",
+          "loss": 0.1498611111111111,
+          "brier": 0.11821350940868952
+        }
+      ],
+      "audit_fraction": 0.25,
+      "hard_budget_fraction": 0.05
+    },
+    {
+      "cfg": "swap",
+      "means": [
+        {
+          "mode": "nominal",
+          "loss": 0.2544444444444444,
+          "brier": 0.1763475650399936
+        },
+        {
+          "mode": "fixed_robust",
+          "loss": 0.2891666666666666,
+          "brier": 0.16662868278504495
+        },
+        {
+          "mode": "rolling_calibration",
+          "loss": 0.21722222222222223,
+          "brier": 0.1593913303499053
+        },
+        {
+          "mode": "oracle_regime",
+          "loss": 0.15513888888888888,
+          "brier": 0.1288155931376419
+        }
+      ],
+      "audit_fraction": 0.25,
+      "hard_budget_fraction": 0.05
+    },
+    {
+      "cfg": "wide_swap",
+      "means": [
+        {
+          "mode": "nominal",
+          "loss": 0.23666666666666666,
+          "brier": 0.15964467448900962
+        },
+        {
+          "mode": "fixed_robust",
+          "loss": 0.27319444444444446,
+          "brier": 0.15512452107279753
+        },
+        {
+          "mode": "rolling_calibration",
+          "loss": 0.16555555555555554,
+          "brier": 0.1256181046758581
+        },
+        {
+          "mode": "oracle_regime",
+          "loss": 0.08069444444444444,
+          "brier": 0.07397725773477297
+        }
+      ],
+      "audit_fraction": 0.25,
+      "hard_budget_fraction": 0.05
+    },
+    {
+      "cfg": "fast_swap",
+      "means": [
+        {
+          "mode": "nominal",
+          "loss": 0.27263888888888893,
+          "brier": 0.18354500298210008
+        },
+        {
+          "mode": "fixed_robust",
+          "loss": 0.2822222222222222,
+          "brier": 0.16468324745673205
+        },
+        {
+          "mode": "rolling_calibration",
+          "loss": 0.26694444444444443,
+          "brier": 0.17308223524106917
+        },
+        {
+          "mode": "oracle_regime",
+          "loss": 0.1526388888888889,
+          "brier": 0.1268281623608212
+        }
+      ],
+      "audit_fraction": 0.25,
+      "hard_budget_fraction": 0.05
+    },
+    {
+      "cfg": "inversion_stress",
+      "means": [
+        {
+          "mode": "nominal",
+          "loss": 0.3565277777777778,
+          "brier": 0.23156941436029502
+        },
+        {
+          "mode": "fixed_robust",
+          "loss": 0.3148611111111111,
+          "brier": 0.1863307570352762
+        },
+        {
+          "mode": "rolling_calibration",
+          "loss": 0.22472222222222224,
+          "brier": 0.16476238980948169
+        },
+        {
+          "mode": "oracle_regime",
+          "loss": 0.1484722222222222,
+          "brier": 0.11408977185455171
+        }
+      ],
+      "audit_fraction": 0.25,
+      "hard_budget_fraction": 0.05
+    }
+  ],
+  "example": [
+    {
+      "t": 115,
+      "signals": [
+        0,
+        0
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.041284403669724794,
+      "loss": 0
+    },
+    {
+      "t": 116,
+      "signals": [
+        0,
+        0
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.041284403669724794,
+      "loss": 0
+    },
+    {
+      "t": 117,
+      "signals": [
+        1,
+        1
+      ],
+      "audited_after_decision": true,
+      "posterior": 0.9587155963302751,
+      "loss": 0
+    },
+    {
+      "t": 118,
+      "signals": [
+        0,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.06043956043956052,
+      "loss": 1
+    },
+    {
+      "t": 119,
+      "signals": [
+        0,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.06043956043956052,
+      "loss": 0
+    },
+    {
+      "t": 120,
+      "signals": [
+        1,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.9587155963302751,
+      "loss": 0
+    },
+    {
+      "t": 121,
+      "signals": [
+        1,
+        0
+      ],
+      "audited_after_decision": true,
+      "posterior": 0.9395604395604396,
+      "loss": 1
+    },
+    {
+      "t": 122,
+      "signals": [
+        0,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.11956521739130435,
+      "loss": 1
+    },
+    {
+      "t": 123,
+      "signals": [
+        0,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.11956521739130435,
+      "loss": 1
+    },
+    {
+      "t": 124,
+      "signals": [
+        1,
+        1
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.9166666666666667,
+      "loss": 0
+    },
+    {
+      "t": 125,
+      "signals": [
+        0,
+        0
+      ],
+      "audited_after_decision": true,
+      "posterior": 0.08333333333333329,
+      "loss": 0
+    },
+    {
+      "t": 126,
+      "signals": [
+        1,
+        0
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.8571428571428572,
+      "loss": 1
+    },
+    {
+      "t": 127,
+      "signals": [
+        1,
+        0
+      ],
+      "audited_after_decision": false,
+      "posterior": 0.8571428571428572,
+      "loss": 1
+    }
+  ],
+  "episodes_per_tape": 600,
+  "tapes_per_scenario": 12
+}
