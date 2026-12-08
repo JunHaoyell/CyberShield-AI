@@ -1,0 +1,542 @@
+{
+  "EP": 20,
+  "pc": [
+    0.35,
+    0.85,
+    1.35
+  ],
+  "regimes": [
+    [
+      "persistent",
+      0.02
+    ],
+    [
+      "fast",
+      0.15
+    ],
+    [
+      "iid",
+      0.5
+    ]
+  ],
+  "calibration": [
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.35",
+      "calDowntime": 2.65,
+      "match": {
+        "a": "nominal_1.35",
+        "b": "nominal_0.85",
+        "w": 0.5901639344262293,
+        "d": 2.65
+      }
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.85",
+      "calDowntime": 1.9777777777777774,
+      "match": {
+        "a": "static_1.35",
+        "b": "nominal_1.35",
+        "w": 0.30894308943089355,
+        "d": 1.9777777777777774
+      }
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_1.35",
+      "calDowntime": 1.6833333333333331,
+      "match": {
+        "a": "wait",
+        "b": "static_1.35",
+        "w": 0.9528301886792451,
+        "d": 1.6833333333333331
+      }
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.35",
+      "calDowntime": 2.911111111111111,
+      "match": {
+        "a": "nominal_1.35",
+        "b": "nominal_0.85",
+        "w": 0.7209302325581386,
+        "d": 2.911111111111111
+      }
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.85",
+      "calDowntime": 2.213888888888889,
+      "match": {
+        "a": "static_1.35",
+        "b": "nominal_1.35",
+        "w": 0.4015151515151514,
+        "d": 2.2138888888888886
+      }
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_1.35",
+      "calDowntime": 1.8583333333333334,
+      "match": {
+        "a": "constant_1.35",
+        "b": "static_1.35",
+        "w": 0.6451612903225806,
+        "d": 1.8583333333333334
+      }
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.35",
+      "calDowntime": 2.0055555555555555,
+      "match": {
+        "a": "nominal_1.35",
+        "b": "nominal_0.85",
+        "w": 0.3684210526315785,
+        "d": 2.0055555555555555
+      }
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.85",
+      "calDowntime": 1.2833333333333334,
+      "match": {
+        "a": "constant_1.35",
+        "b": "nominal_1.35",
+        "w": 0.29166666666666685,
+        "d": 1.2833333333333334
+      }
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_1.35",
+      "calDowntime": 0.9833333333333335,
+      "match": {
+        "a": "wait",
+        "b": "constant_1.35",
+        "w": 0.9365079365079368,
+        "d": 0.9833333333333335
+      }
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.35",
+      "calDowntime": 0.1833333333333333,
+      "match": {
+        "a": "constant_0.85",
+        "b": "nominal_0.85",
+        "w": 0.8448275862068962,
+        "d": 0.1833333333333333
+      }
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.85",
+      "calDowntime": 0.027777777777777776,
+      "match": {
+        "a": "wait",
+        "b": "constant_0.85",
+        "w": 0.5882352941176471,
+        "d": 0.02777777777777778
+      }
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_1.35",
+      "calDowntime": 0,
+      "match": {
+        "a": "wait",
+        "b": "wait",
+        "w": 0,
+        "d": 0
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.9476434426229513,
+      "dDown": -0.03763661202185787
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.6658811475409856,
+      "dDown": 0.022950819672131167
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 1.0477459016393438,
+      "dDown": -0.04549180327868843
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 1.1293032786885242,
+      "dDown": -0.09036885245901634
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.85",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.32772696476964613,
+      "dDown": -0.0937669376693762
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.85",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.2312499999999973,
+      "dDown": -0.030589430894308545
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.85",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.4496443089430884,
+      "dDown": -0.10421747967479623
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_0.85",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0.30228658536585273,
+      "dDown": -0.14649390243902383
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_1.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.00015723270440067458,
+      "dDown": -0.0017492138364776134
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_1.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.0012971698113175556,
+      "dDown": 0.04952830188679286
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_1.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": -0.04923349056603943,
+      "dDown": 0.01562500000000036
+    },
+    {
+      "fixture": "balanced",
+      "policy": "mixture_1.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0.048408018867923897,
+      "dDown": -0.07040094339622606
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.8525872093023259,
+      "dDown": -0.01225775193798411
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.8494912790697673,
+      "dDown": -0.07529069767441829
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.8301598837209307,
+      "dDown": -0.08139534883720875
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0.8781104651162797,
+      "dDown": 0.11991279069767471
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.85",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": -0.011553030303030972,
+      "dDown": 0.043055555555555715
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.85",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": -0.07551136363636424,
+      "dDown": 0.0013257575757576884
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.85",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.14303977272727364,
+      "dDown": 0.15501893939393957
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_0.85",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": -0.10218750000000232,
+      "dDown": -0.027178030303030107
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_1.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": -0.1776612903225807,
+      "dDown": -0.002553763440860247
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_1.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": -0.09215725806451314,
+      "dDown": -0.01633064516129036
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_1.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": -0.1102620967741923,
+      "dDown": -0.00866935483870973
+    },
+    {
+      "fixture": "weighted",
+      "policy": "mixture_1.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": -0.3305645161290367,
+      "dDown": 0.01733870967741935
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 1.3181359649122855,
+      "dDown": 0.15065789473684243
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 1.7606578947368476,
+      "dDown": 0.21381578947368468
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.5601973684210548,
+      "dDown": 0.0802631578947371
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 1.6335526315789537,
+      "dDown": 0.15789473684210553
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.85",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.04098958333333247,
+      "dDown": 0.06961805555555543
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.85",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.011510416666664858,
+      "dDown": 0.02499999999999985
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.85",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.02062499999999856,
+      "dDown": 0.05677083333333326
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_0.85",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0.09083333333333399,
+      "dDown": 0.12708333333333316
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_1.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": -0.15275793650793665,
+      "dDown": 0.08664021164021118
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_1.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.06468253968254256,
+      "dDown": 0.011507936507936009
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_1.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": -0.2519444444444474,
+      "dDown": 0.09722222222222184
+    },
+    {
+      "fixture": "persistent_long",
+      "policy": "mixture_1.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": -0.27101190476190506,
+      "dDown": 0.1511904761904757
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.07079022988505705,
+      "dDown": -0.0009339080459769706
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.12262931034482705,
+      "dDown": -0.049784482758620636
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0.03480603448275765,
+      "dDown": 0.0006465517241379618
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0.05493534482758644,
+      "dDown": 0.04633620689655177
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.85",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0.007843137254902377,
+      "dDown": -0.00465686274509804
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.85",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0.048897058823528905,
+      "dDown": -0.003308823529411765
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.85",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": -0.025367647058822218,
+      "dDown": 0.00036764705882352854
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_0.85",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 4.440892098500626e-16,
+      "dDown": -0.011029411764705883
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_1.35",
+      "regime": "pooled",
+      "n": 24,
+      "dRisk": 0,
+      "dDown": 0
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_1.35",
+      "regime": "persistent",
+      "n": 8,
+      "dRisk": 0,
+      "dDown": 0
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_1.35",
+      "regime": "fast",
+      "n": 8,
+      "dRisk": 0,
+      "dDown": 0
+    },
+    {
+      "fixture": "noisy",
+      "policy": "mixture_1.35",
+      "regime": "iid",
+      "n": 8,
+      "dRisk": 0,
+      "dDown": 0
+    }
+  ]
+}
