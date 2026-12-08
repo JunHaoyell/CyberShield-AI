@@ -1,0 +1,241 @@
+{
+  "horizon": 100,
+  "hard_budget": 5,
+  "prices": [
+    0.25,
+    0.85,
+    1.45
+  ],
+  "matched": [
+    {
+      "scene": "staggered",
+      "price": 0.25,
+      "calD": 3.975,
+      "calRisk": 35.801249999999996,
+      "match": [
+        "reserve_2.35_0.6",
+        "window_2.35",
+        0.5142857142857142
+      ],
+      "dRisk": -1.8779642857142833,
+      "dDown": -0.08571428571428567
+    },
+    {
+      "scene": "staggered",
+      "price": 0.85,
+      "calD": 3.4,
+      "calRisk": 36.957499999999996,
+      "match": [
+        "instant_0.65",
+        "reserve_2.35_0.6",
+        0.9074074074074074
+      ],
+      "dRisk": -1.2058796296296257,
+      "dDown": -0.175462962962963
+    },
+    {
+      "scene": "staggered",
+      "price": 1.45,
+      "calD": 2.975,
+      "calRisk": 37.96000000000001,
+      "match": [
+        "instant_0.65",
+        "reserve_2.35_0.6",
+        0.5925925925925928
+      ],
+      "dRisk": -0.6253703703703651,
+      "dDown": -0.4370370370370373
+    },
+    {
+      "scene": "overlap",
+      "price": 0.25,
+      "calD": 4,
+      "calRisk": 43.98250000000001,
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.6037735849056601
+      ],
+      "dRisk": -0.9724528301886819,
+      "dDown": 0.03018867924528329
+    },
+    {
+      "scene": "overlap",
+      "price": 0.85,
+      "calD": 3.35,
+      "calRisk": 45.77375000000001,
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.11320754716981124
+      ],
+      "dRisk": -1.3810849056603753,
+      "dDown": -0.019339622641509253
+    },
+    {
+      "scene": "overlap",
+      "price": 1.45,
+      "calD": 3.025,
+      "calRisk": 47.11375,
+      "match": [
+        "wait",
+        "instant_0.65",
+        0.9453124999999999
+      ],
+      "dRisk": -1.2715722656250017,
+      "dDown": -0.0681640624999996
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.25,
+      "calD": 3.925,
+      "calRisk": 38.72125,
+      "match": [
+        "reserve_2.35_1",
+        "reserve_1.35_0.6",
+        0.5806451612903224
+      ],
+      "dRisk": -1.7321774193548358,
+      "dDown": 0.43306451612903263
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.85,
+      "calD": 3.225,
+      "calRisk": 40.032500000000006,
+      "match": [
+        "reserve_2.35_1",
+        "reserve_1.35_0.6",
+        0.1290322580645162
+      ],
+      "dRisk": -1.4592338709677368,
+      "dDown": 0.2629032258064517
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1.45,
+      "calD": 2.65,
+      "calRisk": 41.075,
+      "match": [
+        "wait",
+        "reserve_2.35_1",
+        0.8760330578512396
+      ],
+      "dRisk": -3.0729648760330535,
+      "dDown": 0.27830578512396703
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.25,
+      "calD": 2.7,
+      "calRisk": 47.71374999999998,
+      "match": [
+        "wait",
+        "window_2.35",
+        0.7012987012987013
+      ],
+      "dRisk": -0.5681331168831145,
+      "dDown": -0.20519480519480515
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.85,
+      "calD": 1.825,
+      "calRisk": 48.45499999999999,
+      "match": [
+        "wait",
+        "window_2.35",
+        0.474025974025974
+      ],
+      "dRisk": -2.231712662337656,
+      "dDown": -0.3211038961038956
+    },
+    {
+      "scene": "uncertain",
+      "price": 1.45,
+      "calD": 1.275,
+      "calRisk": 49.63499999999999,
+      "match": [
+        "wait",
+        "window_2.35",
+        0.3311688311688311
+      ],
+      "dRisk": -2.6345698051947997,
+      "dDown": -0.09967532467532435
+    }
+  ],
+  "scalar_relaxation": [
+    {
+      "scene": "staggered",
+      "price": 0.25,
+      "scalarLower": 32.310677618212985,
+      "observedPlannerScalar": 36.04125000000001
+    },
+    {
+      "scene": "staggered",
+      "price": 0.85,
+      "scalarLower": 34.97981752711856,
+      "observedPlannerScalar": 38.92
+    },
+    {
+      "scene": "staggered",
+      "price": 1.45,
+      "scalarLower": 37.487704558898855,
+      "observedPlannerScalar": 40.91875
+    },
+    {
+      "scene": "overlap",
+      "price": 0.25,
+      "scalarLower": 35.17230077403521,
+      "observedPlannerScalar": 43.84624999999998
+    },
+    {
+      "scene": "overlap",
+      "price": 0.85,
+      "scalarLower": 37.91414937374846,
+      "observedPlannerScalar": 46.90499999999999
+    },
+    {
+      "scene": "overlap",
+      "price": 1.45,
+      "scalarLower": 40.49809120896726,
+      "observedPlannerScalar": 49.78749999999998
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.25,
+      "scalarLower": 30.45955471804878,
+      "observedPlannerScalar": 32.10125000000001
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.85,
+      "scalarLower": 33.15626848351587,
+      "observedPlannerScalar": 35.37125000000002
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1.45,
+      "scalarLower": 35.660594392246324,
+      "observedPlannerScalar": 36.657500000000006
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.25,
+      "scalarLower": 36.57158972453547,
+      "observedPlannerScalar": 49.9725
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.85,
+      "scalarLower": 39.303835120991195,
+      "observedPlannerScalar": 51.70874999999999
+    },
+    {
+      "scene": "uncertain",
+      "price": 1.45,
+      "scalarLower": 41.936669574601275,
+      "observedPlannerScalar": 53.44749999999999
+    }
+  ]
+}

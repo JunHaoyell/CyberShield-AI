@@ -1,0 +1,17 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', saved Q021 module body with return in place of console output), run twice",
+  "identical": true,
+  "milliseconds_two_replays": 26578,
+  "tests": [
+    "full-information scalar lower bound versus exact partial observation",
+    "perfect observations make lower bound and one-step policy exact",
+    "live belief-only planner causal on common prefix"
+  ],
+  "simulation_episodes": 6400,
+  "formal_episodes": 0,
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "parent": "f108693c14d4e3e38cbd086f64cfdfba4b25c480",
+  "q020_source_blob": "a02aaa1fa065d0fe3872e5020cd7f2f1ee481977",
+  "q009_source_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}
