@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', exact Q026 study body with console replaced by return), twice",
+  "identical": true,
+  "elapsed_ms_two_runs": 51891,
+  "checks": [
+    "conditional hazards and refund match a direct hand calculation",
+    "exact tree agrees with weighted simulation of a scheduled random duration",
+    "fully observed risk relaxation bounds exact result and becomes equal under perfect alerts"
+  ],
+  "episodes": 4608,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "parent": "c4f8ca846b5f959362bb0455067cc30c7379d8c2",
+  "q025_blob": "a361b1a0868f5caf7f859f7e056909858f5428f2",
+  "q009_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}
