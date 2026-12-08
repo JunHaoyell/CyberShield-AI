@@ -1,0 +1,288 @@
+{
+  "T": 100,
+  "B": 5,
+  "configurations": [
+    {
+      "id": "balanced",
+      "p": [
+        0.035,
+        0.049
+      ],
+      "stay": [
+        0.87,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ],
+      "dur": [
+        1,
+        2
+      ],
+      "cool": [
+        4,
+        4
+      ],
+      "eff": [
+        0.9,
+        0.88
+      ],
+      "sens": [
+        0.79,
+        0.78
+      ],
+      "fp": [
+        0.2,
+        0.21
+      ]
+    },
+    {
+      "id": "weighted",
+      "p": [
+        0.032,
+        0.048
+      ],
+      "stay": [
+        0.89,
+        0.83
+      ],
+      "w": [
+        1,
+        1.7
+      ],
+      "dur": [
+        1,
+        2
+      ],
+      "cool": [
+        5,
+        3
+      ],
+      "eff": [
+        0.87,
+        0.91
+      ],
+      "sens": [
+        0.82,
+        0.76
+      ],
+      "fp": [
+        0.16,
+        0.25
+      ]
+    },
+    {
+      "id": "persistent_long",
+      "p": [
+        0.025,
+        0.042
+      ],
+      "stay": [
+        0.93,
+        0.89
+      ],
+      "w": [
+        1.2,
+        1
+      ],
+      "dur": [
+        2,
+        2
+      ],
+      "cool": [
+        5,
+        6
+      ],
+      "eff": [
+        0.93,
+        0.83
+      ],
+      "sens": [
+        0.72,
+        0.69
+      ],
+      "fp": [
+        0.24,
+        0.25
+      ]
+    },
+    {
+      "id": "noisy",
+      "p": [
+        0.04,
+        0.052
+      ],
+      "stay": [
+        0.84,
+        0.79
+      ],
+      "w": [
+        1,
+        1.35
+      ],
+      "dur": [
+        1,
+        2
+      ],
+      "cool": [
+        3,
+        3
+      ],
+      "eff": [
+        0.88,
+        0.88
+      ],
+      "sens": [
+        0.61,
+        0.58
+      ],
+      "fp": [
+        0.34,
+        0.37
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "scenario": "balanced",
+      "policy": "no_recovery",
+      "risk": 41.296875,
+      "downtime": 0,
+      "violations": 0
+    },
+    {
+      "scenario": "balanced",
+      "policy": "immediate_0.24",
+      "risk": 30.9375,
+      "downtime": 4.9375,
+      "violations": 0
+    },
+    {
+      "scenario": "balanced",
+      "policy": "immediate_0.48",
+      "risk": 30,
+      "downtime": 3.078125,
+      "violations": 0
+    },
+    {
+      "scenario": "balanced",
+      "policy": "persistence_0.28",
+      "risk": 33.015625,
+      "downtime": 4.984375,
+      "violations": 0
+    },
+    {
+      "scenario": "balanced",
+      "policy": "persistence_0.48",
+      "risk": 30.265625,
+      "downtime": 4.90625,
+      "violations": 0
+    },
+    {
+      "scenario": "weighted",
+      "policy": "no_recovery",
+      "risk": 55.07968750000002,
+      "downtime": 0,
+      "violations": 0
+    },
+    {
+      "scenario": "weighted",
+      "policy": "immediate_0.24",
+      "risk": 43.33906249999998,
+      "downtime": 4.921875,
+      "violations": 0
+    },
+    {
+      "scenario": "weighted",
+      "policy": "immediate_0.48",
+      "risk": 40.201562500000016,
+      "downtime": 4.78125,
+      "violations": 0
+    },
+    {
+      "scenario": "weighted",
+      "policy": "persistence_0.28",
+      "risk": 48.54687500000002,
+      "downtime": 4.984375,
+      "violations": 0
+    },
+    {
+      "scenario": "weighted",
+      "policy": "persistence_0.48",
+      "risk": 45.095312499999984,
+      "downtime": 4.953125,
+      "violations": 0
+    },
+    {
+      "scenario": "persistent_long",
+      "policy": "no_recovery",
+      "risk": 46.515625000000036,
+      "downtime": 0,
+      "violations": 0
+    },
+    {
+      "scenario": "persistent_long",
+      "policy": "immediate_0.24",
+      "risk": 38.05625000000001,
+      "downtime": 4,
+      "violations": 0
+    },
+    {
+      "scenario": "persistent_long",
+      "policy": "immediate_0.48",
+      "risk": 38.71562500000001,
+      "downtime": 2.03125,
+      "violations": 0
+    },
+    {
+      "scenario": "persistent_long",
+      "policy": "persistence_0.28",
+      "risk": 42.28750000000003,
+      "downtime": 4,
+      "violations": 0
+    },
+    {
+      "scenario": "persistent_long",
+      "policy": "persistence_0.48",
+      "risk": 38.50625000000003,
+      "downtime": 4,
+      "violations": 0
+    },
+    {
+      "scenario": "noisy",
+      "policy": "no_recovery",
+      "risk": 46.36171875000003,
+      "downtime": 0,
+      "violations": 0
+    },
+    {
+      "scenario": "noisy",
+      "policy": "immediate_0.24",
+      "risk": 41.03281250000003,
+      "downtime": 4.90625,
+      "violations": 0
+    },
+    {
+      "scenario": "noisy",
+      "policy": "immediate_0.48",
+      "risk": 43.75234375000003,
+      "downtime": 1.265625,
+      "violations": 0
+    },
+    {
+      "scenario": "noisy",
+      "policy": "persistence_0.28",
+      "risk": 42.81250000000002,
+      "downtime": 5,
+      "violations": 0
+    },
+    {
+      "scenario": "noisy",
+      "policy": "persistence_0.48",
+      "risk": 40.219531250000024,
+      "downtime": 4.734375,
+      "violations": 0
+    }
+  ]
+}
