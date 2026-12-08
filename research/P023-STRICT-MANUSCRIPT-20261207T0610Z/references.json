@@ -1,0 +1,79 @@
+[
+  {
+    "id": "R1",
+    "reference": "Kaelbling, L. P., Littman, M. L., & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. Artificial Intelligence, 101(1–2), 99–134.",
+    "official": "https://www.sciencedirect.com/science/article/abs/pii/S000437029800023X",
+    "doi": "10.1016/S0004-3702(98)00023-X",
+    "role": "Belief-state formulation, not proof of this nominal filter under mismatch."
+  },
+  {
+    "id": "R2",
+    "reference": "Achiam, J., Held, D., Tamar, A., & Abbeel, P. (2017). Constrained Policy Optimization. ICML, PMLR 70, 22–31.",
+    "official": "https://proceedings.mlr.press/v70/achiam17a.html",
+    "doi": null,
+    "role": "Expected-cost context, not our episode-level hard bound."
+  },
+  {
+    "id": "R3",
+    "reference": "Alshiekh, M., Bloem, R., Ehlers, R., Könighofer, B., Niekum, S., & Topcu, U. (2018). Safe Reinforcement Learning via Shielding. AAAI.",
+    "official": "https://cdn.aaai.org/ojs/11797/11797-13-15325-1-2-20201228.pdf#page=1",
+    "doi": "10.1609/aaai.v32i1.11797",
+    "role": "Shielding context, not an implementation of their temporal-logic synthesis."
+  },
+  {
+    "id": "R4",
+    "reference": "Watkins, C. J. C. H., & Dayan, P. (1992). Technical note: Q-learning. Machine Learning, 8, 279–292.",
+    "official": "https://doi.org/10.1023/A:1022676722315",
+    "doi": "10.1023/A:1022676722315",
+    "role": "Tabular Q method; convergence hypotheses not assumed here."
+  },
+  {
+    "id": "R5",
+    "reference": "Sutton, R. S., McAllester, D., Singh, S., & Mansour, Y. (1999). Policy Gradient Methods for Reinforcement Learning with Function Approximation. Advances in Neural Information Processing Systems 12.",
+    "official": "https://proceedings.neurips.cc/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html",
+    "doi": null,
+    "role": "Likelihood-ratio policy-gradient context, not convergence proof for the pilot."
+  },
+  {
+    "id": "R6",
+    "reference": "Roijers, D. M., Vamplew, P., Whiteson, S., & Dazeley, R. (2013). A Survey of Multi-Objective Sequential Decision-Making. Journal of Artificial Intelligence Research, 48, 67–113.",
+    "official": "https://www.jair.org/index.php/jair/article/download/10836/25862#page=1",
+    "doi": "10.1613/JAIR.3987",
+    "role": "Scalarization and convex coverage concept, not our numeric frontier."
+  },
+  {
+    "id": "R7",
+    "reference": "Schuirmann, D. J. (1987). A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability. Journal of Pharmacokinetics and Biopharmaceutics, 15, 657–680.",
+    "official": "https://link.springer.com/article/10.1007/BF01068419",
+    "doi": "10.1007/BF01068419",
+    "role": "Equivalence testing; our equivalence margin is project-specific."
+  },
+  {
+    "id": "R8",
+    "reference": "Holm, S. (1979). A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics, 6, 65–70.",
+    "official": "https://www.jstor.org/stable/4615739",
+    "doi": null,
+    "role": "Step-down familywise adjustment across the fixed family."
+  },
+  {
+    "id": "R9",
+    "reference": "Agarwal, R., Schwarzer, M., Castro, P. S., Courville, A. C., & Bellemare, M. G. (2021). Deep Reinforcement Learning at the Edge of the Statistical Precipice. Advances in Neural Information Processing Systems 34.",
+    "official": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html",
+    "doi": null,
+    "role": "Uncertainty reporting over finite training runs, not our primary t-test."
+  },
+  {
+    "id": "R10",
+    "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. PNAS, 115(11), 2600–2606.",
+    "official": "https://doi.org/10.1073/pnas.1708274114",
+    "doi": "10.1073/pnas.1708274114",
+    "role": "Separates advance decisions from retrospective analyses."
+  },
+  {
+    "id": "R11",
+    "reference": "National Academies of Sciences, Engineering, and Medicine. (2019). Reproducibility and Replicability in Science. National Academies Press.",
+    "official": "https://www.nationalacademies.org/read/25303/chapter/3",
+    "doi": "10.17226/25303",
+    "role": "Distinguishes clean replay from new-data consistency; no independent replication claimed."
+  }
+]

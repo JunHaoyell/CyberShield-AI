@@ -1,0 +1,5357 @@
+{
+  "cfgs": [
+    {
+      "id": "persistent/m0",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "persistent/m1",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "persistent/m2",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "persistent/m3",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "persistent",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "calibration_drift/m0",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "calibration_drift/m1",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "calibration_drift/m2",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "calibration_drift/m3",
+      "stay": 0.83,
+      "acc": [
+        0.92,
+        0.56
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": true,
+      "scene": "calibration_drift",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "independent_known/m0",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "independent_known/m1",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "independent_known/m2",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "independent_known/m3",
+      "stay": 0.5,
+      "acc": [
+        0.75,
+        0.75
+      ],
+      "dur": [
+        0,
+        0
+      ],
+      "switch": false,
+      "scene": "independent_known",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    },
+    {
+      "id": "uninformative/m0",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 0,
+      "clear": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "uninformative/m1",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 1,
+      "clear": [
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "uninformative/m2",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 2,
+      "clear": [
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "id": "uninformative/m3",
+      "stay": 0.83,
+      "acc": [
+        0.5,
+        0.5
+      ],
+      "dur": [
+        0.2,
+        0.8
+      ],
+      "switch": false,
+      "scene": "uninformative",
+      "mechanism": 3,
+      "clear": [
+        0.1,
+        0.85
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "scenario": "persistent/m0",
+      "price": 0,
+      "dp_risk": 1.8803701208960002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.8807190016960003,
+      "old_gap_at_matched_downtime": 0.00034888080000006205,
+      "rule_risk_at_dp_downtime": 1.8807190016960003,
+      "gap_at_matched_downtime": 0.00034888080000006205,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.1,
+      "dp_risk": 1.88780817682896,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 2.025287606858736,
+      "old_gap_at_matched_downtime": 0.00034888080000006205,
+      "rule_risk_at_dp_downtime": 1.8881570576289601,
+      "gap_at_matched_downtime": 0.00034888080000006205,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.2,
+      "dp_risk": 1.9012087076811204,
+      "dp_downtime": 1.2861876391512,
+      "downtime_fraction": 0.03215469097878,
+      "best_rule_price_cost": 2.1597029907301124,
+      "old_gap_at_matched_downtime": 0.00412261086856569,
+      "rule_risk_at_dp_downtime": 1.905331318549686,
+      "gap_at_matched_downtime": 0.00412261086856569,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.7686215035335501
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.35,
+      "dp_risk": 1.9842258870518399,
+      "dp_downtime": 1.02559839669408,
+      "downtime_fraction": 0.025639959917352,
+      "best_rule_price_cost": 2.3441274198858,
+      "old_gap_at_matched_downtime": 0.001590536236937501,
+      "rule_risk_at_dp_downtime": 1.9858164232887774,
+      "gap_at_matched_downtime": 0.001590536236937501,
+      "mixture": {
+        "lo": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.22741660501169939
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "price": 0.5,
+      "dp_risk": 2.20925421124832,
+      "dp_downtime": 0.49038181787616003,
+      "downtime_fraction": 0.012259545446904,
+      "best_rule_price_cost": 2.4576404090104003,
+      "old_gap_at_matched_downtime": 0.004313866478109496,
+      "rule_risk_at_dp_downtime": 2.2135680777264297,
+      "gap_at_matched_downtime": 0.004313866478109496,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "high_weight": 0.21151918791790617
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0,
+      "dp_risk": 1.6514067798944003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6514067798944003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.6514067798944003,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.1,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.795975385057136,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.2,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.933105934286912,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.35,
+      "dp_risk": 1.65884483582736,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 2.138801758131576,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.65884483582736,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "price": 0.5,
+      "dp_risk": 1.79437425069072,
+      "dp_downtime": 1.0546062231624,
+      "downtime_fraction": 0.026365155579060003,
+      "best_rule_price_cost": 2.3216773622719202,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.79437425069072,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0,
+      "dp_risk": 1.07415180168,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.07415180168,
+      "old_gap_at_matched_downtime": 0.003974423710400021,
+      "rule_risk_at_dp_downtime": 1.07415180168,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.1,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.222694830553136,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.2,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.3598253797829118,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.35,
+      "dp_risk": 1.08556428132336,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.5655212036275759,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.08556428132336,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "price": 0.5,
+      "dp_risk": 1.1110517219823999,
+      "dp_downtime": 1.312519950576,
+      "downtime_fraction": 0.0328129987644,
+      "best_rule_price_cost": 1.7673116972704,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1110517219823999,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0,
+      "dp_risk": 1.3751707782902,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3751707782902,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3751707782902,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.1,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.5197393834529362,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.2,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.656869932682712,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.35,
+      "dp_risk": 1.3826088342231602,
+      "dp_downtime": 1.3713054922977599,
+      "downtime_fraction": 0.034282637307444,
+      "best_rule_price_cost": 1.862565756527376,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3826088342231602,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "price": 0.5,
+      "dp_risk": 1.4080962748822001,
+      "dp_downtime": 1.312519950576,
+      "downtime_fraction": 0.0328129987644,
+      "best_rule_price_cost": 2.0643562501702,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4080962748822001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0,
+      "dp_risk": 1.8761277728000003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.8834563912000002,
+      "old_gap_at_matched_downtime": 0.01387427990399992,
+      "rule_risk_at_dp_downtime": 1.8834563912000002,
+      "gap_at_matched_downtime": 0.0073286183999998755,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 2,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.1,
+      "dp_risk": 1.8883914443440002,
+      "dp_downtime": 1.3258299930687358,
+      "downtime_fraction": 0.0331457498267184,
+      "best_rule_price_cost": 2.024799097711165,
+      "old_gap_at_matched_downtime": 0.007001208247010338,
+      "rule_risk_at_dp_downtime": 1.8940249810781253,
+      "gap_at_matched_downtime": 0.005633536734125144,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 2,
+          "lambda": 0
+        },
+        "high_weight": 0.20894320796293134
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.2,
+      "dp_risk": 1.8955412771259201,
+      "dp_downtime": 1.279826165852448,
+      "downtime_fraction": 0.0319956541463112,
+      "best_rule_price_cost": 2.1527817142964096,
+      "old_gap_at_matched_downtime": 0.0012752040000001408,
+      "rule_risk_at_dp_downtime": 1.8968164811259203,
+      "gap_at_matched_downtime": 0.0012752040000001408,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.35,
+      "dp_risk": 1.95277547862784,
+      "dp_downtime": 1.0625253290265597,
+      "downtime_fraction": 0.026563133225663994,
+      "best_rule_price_cost": 2.3246593437871357,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.95277547862784,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "price": 0.5,
+      "dp_risk": 2.12986886852016,
+      "dp_downtime": 0.659802198546912,
+      "downtime_fraction": 0.0164950549636728,
+      "best_rule_price_cost": 2.4607789100760002,
+      "old_gap_at_matched_downtime": 0.0015668781897546502,
+      "rule_risk_at_dp_downtime": 2.1314357467099145,
+      "gap_at_matched_downtime": 0.0015668781897546502,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "high_weight": 0.9695531245877421
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0,
+      "dp_risk": 1.6583543730656003,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6583543730656003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.6583543730656003,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.1,
+      "dp_risk": 1.6664154022276803,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.806009970740509,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.6664154022276803,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.2,
+      "dp_risk": 1.6664154022276803,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.9456045392533379,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.6664154022276803,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.35,
+      "dp_risk": 1.7275495556468803,
+      "dp_downtime": 1.187623568318112,
+      "downtime_fraction": 0.0296905892079528,
+      "best_rule_price_cost": 2.1432374764248,
+      "old_gap_at_matched_downtime": 0.00048003239768856787,
+      "rule_risk_at_dp_downtime": 1.7280295880445689,
+      "gap_at_matched_downtime": 0.00048003239768856787,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 0.40477087433767117
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "price": 0.5,
+      "dp_risk": 1.7737991816512002,
+      "dp_downtime": 1.076166955872,
+      "downtime_fraction": 0.0269041738968,
+      "best_rule_price_cost": 2.3118826595872,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.7737991816512002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0,
+      "dp_risk": 1.07418387768,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.07418387768,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.07418387768,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.1,
+      "dp_risk": 1.07418387768,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.2241838776799998,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.07418387768,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.2,
+      "dp_risk": 1.08729620313168,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.3664853401573376,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.08729620313168,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.35,
+      "dp_risk": 1.1054230853776001,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.57585752106,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1054230853776001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "price": 0.5,
+      "dp_risk": 1.1054230853776001,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.7774722792096003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1054230853776001,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0,
+      "dp_risk": 1.3707104265878,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3707104265878,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3707104265878,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.1,
+      "dp_risk": 1.37877145574988,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.5183660242627088,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.37877145574988,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.2,
+      "dp_risk": 1.37877145574988,
+      "dp_downtime": 1.3959456851282879,
+      "downtime_fraction": 0.034898642128207195,
+      "best_rule_price_cost": 1.6579605927755376,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.37877145574988,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": 0.1,
+          "dw": 0.25,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.35,
+      "dp_risk": 1.3968983379958,
+      "dp_downtime": 1.344098387664,
+      "downtime_fraction": 0.0336024596916,
+      "best_rule_price_cost": 1.8673327736782,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.3968983379958,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "price": 0.5,
+      "dp_risk": 1.4853642587154001,
+      "dp_downtime": 1.157428257936,
+      "downtime_fraction": 0.0289357064484,
+      "best_rule_price_cost": 2.0653493651036,
+      "old_gap_at_matched_downtime": 0.005881662413484312,
+      "rule_risk_at_dp_downtime": 1.4912459211288844,
+      "gap_at_matched_downtime": 0.005881662413484312,
+      "mixture": {
+        "lo": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0.5
+        },
+        "hi": {
+          "th": 0.5,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 1
+        },
+        "high_weight": 0.4523820668762471
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.109375,
+      "old_gap_at_matched_downtime": 0.046875,
+      "rule_risk_at_dp_downtime": 1.109375,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.1,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.309375,
+      "old_gap_at_matched_downtime": 0.046875,
+      "rule_risk_at_dp_downtime": 1.109375,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.2,
+      "dp_risk": 1.109375,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.509375,
+      "old_gap_at_matched_downtime": 0.046875,
+      "rule_risk_at_dp_downtime": 1.109375,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.35,
+      "dp_risk": 1.1640625,
+      "dp_downtime": 1.78125,
+      "downtime_fraction": 0.04453125,
+      "best_rule_price_cost": 1.7875,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "price": 0.5,
+      "dp_risk": 1.1640625,
+      "dp_downtime": 1.78125,
+      "downtime_fraction": 0.04453125,
+      "best_rule_price_cost": 2.0546875,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0,
+      "dp_risk": 0.9925,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.9925,
+      "old_gap_at_matched_downtime": 0.020625000000000004,
+      "rule_risk_at_dp_downtime": 0.9925,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.1,
+      "dp_risk": 0.9925,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.1925000000000001,
+      "old_gap_at_matched_downtime": 0.020625000000000004,
+      "rule_risk_at_dp_downtime": 0.9925,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.2,
+      "dp_risk": 1.005,
+      "dp_downtime": 1.93125,
+      "downtime_fraction": 0.04828125,
+      "best_rule_price_cost": 1.3912499999999999,
+      "old_gap_at_matched_downtime": 0.00901209677419379,
+      "rule_risk_at_dp_downtime": 1.005,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0.2
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.35,
+      "dp_risk": 1.0559375000000002,
+      "dp_downtime": 1.7406249999999999,
+      "downtime_fraction": 0.043515624999999995,
+      "best_rule_price_cost": 1.6670312499999997,
+      "old_gap_at_matched_downtime": 0.008554687499999769,
+      "rule_risk_at_dp_downtime": 1.0644921875,
+      "gap_at_matched_downtime": 0.008554687499999769,
+      "mixture": {
+        "lo": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.75
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "price": 0.5,
+      "dp_risk": 1.0559375000000002,
+      "dp_downtime": 1.7406249999999999,
+      "downtime_fraction": 0.043515624999999995,
+      "best_rule_price_cost": 1.9323437499999998,
+      "old_gap_at_matched_downtime": 0.008554687499999769,
+      "rule_risk_at_dp_downtime": 1.0644921875,
+      "gap_at_matched_downtime": 0.008554687499999769,
+      "mixture": {
+        "lo": {
+          "th": 0.7,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.75
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.6125,
+      "old_gap_at_matched_downtime": 0.10906250000000006,
+      "rule_risk_at_dp_downtime": 0.6125,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.1,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.8125,
+      "old_gap_at_matched_downtime": 0.10906250000000006,
+      "rule_risk_at_dp_downtime": 0.6125,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.2,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.0125000000000002,
+      "old_gap_at_matched_downtime": 0.10906250000000006,
+      "rule_risk_at_dp_downtime": 0.6125,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.35,
+      "dp_risk": 0.6125,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.3125,
+      "old_gap_at_matched_downtime": 0.10906250000000006,
+      "rule_risk_at_dp_downtime": 0.6125,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "kind": "receding_open_loop",
+          "depth": 5,
+          "lambda": 0
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "price": 0.5,
+      "dp_risk": 0.741640625,
+      "dp_downtime": 1.6765625,
+      "downtime_fraction": 0.0419140625,
+      "best_rule_price_cost": 1.5799218750000001,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 0.741640625,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.4,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.4,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 0.8420507812500001,
+      "old_gap_at_matched_downtime": 0.03306640625000001,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.1,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.0420507812500002,
+      "old_gap_at_matched_downtime": 0.03306640625000001,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.2,
+      "dp_risk": 0.8089843750000001,
+      "dp_downtime": 2,
+      "downtime_fraction": 0.05,
+      "best_rule_price_cost": 1.2290625,
+      "old_gap_at_matched_downtime": 0.03306640625000001,
+      "rule_risk_at_dp_downtime": 0.8420507812500001,
+      "gap_at_matched_downtime": 0.03306640625000001,
+      "mixture": {
+        "lo": {
+          "th": 0.1,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.35,
+      "dp_risk": 0.86890625,
+      "dp_downtime": 1.758984375,
+      "downtime_fraction": 0.043974609375,
+      "best_rule_price_cost": 1.48822265625,
+      "old_gap_at_matched_downtime": 0.009276834919839771,
+      "rule_risk_at_dp_downtime": 0.8781830849198398,
+      "gap_at_matched_downtime": 0.009276834919839771,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.2,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0.5
+        },
+        "high_weight": 0.1603206412825652
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "price": 0.5,
+      "dp_risk": 0.8882421875,
+      "dp_downtime": 1.70390625,
+      "downtime_fraction": 0.04259765625,
+      "best_rule_price_cost": 1.74453125,
+      "old_gap_at_matched_downtime": 0.006236979166666767,
+      "rule_risk_at_dp_downtime": 0.8944791666666667,
+      "gap_at_matched_downtime": 0.006236979166666767,
+      "mixture": {
+        "lo": {
+          "th": 0.6,
+          "slope": 0,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0.3,
+          "slope": 0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0.6666666666666656
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.1,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.15,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.2,
+      "dp_risk": 2,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.3,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.35,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "price": 0.5,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.7616904000000004,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.1,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9116904000000003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.2,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.0616904000000007,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.35,
+      "dp_risk": 1.7616904000000004,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.2866904000000003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.7616904000000004,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "price": 0.5,
+      "dp_risk": 2.5,
+      "dp_downtime": 0,
+      "downtime_fraction": 0,
+      "best_rule_price_cost": 2.5,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 2.5,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0.3,
+          "slope": 0,
+          "dw": 0.5,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.1659164000000002,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.1,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.3159164000000003,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.2,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.4659164000000002,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.35,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.6909164,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "price": 0.5,
+      "dp_risk": 1.1659164000000002,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9159164000000002,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.1659164000000002,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.4340147,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.1,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.5840147,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.2,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.7340147000000001,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.35,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 1.9590147,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "price": 0.5,
+      "dp_risk": 1.4340147,
+      "dp_downtime": 1.5,
+      "downtime_fraction": 0.0375,
+      "best_rule_price_cost": 2.1840147,
+      "old_gap_at_matched_downtime": 0,
+      "rule_risk_at_dp_downtime": 1.4340147,
+      "gap_at_matched_downtime": 0,
+      "mixture": {
+        "lo": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "hi": {
+          "th": 0,
+          "slope": -0.1,
+          "dw": 0,
+          "bw": 0
+        },
+        "high_weight": 0
+      }
+    }
+  ],
+  "summary": [
+    {
+      "case": "persistent/m0",
+      "max_old": 0.004313866478109496,
+      "max_new": 0.004313866478109496,
+      "strict_improvements": 0
+    },
+    {
+      "case": "persistent/m1",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "persistent/m2",
+      "max_old": 0.003974423710400021,
+      "max_new": 0,
+      "strict_improvements": 1
+    },
+    {
+      "case": "persistent/m3",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "calibration_drift/m0",
+      "max_old": 0.01387427990399992,
+      "max_new": 0.0073286183999998755,
+      "strict_improvements": 2
+    },
+    {
+      "case": "calibration_drift/m1",
+      "max_old": 0.00048003239768856787,
+      "max_new": 0.00048003239768856787,
+      "strict_improvements": 0
+    },
+    {
+      "case": "calibration_drift/m2",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "calibration_drift/m3",
+      "max_old": 0.005881662413484312,
+      "max_new": 0.005881662413484312,
+      "strict_improvements": 0
+    },
+    {
+      "case": "independent_known/m0",
+      "max_old": 0.046875,
+      "max_new": 0,
+      "strict_improvements": 3
+    },
+    {
+      "case": "independent_known/m1",
+      "max_old": 0.020625000000000004,
+      "max_new": 0.008554687499999769,
+      "strict_improvements": 3
+    },
+    {
+      "case": "independent_known/m2",
+      "max_old": 0.10906250000000006,
+      "max_new": 0,
+      "strict_improvements": 4
+    },
+    {
+      "case": "independent_known/m3",
+      "max_old": 0.03306640625000001,
+      "max_new": 0.03306640625000001,
+      "strict_improvements": 0
+    },
+    {
+      "case": "uninformative/m0",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "uninformative/m1",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "uninformative/m2",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    },
+    {
+      "case": "uninformative/m3",
+      "max_old": 0,
+      "max_new": 0,
+      "strict_improvements": 0
+    }
+  ],
+  "openRows": [
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8807190016960003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8807190016960003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.11558980855312,
+      "d": 0.6911090267304001,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.373951316112,
+      "d": 0.187480049424,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8807190016960003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8807190016960003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 1.8881570576289601,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.11558980855312,
+      "d": 0.6911090267304001,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.373951316112,
+      "d": 0.187480049424,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.6514067798944003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.6514067798944003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.79437425069072,
+      "d": 1.0546062231624,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 2.1533108636800002,
+      "d": 0.4469928,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.6514067798944003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.6514067798944003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.65884483582736,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.73311826059152,
+      "d": 1.1938710471624,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 1.9730969593600003,
+      "d": 0.75,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 2.2725444255808003,
+      "d": 0.283250424,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.08556428132336,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1110517219823999,
+      "d": 1.312519950576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.2897583948672,
+      "d": 1.09780112016,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.4985316537168,
+      "d": 0.845770374576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 2.2990686341232,
+      "d": 0.187480049424,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.07415180168,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.07415180168,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.07415180168,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.08556428132336,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.08556428132336,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1110517219823999,
+      "d": 1.312519950576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.1110517219823999,
+      "d": 1.312519950576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.3055912708800002,
+      "d": 1.0530072,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m2",
+      "r": 1.58083935776,
+      "d": 0.75,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3826088342231602,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4080962748822001,
+      "d": 1.312519950576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.6200139751678002,
+      "d": 1.002030745584,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 2.3487632302926,
+      "d": 0.187480049424,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3751707782902,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3751707782902,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3826088342231602,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3826088342231602,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.3826088342231602,
+      "d": 1.3713054922977599,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4080962748822001,
+      "d": 1.312519950576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.4617382166524,
+      "d": 1.216749576,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 1.6794329778276,
+      "d": 0.913742376,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "persistent/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8834563912000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8834563912000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8915174203620801,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.898667253144,
+      "d": 1.349941857912,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.92557253698976,
+      "d": 1.2577392603776638,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.05598727683232,
+      "d": 0.80958326648736,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8834563912000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8834563912000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.8915174203620801,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.898667253144,
+      "d": 1.349941857912,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 1.92557253698976,
+      "d": 1.2577392603776638,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.05598727683232,
+      "d": 0.80958326648736,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6583543730656003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6583543730656003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6664154022276803,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6664154022276803,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6845422844736002,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.7737991816512002,
+      "d": 1.076166955872,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 2.1533108636800002,
+      "d": 0.4469928,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6583543730656003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6583543730656003,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6664154022276803,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6664154022276803,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.6845422844736002,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.7472918585856,
+      "d": 1.174535457936,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 1.8653965369408003,
+      "d": 0.90574476,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1054230853776001,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1054230853776001,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.2865566683392,
+      "d": 1.076166955872,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.4133875792928001,
+      "d": 0.90574476,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.07418387768,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.07418387768,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.07418387768,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.07418387768,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1054230853776001,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1054230853776001,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.1548243371872,
+      "d": 1.25579676,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.30559127088,
+      "d": 1.0530072,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m2",
+      "r": 1.4133875792928001,
+      "d": 0.90574476,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.3968983379958,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4374509851036001,
+      "d": 1.25579676,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.5356854160296,
+      "d": 1.076166955872,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 2.0218949494622,
+      "d": 0.49831650206400013,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.3707104265878,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.3707104265878,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.37877145574988,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.37877145574988,
+      "d": 1.3959456851282879,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.3968983379958,
+      "d": 1.344098387664,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4374509851036001,
+      "d": 1.25579676,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.4374509851036001,
+      "d": 1.25579676,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 1.6532159771364001,
+      "d": 0.90574476,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "calibration_drift/m3",
+      "r": 2.3427772352564,
+      "d": 0.15574476,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.28125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.28125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.28125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.28125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.109375,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.109375,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.109375,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.109375,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 1.1640625,
+      "d": 1.78125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.135625,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.135625,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.135625,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.135625,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.2781250000000002,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 0.9925,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 0.9925,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 0.9925,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.005,
+      "d": 1.93125,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.04796875,
+      "d": 1.7687499999999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 1.2781250000000002,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.8500000000000001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.7811718750000001,
+      "d": 1.7171875,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.91875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.91875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.6125,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.741640625,
+      "d": 1.6765625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.91875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m2",
+      "r": 0.91875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.0187500000000003,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.0187500000000003,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.0187500000000003,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.0187500000000003,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.9179296875000001,
+      "d": 1.82890625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.9179296875000001,
+      "d": 1.82890625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.9133593750000001,
+      "d": 1.7277343749999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.08046875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8420507812500001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8420507812500001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8420507812500001,
+      "d": 2,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8502539062500001,
+      "d": 1.92265625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8792578125000001,
+      "d": 1.82890625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.8792578125000001,
+      "d": 1.82890625,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 0.9133593750000001,
+      "d": 1.7277343749999998,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 1.08046875,
+      "d": 1.4375,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "independent_known/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m0",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 1.7616904000000004,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m1",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 1.1659164000000002,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m2",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 2,
+        "lambda": 1
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.05
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.1
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.2
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.35
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.5
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 1.4340147,
+      "d": 1.5,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.65
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 0.8
+      }
+    },
+    {
+      "scenario": "uninformative/m3",
+      "r": 2.5,
+      "d": 0,
+      "rule": {
+        "kind": "receding_open_loop",
+        "depth": 5,
+        "lambda": 1
+      }
+    }
+  ]
+}

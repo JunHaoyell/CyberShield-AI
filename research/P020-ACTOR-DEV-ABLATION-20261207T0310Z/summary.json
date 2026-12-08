@@ -1,0 +1,542 @@
+{
+  "dev_balanced": {
+    "full": {
+      "downtime": 4.102864583333333,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 44.785807291666664,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 75
+    },
+    "no_belief": {
+      "downtime": 4.086263020833333,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": -0.0166015625,
+        "mean_excess_all": 0.0,
+        "risk": 0.2535807291666667,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.057331860180408624,
+        "mean_excess_all": 0.0,
+        "risk": 0.1716429258102273,
+        "violation_rate": 0.0
+      },
+      "risk": 45.039388020833336,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 75
+    },
+    "no_both": {
+      "downtime": 27.8994140625,
+      "max_excess": 95,
+      "mean_excess_all": 23.4287109375,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 23.796549479166668,
+        "mean_excess_all": 23.4287109375,
+        "risk": -13.690755208333334,
+        "violation_rate": 0.7958984375
+      },
+      "paired_sd": {
+        "downtime": 24.587312992908963,
+        "mean_excess_all": 24.599421222036412,
+        "risk": 12.060922506783866,
+        "violation_rate": 0.3059981955117053
+      },
+      "risk": 31.095052083333332,
+      "violation_rate": 0.7958984375,
+      "violations": 2445,
+      "worst_risk": 75
+    },
+    "no_gate": {
+      "downtime": 26.666341145833332,
+      "max_excess": 95,
+      "mean_excess_all": 22.180989583333332,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 22.5634765625,
+        "mean_excess_all": 22.180989583333332,
+        "risk": -14.5859375,
+        "violation_rate": 0.7975260416666666
+      },
+      "paired_sd": {
+        "downtime": 23.01089482708447,
+        "mean_excess_all": 23.032227713169053,
+        "risk": 12.293459011539849,
+        "violation_rate": 0.30080808451254576
+      },
+      "risk": 30.199869791666668,
+      "violation_rate": 0.7975260416666666,
+      "violations": 2450,
+      "worst_risk": 75
+    }
+  },
+  "dev_false_negative": {
+    "full": {
+      "downtime": 3.8776041666666665,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 50.679036458333336,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 78
+    },
+    "no_belief": {
+      "downtime": 3.9182942708333335,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.040690104166666664,
+        "mean_excess_all": 0.0,
+        "risk": 0.142578125,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.13598120484232043,
+        "mean_excess_all": 0.0,
+        "risk": 0.156288208643536,
+        "violation_rate": 0.0
+      },
+      "risk": 50.821614583333336,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 77
+    },
+    "no_both": {
+      "downtime": 24.51171875,
+      "max_excess": 95,
+      "mean_excess_all": 20.1962890625,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 20.634114583333332,
+        "mean_excess_all": 20.1962890625,
+        "risk": -12.1904296875,
+        "violation_rate": 0.759765625
+      },
+      "paired_sd": {
+        "downtime": 23.155382424791387,
+        "mean_excess_all": 23.144207389439764,
+        "risk": 11.811638161139992,
+        "violation_rate": 0.3226218284223688
+      },
+      "risk": 38.488606770833336,
+      "violation_rate": 0.759765625,
+      "violations": 2334,
+      "worst_risk": 77
+    },
+    "no_gate": {
+      "downtime": 20.959635416666668,
+      "max_excess": 94,
+      "mean_excess_all": 16.684895833333332,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 17.08203125,
+        "mean_excess_all": 16.684895833333332,
+        "risk": -10.968098958333334,
+        "violation_rate": 0.7320963541666666
+      },
+      "paired_sd": {
+        "downtime": 20.38528647527447,
+        "mean_excess_all": 20.360635986231213,
+        "risk": 10.838772418579126,
+        "violation_rate": 0.3289688873817797
+      },
+      "risk": 39.7109375,
+      "violation_rate": 0.7320963541666666,
+      "violations": 2249,
+      "worst_risk": 78
+    }
+  },
+  "dev_false_positive": {
+    "full": {
+      "downtime": 4.1884765625,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 51.923828125,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 77
+    },
+    "no_belief": {
+      "downtime": 4.115885416666667,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": -0.07259114583333333,
+        "mean_excess_all": 0.0,
+        "risk": 0.08919270833333333,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.11554508398517374,
+        "mean_excess_all": 0.0,
+        "risk": 0.16206759245242178,
+        "violation_rate": 0.0
+      },
+      "risk": 52.013020833333336,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 77
+    },
+    "no_both": {
+      "downtime": 32.328450520833336,
+      "max_excess": 95,
+      "mean_excess_all": 27.841145833333332,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 28.139973958333332,
+        "mean_excess_all": 27.841145833333332,
+        "risk": -16.546875,
+        "violation_rate": 0.8216145833333334
+      },
+      "paired_sd": {
+        "downtime": 26.823633481720115,
+        "mean_excess_all": 26.843563422547593,
+        "risk": 13.972764148516497,
+        "violation_rate": 0.2930302622621924
+      },
+      "risk": 35.376953125,
+      "violation_rate": 0.8216145833333334,
+      "violations": 2524,
+      "worst_risk": 77
+    },
+    "no_gate": {
+      "downtime": 34.8125,
+      "max_excess": 95,
+      "mean_excess_all": 30.256510416666668,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 30.6240234375,
+        "mean_excess_all": 30.256510416666668,
+        "risk": -18.353190104166668,
+        "violation_rate": 0.8414713541666666
+      },
+      "paired_sd": {
+        "downtime": 27.205421878363875,
+        "mean_excess_all": 27.27090585020072,
+        "risk": 14.445711226326031,
+        "violation_rate": 0.28266626322432975
+      },
+      "risk": 33.570638020833336,
+      "violation_rate": 0.8414713541666666,
+      "violations": 2585,
+      "worst_risk": 77
+    }
+  },
+  "dev_high_hazard": {
+    "full": {
+      "downtime": 4.140625,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 82.28580729166667,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 97
+    },
+    "no_belief": {
+      "downtime": 4.0830078125,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": -0.0576171875,
+        "mean_excess_all": 0.0,
+        "risk": 0.18033854166666666,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.08212622284283326,
+        "mean_excess_all": 0.0,
+        "risk": 0.15701099781979524,
+        "violation_rate": 0.0
+      },
+      "risk": 82.46614583333333,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 98
+    },
+    "no_both": {
+      "downtime": 30.1884765625,
+      "max_excess": 95,
+      "mean_excess_all": 25.71484375,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 26.0478515625,
+        "mean_excess_all": 25.71484375,
+        "risk": -22.916666666666668,
+        "violation_rate": 0.80859375
+      },
+      "paired_sd": {
+        "downtime": 25.766143601300072,
+        "mean_excess_all": 25.76263161712471,
+        "risk": 20.348671502325,
+        "violation_rate": 0.30695660774012684
+      },
+      "risk": 59.369140625,
+      "violation_rate": 0.80859375,
+      "violations": 2484,
+      "worst_risk": 98
+    },
+    "no_gate": {
+      "downtime": 30.649739583333332,
+      "max_excess": 95,
+      "mean_excess_all": 26.124674479166668,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 26.509114583333332,
+        "mean_excess_all": 26.124674479166668,
+        "risk": -24.253255208333332,
+        "violation_rate": 0.82421875
+      },
+      "paired_sd": {
+        "downtime": 24.942847127107857,
+        "mean_excess_all": 24.97598290983066,
+        "risk": 20.430985288070275,
+        "violation_rate": 0.2971698335740239
+      },
+      "risk": 58.032552083333336,
+      "violation_rate": 0.82421875,
+      "violations": 2532,
+      "worst_risk": 97
+    }
+  },
+  "dev_no_information": {
+    "full": {
+      "downtime": 4.091796875,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 47.0087890625,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 69
+    },
+    "no_belief": {
+      "downtime": 4.051106770833333,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": -0.040690104166666664,
+        "mean_excess_all": 0.0,
+        "risk": 0.035807291666666664,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.06016260935942132,
+        "mean_excess_all": 0.0,
+        "risk": 0.07771347684001408,
+        "violation_rate": 0.0
+      },
+      "risk": 47.044596354166664,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 69
+    },
+    "no_both": {
+      "downtime": 29.1171875,
+      "max_excess": 95,
+      "mean_excess_all": 24.65625,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 25.025390625,
+        "mean_excess_all": 24.65625,
+        "risk": -12.778971354166666,
+        "violation_rate": 0.7975260416666666
+      },
+      "paired_sd": {
+        "downtime": 25.58177413334595,
+        "mean_excess_all": 25.568873593346673,
+        "risk": 11.749324128659138,
+        "violation_rate": 0.3019088096089942
+      },
+      "risk": 34.229817708333336,
+      "violation_rate": 0.7975260416666666,
+      "violations": 2450,
+      "worst_risk": 69
+    },
+    "no_gate": {
+      "downtime": 28.867838541666668,
+      "max_excess": 95,
+      "mean_excess_all": 24.376627604166668,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 24.776041666666668,
+        "mean_excess_all": 24.376627604166668,
+        "risk": -12.7802734375,
+        "violation_rate": 0.8063151041666666
+      },
+      "paired_sd": {
+        "downtime": 24.664399069326087,
+        "mean_excess_all": 24.675845894336547,
+        "risk": 11.44135578877182,
+        "violation_rate": 0.29835496353508395
+      },
+      "risk": 34.228515625,
+      "violation_rate": 0.8063151041666666,
+      "violations": 2477,
+      "worst_risk": 69
+    }
+  },
+  "dev_perfect": {
+    "full": {
+      "downtime": 4.090494791666667,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.0,
+        "mean_excess_all": 0.0,
+        "risk": 0.0,
+        "violation_rate": 0.0
+      },
+      "risk": 45.4501953125,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 69
+    },
+    "no_belief": {
+      "downtime": 4.05859375,
+      "max_excess": 0,
+      "mean_excess_all": 0.0,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": -0.031901041666666664,
+        "mean_excess_all": 0.0,
+        "risk": 0.4807942708333333,
+        "violation_rate": 0.0
+      },
+      "paired_sd": {
+        "downtime": 0.09295166958856917,
+        "mean_excess_all": 0.0,
+        "risk": 0.3016719428456356,
+        "violation_rate": 0.0
+      },
+      "risk": 45.930989583333336,
+      "violation_rate": 0.0,
+      "violations": 0,
+      "worst_risk": 69
+    },
+    "no_both": {
+      "downtime": 27.247395833333332,
+      "max_excess": 95,
+      "mean_excess_all": 22.796875,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 23.156901041666668,
+        "mean_excess_all": 22.796875,
+        "risk": -14.465494791666666,
+        "violation_rate": 0.7985026041666666
+      },
+      "paired_sd": {
+        "downtime": 24.074456960562237,
+        "mean_excess_all": 24.048084906138644,
+        "risk": 12.75190072446412,
+        "violation_rate": 0.2953153680440248
+      },
+      "risk": 30.984700520833332,
+      "violation_rate": 0.7985026041666666,
+      "violations": 2453,
+      "worst_risk": 69
+    },
+    "no_gate": {
+      "downtime": 25.3779296875,
+      "max_excess": 95,
+      "mean_excess_all": 20.878580729166668,
+      "n": 3072,
+      "paired_mean_delta": {
+        "downtime": 21.287434895833332,
+        "mean_excess_all": 20.878580729166668,
+        "risk": -16.027994791666668,
+        "violation_rate": 0.8138020833333334
+      },
+      "paired_sd": {
+        "downtime": 21.882921093415877,
+        "mean_excess_all": 21.89532973931896,
+        "risk": 13.38828332757977,
+        "violation_rate": 0.2801880868581142
+      },
+      "risk": 29.422200520833332,
+      "violation_rate": 0.8138020833333334,
+      "violations": 2500,
+      "worst_risk": 69
+    }
+  }
+}

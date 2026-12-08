@@ -1,0 +1,17 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(pinned Q009 module body + Q010 study body + ';return study()')() twice; compare serialized outputs",
+  "exit": "pass",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "distinct_development_tapes": 2944,
+  "fit_configurations": 4,
+  "fit_seeds_per_config": 6,
+  "episodes_each_fit": 384,
+  "fit_episodes": 9216,
+  "comparator_rules": 10,
+  "calibration_candidate_episodes": 7680,
+  "calibration_rule_episodes": 3200,
+  "comparison_candidate_episodes": 1920,
+  "comparison_rule_episodes": 3200,
+  "formal_trajectories": 0
+}

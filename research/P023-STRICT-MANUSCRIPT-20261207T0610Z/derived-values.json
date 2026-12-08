@@ -1,0 +1,237 @@
+{
+  "formal": [
+    {
+      "battery": "P013",
+      "split": "id",
+      "method": "fixed_q",
+      "n": 24,
+      "risk_delta": -0.1643664088117728,
+      "risk_lo": -0.6137003164283434,
+      "risk_hi": 0.31018778165703453,
+      "down_delta": 0.0022382831287530527,
+      "down_lo": -0.0008815841092880074,
+      "down_hi": 0.005358150366794113,
+      "holm": 1
+    },
+    {
+      "battery": "P013",
+      "split": "id",
+      "method": "greedy_probe_q",
+      "n": 24,
+      "risk_delta": 0.9888687260396489,
+      "risk_lo": 0.6110288405948205,
+      "risk_hi": 1.3096188335085663,
+      "down_delta": 0.0023880188505791913,
+      "down_lo": -0.004824388829408334,
+      "down_hi": 0.009600426530566716,
+      "holm": 1
+    },
+    {
+      "battery": "P013",
+      "split": "id",
+      "method": "shielded_actor",
+      "n": 24,
+      "risk_delta": 1.1760474915126873,
+      "risk_lo": 0.9935299708476553,
+      "risk_hi": 1.3699194227241833,
+      "down_delta": -0.007444206086291076,
+      "down_lo": -0.01290040863719525,
+      "down_hi": -0.001988003535386901,
+      "holm": 1
+    },
+    {
+      "battery": "P019",
+      "split": "id",
+      "method": "fixed_q",
+      "n": 24,
+      "risk_delta": -0.18193832543705865,
+      "risk_lo": -0.6347166688799656,
+      "risk_hi": 0.2957889708090231,
+      "down_delta": -0.0027621358830920797,
+      "down_lo": -0.006620192500474283,
+      "down_hi": 0.0010959207342901237,
+      "holm": 1
+    },
+    {
+      "battery": "P019",
+      "split": "id",
+      "method": "greedy_probe_q",
+      "n": 24,
+      "risk_delta": 0.9777608257973496,
+      "risk_lo": 0.6012981611876399,
+      "risk_hi": 1.2933469856116206,
+      "down_delta": -0.0025172685568872386,
+      "down_lo": -0.009995422956567261,
+      "down_hi": 0.004960885842792785,
+      "holm": 1
+    },
+    {
+      "battery": "P019",
+      "split": "id",
+      "method": "shielded_actor",
+      "n": 24,
+      "risk_delta": 1.1823551851405802,
+      "risk_lo": 0.9945806511988404,
+      "risk_hi": 1.385753218535771,
+      "down_delta": -0.010645804703300973,
+      "down_lo": -0.01453296465840697,
+      "down_hi": -0.006758644748194975,
+      "holm": 1
+    }
+  ],
+  "ood": [
+    {
+      "battery": "P013",
+      "split": "ood",
+      "method": "fixed_q",
+      "n": 24,
+      "risk_delta": -0.41310538565464733,
+      "risk_lo": -0.6980261508974122,
+      "risk_hi": -0.11303054491090894,
+      "down_delta": 0.04114269669351942,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    },
+    {
+      "battery": "P013",
+      "split": "ood",
+      "method": "greedy_probe_q",
+      "n": 24,
+      "risk_delta": 0.2766938119549766,
+      "risk_lo": 0.052780794310965454,
+      "risk_hi": 0.46729031258991915,
+      "down_delta": 0.11231424726894679,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    },
+    {
+      "battery": "P013",
+      "split": "ood",
+      "method": "shielded_actor",
+      "n": 24,
+      "risk_delta": 0.5465627436473399,
+      "risk_lo": 0.4360924107834816,
+      "risk_hi": 0.6671081363544091,
+      "down_delta": 0.009394171475735763,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    },
+    {
+      "battery": "P019",
+      "split": "ood",
+      "method": "fixed_q",
+      "n": 24,
+      "risk_delta": -0.44039008466002666,
+      "risk_lo": -0.7337084568614886,
+      "risk_hi": -0.13313708042475442,
+      "down_delta": 0.03065115793552886,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    },
+    {
+      "battery": "P019",
+      "split": "ood",
+      "method": "greedy_probe_q",
+      "n": 24,
+      "risk_delta": 0.2835445897460378,
+      "risk_lo": 0.05643373258893085,
+      "risk_hi": 0.47520024766982205,
+      "down_delta": 0.09618608985357464,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    },
+    {
+      "battery": "P019",
+      "split": "ood",
+      "method": "shielded_actor",
+      "n": 24,
+      "risk_delta": 0.5491971003444824,
+      "risk_lo": 0.438454520215082,
+      "risk_hi": 0.6697874190571363,
+      "down_delta": -0.003630067491846356,
+      "down_lo": null,
+      "down_hi": null,
+      "holm": null
+    }
+  ],
+  "maximum_id_risk_difference_between_batteries": 0.017571916625285844,
+  "no_gate_over_budget": 14793,
+  "no_gate_n": 18432,
+  "belief_risk_delta_range": [
+    0.0358072916666643,
+    0.4807942708333357
+  ],
+  "balanced": [
+    {
+      "key": "full",
+      "label": "Full actor",
+      "risk": 44.785807291666664,
+      "downtime": 4.102864583333333,
+      "n": 3072,
+      "violations": 0
+    },
+    {
+      "key": "no_belief",
+      "label": "No belief signal",
+      "risk": 45.039388020833336,
+      "downtime": 4.086263020833333,
+      "n": 3072,
+      "violations": 0
+    },
+    {
+      "key": "no_both",
+      "label": "Neither component",
+      "risk": 31.095052083333332,
+      "downtime": 27.8994140625,
+      "n": 3072,
+      "violations": 2445
+    },
+    {
+      "key": "no_gate",
+      "label": "No budget gate",
+      "risk": 30.199869791666668,
+      "downtime": 26.666341145833332,
+      "n": 3072,
+      "violations": 2450
+    }
+  ],
+  "duration_bound_failure": {
+    "violations": 283,
+    "n": 1024,
+    "correct_bound_violations": 0
+  },
+  "fit": {
+    "cal": {
+      "events": 1848,
+      "key_counts": {
+        "calibration": 672
+      },
+      "max_downtime": 5,
+      "partition_rows": {
+        "calibration": 473088
+      },
+      "raw_sha256": "2554bad9b8f1cb1b4184db9e3e675d767f8b0014910fb1a047d7321b44572d0d"
+    },
+    "fit": {
+      "events": 3168,
+      "key_counts": {
+        "dual_probe": 2304,
+        "learning_diagnostic": 84,
+        "train": 3480
+      },
+      "max_downtime": 5,
+      "partition_rows": {
+        "dual_probe": 55296,
+        "learning_diagnostic": 110592,
+        "train": 221184
+      },
+      "raw_sha256": "37a94f04dbb4d5d493c2fbc3c5c3dca8d6775eccfaaa46c28241b2906d3ce2af"
+    }
+  },
+  "calibration_matches": 72
+}

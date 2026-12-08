@@ -1,0 +1,472 @@
+{
+  "horizon": 100,
+  "cap": 5,
+  "cases": [
+    {
+      "p": [
+        0.031,
+        0.038,
+        0.047
+      ],
+      "stay": [
+        0.91,
+        0.88,
+        0.84
+      ],
+      "eff": [
+        0.91,
+        0.86,
+        0.88
+      ],
+      "sens": [
+        0.8,
+        0.76,
+        0.73
+      ],
+      "fp": [
+        0.16,
+        0.22,
+        0.26
+      ],
+      "base": [
+        0.55,
+        0.6,
+        0.5
+      ],
+      "id": "staggered",
+      "dur": [
+        1,
+        2,
+        3
+      ],
+      "cool": [
+        2,
+        1,
+        2
+      ],
+      "windows": [
+        [
+          18,
+          27,
+          2.5
+        ],
+        [
+          42,
+          50,
+          3
+        ],
+        [
+          72,
+          79,
+          3.5
+        ]
+      ]
+    },
+    {
+      "p": [
+        0.031,
+        0.038,
+        0.047
+      ],
+      "stay": [
+        0.91,
+        0.88,
+        0.84
+      ],
+      "eff": [
+        0.91,
+        0.86,
+        0.88
+      ],
+      "sens": [
+        0.8,
+        0.76,
+        0.73
+      ],
+      "fp": [
+        0.16,
+        0.22,
+        0.26
+      ],
+      "base": [
+        0.55,
+        0.6,
+        0.5
+      ],
+      "id": "overlap",
+      "dur": [
+        1,
+        2,
+        3
+      ],
+      "cool": [
+        1,
+        2,
+        1
+      ],
+      "windows": [
+        [
+          36,
+          47,
+          3.2
+        ],
+        [
+          39,
+          49,
+          4
+        ],
+        [
+          44,
+          51,
+          4.4
+        ]
+      ]
+    },
+    {
+      "p": [
+        0.031,
+        0.038,
+        0.047
+      ],
+      "stay": [
+        0.91,
+        0.88,
+        0.84
+      ],
+      "eff": [
+        0.91,
+        0.86,
+        0.88
+      ],
+      "sens": [
+        0.8,
+        0.76,
+        0.73
+      ],
+      "fp": [
+        0.16,
+        0.22,
+        0.26
+      ],
+      "base": [
+        0.55,
+        0.6,
+        0.5
+      ],
+      "id": "slow_critical",
+      "dur": [
+        1,
+        2,
+        3
+      ],
+      "cool": [
+        2,
+        1,
+        1
+      ],
+      "windows": [
+        [
+          46,
+          54,
+          1.2
+        ],
+        [
+          46,
+          52,
+          2.2
+        ],
+        [
+          46,
+          49,
+          7
+        ]
+      ]
+    },
+    {
+      "p": [
+        0.031,
+        0.038,
+        0.047
+      ],
+      "stay": [
+        0.91,
+        0.88,
+        0.84
+      ],
+      "eff": [
+        0.91,
+        0.86,
+        0.88
+      ],
+      "sens": [
+        0.62,
+        0.59,
+        0.57
+      ],
+      "fp": [
+        0.31,
+        0.33,
+        0.34
+      ],
+      "base": [
+        0.55,
+        0.6,
+        0.5
+      ],
+      "id": "uncertain",
+      "dur": [
+        2,
+        3,
+        1
+      ],
+      "cool": [
+        1,
+        2,
+        2
+      ],
+      "windows": [
+        [
+          23,
+          32,
+          4
+        ],
+        [
+          51,
+          58,
+          4
+        ],
+        [
+          75,
+          82,
+          2.8
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "scene": "staggered",
+      "policy": "wait",
+      "n": 96,
+      "risk": 54.31875,
+      "down": 0,
+      "maxDown": 0
+    },
+    {
+      "scene": "staggered",
+      "policy": "fill",
+      "n": 96,
+      "risk": 49.87760416666666,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "staggered",
+      "policy": "instant",
+      "n": 96,
+      "risk": 37.39322916666667,
+      "down": 4.28125,
+      "maxDown": 5
+    },
+    {
+      "scene": "staggered",
+      "policy": "current_weight_0.65",
+      "n": 96,
+      "risk": 43.1265625,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "staggered",
+      "policy": "current_weight_1.35",
+      "n": 96,
+      "risk": 39.2703125,
+      "down": 4.958333333333333,
+      "maxDown": 5
+    },
+    {
+      "scene": "staggered",
+      "policy": "window_0.65",
+      "n": 96,
+      "risk": 44.13697916666666,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "staggered",
+      "policy": "window_1.35",
+      "n": 96,
+      "risk": 41.260416666666664,
+      "down": 4.947916666666667,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "wait",
+      "n": 96,
+      "risk": 62.04114583333331,
+      "down": 0,
+      "maxDown": 0
+    },
+    {
+      "scene": "overlap",
+      "policy": "fill",
+      "n": 96,
+      "risk": 61.204687499999984,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "instant",
+      "n": 96,
+      "risk": 43.93802083333332,
+      "down": 4.427083333333333,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "current_weight_0.65",
+      "n": 96,
+      "risk": 55.05520833333332,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "current_weight_1.35",
+      "n": 96,
+      "risk": 45.458333333333314,
+      "down": 4.9375,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "window_0.65",
+      "n": 96,
+      "risk": 55.98749999999998,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "overlap",
+      "policy": "window_1.35",
+      "n": 96,
+      "risk": 50.86354166666664,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "wait",
+      "n": 96,
+      "risk": 49.74843749999999,
+      "down": 0,
+      "maxDown": 0
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "fill",
+      "n": 96,
+      "risk": 48.03229166666666,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "instant",
+      "n": 96,
+      "risk": 38.744791666666664,
+      "down": 3.84375,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "current_weight_0.65",
+      "n": 96,
+      "risk": 45.45000000000001,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "current_weight_1.35",
+      "n": 96,
+      "risk": 39.30364583333331,
+      "down": 4.9375,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "window_0.65",
+      "n": 96,
+      "risk": 45.39322916666668,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "slow_critical",
+      "policy": "window_1.35",
+      "n": 96,
+      "risk": 40.71770833333334,
+      "down": 4.885416666666667,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "wait",
+      "n": 96,
+      "risk": 56.61770833333335,
+      "down": 0,
+      "maxDown": 0
+    },
+    {
+      "scene": "uncertain",
+      "policy": "fill",
+      "n": 96,
+      "risk": 55.89895833333335,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "instant",
+      "n": 96,
+      "risk": 44.88958333333334,
+      "down": 4.333333333333333,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "current_weight_0.65",
+      "n": 96,
+      "risk": 48.36458333333335,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "current_weight_1.35",
+      "n": 96,
+      "risk": 46.36770833333332,
+      "down": 4.989583333333333,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "window_0.65",
+      "n": 96,
+      "risk": 53.47760416666665,
+      "down": 5,
+      "maxDown": 5
+    },
+    {
+      "scene": "uncertain",
+      "policy": "window_1.35",
+      "n": 96,
+      "risk": 50.438020833333354,
+      "down": 5,
+      "maxDown": 5
+    }
+  ]
+}

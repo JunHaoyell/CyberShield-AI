@@ -1,0 +1,21 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', saved study body with console replaced by return) twice",
+  "identical": true,
+  "elapsed_ms_two_runs": 19753,
+  "tests": [
+    "short job refunds the unused capacity before cooldown expires",
+    "long job reserves full duration and public history hides its draw",
+    "worst-case reservation rejects fitting only the mean or the drawn duration",
+    "deterministic law reproduces Q019 physical trajectories",
+    "exhaustive short/long tapes agree with separate greedy scheduler (256 cases)"
+  ],
+  "rows": 1728,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "parent": "66de0f7cab576781015d244614013630043ce265",
+  "q019_source_blob": "1cc1064b22edf421b4a9886721b1eaebc1480ca6",
+  "q009_source_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "q024_source_blob": "e8fa03e9b07700b3bf6a45b7554992ce33759578"
+}

@@ -1,0 +1,12 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(q004Source + ';return run()')() twice, Function(q003Source + ';return run()')() once; compare frozen cases",
+  "deterministic_json": true,
+  "exit": "pass",
+  "q003_dp_and_old_rule_regression": 80,
+  "rule_evaluations_reused_from_q003_grid": 5184,
+  "open_loop_evaluations": 288,
+  "matched_points": 80,
+  "strictly_tightened_points": 13,
+  "formal_trajectories": 0
+}

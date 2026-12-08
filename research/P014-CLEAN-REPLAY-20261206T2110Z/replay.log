@@ -1,0 +1,46 @@
+3.12.16 2.3.5 1.17.0 1.3.2 x86_64 Linux
+actor.py: OK
+mix_exact.py: OK
+rl.py: OK
+source_sim.py: OK
+stage.py: OK
+test_stage.py: OK
+plan.json: OK
+tuning-summary.json: OK
+evaluate.py: OK
+analyze.py: OK
+frozen-inputs.json: OK
+test_detailed_matches_original_view (test_stage.StageTest.test_detailed_matches_original_view) ... ok
+test_dry_not_formal (test_stage.StageTest.test_dry_not_formal) ... ok
+test_dummy_fit_cal_and_tamper (test_stage.StageTest.test_dummy_fit_cal_and_tamper) ... ok
+test_forbidden_id_ood (test_stage.StageTest.test_forbidden_id_ood) ... ok
+test_short_horizon_no_downtime (test_stage.StageTest.test_short_horizon_no_downtime) ... ok
+test_zero_risk_and_fully_false_alert (test_stage.StageTest.test_zero_risk_and_fully_false_alert) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.653s
+
+OK
+tuning/summary.json: OK
+tuning/keys.json: OK
+fit/events.json: OK
+fit/keys.json: OK
+fit/models.gz: OK
+fit/models.json: OK
+fit/raw.gz: OK
+fit/seal.json: OK
+fit/summary.json: OK
+cal/events.json: OK
+cal/keys.json: OK
+cal/raw.gz: OK
+cal/seal.json: OK
+cal/summary.json: OK
+cal/weights.json: OK
+score/events.json: OK
+score/id.raw.gz: OK
+score/keys.json: OK
+score/ood.raw.gz: OK
+score/seal.json: OK
+score/weights.json: OK
+analysis.json: OK
+Tuning (2), pretest (13), and score (7) deterministic outputs match. No new sample.

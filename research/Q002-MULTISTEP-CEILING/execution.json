@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "runtime": "hosted V8",
+  "invocation": "Function(source + ';return run()')() twice",
+  "mathematically_enumerated_cases": 20,
+  "matched_rule_cases": 20,
+  "rule_policy_evaluations": 432,
+  "independent_scalar_reference": 1.109375,
+  "max_drift_matched_gap": 0.01387427990399992,
+  "deterministic_json": true,
+  "new_formal_trajectories": 0
+}

@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "actual": "new Function(recovered Q009 named exports, exact Q017 study body + ';return runQ017()'); twice with byte-equal serialized output",
+  "checks": [
+    "suffix after first active choice cannot change prefix or first choice",
+    "known-model nominal replays posterior planning after passive prefix",
+    "known public prefix plus fixed half prior reproduces likelihood odds"
+  ],
+  "elapsed_ms_two_runs": 114091,
+  "episode_count_per_run": 60480,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "parent": "e0697e5da3fc740755474c274acd665dfdc6f33c",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "q014_study_blob": "4a1406a19d36636739b449d5ed09691e8905aee4",
+  "q016_study_blob": "3ed34395dee85a00fcf6f6bae65c3bd741a619b4"
+}

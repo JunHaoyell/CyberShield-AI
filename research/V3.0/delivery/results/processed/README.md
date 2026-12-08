@@ -1,0 +1,2 @@
+# Processed results
+[P013 seed-level CSV](../../../../P013-FORMAL-RESULTS-20261206T2010Z/seed-results.csv), [P019 seed-level CSV](../../../../P019-S07-FORMAL-VERIFY-20261207T0210Z/seed-results.csv), [two-battery comparison](../../../../P019-S07-FORMAL-VERIFY-20261207T0210Z/comparison.csv), [P020 ablation summary](../../../../P020-ACTOR-DEV-ABLATION-20261207T0310Z/summary.json). Comparisons are against each seed's frozen rule mixture; no independent-seed pooling across batteries.

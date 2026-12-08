@@ -1,0 +1,344 @@
+{
+  "horizon": 100,
+  "cap": 5,
+  "exact": [
+    {
+      "lambda": 0.1,
+      "exactRisk": 5.975753586968761,
+      "exactDown": 1.67571152683385,
+      "reserveRisk": 6.039769815032823,
+      "reserveDown": 1.671581428049502,
+      "penalizedGap": 0.06360321818562831
+    },
+    {
+      "lambda": 0.5,
+      "exactRisk": 6.046520127530512,
+      "exactDown": 1.327048663347346,
+      "reserveRisk": 6.151145105845096,
+      "reserveDown": 1.2390979799336603,
+      "penalizedGap": 0.060649636607741364
+    },
+    {
+      "lambda": 1,
+      "exactRisk": 6.119139117743423,
+      "exactDown": 1.2121927547914824,
+      "reserveRisk": 6.602942807944453,
+      "reserveDown": 0.9353480147712215,
+      "penalizedGap": 0.20695895018076982
+    }
+  ],
+  "matched": [
+    {
+      "scene": "staggered",
+      "name": "reserve_0.65_0.6",
+      "match": [
+        "wait",
+        "current_weight_0.65",
+        1
+      ],
+      "calDown": 5,
+      "calRisk": 42.407291666666644,
+      "dRisk": -1.4708333333333325,
+      "dDown": -0.0625
+    },
+    {
+      "scene": "staggered",
+      "name": "reserve_0.65_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.9767441860465115
+      ],
+      "calDown": 4.270833333333333,
+      "calRisk": 43.75104166666665,
+      "dRisk": 3.9085271317829426,
+      "dDown": 0.09496124031007802
+    },
+    {
+      "scene": "staggered",
+      "name": "reserve_1.35_0.6",
+      "match": [
+        "instant_0.32",
+        "current_weight_1.35",
+        0.24999999999999933
+      ],
+      "calDown": 4.6875,
+      "calRisk": 39.24791666666665,
+      "dRisk": 1.8059895833333348,
+      "dDown": 0.2187500000000002
+    },
+    {
+      "scene": "staggered",
+      "name": "reserve_1.35_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.7790697674418604
+      ],
+      "calDown": 3.9166666666666665,
+      "calRisk": 41.98124999999998,
+      "dRisk": 4.617986918604648,
+      "dDown": -0.1499515503875968
+    },
+    {
+      "scene": "staggered",
+      "name": "reserve_2.35_0.6",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.5348837209302324
+      ],
+      "calDown": 3.4791666666666665,
+      "calRisk": 39.285416666666656,
+      "dRisk": -0.5409156976744179,
+      "dDown": -0.20494186046511612
+    },
+    {
+      "scene": "staggered",
+      "name": "reserve_2.35_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.4651162790697673
+      ],
+      "calDown": 3.3541666666666665,
+      "calRisk": 39.35937499999999,
+      "dRisk": 0.1711240310077564,
+      "dDown": -0.3158914728682166
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_0.65_0.6",
+      "match": [
+        "instant_0.32",
+        "current_weight_1.35",
+        0.7500000000000027
+      ],
+      "calDown": 4.979166666666667,
+      "calRisk": 50.48229166666666,
+      "dRisk": 7.324218749999983,
+      "dDown": 0.08854166666666595
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_0.65_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.971014492753623
+      ],
+      "calDown": 4.583333333333333,
+      "calRisk": 49.75833333333332,
+      "dRisk": 5.247010869565213,
+      "dDown": 0.1790458937198073
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_1.35_0.6",
+      "match": [
+        "wait",
+        "instant_0.32",
+        1
+      ],
+      "calDown": 4.916666666666667,
+      "calRisk": 46.37083333333331,
+      "dRisk": 6.012499999999991,
+      "dDown": 0.125
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_1.35_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.7536231884057969
+      ],
+      "calDown": 4.270833333333333,
+      "calRisk": 47.63958333333332,
+      "dRisk": 3.1423007246376753,
+      "dDown": 0.17814009661835772
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_2.35_0.6",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.7681159420289857
+      ],
+      "calDown": 4.291666666666667,
+      "calRisk": 43.455208333333324,
+      "dRisk": 1.5687952898550648,
+      "dDown": -0.025966183574879457
+    },
+    {
+      "scene": "overlap",
+      "name": "reserve_2.35_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.44",
+        0.4637681159420289
+      ],
+      "calDown": 3.8541666666666665,
+      "calRisk": 45.938541666666644,
+      "dRisk": 2.3728260869565134,
+      "dDown": -0.07306763285024177
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_0.65_0.6",
+      "match": [
+        "wait",
+        "window_0.65",
+        1
+      ],
+      "calDown": 5,
+      "calRisk": 40.41041666666665,
+      "dRisk": -1.497916666666665,
+      "dDown": 0
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_0.65_1",
+      "match": [
+        "window_2.35",
+        "current_weight_1.35",
+        0.3170731707317079
+      ],
+      "calDown": 4.354166666666667,
+      "calRisk": 41.003124999999976,
+      "dRisk": 4.118902439024383,
+      "dDown": 0.14126016260162522
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_1.35_0.6",
+      "match": [
+        "window_2.35",
+        "current_weight_1.35",
+        0.5609756097560977
+      ],
+      "calDown": 4.5625,
+      "calRisk": 36.298958333333324,
+      "dRisk": 1.899949186991871,
+      "dDown": -0.08180894308943101
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_1.35_1",
+      "match": [
+        "wait",
+        "window_2.35",
+        0.9591836734693878
+      ],
+      "calDown": 3.9166666666666665,
+      "calRisk": 37.820833333333326,
+      "dRisk": 2.1149659863945542,
+      "dDown": 0.13988095238095222
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_2.35_0.6",
+      "match": [
+        "wait",
+        "window_2.35",
+        0.8112244897959184
+      ],
+      "calDown": 3.3125,
+      "calRisk": 35.560416666666676,
+      "dRisk": -0.8154177295918353,
+      "dDown": 0.014136904761904406
+    },
+    {
+      "scene": "slow_critical",
+      "name": "reserve_2.35_1",
+      "match": [
+        "wait",
+        "window_2.35",
+        0.75
+      ],
+      "calDown": 3.0625,
+      "calRisk": 36.85520833333334,
+      "dRisk": -0.6783854166666629,
+      "dDown": -0.09895833333333333
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_0.65_0.6",
+      "match": [
+        "instant_0.32",
+        "current_weight_1.35",
+        0.9090909090909105
+      ],
+      "calDown": 4.979166666666667,
+      "calRisk": 46.538541666666646,
+      "dRisk": 1.3696969696969663,
+      "dDown": 0.013257575757575616
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_0.65_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.32",
+        0.9340659340659341
+      ],
+      "calDown": 4.645833333333333,
+      "calRisk": 48.57604166666665,
+      "dRisk": 3.602037545787541,
+      "dDown": -0.22367216117216135
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_1.35_0.6",
+      "match": [
+        "instant_0.65",
+        "instant_0.32",
+        0.8241758241758244
+      ],
+      "calDown": 4.4375,
+      "calRisk": 46.384375,
+      "dRisk": 1.4745306776556752,
+      "dDown": -0.1936813186813194
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_1.35_1",
+      "match": [
+        "instant_0.65",
+        "instant_0.32",
+        0.4725274725274727
+      ],
+      "calDown": 3.7708333333333335,
+      "calRisk": 49.14166666666665,
+      "dRisk": 1.988175366300361,
+      "dDown": -0.06021062271062324
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_2.35_0.6",
+      "match": [
+        "wait",
+        "instant_0.65",
+        0.8840579710144927
+      ],
+      "calDown": 2.5416666666666665,
+      "calRisk": 48.416666666666636,
+      "dRisk": 0.4459390096618326,
+      "dDown": -0.208333333333333
+    },
+    {
+      "scene": "uncertain",
+      "name": "reserve_2.35_1",
+      "match": [
+        "wait",
+        "instant_0.65",
+        0.7391304347826086
+      ],
+      "calDown": 2.125,
+      "calRisk": 49.437499999999964,
+      "dRisk": 1.0921648550724605,
+      "dDown": -0.08333333333333313
+    }
+  ]
+}

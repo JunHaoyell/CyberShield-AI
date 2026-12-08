@@ -1,0 +1,64 @@
+{
+  "rows": 144,
+  "groups": {
+    "id/fixed_q": {
+      "n": 24,
+      "risk_delta": -0.1643664088117728,
+      "down_delta": 0.0022382831287530527,
+      "risk_delta_sd": 1.1478298070474453,
+      "paired_dz": -0.1431975435753593,
+      "relative_risk_delta_pct": -0.3023802945725429,
+      "mean_tail_delta": -0.5396311176653926
+    },
+    "id/greedy_probe_q": {
+      "n": 24,
+      "risk_delta": 0.9888687260396489,
+      "down_delta": 0.0023880188505791913,
+      "risk_delta_sd": 0.8818050720993591,
+      "paired_dz": 1.1214141960936987,
+      "relative_risk_delta_pct": 1.836315325625556,
+      "mean_tail_delta": 0.5816702625074216
+    },
+    "id/shielded_actor": {
+      "n": 24,
+      "risk_delta": 1.1760474915126873,
+      "down_delta": -0.007444206086291076,
+      "risk_delta_sd": 0.47646436171867323,
+      "paired_dz": 2.468280077172027,
+      "relative_risk_delta_pct": 2.1965901542859396,
+      "mean_tail_delta": 0.4057614758200548
+    },
+    "ood/fixed_q": {
+      "n": 24,
+      "risk_delta": -0.41310538565464733,
+      "down_delta": 0.04114269669351942,
+      "risk_delta_sd": 0.7329288020034296,
+      "paired_dz": -0.5636364467127521,
+      "relative_risk_delta_pct": -0.7037704068480884,
+      "mean_tail_delta": -0.5429881415429758
+    },
+    "ood/greedy_probe_q": {
+      "n": 24,
+      "risk_delta": 0.2766938119549766,
+      "down_delta": 0.11231424726894677,
+      "risk_delta_sd": 0.5199709123489019,
+      "paired_dz": 0.5321332508871464,
+      "relative_risk_delta_pct": 0.4727865701460108,
+      "mean_tail_delta": 0.3008465131955174
+    },
+    "ood/shielded_actor": {
+      "n": 24,
+      "risk_delta": 0.5465627436473399,
+      "down_delta": 0.009394171475735763,
+      "risk_delta_sd": 0.29345374247010375,
+      "paired_dz": 1.8625175438102386,
+      "relative_risk_delta_pct": 0.9377302237989903,
+      "mean_tail_delta": 0.1540915165657862
+    }
+  },
+  "max_delta_recompute_error": {
+    "risk": 0,
+    "down": 0
+  },
+  "seed_gate_flags": 0
+}

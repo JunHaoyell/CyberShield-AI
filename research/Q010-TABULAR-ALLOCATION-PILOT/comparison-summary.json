@@ -1,0 +1,35 @@
+{
+  "perScenario": [
+    {
+      "cfg": "balanced",
+      "paired": 480,
+      "risk_delta": 6.727911543715854,
+      "downtime_delta": 0.12284886290581798,
+      "mean_rl_d": 4
+    },
+    {
+      "cfg": "weighted",
+      "paired": 480,
+      "risk_delta": 6.857435053869834,
+      "downtime_delta": 0.09420761873350951,
+      "mean_rl_d": 4.43125
+    },
+    {
+      "cfg": "persistent_long",
+      "paired": 480,
+      "risk_delta": 5.068000000000002,
+      "downtime_delta": 0.08166666666666668,
+      "mean_rl_d": 3.825
+    },
+    {
+      "cfg": "noisy",
+      "paired": 480,
+      "risk_delta": 2.472326858108106,
+      "downtime_delta": 0.0024211711711710484,
+      "mean_rl_d": 3.158333333333333
+    }
+  ],
+  "pooledRiskDelta": 5.281418363923557,
+  "pooledDowntimeDelta": 0.07528607986927272,
+  "tapeGroupedPositiveRiskDifferences": 23
+}

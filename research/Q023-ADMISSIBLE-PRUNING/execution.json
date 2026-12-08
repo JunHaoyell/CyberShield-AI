@@ -1,0 +1,19 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', saved study body with final console replaced by return), repeat twice",
+  "parent": "d26863c4fe32e6a60c8093411707d33cebaf235e",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q022_source_blob": "f99a506659245ccc0fc6f9d085193ef97dee4445",
+  "q009_source_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "identical": true,
+  "elapsed_ms_two_runs": 33465,
+  "checks": [
+    "pruning reproduces exact two-step POMDP objective",
+    "forced continuation and all-zero budget preserve decision",
+    "short horizon known no-effect deterministically breaks ties to wait",
+    "all 432 paired traces match and obey the pathwise cap"
+  ],
+  "pairs": 432,
+  "formal_episodes": 0,
+  "training_seeds": 0
+}

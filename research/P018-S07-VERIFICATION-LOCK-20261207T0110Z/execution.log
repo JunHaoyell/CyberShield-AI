@@ -1,0 +1,55 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 2.3.5 1.17.0
+{"hard_budget_ticks": 5, "horizon": 100, "plan_sha256": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5", "regimes": 6, "unique_domains": 6, "unique_training_seeds": 24}
+74c56718baa1125b91d544d731eeeddd723cdc0673b9167f3f74b089b44eea2b  fit-one/seal.json
+c3ba91498dfd4adb2b71896b90c44392238f90a6d37d708f7229abe292b2a4fd  cal-one/seal.json
+test_detailed_matches_original_view (test_stage.StageTest.test_detailed_matches_original_view) ... ok
+test_dry_not_formal (test_stage.StageTest.test_dry_not_formal) ... ok
+test_dummy_fit_cal_and_tamper (test_stage.StageTest.test_dummy_fit_cal_and_tamper) ... ok
+test_forbidden_id_ood (test_stage.StageTest.test_forbidden_id_ood) ... ok
+test_short_horizon_no_downtime (test_stage.StageTest.test_short_horizon_no_downtime) ... ok
+test_zero_risk_and_fully_false_alert (test_stage.StageTest.test_zero_risk_and_fully_false_alert) ... ok
+test_complete_tape_and_dry_analysis (test_evaluate.TestEvaluation.test_complete_tape_and_dry_analysis) ... ok
+test_dry_cannot_serve_formal (test_evaluate.TestEvaluation.test_dry_cannot_serve_formal) ... ok
+test_math_fixtures (test_evaluate.TestEvaluation.test_math_fixtures) ... ok
+test_partition_guards (test_evaluate.TestEvaluation.test_partition_guards) ... ok
+test_refuses_wrong_calibration_token_before_creating_output (test_evaluate.TestEvaluation.test_refuses_wrong_calibration_token_before_creating_output) ... ok
+test_horizon_cost_and_budget (test_edges.Edges.test_horizon_cost_and_budget) ... ok
+test_infeasibility_background_extension (test_edges.Edges.test_infeasibility_background_extension) ... ok
+test_perfect_observations_and_all_misses (test_edges.Edges.test_perfect_observations_and_all_misses) ... ok
+test_probabilities_exact_two_steps (test_edges.Edges.test_probabilities_exact_two_steps) ... ok
+test_reset_and_key_isolation (test_edges.Edges.test_reset_and_key_isolation) ... ok
+test_uninformative_observation (test_edges.Edges.test_uninformative_observation) ... ok
+test_zero_risk_all_false_alarms (test_edges.Edges.test_zero_risk_all_false_alarms) ... ok
+test_formal_plan_fails_closed (test_preflight.PreflightTests.test_formal_plan_fails_closed) ... ok
+test_registered_rates_normalize_joint_kernel_exactly (test_preflight.PreflightTests.test_registered_rates_normalize_joint_kernel_exactly) ... ok
+test_six_regime_metric_invariants_on_dev_only (test_preflight.PreflightTests.test_six_regime_metric_invariants_on_dev_only) ... ok
+test_tape_errors_before_any_simulation (test_preflight.PreflightTests.test_tape_errors_before_any_simulation) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.608s
+
+OK
+{"formal_trajectories_generated": 0, "key_counts": {"dry:id": 36, "dry:ood": 36, "original:id": 1008, "original:ood": 1008, "review:id": 1008, "review:ood": 1008}, "scope": {"hard_budget_ticks": 5, "horizon": 100, "regimes": 6, "unique_domains": 6, "unique_training_seeds": 24}}
+{
+  "domains": {
+    "id": "p018-development-never-formal:study-v3-s07-single-verify-20261207-id",
+    "ood": "p018-development-never-formal:study-v3-s07-single-verify-20261207-ood"
+  },
+  "keys_per_split": {
+    "id": 36,
+    "ood": 36
+  },
+  "mode": "dry",
+  "models": 6,
+  "score_seal_sha256": "23e72d2236d107220af6bf6b15ac4dbfbbb471080c9500a3469077932b5bb90e",
+  "source": {
+    "analyze.py": "9f6550a3dd042298b2f4b04a81b9f67d94538c1d0efab4a0bba218cf45b180b3",
+    "evaluate.py": "2464f8d82002aa4e5dea766f036089f90ecfc9bc76f72ee351a862e18fe0cba1",
+    "guarded.py": "d6e78ec44dc7a1cfefbf3ba604a606d1b0be71ab34563df1cc55a8c8c95c39c7",
+    "plan.json": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5",
+    "preflight.py": "31827508bdf98cb246557e75d45473b75e8d24720e6fa25c21cea1e1b2113995"
+  }
+}
+id 1056 policy episodes; dry only
+ood 1056 policy episodes; dry only
+dry summary keys: ['Splits', 'dry', 'score_seal']

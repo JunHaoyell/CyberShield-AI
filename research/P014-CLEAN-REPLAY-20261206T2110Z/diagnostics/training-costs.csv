@@ -1,0 +1,8 @@
+method,phase,rollouts,rollout_wall_seconds,scalar_parameter_count
+fixed_q,learning_diagnostic,36864,1.291754781,4800
+fixed_q,train,92160,4.780133892,4800
+greedy_probe_q,dual_probe,55296,1.994380596,4800
+greedy_probe_q,learning_diagnostic,36864,1.272941253,4800
+greedy_probe_q,train,36864,4.251355296,4800
+shielded_actor,learning_diagnostic,36864,1.707025264,8
+shielded_actor,train,92160,4.454743458,8

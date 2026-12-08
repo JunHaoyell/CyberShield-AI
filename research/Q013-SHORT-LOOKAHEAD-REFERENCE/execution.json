@@ -1,0 +1,16 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(frozen Q009 model body + Q013 planner body + ';return runStudy()')() twice; compare serialized output",
+  "status": "pass",
+  "q009_model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "checks": [
+    "expected synthetic repair and transition",
+    "full information relaxation lower bound on exact two-step beliefs",
+    "perfect observations attain full-information value",
+    "model misses and false alerts remain causal"
+  ],
+  "matched_points": 24,
+  "paired_rows": 1152,
+  "unique_tapes_per_phase": 192,
+  "formal_trajectories": 0
+}

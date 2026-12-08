@@ -1,0 +1,23 @@
+{
+  "accounting": 20,
+  "decision_horizon": 6,
+  "prices": [
+    0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.6,
+    0.9,
+    1.3,
+    1.8,
+    2.5,
+    4,
+    8,
+    20
+  ],
+  "count": 468,
+  "maxBound": 0.0035435946733859414,
+  "maxOriginalShiftBound": 0.0009694931960183006,
+  "maxConstructiveImprovement": 0.002545818562147417
+}

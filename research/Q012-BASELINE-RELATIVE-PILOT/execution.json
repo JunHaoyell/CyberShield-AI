@@ -1,0 +1,13 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "Function(frozen Q009 body + Q012 pilot body + ';return pilot()')() twice; compare exact JSON",
+  "status": "pass",
+  "model_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "baseline_training_rollouts": 1920,
+  "paired_counterfactual_rollouts": 1318,
+  "noop_identity_checks": 48,
+  "fit_seeds": 6,
+  "calibration_episodes_selected_and_unselected": 5376,
+  "comparison_learner_episodes": 1920,
+  "formal_trajectories": 0
+}

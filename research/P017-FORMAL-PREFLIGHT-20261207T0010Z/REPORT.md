@@ -1,0 +1,11 @@
+# CyberShield AI — Research Update
+
+- **版本／实验编号：** V3.0 / P017，父提交 `589cc8b831220d55a93d1ecb61741c7f4c113570`，开始时 main 为 `c2990da43b5b2855aaed403d215f09e92e245212`。
+- **目标／历史恢复：** 承接 [P015 已知溢出](../P015-ENV-EDGES-20261206T2210Z/REPORT.md) 和 [P016 严格门槛表](../P016-STRICT-AUDIT-20261206T2310Z/CROSSWALK.md)。从提交恢复 P010 环境/训练代码及 P012 评估/分析源文件，只运行 dry 和隔离夹具；未读取 P013 测试样本，正式代码未改。
+- **实际完成与命令：** 编写独立 `preflight.py`，只接受已登记的 100 步/5 tick 正式范围，另核对计划指纹、有限合法概率、每族调用总量、互斥域与训练种子。实际在 Linux x86_64、Python 3.12.16／NumPy 2.3.5／SciPy 1.17.0 执行 `bash run.sh`，包含固定计划 SHA-256 核验、`python stage.py fit dry fit-one`、`python stage.py cal dry cal-one --fitdir fit-one --fit-token <dry token>`、`python -m unittest -v test_stage test_evaluate test_edges test_preflight`，BLAS 单线程。
+- **真实结果：** 22/22 单测通过。用有理数对六种已登记率向量 × 两个真实状态 × 两个动作情形（共 24 组，96 个概率项）核验转移/观测联合概率归一；同一非正式随机带在三个实现上实测 6 × 64 × 3 = 1,152 条策略轨迹，八列均无 uint8 截断，累计停机不超过 5 tick，假警/漏警、风险暴露分母和动作计数一致。固定总是请求的 Q 与规则逐行吻合，仅为机制夹具；actor 是固定系数开发夹具，不做优劣比较。
+- **不确定性／约束：** 本轮不是新训练样本或独立测试，没有新推断区间。范围外 H=256、32,768 及更短窗口在正式预检查阶段被明确拒绝；开发夹具仍用于边界验证。现有冻结评分器未被修改，preflight 是独立入口控制，后续任何新正式启动必须显式调用它。旧 P015 溢出记录原样保留。
+- **失败及异常：** 首次 19/22；3 项原评估单测缺少 fit-one/cal-one 封存。按 P012 可验证流程在当前目录生成 dry 封存后全过；没有改写历史测试。错误指纹被拒绝是预期负向测试。详见 [首次日志](initial-failure.log)、[完整日志](execution.log)、[预期拒绝日志](bad-token.log)、[dry fit seal](fit-one/seal.json)、[dry cal seal](cal-one/seal.json)。
+- **文献：** David Goldberg（1991），*What Every Computer Scientist Should Know About Floating-Point Arithmetic*，ACM Computing Surveys 23(1)，[正式出版 DOI](https://doi.org/10.1145/103162.103163)，提供需要明确算术表示与异常边界的背景；本次问题是定宽整数而非浮点舍入，整数上限核对 [NumPy iinfo 官方文档](https://numpy.org/doc/stable/reference/generated/numpy.iinfo.html)。软件行为来自实测，不归因于论文。
+- **本轮文件：** [前置检查](preflight.py)、[回归测试](test_preflight.py)、[执行脚本](run.sh)、[哈希](checksums.sha256)。干净复现需物化 P010 的 rl.py、actor.py、source_sim.py、stage.py、plan.json、test_stage.py、mix_exact.py、tuning-summary.json，P012 的 evaluate.py、analyze.py、frozen-inputs.json、test_evaluate.py，以及 P015 的 test_edges.py，与本轮脚本放在同一空目录运行。原 dry 封存可由脚本重建。
+- **门槛、尚未解决／下一优先：** 本轮执行和新前置合同通过，G03 的 P013 历史时序仍不能倒填。下一轮应登记一次**仅为流程时序修复**的后续验证合同：先冻结不变的超参/方案/门槛和新的 ID/OOD 随机域及停止规则，再执行；不能联合旧结果补显著性，且不能以新结果方向决定是否再试。此前冻结结果继续独立报告。并行待办为文稿、历史中文补录和目录登记。

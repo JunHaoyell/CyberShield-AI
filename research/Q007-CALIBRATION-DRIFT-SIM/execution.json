@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "command": "Function(source + ';return run()')() twice; compare JSON bytes",
+  "exit": "pass",
+  "configs": 5,
+  "tapes": 60,
+  "unique_development_episodes": 36000,
+  "policy_episodes": 144000,
+  "seed_aggregates": 240,
+  "chronology_blocks": 2160,
+  "immutably_read_q006_git_blobs": [
+    "62b40dc0c3adc6c1e25dcea4eac4c1a611843871",
+    "c8454c473d1df071e09dfb515e629e48d74c1aeb",
+    "c1b0ef1c72905b59dcb72db3e423ccabad988ef0",
+    "70f3a7f1ddb6563cb6752a641c5bb474e54d72ba"
+  ],
+  "formal_trajectories": 0
+}

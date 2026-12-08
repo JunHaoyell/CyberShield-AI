@@ -1,0 +1,30 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 2.3.5
+test_detailed_matches_original_view (test_stage.StageTest.test_detailed_matches_original_view) ... ok
+test_dry_not_formal (test_stage.StageTest.test_dry_not_formal) ... ok
+test_dummy_fit_cal_and_tamper (test_stage.StageTest.test_dummy_fit_cal_and_tamper) ... ok
+test_forbidden_id_ood (test_stage.StageTest.test_forbidden_id_ood) ... ok
+test_short_horizon_no_downtime (test_stage.StageTest.test_short_horizon_no_downtime) ... ok
+test_zero_risk_and_fully_false_alert (test_stage.StageTest.test_zero_risk_and_fully_false_alert) ... ok
+test_horizon_cost_and_budget (test_edges.Edges.test_horizon_cost_and_budget) ... ok
+test_infeasibility_background_extension (test_edges.Edges.test_infeasibility_background_extension) ... ok
+test_perfect_observations_and_all_misses (test_edges.Edges.test_perfect_observations_and_all_misses) ... ERROR
+test_probabilities_exact_two_steps (test_edges.Edges.test_probabilities_exact_two_steps) ... ok
+test_reset_and_key_isolation (test_edges.Edges.test_reset_and_key_isolation) ... ok
+test_uninformative_observation (test_edges.Edges.test_uninformative_observation) ... ok
+test_zero_risk_all_false_alarms (test_edges.Edges.test_zero_risk_all_false_alarms) ... ok
+
+======================================================================
+ERROR: test_perfect_observations_and_all_misses (test_edges.Edges.test_perfect_observations_and_all_misses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cs-p015/test_edges.py", line 34, in test_perfect_observations_and_all_misses
+    np.testing.assert_array_equal(episode(tape(3,initial=i),(0,1,1,0),
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cs-p015/rl.py", line 61, in episode
+    raise ValueError("invalid budget")
+ValueError: invalid budget
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.159s
+
+FAILED (errors=1)

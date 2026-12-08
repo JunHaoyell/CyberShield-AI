@@ -1,0 +1,18 @@
+{
+  "artifacts": {
+    "events.json": "970a0c0a4149e10fefe35adcb6d56db2fdca5cf05b9e1fb38c14551f79461008",
+    "id.raw.gz": "27b60d008f6a65ba80c9e43dc5b86b4ce7d2f306ee27351ec1213730edf7bdc8",
+    "keys.json": "5394e988c55df7de30cc38939874b030710cde1e202ccd4932af61bde27a1ff4",
+    "ood.raw.gz": "7e8bc179c2c9d0ae7aff61c031779be43f0e5983263bc36fef4547e2043e352f",
+    "weights.json": "21051ee1fbc6d045627327b0fd30f1bf745f1d279b61bced7b04ff7d79a009d7"
+  },
+  "cal": "5c26b30981c9d74c7263799ffd3f28a79341e941ca71d8e9e247b61b20bf50af",
+  "dry": false,
+  "fit": "e70b108a07d236e92233f815d874250c1ae4b7ae310d843c5e39e1d8423ae7f5",
+  "sources": {
+    "analyze.py": "9f6550a3dd042298b2f4b04a81b9f67d94538c1d0efab4a0bba218cf45b180b3",
+    "evaluate.py": "2464f8d82002aa4e5dea766f036089f90ecfc9bc76f72ee351a862e18fe0cba1",
+    "frozen-inputs.json": "73e5a3f1f8e168f5bd100b0cb6015266ef2ecb124e2c49d9b2b4653aa07e092c",
+    "plan.json": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5"
+  }
+}

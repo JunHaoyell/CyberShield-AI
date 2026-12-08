@@ -15,3 +15,7 @@
 - M001: Label probe sample asymmetry, tiny exact planning as a diagnostic, and fixed-battery negative evidence instead of any claim about state of the art or real-world security.
 - N001: Keep the manuscript private, distinguish simulated outcomes from deployment, no new claims about superiority or novelty, and no external submission inferred.
 - O001: Stop hourly research at scoped sign-off. Preserve same-condition results and synthetic safety limits; no external release or automatic follow-on study.
+
+## P025 严格验收补记
+
+P019 是因 §7 流程缺口产生的唯一一次独立评估电池，不以结果决定复跑；两电池不合并，不再采样。§18 历史不合规不能时光倒流；公开在内部台账中，不能申报为历史 PASS。对外分享、合并或投稿不在本项目授权中。 [当前交付](STRICT_FINAL_DELIVERY.md)。

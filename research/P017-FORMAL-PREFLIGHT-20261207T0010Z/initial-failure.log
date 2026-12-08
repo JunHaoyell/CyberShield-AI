@@ -1,0 +1,92 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 2.3.5 1.17.0
+{"hard_budget_ticks": 5, "horizon": 100, "plan_sha256": "780a95bce697bcc216788adc685498c34e8238ec063d71ec8dce98df3038c1b5", "regimes": 6, "unique_domains": 6, "unique_training_seeds": 24}
+test_detailed_matches_original_view (test_stage.StageTest.test_detailed_matches_original_view) ... ok
+test_dry_not_formal (test_stage.StageTest.test_dry_not_formal) ... ok
+test_dummy_fit_cal_and_tamper (test_stage.StageTest.test_dummy_fit_cal_and_tamper) ... ok
+test_forbidden_id_ood (test_stage.StageTest.test_forbidden_id_ood) ... ok
+test_short_horizon_no_downtime (test_stage.StageTest.test_short_horizon_no_downtime) ... ok
+test_zero_risk_and_fully_false_alert (test_stage.StageTest.test_zero_risk_and_fully_false_alert) ... ok
+test_complete_tape_and_dry_analysis (test_evaluate.TestEvaluation.test_complete_tape_and_dry_analysis) ... ERROR
+test_dry_cannot_serve_formal (test_evaluate.TestEvaluation.test_dry_cannot_serve_formal) ... ERROR
+test_math_fixtures (test_evaluate.TestEvaluation.test_math_fixtures) ... ok
+test_partition_guards (test_evaluate.TestEvaluation.test_partition_guards) ... ok
+test_refuses_wrong_calibration_token_before_creating_output (test_evaluate.TestEvaluation.test_refuses_wrong_calibration_token_before_creating_output) ... ERROR
+test_horizon_cost_and_budget (test_edges.Edges.test_horizon_cost_and_budget) ... ok
+test_infeasibility_background_extension (test_edges.Edges.test_infeasibility_background_extension) ... ok
+test_perfect_observations_and_all_misses (test_edges.Edges.test_perfect_observations_and_all_misses) ... ok
+test_probabilities_exact_two_steps (test_edges.Edges.test_probabilities_exact_two_steps) ... ok
+test_reset_and_key_isolation (test_edges.Edges.test_reset_and_key_isolation) ... ok
+test_uninformative_observation (test_edges.Edges.test_uninformative_observation) ... ok
+test_zero_risk_all_false_alarms (test_edges.Edges.test_zero_risk_all_false_alarms) ... ok
+test_formal_plan_fails_closed (test_preflight.PreflightTests.test_formal_plan_fails_closed) ... ok
+test_registered_rates_normalize_joint_kernel_exactly (test_preflight.PreflightTests.test_registered_rates_normalize_joint_kernel_exactly) ... ok
+test_six_regime_metric_invariants_on_dev_only (test_preflight.PreflightTests.test_six_regime_metric_invariants_on_dev_only) ... ok
+test_tape_errors_before_any_simulation (test_preflight.PreflightTests.test_tape_errors_before_any_simulation) ... ok
+
+======================================================================
+ERROR: test_complete_tape_and_dry_analysis (test_evaluate.TestEvaluation.test_complete_tape_and_dry_analysis)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cs-p017/test_evaluate.py", line 37, in test_complete_tape_and_dry_analysis
+    score(out,*self.args(),True)
+               ^^^^^^^^^^^
+  File "/tmp/cs-p017/test_evaluate.py", line 12, in args
+    return f,c,digest(f/"seal.json"),digest(c/"seal.json")
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cs-p017/stage.py", line 22, in digest
+    def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+                                         ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/cs-p017/fit-one/seal.json'
+
+======================================================================
+ERROR: test_dry_cannot_serve_formal (test_evaluate.TestEvaluation.test_dry_cannot_serve_formal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cs-p017/test_evaluate.py", line 25, in test_dry_cannot_serve_formal
+    with self.assertRaisesRegex(ValueError,"non-precommitted"):verified(*self.args(),False,None)
+                                                                         ^^^^^^^^^^^
+  File "/tmp/cs-p017/test_evaluate.py", line 12, in args
+    return f,c,digest(f/"seal.json"),digest(c/"seal.json")
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cs-p017/stage.py", line 22, in digest
+    def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+                                         ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/cs-p017/fit-one/seal.json'
+
+======================================================================
+ERROR: test_refuses_wrong_calibration_token_before_creating_output (test_evaluate.TestEvaluation.test_refuses_wrong_calibration_token_before_creating_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cs-p017/test_evaluate.py", line 28, in test_refuses_wrong_calibration_token_before_creating_output
+    f,c,tf,tc=self.args()
+              ^^^^^^^^^^^
+  File "/tmp/cs-p017/test_evaluate.py", line 12, in args
+    return f,c,digest(f/"seal.json"),digest(c/"seal.json")
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cs-p017/stage.py", line 22, in digest
+    def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+                                         ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/cs-p017/fit-one/seal.json'
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.008s
+
+FAILED (errors=3)

@@ -1,0 +1,23 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 2.3.5
+test_detailed_matches_original_view (test_stage.StageTest.test_detailed_matches_original_view) ... ok
+test_dry_not_formal (test_stage.StageTest.test_dry_not_formal) ... ok
+test_dummy_fit_cal_and_tamper (test_stage.StageTest.test_dummy_fit_cal_and_tamper) ... ok
+test_forbidden_id_ood (test_stage.StageTest.test_forbidden_id_ood) ... ok
+test_short_horizon_no_downtime (test_stage.StageTest.test_short_horizon_no_downtime) ... ok
+test_zero_risk_and_fully_false_alert (test_stage.StageTest.test_zero_risk_and_fully_false_alert) ... ok
+test_horizon_cost_and_budget (test_edges.Edges.test_horizon_cost_and_budget) ... ok
+test_infeasibility_background_extension (test_edges.Edges.test_infeasibility_background_extension) ... ok
+test_perfect_observations_and_all_misses (test_edges.Edges.test_perfect_observations_and_all_misses) ... ok
+test_probabilities_exact_two_steps (test_edges.Edges.test_probabilities_exact_two_steps) ... ok
+test_reset_and_key_isolation (test_edges.Edges.test_reset_and_key_isolation) ... ok
+test_uninformative_observation (test_edges.Edges.test_uninformative_observation) ... ok
+test_zero_risk_all_false_alarms (test_edges.Edges.test_zero_risk_all_false_alarms) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.028s
+
+OK
+H=100 Q=[100, 0, 0, 0, 0, 100, 0, 100] actor=[100, 0, 0, 0, 0, 100, 0, 100] base=[100, 0, 0]
+H=10000 Q=[10000, 0, 0, 0, 0, 10000, 0, 10000] actor=[10000, 0, 0, 0, 0, 10000, 0, 10000] base=[10000, 0, 0]
+H=32767 Q=[32767, 0, 0, 0, 0, 32767, 0, 32767] actor=[32767, 0, 0, 0, 0, 32767, 0, 32767] base=[32767, 0, 0]
+H=32768 Q=[32768, 0, 0, 0, 0, -32768, 0, -32768] actor=[32768, 0, 0, 0, 0, -32768, 0, -32768] base=[-32768, 0, 0]

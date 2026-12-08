@@ -1,0 +1,2 @@
+# Raw evidence
+Read [P013 results and raw part instructions](../../../../P013-FORMAL-RESULTS-20261206T2010Z/REPORT.md), [P019 raw archive/re-analysis](../../../../P019-S07-FORMAL-VERIFY-20261207T0210Z/REPLAY.md), and [P020 development data](../../../../P020-ACTOR-DEV-ABLATION-20261207T0310Z/REPORT.md). Read and validate the per-part hash lists in those folders; do not rely on physical copies in the staging bundle. The two formal archives were retained separately. Use a fresh path for analysis output.

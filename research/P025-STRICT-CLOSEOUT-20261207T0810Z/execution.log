@@ -1,0 +1,8 @@
+Manifest: 49 files passed Git blob SHA-1 and SHA-256; 2 separately restored wrappers.
+Command: python3 closeout_audit.py
+Exit 0
+Static source checks: 24 Python files, 4 shell scripts, 1 JS file
+Imports: ablate, actor, analyze, argparse, collections, copy, csv, dataclasses, evaluate, fractions, gzip, hashlib, itertools, json, math, mix_exact, numpy, pathlib, preflight, re, resource, rl, scipy, shutil, source_sim, stage, statistics, subprocess, sys, tempfile, time, unittest
+Seed table checks: 288 rows, 12 groups, both separate batteries; ID Holm all 1.000
+Commands in staged bench/: sha256sum -c source.sha256; sha256sum -c tuning-sources.sha256; bash run.sh; python3 guarded.py check
+Exit 0; see dry-run.log

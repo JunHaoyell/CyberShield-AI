@@ -1,0 +1,129 @@
+{
+  "diagnosticTapesPerScenario": 96,
+  "seedBase": 222300000,
+  "guardMinActionVisits": 4,
+  "exactModelReplay": [
+    {
+      "fit": 125071,
+      "states": 797,
+      "training_decisions": 38400
+    },
+    {
+      "fit": 125073,
+      "states": 802,
+      "training_decisions": 38400
+    },
+    {
+      "fit": 125077,
+      "states": 747,
+      "training_decisions": 38400
+    },
+    {
+      "fit": 125079,
+      "states": 764,
+      "training_decisions": 38400
+    },
+    {
+      "fit": 125081,
+      "states": 800,
+      "training_decisions": 38400
+    },
+    {
+      "fit": 125083,
+      "states": 771,
+      "training_decisions": 38400
+    }
+  ],
+  "summary": [
+    {
+      "scenario": "pooled",
+      "rows": 2304,
+      "learnerRisk": 45.21733940972211,
+      "ruleRisk": 39.93332988476564,
+      "guardRisk": 41.52047042534472,
+      "learnerDowntime": 3.849826388888889,
+      "ruleDowntime": 3.800986882533196,
+      "guardDowntime": 3.9076848064716114,
+      "learnerEarly": 2.5321180555555554,
+      "ruleEarly": 1.3842596733145294,
+      "guardEarly": 1.941930932916344,
+      "learnerFirst": 18.688802083333332,
+      "ruleFirst": 28.726235087442586,
+      "supportGap": 0.4273570324574961,
+      "optimismGap": 0.021327326874505222,
+      "guardChanges": 7.117152718570172
+    },
+    {
+      "scenario": "balanced",
+      "rows": 576,
+      "learnerRisk": 36.09722222222222,
+      "ruleRisk": 29.8510728061716,
+      "guardRisk": 30.707172298564174,
+      "learnerDowntime": 4.098958333333333,
+      "ruleDowntime": 4.065472064850544,
+      "guardDowntime": 4.169068259134267,
+      "learnerEarly": 2.3333333333333335,
+      "ruleEarly": 1.0786540367513142,
+      "guardEarly": 1.4939688136183449,
+      "learnerFirst": 18.895833333333332,
+      "ruleFirst": 26.176658932015318,
+      "supportGap": 0.4473885072511177,
+      "optimismGap": 0.027041762076109477,
+      "guardChanges": 12.047040742526521
+    },
+    {
+      "scenario": "weighted",
+      "rows": 576,
+      "learnerRisk": 51.22673611111115,
+      "ruleRisk": 43.91584370877311,
+      "guardRisk": 47.103095431141895,
+      "learnerDowntime": 4.354166666666667,
+      "ruleDowntime": 4.280084652594542,
+      "guardDowntime": 4.422986523380232,
+      "learnerEarly": 2.9947916666666665,
+      "ruleEarly": 1.8249058652154782,
+      "guardEarly": 2.7502111734095593,
+      "learnerFirst": 10.605902777777779,
+      "ruleFirst": 23.733336081794167,
+      "supportGap": 0.3852177155404566,
+      "optimismGap": 0.027095330819903053,
+      "guardChanges": 4.9339620437555
+    },
+    {
+      "scenario": "persistent_long",
+      "rows": 576,
+      "learnerRisk": 47.100000000000044,
+      "ruleRisk": 41.767708333333324,
+      "guardRisk": 43.56927579365084,
+      "learnerDowntime": 3.7152777777777777,
+      "ruleDowntime": 3.679166666666669,
+      "guardDowntime": 3.7482142857142926,
+      "learnerEarly": 2.592013888888889,
+      "ruleEarly": 1.6607638888888812,
+      "guardEarly": 1.898015873015872,
+      "learnerFirst": 12.755208333333334,
+      "ruleFirst": 25.19565972222224,
+      "supportGap": 0.29855900916994166,
+      "optimismGap": 0.025544837441943552,
+      "guardChanges": 3.826413690476193
+    },
+    {
+      "scenario": "noisy",
+      "rows": 576,
+      "learnerRisk": 46.44539930555558,
+      "ruleRisk": 44.198694690784556,
+      "guardRisk": 44.70233817802177,
+      "learnerDowntime": 3.2309027777777777,
+      "ruleDowntime": 3.179224146021028,
+      "guardDowntime": 3.2904701576576625,
+      "learnerEarly": 2.2083333333333335,
+      "ruleEarly": 0.9727149024024002,
+      "guardEarly": 1.6255278716216193,
+      "learnerFirst": 32.498263888888886,
+      "ruleFirst": 39.799285613738725,
+      "supportGap": 0.4971590909090909,
+      "optimismGap": 0.011576040781648258,
+      "guardChanges": 7.661194397522525
+    }
+  ]
+}

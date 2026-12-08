@@ -1,0 +1,3889 @@
+{
+  "cfgs": [
+    {
+      "id": "independent/blind/w0",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "independent/blind/w1",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "independent/balanced/w0",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "independent/balanced/w1",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "independent/imbalanced/w0",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "independent/imbalanced/w1",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "independent/precise/w0",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "independent/precise/w1",
+      "b": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "common/blind/w0",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "common/blind/w1",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "common/balanced/w0",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "common/balanced/w1",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "common/imbalanced/w0",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "common/imbalanced/w1",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "common/precise/w0",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "common/precise/w1",
+      "b": [
+        0.44,
+        0.06,
+        0.06,
+        0.44
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "exclusive/blind/w0",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "exclusive/blind/w1",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "exclusive/balanced/w0",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "exclusive/balanced/w1",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "exclusive/imbalanced/w0",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "exclusive/imbalanced/w1",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "exclusive/precise/w0",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "exclusive/precise/w1",
+      "b": [
+        0.05,
+        0.45,
+        0.45,
+        0.05
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "unequal/blind/w0",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "unequal/blind/w1",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "unequal/balanced/w0",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "unequal/balanced/w1",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "unequal/imbalanced/w0",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "unequal/imbalanced/w1",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "unequal/precise/w0",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "unequal/precise/w1",
+      "b": [
+        0.27,
+        0.46,
+        0.1,
+        0.17
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "rare_shared/blind/w0",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "rare_shared/blind/w1",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.5,
+        0.5
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "rare_shared/balanced/w0",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "rare_shared/balanced/w1",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.8,
+        0.8
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "rare_shared/imbalanced/w0",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "rare_shared/imbalanced/w1",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        0.63,
+        0.91
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    },
+    {
+      "id": "rare_shared/precise/w0",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "rare_shared/precise/w1",
+      "b": [
+        0.76,
+        0.04,
+        0.04,
+        0.16
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "w": [
+        1.55,
+        0.8
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "cfg": "independent/blind/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/blind/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/balanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.35,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.35,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.35,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.35,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.35,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.295,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.295,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.295,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/balanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/balanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.295,
+      "mean_sensing": 2,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "forced:01",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.295,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.295,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.295,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.295,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.295,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.295,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.361375,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.36137499999999995,
+      "matched_rule_gap": -5.551115123125783e-17,
+      "mixture": {
+        "risk": 0.36137499999999995,
+        "low": "forced:",
+        "high": "fixed-stop:10:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.361375,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.36137499999999995,
+      "matched_rule_gap": -5.551115123125783e-17,
+      "mixture": {
+        "risk": 0.36137499999999995,
+        "low": "forced:",
+        "high": "fixed-stop:10:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/imbalanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "independent/precise/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.25,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.25,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.25,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.25,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.25,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.25,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.25,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.25,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.25,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.25,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.25,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.25,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.25,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.25,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.25,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.2,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.2,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.2,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.2,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "independent/precise/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.2,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/blind/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/blind/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.464,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.464,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.464,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/balanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.464,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.464,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.464,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/balanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.464,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.464,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.464,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/balanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.3862,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.3862,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.3862,
+        "low": "forced:",
+        "high": "fixed-stop:00:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/balanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/balanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.4508,
+      "mean_sensing": 2,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4508,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4508,
+        "low": "forced:",
+        "high": "forced:01",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.45080000000000003,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.45080000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.45080000000000003,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.45080000000000003,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.45080000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.45080000000000003,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/imbalanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/precise/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.44,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.44,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.44,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.44,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.44,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.44,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.44,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.44,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.44,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/precise/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/precise/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.35200000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35200000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35200000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.35200000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35200000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35200000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.35200000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.35200000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.35200000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "common/precise/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "common/precise/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.5,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.5,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.5,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/blind/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.4,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.4,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.4,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.22999999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.22999999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.22999999999999998,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.22999999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.22999999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.22999999999999998,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.22999999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.22999999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.22999999999999998,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.22999999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.22999999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.22999999999999998,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.22999999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.22999999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.22999999999999998,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.19899999999999998,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19899999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19899999999999998,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.19899999999999998,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19899999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19899999999999998,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.19899999999999998,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19899999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19899999999999998,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.19899999999999998,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19899999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19899999999999998,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/balanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.259,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.259,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.259,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.13099999999999995,
+      "mean_sensing": 2,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13099999999999995,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13099999999999995,
+        "low": "forced:",
+        "high": "forced:01",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.13099999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13099999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13099999999999998,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.13099999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13099999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13099999999999998,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.13099999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13099999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13099999999999998,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.13099999999999998,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13099999999999998,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13099999999999998,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.13858749999999997,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13858749999999997,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13858749999999997,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.13858749999999997,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13858749999999997,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13858749999999997,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.13858749999999997,
+      "mean_sensing": 1.5,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13858749999999997,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13858749999999997,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.16929999999999995,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16929999999999995,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16929999999999995,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/imbalanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.16929999999999995,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16929999999999995,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16929999999999995,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.05,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.05,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.05,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.05,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.05,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.05,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.05,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.05,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.05,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.05,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.05,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.05,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.5,
+      "dp_risk": 0.05,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.05,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.05,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.04000000000000001,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.04000000000000001,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.04000000000000001,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.04000000000000001,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.04000000000000001,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.04000000000000001,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.04000000000000001,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.04000000000000001,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.04000000000000001,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.04000000000000001,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.04000000000000001,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.04000000000000001,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "exclusive/precise/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.4,
+      "dp_risk": 0.04000000000000001,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.04000000000000001,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.04000000000000001,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/blind/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/blind/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.2244,
+      "mean_sensing": 1.422,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2244,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2244,
+        "low": "forced:",
+        "high": "fixed-stop:00:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.2244,
+      "mean_sensing": 1.362,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2244,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2244,
+        "low": "forced:",
+        "high": "fixed-stop:10:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.19841999999999999,
+      "mean_sensing": 1.422,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19841999999999999,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19841999999999999,
+        "low": "forced:",
+        "high": "fixed-stop:00:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.19841999999999999,
+      "mean_sensing": 1.422,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.19841999999999999,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.19841999999999999,
+        "low": "forced:",
+        "high": "fixed-stop:00:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/balanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.190916,
+      "mean_sensing": 1.3114,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.190916,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.190916,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.190916,
+      "mean_sensing": 1.3114,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.190916,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.190916,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.190916,
+      "mean_sensing": 1.3114,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.190916,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.190916,
+        "low": "forced:",
+        "high": "greedy:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/imbalanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/precise/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.17000000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.17,
+      "matched_rule_gap": -2.7755575615628914e-17,
+      "mixture": {
+        "risk": 0.17,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.17000000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.17,
+      "matched_rule_gap": -2.7755575615628914e-17,
+      "mixture": {
+        "risk": 0.17,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.17000000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.17,
+      "matched_rule_gap": -2.7755575615628914e-17,
+      "mixture": {
+        "risk": 0.17,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.17000000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.17,
+      "matched_rule_gap": -2.7755575615628914e-17,
+      "mixture": {
+        "risk": 0.17,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.27,
+      "dp_risk": 0.27,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.27,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.27,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "unequal/precise/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.13600000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13600000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13600000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.13600000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13600000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13600000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.13600000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13600000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13600000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.13600000000000004,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.13600000000000004,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.13600000000000004,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "unequal/precise/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.21600000000000003,
+      "dp_risk": 0.21600000000000003,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.21600000000000003,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.21600000000000003,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/blind/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.176,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.176,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.176,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.176,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.176,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.176,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.14679999999999999,
+      "mean_sensing": 1.6800000000000002,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.14679999999999999,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.14679999999999999,
+        "low": "forced:",
+        "high": "fixed-stop:00:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/balanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.16719999999999996,
+      "mean_sensing": 1.9999999999999998,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16719999999999996,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16719999999999996,
+        "low": "forced:",
+        "high": "forced:01",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.16720000000000002,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16720000000000002,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16720000000000002,
+        "low": "forced:",
+        "high": "forced:1",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/imbalanced/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w0",
+      "penalty": 0,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.16,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w0",
+      "penalty": 0.01,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.16,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w0",
+      "penalty": 0.035,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.16,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w0",
+      "penalty": 0.07,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w0",
+      "penalty": 0.14,
+      "unsensed_risk": 0.2,
+      "dp_risk": 0.2,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.2,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.2,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w1",
+      "penalty": 0,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.128,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.128,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.128,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w1",
+      "penalty": 0.01,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.128,
+      "mean_sensing": 1,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.128,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.128,
+        "low": "forced:",
+        "high": "forced:0",
+        "weight": 1
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w1",
+      "penalty": 0.035,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w1",
+      "penalty": 0.07,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    },
+    {
+      "cfg": "rare_shared/precise/w1",
+      "penalty": 0.14,
+      "unsensed_risk": 0.16,
+      "dp_risk": 0.16,
+      "mean_sensing": 0,
+      "mean_recovery_fraction": 0.05,
+      "matched_rule_risk": 0.16,
+      "matched_rule_gap": 0,
+      "mixture": {
+        "risk": 0.16,
+        "low": "forced:",
+        "high": "forced:",
+        "weight": 0
+      }
+    }
+  ],
+  "optimumVsNoSensing": 93,
+  "strictlyOverMatchedRules": 0,
+  "maxGap": 0
+}

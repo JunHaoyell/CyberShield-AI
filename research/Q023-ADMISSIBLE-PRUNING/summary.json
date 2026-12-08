@@ -1,0 +1,302 @@
+[
+  {
+    "scene": "staggered",
+    "price": 0.25,
+    "episodes": 36,
+    "full": {
+      "moves": 96857,
+      "branches": 23536,
+      "decisions": 2955,
+      "disagree": 49,
+      "proxyRegret": 6.03518391482041,
+      "minSlack": -7.105427357601002e-15,
+      "numPruned": 0,
+      "outerEvaluations": 10793
+    },
+    "pruned": {
+      "moves": 97925,
+      "branches": 22992,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 7789,
+      "outerEvaluations": 3004
+    }
+  },
+  {
+    "scene": "staggered",
+    "price": 0.85,
+    "episodes": 36,
+    "full": {
+      "moves": 101136,
+      "branches": 24448,
+      "decisions": 3079,
+      "disagree": 40,
+      "proxyRegret": 6.150201011681959,
+      "minSlack": -3.552713678800501e-15,
+      "numPruned": 0,
+      "outerEvaluations": 11296
+    },
+    "pruned": {
+      "moves": 102423,
+      "branches": 23968,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 8177,
+      "outerEvaluations": 3119
+    }
+  },
+  {
+    "scene": "staggered",
+    "price": 1.45,
+    "episodes": 36,
+    "full": {
+      "moves": 107874,
+      "branches": 25528,
+      "decisions": 3219,
+      "disagree": 32,
+      "proxyRegret": 4.344338663592017,
+      "minSlack": -1.0658141036401503e-14,
+      "numPruned": 0,
+      "outerEvaluations": 12066
+    },
+    "pruned": {
+      "moves": 109349,
+      "branches": 25056,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 8815,
+      "outerEvaluations": 3251
+    }
+  },
+  {
+    "scene": "overlap",
+    "price": 0.25,
+    "episodes": 36,
+    "full": {
+      "moves": 92517,
+      "branches": 23744,
+      "decisions": 2986,
+      "disagree": 50,
+      "proxyRegret": 7.738228843541104,
+      "minSlack": -7.105427357601002e-15,
+      "numPruned": 0,
+      "outerEvaluations": 10317
+    },
+    "pruned": {
+      "moves": 93713,
+      "branches": 23224,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 7281,
+      "outerEvaluations": 3036
+    }
+  },
+  {
+    "scene": "overlap",
+    "price": 0.85,
+    "episodes": 36,
+    "full": {
+      "moves": 99157,
+      "branches": 25408,
+      "decisions": 3203,
+      "disagree": 44,
+      "proxyRegret": 7.7270918824462616,
+      "minSlack": -7.105427357601002e-15,
+      "numPruned": 0,
+      "outerEvaluations": 11077
+    },
+    "pruned": {
+      "moves": 100556,
+      "branches": 24904,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 7830,
+      "outerEvaluations": 3247
+    }
+  },
+  {
+    "scene": "overlap",
+    "price": 1.45,
+    "episodes": 36,
+    "full": {
+      "moves": 100119,
+      "branches": 25584,
+      "decisions": 3226,
+      "disagree": 42,
+      "proxyRegret": 5.903380540152482,
+      "minSlack": -4.440892098500626e-16,
+      "numPruned": 0,
+      "outerEvaluations": 11191
+    },
+    "pruned": {
+      "moves": 101667,
+      "branches": 25112,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 7923,
+      "outerEvaluations": 3268
+    }
+  },
+  {
+    "scene": "slow_critical",
+    "price": 0.25,
+    "episodes": 36,
+    "full": {
+      "moves": 97088,
+      "branches": 23864,
+      "decisions": 2999,
+      "disagree": 43,
+      "proxyRegret": 2.3926784645922328,
+      "minSlack": 0,
+      "numPruned": 0,
+      "outerEvaluations": 10824
+    },
+    "pruned": {
+      "moves": 97698,
+      "branches": 23184,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 7782,
+      "outerEvaluations": 3042
+    }
+  },
+  {
+    "scene": "slow_critical",
+    "price": 0.85,
+    "episodes": 36,
+    "full": {
+      "moves": 100806,
+      "branches": 24592,
+      "decisions": 3099,
+      "disagree": 39,
+      "proxyRegret": 3.512743178099575,
+      "minSlack": -2.220446049250313e-16,
+      "numPruned": 0,
+      "outerEvaluations": 11262
+    },
+    "pruned": {
+      "moves": 101760,
+      "branches": 23992,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 8124,
+      "outerEvaluations": 3138
+    }
+  },
+  {
+    "scene": "slow_critical",
+    "price": 1.45,
+    "episodes": 36,
+    "full": {
+      "moves": 104633,
+      "branches": 25032,
+      "decisions": 3156,
+      "disagree": 37,
+      "proxyRegret": 4.665308519335893,
+      "minSlack": -2.220446049250313e-16,
+      "numPruned": 0,
+      "outerEvaluations": 11705
+    },
+    "pruned": {
+      "moves": 105898,
+      "branches": 24512,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 8512,
+      "outerEvaluations": 3193
+    }
+  },
+  {
+    "scene": "uncertain",
+    "price": 0.25,
+    "episodes": 36,
+    "full": {
+      "moves": 112604,
+      "branches": 26376,
+      "decisions": 3317,
+      "disagree": 91,
+      "proxyRegret": 19.09730827936459,
+      "minSlack": -2.1316282072803006e-14,
+      "numPruned": 0,
+      "outerEvaluations": 12564
+    },
+    "pruned": {
+      "moves": 115756,
+      "branches": 26312,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 9156,
+      "outerEvaluations": 3408
+    }
+  },
+  {
+    "scene": "uncertain",
+    "price": 0.85,
+    "episodes": 36,
+    "full": {
+      "moves": 118753,
+      "branches": 27632,
+      "decisions": 3490,
+      "disagree": 48,
+      "proxyRegret": 16.676622362765634,
+      "minSlack": -2.1316282072803006e-14,
+      "numPruned": 0,
+      "outerEvaluations": 13305
+    },
+    "pruned": {
+      "moves": 122131,
+      "branches": 27592,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 9767,
+      "outerEvaluations": 3538
+    }
+  },
+  {
+    "scene": "uncertain",
+    "price": 1.45,
+    "episodes": 36,
+    "full": {
+      "moves": 120841,
+      "branches": 27904,
+      "decisions": 3524,
+      "disagree": 33,
+      "proxyRegret": 13.995792227312773,
+      "minSlack": -2.1316282072803006e-14,
+      "numPruned": 0,
+      "outerEvaluations": 13545
+    },
+    "pruned": {
+      "moves": 124302,
+      "branches": 27880,
+      "decisions": 0,
+      "disagree": 0,
+      "proxyRegret": 0,
+      "minSlack": null,
+      "numPruned": 9988,
+      "outerEvaluations": 3557
+    }
+  }
+]

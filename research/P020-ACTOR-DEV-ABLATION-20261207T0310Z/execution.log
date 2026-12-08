@@ -1,0 +1,25 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 2.3.5
+test_bridge_matches_original (test_ablate.Checks.test_bridge_matches_original) ... ok
+test_budget_counts_duration_against_exact_trajectory (test_ablate.Checks.test_budget_counts_duration_against_exact_trajectory) ... ok
+test_orthogonal_no_belief_for_constant_actor (test_ablate.Checks.test_orthogonal_no_belief_for_constant_actor) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.092s
+
+OK
+
+real	0m20.846s
+user	0m20.346s
+sys	0m0.456s
+fit/events.json: OK
+fit/keys.json: OK
+fit/models.gz: OK
+fit/models.json: OK
+fit/raw.gz: OK
+fit/seal.json: OK
+fit/summary.json: OK
+{"blocks": 576, "distinct_dev_keys": 168, "domain": "study-v3-p020-dev-mechanism-only", "episodes": 73728, "paired_full_parity_rows": 18432, "source_fit": "e70b108a07d236e92233f815d874250c1ae4b7ae310d843c5e39e1d8423ae7f5"}
+
+real	0m4.519s
+user	0m4.423s
+sys	0m0.081s

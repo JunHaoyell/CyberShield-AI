@@ -1,0 +1,20 @@
+{
+  "runtime": "hosted V8",
+  "actual_command": "Function(modelSourceSections + ';return run()')() twice before export syntax; compare JSON",
+  "exit": "pass",
+  "tests": [
+    "zero risk and zero downtime",
+    "action changes future weighted risk",
+    "reserve, cooldown and end mask",
+    "zero budget forbids recoveries",
+    "invalid model probability rejected",
+    "invalid action rejected",
+    "Bayes limiting cases and manual calculation",
+    "public observations exclude truth and future",
+    "different tape keys and deterministic reset"
+  ],
+  "paired_development_tapes": 256,
+  "policies": 5,
+  "episodes_scored": 1280,
+  "formal_trajectories": 0
+}

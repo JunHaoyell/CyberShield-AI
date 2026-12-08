@@ -1,0 +1,5 @@
+{"batches": 24, "counts": {"adaptive_rules": {"learn": 0, "probe": 0, "val": 9216}, "fixed_q": {"learn": 46080, "probe": 0, "val": 9216}, "greedy_probe_q": {"learn": 18432, "probe": 27648, "val": 9216}, "shielded_actor": {"learn": 46080, "probe": 0, "val": 9216}}, "mode": "tune", "rng_keys": {"learn": 435, "probe": 288, "val": 45}, "scores_risk_down_index_param": {"adaptive_rules": [[121747, 10609, 0, "belief:0.70:0.25"], [121322, 10617, 1, "belief:0.70:0.50"], [121354, 10472, 2, "belief:0.80:0.25"], [121314, 10490, 3, "belief:0.80:0.50"]], "fixed_q": [[124898, 10778, 0, 0.25], [125617, 9170, 1, 0.5], [126231, 9543, 2, 1.0], [125309, 9883, 3, 2.0]], "greedy_probe_q": [[124998, 10236, 0, 0.125], [124843, 10449, 1, 0.25], [126384, 9153, 2, 0.5], [126847, 9252, 3, 1.0]], "shielded_actor": [[125899, 10042, 0, 0.015], [125673, 9989, 1, 0.03], [125222, 9850, 2, 0.06], [125026, 10513, 3, 0.12]]}, "selected": {"adaptive_rules": "belief:0.80:0.50", "fixed_q": 0.25, "greedy_probe_q": 0.25, "shielded_actor": 0.12}, "trajectory_rows": 175104, "validation_per_block": 256}
+
+real	0m8.961s
+user	0m8.763s
+sys	0m0.174s

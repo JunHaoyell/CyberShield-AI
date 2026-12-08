@@ -1,0 +1,33 @@
+{
+  "snapshot": "3da68a5c5ff183c3fdb1151a6c5967bb240af20f",
+  "files": {
+    "p13": {
+      "path": "research/P013-FORMAL-RESULTS-20261206T2010Z/audit.json",
+      "blob": "9973877614b22ed72390637c2232198c85b366ba"
+    },
+    "p19": {
+      "path": "research/P019-S07-FORMAL-VERIFY-20261207T0210Z/audit.json",
+      "blob": "f304281c1690c8b20336806a631cfff400ae924a"
+    },
+    "p20": {
+      "path": "research/P020-ACTOR-DEV-ABLATION-20261207T0310Z/summary.json",
+      "blob": "46dcf85f4e3dc2880d93aed9ae3e2f1303bce2aa"
+    },
+    "p14": {
+      "path": "research/P014-CLEAN-REPLAY-20261206T2110Z/diagnostics/summary.json",
+      "blob": "c351174acfe4a77e31a3c103554b0bf00d4ec101"
+    },
+    "l": {
+      "path": "research/L001-STRESS-20261206T0410Z/summary.json",
+      "blob": "663b2ce0d45612bb3f4f1f98e5174b398ef128af"
+    },
+    "plan": {
+      "path": "research/P010-STAGED-DRY-20261206T1710Z/plan.json",
+      "blob": "48a03ad9b67d5dab23496cb9fa5e4a59c626ddfe"
+    },
+    "fair": {
+      "path": "research/P011-FIT-CAL-20261206T1810Z/audit.json",
+      "blob": "511382dccd8784b8f6dbc74ff67adecfcdc4bbd6"
+    }
+  }
+}
