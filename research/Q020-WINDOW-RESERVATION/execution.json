@@ -1,0 +1,19 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', exact saved Q020 study body with console replaced by return), twice",
+  "attempt_one": "terminated after extended execution with no result; repeated calculation replaced with backward cache",
+  "checks": [
+    "deterministic event order agrees with complete simulation",
+    "one-step recovery under perfect observations matches hand sum",
+    "reserve without opportunity penalty agrees with direct benefit calculation"
+  ],
+  "identical": true,
+  "elapsed_ms_two_runs": 28289,
+  "episodes_per_run": 6528,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "parent": "d166d9ded71f5fe2d134f7b51330cc70995c0cf3",
+  "q019_blob": "1cc1064b22edf421b4a9886721b1eaebc1480ca6",
+  "q009_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}
