@@ -1,0 +1,332 @@
+{
+  "horizon": 100,
+  "budget": 5,
+  "matched": [
+    {
+      "scene": "staggered",
+      "price": 0.25,
+      "calD": 4.208333333333333,
+      "calRisk": 32.44375000000001,
+      "match": [
+        "depth1_0.25",
+        "window_1.35",
+        0.362068965517241
+      ],
+      "dRisk": -2.4581357758620634,
+      "dDown": 0.006824712643678389
+    },
+    {
+      "scene": "staggered",
+      "price": 0.85,
+      "calD": 3.4583333333333335,
+      "calRisk": 32.85208333333334,
+      "match": [
+        "depth1_0.85",
+        "depth1_0.25",
+        0.6428571428571429
+      ],
+      "dRisk": -0.9752976190476178,
+      "dDown": 0.0833333333333333
+    },
+    {
+      "scene": "staggered",
+      "price": 1.45,
+      "calD": 2.7916666666666665,
+      "calRisk": 33.677083333333336,
+      "match": [
+        "depth1_1.45",
+        "depth1_0.85",
+        0.5454545454545447
+      ],
+      "dRisk": -0.7383522727272728,
+      "dDown": 0.08143939393939428
+    },
+    {
+      "scene": "overlap",
+      "price": 0.25,
+      "calD": 4,
+      "calRisk": 39.68854166666668,
+      "match": [
+        "depth1_0.25",
+        "instant_0.32",
+        0.22448979591836718
+      ],
+      "dRisk": 0.7739583333333321,
+      "dDown": 0.21981292517006798
+    },
+    {
+      "scene": "overlap",
+      "price": 0.85,
+      "calD": 3.3125,
+      "calRisk": 40.79895833333334,
+      "match": [
+        "depth1_0.85",
+        "depth1_0.25",
+        0.4210526315789474
+      ],
+      "dRisk": 0.6209978070175398,
+      "dDown": 0.3168859649122806
+    },
+    {
+      "scene": "overlap",
+      "price": 1.45,
+      "calD": 3.0208333333333335,
+      "calRisk": 42.225,
+      "match": [
+        "depth1_0.85",
+        "depth1_0.25",
+        0.05263157894736877
+      ],
+      "dRisk": 0.7009320175438615,
+      "dDown": 0.03179824561403497
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.25,
+      "calD": 4.1875,
+      "calRisk": 37.06145833333334,
+      "match": [
+        "depth1_0.25",
+        "window_1.35",
+        0.27083333333333337
+      ],
+      "dRisk": -2.166341145833331,
+      "dDown": 0.06640624999999986
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.85,
+      "calD": 3.4166666666666665,
+      "calRisk": 37.9,
+      "match": [
+        "depth1_1.45",
+        "depth1_0.25",
+        0.6666666666666666
+      ],
+      "dRisk": -0.5961805555555549,
+      "dDown": 1.850371707708594e-17
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1.45,
+      "calD": 2.9166666666666665,
+      "calRisk": 38.52291666666667,
+      "match": [
+        "depth1_1.45",
+        "depth1_0.25",
+        0.3333333333333333
+      ],
+      "dRisk": -0.17673611111111245,
+      "dDown": -0.0625000000000001
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.25,
+      "calD": 4,
+      "calRisk": 48.722916666666656,
+      "match": [
+        "window_2.35",
+        "current_weight_2.35",
+        0.3750000000000001
+      ],
+      "dRisk": 1.4678385416666602,
+      "dDown": -0.2109375
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.85,
+      "calD": 2.7916666666666665,
+      "calRisk": 50.14791666666665,
+      "match": [
+        "depth1_1.45",
+        "instant_0.65",
+        0.7857142857142857
+      ],
+      "dRisk": 0.5071428571428481,
+      "dDown": -0.43303571428571436
+    },
+    {
+      "scene": "uncertain",
+      "price": 1.45,
+      "calD": 2.0833333333333335,
+      "calRisk": 50.82916666666665,
+      "match": [
+        "depth1_1.45",
+        "instant_0.65",
+        0.43877551020408173
+      ],
+      "dRisk": -0.583078231292517,
+      "dDown": -0.1579506802721089
+    }
+  ],
+  "operations": [
+    {
+      "scene": "staggered",
+      "name": "depth1_0.25",
+      "episodes": 96,
+      "actionValues": 31027,
+      "alertBranches": 0
+    },
+    {
+      "scene": "staggered",
+      "name": "depth1_0.85",
+      "episodes": 96,
+      "actionValues": 32310,
+      "alertBranches": 0
+    },
+    {
+      "scene": "staggered",
+      "name": "depth1_1.45",
+      "episodes": 96,
+      "actionValues": 32991,
+      "alertBranches": 0
+    },
+    {
+      "scene": "staggered",
+      "name": "depth2_0.25",
+      "episodes": 96,
+      "actionValues": 264938,
+      "alertBranches": 63928
+    },
+    {
+      "scene": "staggered",
+      "name": "depth2_0.85",
+      "episodes": 96,
+      "actionValues": 273443,
+      "alertBranches": 65520
+    },
+    {
+      "scene": "staggered",
+      "name": "depth2_1.45",
+      "episodes": 96,
+      "actionValues": 287167,
+      "alertBranches": 67888
+    },
+    {
+      "scene": "overlap",
+      "name": "depth1_0.25",
+      "episodes": 96,
+      "actionValues": 31274,
+      "alertBranches": 0
+    },
+    {
+      "scene": "overlap",
+      "name": "depth1_0.85",
+      "episodes": 96,
+      "actionValues": 32473,
+      "alertBranches": 0
+    },
+    {
+      "scene": "overlap",
+      "name": "depth1_1.45",
+      "episodes": 96,
+      "actionValues": 33157,
+      "alertBranches": 0
+    },
+    {
+      "scene": "overlap",
+      "name": "depth2_0.25",
+      "episodes": 96,
+      "actionValues": 261304,
+      "alertBranches": 65984
+    },
+    {
+      "scene": "overlap",
+      "name": "depth2_0.85",
+      "episodes": 96,
+      "actionValues": 272036,
+      "alertBranches": 67816
+    },
+    {
+      "scene": "overlap",
+      "name": "depth2_1.45",
+      "episodes": 96,
+      "actionValues": 283778,
+      "alertBranches": 69864
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth1_0.25",
+      "episodes": 96,
+      "actionValues": 31584,
+      "alertBranches": 0
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth1_0.85",
+      "episodes": 96,
+      "actionValues": 32524,
+      "alertBranches": 0
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth1_1.45",
+      "episodes": 96,
+      "actionValues": 33654,
+      "alertBranches": 0
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth2_0.25",
+      "episodes": 96,
+      "actionValues": 266903,
+      "alertBranches": 66376
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth2_0.85",
+      "episodes": 96,
+      "actionValues": 277868,
+      "alertBranches": 68264
+    },
+    {
+      "scene": "slow_critical",
+      "name": "depth2_1.45",
+      "episodes": 96,
+      "actionValues": 287616,
+      "alertBranches": 69552
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth1_0.25",
+      "episodes": 96,
+      "actionValues": 35892,
+      "alertBranches": 0
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth1_0.85",
+      "episodes": 96,
+      "actionValues": 36508,
+      "alertBranches": 0
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth1_1.45",
+      "episodes": 96,
+      "actionValues": 36947,
+      "alertBranches": 0
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth2_0.25",
+      "episodes": 96,
+      "actionValues": 294087,
+      "alertBranches": 69672
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth2_0.85",
+      "episodes": 96,
+      "actionValues": 307955,
+      "alertBranches": 72040
+    },
+    {
+      "scene": "uncertain",
+      "name": "depth2_1.45",
+      "episodes": 96,
+      "actionValues": 316873,
+      "alertBranches": 73432
+    }
+  ]
+}

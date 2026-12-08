@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', exact saved Q022 study body with return); repeat twice",
+  "identical": true,
+  "milliseconds_two_runs": 64145,
+  "tests": [
+    "two-step receding lookahead matches exact two-step POMDP",
+    "both depths match exact DP with perfect observations",
+    "two-step implementation uses no future realized alerts"
+  ],
+  "episodes": 8832,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "parent": "4153abcb2afdac1577fc93bb9c733aecbd17e4f7",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q021_source_blob": "f82dcba938134f821b7aeae23950f09b38cc3be7",
+  "q009_source_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}
