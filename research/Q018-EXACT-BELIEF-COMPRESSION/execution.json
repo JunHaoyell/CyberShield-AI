@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "actual": "new Function('CFG', exact Q018 study body + ';return runQ018()') twice; compare serialized outputs",
+  "prior": "d93d9d10c5946965087a5c4e8a98deecc229d673",
+  "main": "c2990da43b5b2855aaed403d215f09e92e245212",
+  "q009_blob": "62c19460113f5794bc59fec8484f1a04d65d3073",
+  "q017_source_blob": "f5ec747ee3bb6f5b7bbb02f1773a16e6b24b0df7",
+  "checks": [
+    "probability normalization throughout binary-mode tree",
+    "one-step solution agrees with hand optimization over observed outcome",
+    "identical emissions yield identical policies and risk",
+    "mode reveals at point-mass prior, while prohibitive price gives no action"
+  ],
+  "elapsed_ms_two_runs": 12185,
+  "identical": true,
+  "formal_episodes": 0,
+  "training_seeds": 0
+}
