@@ -4,3 +4,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 
 
 [Q032](Q032-UNIFIED-DEVELOPMENT-BENCHMARK/REPORT.md) ran a common 100-tick/5-tick-cap development benchmark with same nominal information, one-/two-step distribution planners, maximum-duration planner and window rule. 9984 archived simulations; zero cap excesses, seven checks and identical repeat. No RL training/formal input. Next isolate sensor, transition/recovery and duration probability shift on common windows (full factorial); address calibration transfer and compare at matched downtime against distribution_2 before a new learner.
+
+[Q033](Q033-FACTORIAL-CALIBRATION-TRANSFER/REPORT.md) isolated three probability shifts on common windows and common tapes. Compared frozen transfer and downtime-only endpoint reweighting on disjoint inputs; 6 calibration targets unbracketed. 5376 raw runs, identical rerun. Next check multi-endpoint calibration overlap/transfer against strong comparators before training; no formal tests.

@@ -1,0 +1,22 @@
+{
+  "parent": "f991345a0c2367ec61f453ae678319144fc2d29f",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "runtime": "hosted V8",
+  "invocation": "new Function('F','raw', verified Q032 core + Q033 code + return study33(F,raw)) twice",
+  "repeat_identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "3c3e2f58d6b2d09b0bc1a80c4b6af26506c18c8d",
+    "research/Q032-UNIFIED-DEVELOPMENT-BENCHMARK/REPORT.md": "84be217348ca1463832e54ac76ae99c958f49a86",
+    "research/Q032-UNIFIED-DEVELOPMENT-BENCHMARK/study.mjs": "484f2fd00a1c79d68e5a5129dff57ae360f43b5a",
+    "research/Q032-UNIFIED-DEVELOPMENT-BENCHMARK/summary.json": "c36b580b020d9e4c8cb421ceab938d03794f0092",
+    "research/Q032-UNIFIED-DEVELOPMENT-BENCHMARK/execution.json": "0a80e4ba5b162544b5ff1f5fd4575122d760b5d1",
+    "research/Q032-UNIFIED-DEVELOPMENT-BENCHMARK/raw-variable.csv": "9bf0dd5d264e3fb54b5fcaf6cc697d44bd19d22e"
+  },
+  "audit": {
+    "rows": 5376,
+    "groups": 84,
+    "safetyExceeded": 0
+  },
+  "training": 0,
+  "formal": 0
+}

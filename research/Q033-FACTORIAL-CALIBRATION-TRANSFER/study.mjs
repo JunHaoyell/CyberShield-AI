@@ -1,0 +1,453 @@
+import {readFileSync} from "node:fs";
+function uniform(seed){
+ let x=seed>>>0;
+ return ()=>{x=(Math.imul(1664525,x)+1013904223)>>>0;return x/4294967296;};
+}
+function posterior(prior,alert,sens,fp){
+ const p=prior*(alert?sens:1-sens),q=(1-prior)*(alert?fp:1-fp);
+ return p+q>0?p/(p+q):prior;
+}
+const H=100,B=5, S=3;
+const common={p:[.031,.038,.047],stay:[.91,.88,.84],eff:[.91,.86,.88],sens:[.80,.76,.73],fp:[.16,.22,.26],base:[.55,.60,.50]};
+const cases=[
+ {...common,id:"staggered",dur:[1,2,3],cool:[2,1,2],windows:[[18,27,2.5],[42,50,3],[72,79,3.5]]},
+ {...common,id:"overlap",dur:[1,2,3],cool:[1,2,1],windows:[[36,47,3.2],[39,49,4],[44,51,4.4]]},
+ {...common,id:"slow_critical",dur:[1,2,3],cool:[2,1,1],windows:[[46,54,1.2],[46,52,2.2],[46,49,7]]},
+ {...common,id:"uncertain",sens:[.62,.59,.57],fp:[.31,.33,.34],dur:[2,3,1],cool:[1,2,2],windows:[[23,32,4],[51,58,4],[75,82,2.8]]}
+];
+const ck=(p,msg)=>{if(!p)throw Error(msg);};
+function weights(c,t){return c.windows.map(([l,h,v],i)=>c.base[i]+(t>=l&&t<h?v:0));}
+function mass(c,i,z){return c.p[i]+(c.stay[i]-c.p[i])*z;}
+function tape19(seed,n=H){
+ const r=uniform(seed);return Array.from({length:n},()=>Array.from({length:9},()=>r()));
+}
+const allowed=(c,t,n,b,job,lock)=>[true,...c.dur.map(d=>!job&&!lock&&d<=b&&d<=n-t)];
+function episode19(c,U,policy,{initial=[0,0,0],prior=[0,0,0],budget=B,trace=false}={}){
+ ck(Number.isInteger(budget)&&budget>=0&&budget<=B&&U.length>=1&&U.length<=H,"horizon/budget");
+ ck(["p","stay","eff","sens","fp"].every(k=>c[k].length===S&&c[k].every(x=>Number.isFinite(x)&&x>=0&&x<=1)),"probabilities");
+ ck(c.dur.length===S&&c.dur.every(x=>Number.isInteger(x)&&x>=1)&&c.cool.length===S&&c.cool.every(x=>Number.isInteger(x)&&x>=0),"duration");
+ ck(c.base.length===S&&c.base.every(x=>Number.isFinite(x)&&x>=0)&&c.windows.length===S&&c.windows.every(([l,r,v])=>Number.isInteger(l)&&Number.isInteger(r)&&l>=0&&r>l&&Number.isFinite(v)&&v>=0),"weights");
+ let x=initial.slice(),p=prior.slice(),risk=0,spent=0,b=budget,job=null,lock=0,starts=0,finished=0;
+ const log=[];
+ for(let t=0;t<U.length;t++){
+  const u=U[t], w=weights(c,t), alerts=x.map((v,i)=>+(u[i]<(v?c.sens[i]:c.fp[i])));
+  const q=p.map((v,i)=>posterior(v,alerts[i],c.sens[i],c.fp[i]));
+  const mask=allowed(c,t,U.length,b,job,lock);
+  const a=policy({t,remaining:U.length-t,balance:b,alerts,belief:q.slice(),weights:w.slice(),mask:mask.slice(),job:job?{...job}:null,lock},c);
+  ck(Number.isInteger(a)&&a>=0&&a<=S&&mask[a],"illegal action");
+  const idleBefore=!job;
+  if(a){const i=a-1;job={i,left:c.dur[i]};b-=job.left;starts++;}
+  const down=+(job!==null);spent+=down;
+  let completed=0;
+  if(job&&--job.left===0){
+   const i=job.i;
+   if(u[3+i]<c.eff[i])x[i]=0;
+   q[i]*=1-c.eff[i];
+   completed=i+1;finished++;job=null;lock=c.cool[i];
+  }else if(idleBefore&&!a&&lock>0)lock--;
+  const r=x.reduce((s,z,i)=>s+z*w[i],0);risk+=r;
+  if(trace)log.push({t,a,down,completed,r,remainingJobTicks:job?.left??0,lock,b,mask});
+  x=x.map((z,i)=>+(u[6+i]<(z?c.stay[i]:c.p[i])));
+  p=q.map((v,i)=>mass(c,i,v));
+  ck(spent+(job?.left??0)===budget-b&&spent<=budget&&b>=0,"path conservation");
+ }
+ ck(!job&&starts===finished&&spent===budget-b,"terminal accounting");
+ return {risk,downtime:spent,starts,finished,...(trace?{log}:{})};
+}
+function potential(o,c,i,window){
+ const d=c.dur[i],rho=c.stay[i]-c.p[i];let p=o.belief[i];
+ for(let k=1;k<d;k++)p=mass(c,i,p);
+ let benefit=0,impact=p*c.eff[i];
+ for(let k=d-1;k<o.remaining;k++){benefit+=impact*(window?weights(c,o.t+k)[i]:o.weights[i]);impact*=rho;}
+ return benefit;
+}
+const none19=()=>0,fill19=o=>o.mask.findIndex((p,i)=>i>0&&p)>0?o.mask.findIndex((p,i)=>i>0&&p):0;
+function greedy19(kind,th){
+ return (o,c)=>{
+  let best=th,a=0;
+  for(let i=0;i<S;i++)if(o.mask[i+1]){
+   const g=kind==="instant"?o.belief[i]*c.eff[i]*o.weights[i]:potential(o,c,i,kind==="window");
+   const z=g/c.dur[i];if(z>best){best=z;a=i+1;}
+  }
+  return a;
+ };
+}
+
+const latency=[
+ [[1,.65],[2,.35]],[[1,.35],[3,.65]],[[2,.45],[4,.55]]
+];
+const maxD=l=>l[l.length-1][0];
+function sampleD(l,u){let s=0;for(const [d,p] of l){s+=p;if(u<s)return d;}return maxD(l);}
+function tape25(seed,n=H){const r=uniform(seed);return Array.from({length:n},()=>Array.from({length:10},()=>r()));}
+function sim25(c,U,F,{initial=[0,0,0],prior=[0,0,0],budget=B,trace=false}={}){
+ ck(U.length>0&&U.length<=H&&Number.isInteger(budget)&&budget>=0&&budget<=B,"budget/horizon");
+ ck(c.latency.length===S&&c.latency.every(l=>l.length>0&&l.every(([d,p],j)=>Number.isInteger(d)&&d>=1&&(j===0||d>l[j-1][0])&&p>0&&p<=1)&&Math.abs(l.reduce((s,x)=>s+x[1],0)-1)<1e-12),"support law");
+ ck(["p","stay","eff","sens","fp"].every(k=>c[k].length===S&&c[k].every(x=>Number.isFinite(x)&&x>=0&&x<=1)),"probabilities");
+ ck(c.cool.length===S&&c.cool.every(x=>Number.isInteger(x)&&x>=0)&&c.base.length===S&&c.windows.length===S,"cooldown/weights");
+ ck(initial.length===S&&initial.every(x=>x===0||x===1)&&prior.length===S&&prior.every(x=>Number.isFinite(x)&&x>=0&&x<=1),"initial state/prior");
+ let x=initial.slice(),p=prior.slice(),b=budget,spent=0,risk=0,job=null,lock=0,refunds=0,starts=0,finished=0;const log=[];
+ for(let t=0;t<U.length;t++){
+  const u=U[t], w=weights(c,t),al=x.map((v,i)=>+(u[i]<(v?c.sens[i]:c.fp[i]))), q=p.map((v,i)=>posterior(v,al[i],c.sens[i],c.fp[i]));
+  const mask=[true,...c.latency.map(l=>!job&&!lock&&maxD(l)<=b&&maxD(l)<=U.length-t)];
+  const o={t,remaining:U.length-t,balance:b,alerts:al,belief:q.slice(),weights:w.slice(),mask:mask.slice(),job:job?{i:job.i,elapsed:job.age,reserved:job.reserve}:null,lock};
+  const a=F(o,c);
+  ck(Number.isInteger(a)&&a>=0&&a<=S&&mask[a],"illegal action");
+  const idleBefore=!job;
+  if(a){const i=a-1,l=c.latency[i],d=sampleD(l,u[9]);job={i,actual:d,age:0,reserve:maxD(l)};b-=job.reserve;starts++;}
+  const down=+!!job;spent+=down;let completed=0,refund=0;
+  if(job){job.age++;job.reserve--;
+   if(job.age===job.actual){
+    const i=job.i;refund=job.reserve;b+=refund;refunds+=refund;
+    if(u[3+i]<c.eff[i])x[i]=0;
+    q[i]*=1-c.eff[i];completed=i+1;finished++;job=null;lock=c.cool[i];
+   }
+  }else if(idleBefore&&!a&&lock)lock--;
+  const r=x.reduce((s,v,i)=>s+w[i]*v,0);risk+=r;
+  if(trace)log.push({t,a,r,down,completed,refund,lock,b,mask,remainingJobTicks:job?.reserve??0});
+  x=x.map((z,i)=>+(u[6+i]<(z?c.stay[i]:c.p[i])));p=q.map((v,i)=>mass(c,i,v));
+  ck(spent+(job?.reserve??0)===budget-b&&b>=0&&spent<=budget,"conservation");
+ }
+ ck(!job&&starts===finished&&spent===budget-b,"terminal");
+ return {risk,downtime:spent,starts,finished,refunds,...(trace?{log}:{})};
+}
+function policy25(type,price){
+ return (o,c)=>{
+  let action=0,best=0;
+  for(let i=0;i<S;i++)if(o.mask[i+1]){
+   const l=c.latency[i],D=maxD(l);
+   const z=type==="robust"?[[D,1]]:l;
+   let v=0,d=0;
+   for(const [K,prob] of z){
+    let p=o.belief[i];for(let j=1;j<K;j++)p=mass(c,i,p);
+    let q=p*c.eff[i],g=0;for(let j=K-1;j<o.remaining;j++){g+=q*weights(c,o.t+j)[i];q*=c.stay[i]-c.p[i];}
+    v+=prob*g;d+=prob*K;
+   }
+   const score=v-price*d;if(score>best){action=i+1;best=score;}
+  }
+  return action;
+ };
+}
+function hazard(l,age){
+ const total=l.reduce((s,[d,p])=>s+(d>age?p:0),0);
+ ck(total>0,"age outside support");
+ return (l.find(([d])=>d===age+1)?.[1]??0)/total;
+}
+function mask26(c,t,n,b,job,lock){return [true,...c.latency.map(l=>!job&&!lock&&maxD(l)<=b&&maxD(l)<=n-t)];}
+function advance(c,q,b,job,lock,a,w){
+ if(a){job={i:a-1,age:0};b-=maxD(c.latency[a-1]);}
+ const r=x=>x.reduce((s,v,i)=>s+w[i]*v,0),move=p=>p.map((v,i)=>mass(c,i,v));
+ if(!job)return [{prob:1,r:r(q),d:0,p:move(q),b,job:null,lock:Math.max(0,lock-1)}];
+ const i=job.i,l=c.latency[i],h=hazard(l,job.age),age=job.age+1,options=[];
+ if(h>0){
+  const Q=q.slice();Q[i]*=1-c.eff[i];
+  options.push({prob:h,r:r(Q),d:1,p:move(Q),b:b+maxD(l)-age,job:null,lock:c.cool[i]});
+ }
+ if(h<1)options.push({prob:1-h,r:r(q),d:1,p:move(q),b,job:{i,age},lock:0});
+ return options;
+}
+function solve26(c,n,lambda,init,budget,policy=null){
+ function go(t,p,b,job,lock){
+  if(t===n)return [0,0];
+  const pred=p.map((v,i)=>v*c.sens[i]+(1-v)*c.fp[i]),w=weights(c,t),mask=mask26(c,t,n,b,job,lock);let R=0,D=0;
+  for(let y=0;y<8;y++){
+   const al=p.map((_,i)=>(y>>i)&1),prob=pred.reduce((x,v,i)=>x*(al[i]?v:1-v),1);
+   if(!prob)continue;
+   const q=p.map((x,i)=>posterior(x,al[i],c.sens[i],c.fp[i]));
+   const A=policy?[policy({t,balance:b,remaining:n-t,alerts:al,belief:q,weights:w,mask,job,lock},c)]:[0,1,2,3].filter(a=>mask[a]);
+   let best=Infinity,r0=0,d0=0;
+   for(const a of A){
+    let r=0,d=0;
+    for(const z of advance(c,q,b,job,lock,a,w)){
+     const [R1,D1]=go(t+1,z.p,z.b,z.job,z.lock);r+=z.prob*(z.r+R1);d+=z.prob*(z.d+D1);
+    }
+    if(r+lambda*d<best-1e-12){best=r+lambda*d;r0=r;d0=d;}
+   }
+   R+=prob*r0;D+=prob*d0;
+  }
+  return [R,D];
+ }
+ return go(0,init,budget,null,0);
+}
+function plan26(c,n,lambda,depth=1){
+ const slots=[{job:null,lock:0}];
+ for(let lock=1;lock<=Math.max(...c.cool);lock++)slots.push({job:null,lock});
+ for(let i=0;i<3;i++)for(let age=1;age<maxD(c.latency[i]);age++)slots.push({job:{i,age},lock:0});
+ const sk=(j,l)=>j?"j"+j.i+":"+j.age:"l"+l,sz=slots.length,key=new Map(slots.map((s,i)=>[sk(s.job,s.lock),i]));
+ const x=Array.from({length:8},(_,n)=>[0,1,2].map(i=>(n>>i)&1)), V=new Float64Array((n+1)*(B+1)*sz*8);
+ const pos=(t,b,s,k)=>(((t*(B+1)+b)*sz+s)*8+k), W=Array.from({length:n},(_,t)=>weights(c,t));
+ function tail(t,p,b,job,lock){
+  const s=key.get(sk(job,lock));ck(s!==undefined&&b>=0&&b<=B,"tail index");
+  const a=pos(t,b,s,0);
+  return x.reduce((v,j,k)=>v+(j[0]?p[0]:1-p[0])*(j[1]?p[1]:1-p[1])*(j[2]?p[2]:1-p[2])*V[a+k],0);
+ }
+ const value=(t,p,b,job,lock,a)=>advance(c,p,b,job,lock,a,W[t]).reduce((s,z)=>s+z.prob*(z.r+lambda*z.d+tail(t+1,z.p,z.b,z.job,z.lock)),0);
+ for(let t=n-1;t>=0;t--)for(let b=0;b<=B;b++)for(const [s,{job,lock}] of slots.entries()){
+  if(job){const rem=maxD(c.latency[job.i])-job.age;if(rem>n-t||rem+b>B)continue;}
+  const A=mask26(c,t,n,b,job,lock);
+  for(let k=0;k<8;k++)V[pos(t,b,s,k)]=Math.min(...[0,1,2,3].filter(a=>A[a]).map(a=>value(t,x[k],b,job,lock,a)));
+ }
+ function next(t,p,b,job,lock){
+  if(t===n)return 0;
+  const mask=mask26(c,t,n,b,job,lock);
+  if(!mask.slice(1).some(Boolean))return value(t,p,b,job,lock,0);
+  const pred=p.map((v,i)=>v*c.sens[i]+(1-v)*c.fp[i]); let total=0;
+  for(let y=0;y<8;y++){
+   const al=p.map((_,i)=>(y>>i)&1),prob=pred.reduce((z,v,i)=>z*(al[i]?v:1-v),1);
+   if(!prob)continue;
+   const q=p.map((x,i)=>posterior(x,al[i],c.sens[i],c.fp[i]));
+   total+=prob*Math.min(...[0,1,2,3].filter(a=>mask[a]).map(a=>value(t,q,b,job,lock,a)));
+  }
+  return total;
+ }
+ const look=(t,p,b,a)=>depth===1?value(t,p,b,null,0,a):advance(c,p,b,null,0,a,W[t]).reduce((s,z)=>s+z.prob*(z.r+lambda*z.d+next(t+1,z.p,z.b,z.job,z.lock)),0);
+ return {lower:(p,b)=>tail(0,p,b,null,0),policy(o){
+  if(o.job||o.lock)return 0;
+  let a=0,v=look(o.t,o.belief,o.balance,0);
+  for(let i=1;i<=3;i++)if(o.mask[i]){const r=look(o.t,o.belief,o.balance,i);if(r<v-1e-12){a=i;v=r;}}
+  return a;
+ }};
+}
+function unified(c,nom,U,F,{initial=[0,0,0],prior=[0,0,0],budget=B,trace=false}={}){
+ ck(U.length>0&&U.length<=H&&Number.isInteger(budget)&&budget>=0&&budget<=B,"budget/horizon");
+ ck(c.latency.length===S&&c.latency.every(l=>l.length>0&&l.every(([d,p],j)=>Number.isInteger(d)&&d>=1&&(j===0||d>l[j-1][0])&&p>0&&p<=1)&&Math.abs(l.reduce((s,x)=>s+x[1],0)-1)<1e-12),"support law");
+ ck(["p","stay","eff","sens","fp"].every(k=>c[k].length===S&&c[k].every(x=>Number.isFinite(x)&&x>=0&&x<=1)),"probabilities");
+ ck(c.cool.length===S&&c.cool.every(x=>Number.isInteger(x)&&x>=0)&&c.base.length===S&&c.windows.length===S,"cooldown/weights");
+ ck(initial.length===S&&initial.every(x=>x===0||x===1)&&prior.length===S&&prior.every(x=>Number.isFinite(x)&&x>=0&&x<=1),"initial state/prior");
+ validatePair(c,nom);
+ let x=initial.slice(),p=prior.slice(),b=budget,spent=0,risk=0,job=null,lock=0,refunds=0,starts=0,finished=0;const log=[];
+ for(let t=0;t<U.length;t++){
+  const u=U[t], w=weights(c,t),al=x.map((v,i)=>+(u[i]<(v?c.sens[i]:c.fp[i]))), q=p.map((v,i)=>posterior(v,al[i],nom.sens[i],nom.fp[i]));
+  const mask=[true,...c.latency.map(l=>!job&&!lock&&maxD(l)<=b&&maxD(l)<=U.length-t)];
+  const o={t,remaining:U.length-t,balance:b,alerts:al,belief:q.slice(),weights:w.slice(),mask:mask.slice(),job:job?{i:job.i,elapsed:job.age,reserved:job.reserve}:null,lock};
+  const a=F(o);
+  ck(Number.isInteger(a)&&a>=0&&a<=S&&mask[a],"illegal action");
+  const idleBefore=!job;
+  if(a){const i=a-1,l=c.latency[i],d=sampleD(l,u[9]);job={i,actual:d,age:0,reserve:maxD(l)};b-=job.reserve;starts++;}
+  const down=+!!job;spent+=down;let completed=0,refund=0;
+  if(job){job.age++;job.reserve--;
+   if(job.age===job.actual){
+    const i=job.i;refund=job.reserve;b+=refund;refunds+=refund;
+    if(u[3+i]<c.eff[i])x[i]=0;
+    q[i]*=1-nom.eff[i];completed=i+1;finished++;job=null;lock=c.cool[i];
+   }
+  }else if(idleBefore&&!a&&lock)lock--;
+  const r=x.reduce((s,v,i)=>s+w[i]*v,0);risk+=r;
+  if(trace)log.push({t,a,r,down,completed,refund,lock,b,mask,remainingJobTicks:job?.reserve??0});
+  x=x.map((z,i)=>+(u[6+i]<(z?c.stay[i]:c.p[i])));p=q.map((v,i)=>mass(nom,i,v));
+  ck(spent+(job?.reserve??0)===budget-b&&b>=0&&spent<=budget,"conservation");
+ }
+ ck(!job&&starts===finished&&spent===budget-b,"terminal");
+ return {risk,downtime:spent,starts,finished,refunds,...(trace?{log}:{})};
+}
+
+function validatePair(c,m){
+ for(const k of ["base","windows","cool"])ck(JSON.stringify(c[k])===JSON.stringify(m[k]),"public structure mismatch: "+k);
+ ck(m.latency.length===S&&m.latency.every((l,i)=>JSON.stringify(l.map(x=>x[0]))===JSON.stringify(c.latency[i].map(x=>x[0]))&&l.every(([,p])=>p>0&&p<=1)&&Math.abs(l.reduce((s,x)=>s+x[1],0)-1)<1e-12),"nominal support");
+ ck(["p","stay","eff","sens","fp"].every(k=>m[k].length===S&&m[k].every(x=>Number.isFinite(x)&&x>=0&&x<=1)),"nominal probabilities");
+}
+function mix32(x){
+ x=Math.imul(x^(x>>>16),0x21f0aaad);
+ x=Math.imul(x^(x>>>15),0x735a2d97);
+ return (x^(x>>>15))>>>0;
+}
+function input32(split,j,scene){
+ return Array.from({length:H},(_,t)=>Array.from({length:10},(_,i)=>mix32(2000000000+split*100000000+scene*1000000+j*1000+10*t+i)/4294967296));
+}
+const base32={...cases[1],latency};
+const shiftSensor=c=>({...c,sens:[.62,.61,.59],fp:[.29,.28,.31]});
+const shiftProc=c=>({...c,p:[.062,.043,.074],stay:[.94,.92,.89],eff:[.76,.82,.71]});
+const shiftDelay=c=>({...c,latency:c.latency.map(l=>l.map(([d,p],i)=>[d,l[l.length-1-i][1]]))});
+const scenario32=[
+ {id:"fixed",nom:{...cases[0],latency:cases[0].dur.map(d=>[[d,1]])}},
+ {id:"variable",nom:base32},
+ {id:"sensor_shift",nom:base32,truth:shiftSensor(base32)},
+ {id:"process_shift",nom:base32,truth:shiftProc(base32)},
+ {id:"latency_shift",nom:base32,truth:shiftDelay(base32)},
+ {id:"joint",nom:{...cases[2],latency},truth:shiftDelay(shiftProc(shiftSensor({...cases[2],latency})))}
+];
+const methods32=["maximum_1","distribution_1","distribution_2","window_gain"];
+const prices32=[0,1,2,4,7,11,17,28,50,100];
+const avg32=x=>x.reduce((s,v)=>s+v,0)/x.length;
+const near32=(a,b)=>Math.abs(a-b)<1e-9;
+const jsame32=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function checks32(){
+ const passed={};
+ function check(name,fn){passed[name]=fn();ck(passed[name]>0,name);}
+ check("same_truth_replay",()=>{
+  let n=0;
+  for(const {nom} of scenario32)for(let j=0;j<12;j++)for(const mode of ["robust","distribution"]){
+   const U=tape25(91500+j),P=policy25(mode,3);
+   ck(jsame32(unified(nom,nom,U,o=>P(o,nom),{trace:true}),sim25(nom,U,P,{trace:true})),"Q025 exact trace");n++;
+  }
+  return n;
+ });
+ check("legacy_deterministic_limit",()=>{
+  let n=0;for(const c of cases)for(let j=0;j<12;j++){
+   const P=greedy19("window",2),nom={...c,latency:c.dur.map(d=>[[d,1]])},U=tape19(31300+j);
+   const a=episode19(c,U,P,{trace:true}),b=unified(nom,nom,U.map(u=>[...u,.5]),o=>P(o,c),{trace:true});
+   const render=x=>x.log.map(({a,down,completed,r,lock,b,mask,remainingJobTicks})=>[a,down,completed,r,lock,b,mask,remainingJobTicks]);
+   ck(jsame32(render(a),render(b)),"Q019 exact trace");n++;
+  }return n;
+ });
+ check("same_view_under_controlled_hidden_shift",()=>{
+  const U=Array.from({length:6},()=>Array(10).fill(.999)),rec=[];
+  for(const t of [base32,shiftDelay(shiftProc(shiftSensor(base32)))]){
+   const obs=[]; unified(t,base32,U,(...args)=>{
+    ck(args.length===1,"callback contains extra data");const o=args[0];obs.push(o);
+    ck(jsame32(Object.keys(o).sort(),["alerts","balance","belief","job","lock","mask","remaining","t","weights"]),"unexpected fields");
+    ck(o.job===null||jsame32(Object.keys(o.job).sort(),["elapsed","i","reserved"]),"hidden duration");return o.mask[2]?2:0;
+   });rec.push(obs);
+  }
+  ck(jsame32(...rec),"true parameters changed fixed public history");
+  return rec[0].length;
+ });
+ check("support_not_only_max",()=>{
+  let fail=false;try{validatePair(base32,{...base32,latency:base32.latency.map(l=>[[maxD(l),1]])});}catch(e){fail=e.message==="nominal support";}
+  ck(fail,"expected support rejection");return 1;
+ });
+ check("zero_budget_and_end_horizon",()=>{
+  const r=unified(base32,base32,[[.5,.5,.5,.5,.5,.5,.5,.5,.5,.5]],o=>{
+   ck(o.mask.slice(1).every(v=>!v),"action accepted without room"); return 0;
+  },{budget:0,trace:true});ck(r.downtime===0&&r.starts===0,"zero");return 1;
+ });
+ check("disjoint_cal_dev_tapes",()=>{
+  const set=new Set(); for(let split=0;split<2;split++)for(let i=0;i<scenario32.length;i++)for(let j=0;j<48;j++){
+   const k=input32(split,j,i)[0][0]; ck(!set.has(k),"overlap");set.add(k);
+  }return set.size;
+ });
+ check("two_tick_belief_exact_reference",()=>{
+  let n=0;
+  for(const c0 of [cases[0],cases[3]])for(const init of [[.1,.4,.7],[.6,.2,.2]])for(const price of [0,.6,3]){
+   const c={...c0,latency:[[[1,.7],[2,.3]],[[1,.4],[2,.6]],[[1,1]]]};
+   const plan=plan26(c,2,price,2),opt=solve26(c,2,price,init,2),run=solve26(c,2,price,init,2,plan.policy);
+   ck(near32(opt[0]+price*opt[1],run[0]+price*run[1]),"short exact");n++;
+  }return n;
+ });
+ return passed;
+}
+function calibrate32(rows,target){
+ const s=rows.map((ep,i)=>({i,d:avg32(ep.map(x=>x.downtime)),r:avg32(ep.map(x=>x.risk))}));
+ let ans=null;
+ for(const l of s)for(const h of s)if(l.d<=target&&target<=h.d){
+  const w=h.d===l.d?0:(target-l.d)/(h.d-l.d),R=(1-w)*l.r+w*h.r;
+  if(!ans||R<ans.calRisk-1e-12)ans={lo:l.i,hi:h.i,w,calRisk:R,calDowntime:(1-w)*l.d+w*h.d};
+ }
+ ck(ans!==null,"calibration target unbracketed");return ans;
+}
+function run32(){
+ const tests=checks32(),raw=[],selected=[],deltas=[]; const target=2.5;
+ let calCalls=0,devCalls=0;
+ for(const [si,{id,nom,truth=nom}] of scenario32.entries()){
+  const cal=Array.from({length:32},(_,j)=>input32(0,j,si)),dev=Array.from({length:48},(_,j)=>input32(1,j,si));
+  const max={...nom,latency:nom.latency.map(l=>[[maxD(l),1]])};
+  const rs=[];
+  for(const method of methods32){
+   const F=prices32.map(p=>method==="window_gain"?o=>policy25("distribution",p)(o,nom):plan26(method==="maximum_1"?max:nom,H,p,method==="distribution_2"?2:1).policy);
+   const measure=(U,i,split,j)=>{
+    const ep=unified(truth,nom,U,F[i]); ck(ep.downtime<=B&&ep.starts===ep.finished,"episode integrity");
+    raw.push([id,method,split,j,i,prices32[i],ep.risk,ep.downtime,ep.starts,ep.refunds].join(","));return ep;
+   };
+   const all=F.map((_,i)=>cal.map((U,j)=>measure(U,i,"cal",j)));calCalls+=cal.length*F.length;
+   const a=calibrate32(all,target);ck(near32(a.calDowntime,target),"cal match");
+   const vals=dev.map((U,j)=>{
+    const lo=measure(U,a.lo,"dev",j),hi=a.hi===a.lo?lo:measure(U,a.hi,"dev",j);devCalls+=a.hi===a.lo?1:2;
+    return {risk:(1-a.w)*lo.risk+a.w*hi.risk,d:(1-a.w)*lo.downtime+a.w*hi.downtime};
+   });
+   selected.push({id,method,...a,devRisk:avg32(vals.map(x=>x.risk)),devDowntime:avg32(vals.map(x=>x.d))});
+   rs.push(vals);
+  }
+  for(const [i,v] of rs.entries())if(i!==1){
+   const summary=k=>{
+    const d=v.map((x,j)=>x[k]-rs[1][j][k]),mean=avg32(d),se=Math.sqrt(d.reduce((s,x)=>s+(x-mean)**2,0)/(d.length*(d.length-1)));
+    return {mean,se};
+   };
+   deltas.push({id,method:methods32[i],ref:"distribution_1",risk:summary("risk"),downtime:summary("d")});
+  }
+ }
+ return {report:{tests,target,prices:prices32,calCalls,devCalls,formal:0,train:0,over_cap:0,selected,deltas},raw:"scenario,method,split,tape,price_index,price,risk,downtime,start_count,refund_ticks\n"+raw.join("\n")+"\n"};
+}
+
+const M33=["maximum_1","distribution_1","distribution_2"];
+const labels33=["sensor","process","latency"];
+const mods33=[shiftSensor,shiftProc,shiftDelay];
+const C33=48,D33=64,target33=2.5;
+const basis33=(mask,k)=>mask&(1<<k)?1:-1;
+const fact33=(values,bits)=>values.reduce((s,v,mask)=>s+v*labels33.reduce((p,_,j)=>p*(bits&(1<<j)?basis33(mask,j):1),1),0)/4;
+function tape33(s,j){
+ return Array.from({length:H},(_,t)=>Array.from({length:10},(_,i)=>mix32(3180000000+s*100000000+j*1000+10*t+i)/4294967296));
+}
+function stats33(x){
+ const mean=avg32(x);
+ return {mean,se:Math.sqrt(x.reduce((s,v)=>s+(v-mean)**2,0)/(x.length*(x.length-1)))};
+}
+function recovery33(raw,fit){
+ const R=raw.trim().split("\n").slice(1).map(s=>s.split(",")), ans=[];
+ for(const f of fit)for(const [split,N] of [["cal",32],["dev",48]]){
+  const z=i=>{const x=R.filter(r=>r[1]===f.method&&r[2]===split&&Number(r[4])===i);ck(x.length===N,"historical rows");return [avg32(x.map(r=>+r[6])),avg32(x.map(r=>+r[7]))];};
+  const [l,h]=[z(f.lo),z(f.hi)],v=l.map((a,j)=>(1-f.w)*a+f.w*h[j]);
+  ck(near32(v[0],f[split+"Risk"])&&near32(v[1],f[split+"Downtime"]),"historical aggregate mismatch");ans.push([f.method,split]);
+ }
+ return ans.length;
+}
+function study33(fitted,raw){
+ const fit=M33.map(m=>fitted.find(x=>x.id==="variable"&&x.method===m));
+ ck(fit.every(f=>f&&f.w>0&&f.w<1&&f.lo!==f.hi),"frozen choices");
+ const check={prior_reaggregation:recovery33(raw,fit)};
+ const truths=Array.from({length:8},(_,k)=>mods33.reduce((c,f,j)=>k&(1<<j)?f(c):c,base32));
+ for(const [mask,s] of truths.entries()){
+  validatePair(s,base32);
+  const fields=[["sens","fp"],["p","stay","eff"],["latency"]];
+  for(const k of fields.flat())ck(!jsame32(s[k],base32[k])===Boolean(mask&(1<<fields.findIndex(g=>g.includes(k)))),"shift factor mismatch");
+ }
+ check.factor_isolation=8;
+ const dummy=truths.map((_,m)=>7+1.5*basis33(m,1)-3*basis33(m,0)*basis33(m,2));
+ ck(near32(fact33(dummy,2),3)&&near32(fact33(dummy,5),-6)&&near32(fact33(dummy,7),0),"factor contrast");
+ check.known_factor_contrasts=3;
+ const [cal,dev]=[C33,D33].map((N,s)=>Array.from({length:N},(_,j)=>tape33(s,j)));
+ ck(new Set([...cal,...dev].map(U=>U[0][0])).size===C33+D33,"distinct tapes");
+ check.split_keys=C33+D33;
+ const max={...base32,latency:base32.latency.map(l=>[[maxD(l),1]])};
+ const planners=fit.map((f,i)=>[f.lo,f.hi].map(p=>plan26(i===0?max:base32,H,prices32[p],i===2?2:1).policy));
+ const csv=["mask,method,split,tape,endpoint,price,risk,downtime,starts,refunds"], which=["fixed_transfer","reweighted"];
+ const out=[], gaps=[], diffs={}, maxDSeen={d:0};
+ for(const [mask,c] of truths.entries()){
+  const vals=planners.map((P,i)=>{
+   const f=fit[i],run=(U,s,j)=>P.map((p,k)=>{
+    const v=unified(c,base32,U,p);
+    ck(v.downtime<=B&&v.starts===v.finished,"cap");
+    maxDSeen.d=Math.max(maxDSeen.d,v.downtime);
+    csv.push([mask,M33[i],s,j,k,prices32[k===0?f.lo:f.hi],v.risk,v.downtime,v.starts,v.refunds].join(","));
+    return [v.risk,v.downtime];
+   });
+   const C=cal.map((U,j)=>run(U,"cal",j));
+   const [l,h]=[0,1].map(k=>avg32(C.map(x=>x[k][1])));
+   const w=l!==h?(target33-l)/(h-l):l===target33?f.w:null;
+   const rw=w!==null&&w>=0&&w<=1?w:null;
+   if(rw!==null)ck(near32(l+(h-l)*rw,target33),"bad calibration");
+   const E=dev.map((U,j)=>run(U,"dev",j));
+   return [f.w,rw].map((w,k)=>{
+    const ep=w===null?null:E.map(([a,b])=>a.map((v,j)=>(1-w)*v+w*b[j]));
+    out.push({mask,method:M33[i],mode:which[k],calEndpointDowntime:[l,h],w,calDowntime:w===null?null:(1-w)*l+w*h,dev:ep===null?null:[0,1].map(k=>stats33(ep.map(x=>x[k])))});
+    return ep;
+   });
+  });
+  for(const [i,byMode] of vals.entries())if(i!==2){
+   for(const [k,a] of byMode.entries()){
+    const b=vals[2][k],xy=a&&b?a.map((x,j)=>x.map((v,r)=>v-b[j][r])):null;
+    gaps.push({mask,method:M33[i],ref:M33[2],mode:which[k],delta:xy&&[0,1].map(k=>stats33(xy.map(row=>row[k])))});
+    const key=M33[i]+":"+which[k];(diffs[key]??=[]).push(xy);
+   }
+  }
+ }
+ const factorial={};
+ for(const [key,a] of Object.entries(diffs))if(a.every(Boolean)){
+  factorial[key]=Array.from({length:7},(_,j)=>({factors:labels33.filter((_,k)=>(j+1)&(1<<k)),effects:[0,1].map(k=>stats33(dev.map((_,t)=>fact33(a.map(x=>x[t][k]),j+1))))}));
+ }
+ ck(csv.length-1===8*3*2*(C33+D33),"rows");
+ ck(out.length===48&&gaps.length===32,"report shape");
+ check.aggregation_shape=80;
+ return {summary:{checks:check,fit,rawRows:csv.length-1,maxDowntime:maxDSeen.d,formalRuns:0,trainingRuns:0,out,gaps,factorial},csv:csv.join("\n")+"\n"};
+}
+
+const prior = n => readFileSync(new URL("../Q032-UNIFIED-DEVELOPMENT-BENCHMARK/"+n,import.meta.url),"utf8");
+const result=study33(JSON.parse(prior("summary.json")).selected,prior("raw-variable.csv"));console.log(JSON.stringify(result.summary,null,2));console.log(result.csv.trimEnd());

@@ -1,0 +1,1802 @@
+{
+  "checks": {
+    "prior_reaggregation": 6,
+    "factor_isolation": 8,
+    "known_factor_contrasts": 3,
+    "split_keys": 112,
+    "aggregation_shape": 80
+  },
+  "fit": [
+    {
+      "id": "variable",
+      "method": "maximum_1",
+      "lo": 1,
+      "hi": 0,
+      "w": 0.05,
+      "calRisk": 44.46335937499998,
+      "calDowntime": 2.4999999999999996,
+      "devRisk": 42.773281250000004,
+      "devDowntime": 2.2468749999999997
+    },
+    {
+      "id": "variable",
+      "method": "distribution_1",
+      "lo": 3,
+      "hi": 0,
+      "w": 0.4864864864864865,
+      "calRisk": 45.01718749999998,
+      "calDowntime": 2.5,
+      "devRisk": 45.09293355855855,
+      "devDowntime": 2.441441441441443
+    },
+    {
+      "id": "variable",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.8867924528301887,
+      "calRisk": 44.39472287735847,
+      "calDowntime": 2.5,
+      "devRisk": 42.669457547169806,
+      "devDowntime": 2.459512578616352
+    }
+  ],
+  "rawRows": 5376,
+  "maxDowntime": 5,
+  "formalRuns": 0,
+  "trainingRuns": 0,
+  "out": [
+    {
+      "mask": 0,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.2291666666666665,
+        4.25
+      ],
+      "w": 0.05,
+      "calDowntime": 2.330208333333333,
+      "dev": [
+        {
+          "mean": 46.327617187499996,
+          "se": 3.0319978343540317
+        },
+        {
+          "mean": 2.2296875000000003,
+          "se": 0.18126101071509104
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.2291666666666665,
+        4.25
+      ],
+      "w": 0.13402061855670108,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 46.21517396907216,
+          "se": 3.0294414186033425
+        },
+        {
+          "mean": 2.4056056701030926,
+          "se": 0.1674047652082121
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        0.9375,
+        4.270833333333333
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 2.5591216216216215,
+      "dev": [
+        {
+          "mean": 46.26402027027025,
+          "se": 3.0455842058289084
+        },
+        {
+          "mean": 2.5658783783783776,
+          "se": 0.10605910790361851
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        0.9375,
+        4.270833333333333
+      ],
+      "w": 0.46875000000000006,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 46.35214843749999,
+          "se": 3.0488159355952544
+        },
+        {
+          "mean": 2.5087890625,
+          "se": 0.10784850290548452
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.1041666666666667,
+        2.8125
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 2.619103773584906,
+      "dev": [
+        {
+          "mean": 45.72283313679243,
+          "se": 2.9672851948156675
+        },
+        {
+          "mean": 2.365271226415094,
+          "se": 0.1829170122953812
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.1041666666666667,
+        2.8125
+      ],
+      "w": 0.8170731707317073,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 45.88460365853657,
+          "se": 2.9611608509693648
+        },
+        {
+          "mean": 2.272675304878048,
+          "se": 0.17754628200309255
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.5208333333333335,
+        4.229166666666667
+      ],
+      "w": 0.05,
+      "calDowntime": 2.60625,
+      "dev": [
+        {
+          "mean": 47.96898437499999,
+          "se": 2.9095866027078188
+        },
+        {
+          "mean": 2.2640625,
+          "se": 0.16910225121673417
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.5208333333333335,
+        4.229166666666667
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 1,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1,
+        4.4375
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 2.6722972972972974,
+      "dev": [
+        {
+          "mean": 49.22037584459459,
+          "se": 3.1386995242071833
+        },
+        {
+          "mean": 2.598817567567567,
+          "se": 0.08444169429208723
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1,
+        4.4375
+      ],
+      "w": 0.43636363636363634,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 49.40316761363635,
+          "se": 3.143823646489263
+        },
+        {
+          "mean": 2.443750000000002,
+          "se": 0.09027440671714926
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.5416666666666667,
+        2.9166666666666665
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 2.761006289308176,
+      "dev": [
+        {
+          "mean": 47.438517099056604,
+          "se": 3.019838878597867
+        },
+        {
+          "mean": 2.60819575471698,
+          "se": 0.16751147488257756
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.5416666666666667,
+        2.9166666666666665
+      ],
+      "w": 0.696969696969697,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 48.20655776515149,
+          "se": 3.044094950100422
+        },
+        {
+          "mean": 2.3442234848484844,
+          "se": 0.15830068865905014
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        3.7916666666666665,
+        4.520833333333333
+      ],
+      "w": 0.05,
+      "calDowntime": 3.8281249999999996,
+      "dev": [
+        {
+          "mean": 80.17410156249997,
+          "se": 3.4203058110958633
+        },
+        {
+          "mean": 3.599218749999999,
+          "se": 0.13559051197950425
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        3.7916666666666665,
+        4.520833333333333
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 2,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.8333333333333333,
+        4.333333333333333
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 3.0495495495495493,
+      "dev": [
+        {
+          "mean": 83.77757601351347,
+          "se": 3.475762343419141
+        },
+        {
+          "mean": 3.0413851351351333,
+          "se": 0.0979627443846206
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.8333333333333333,
+        4.333333333333333
+      ],
+      "w": 0.2666666666666667,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 85.05218749999995,
+          "se": 3.4773405071935817
+        },
+        {
+          "mean": 2.4437499999999988,
+          "se": 0.13392081841168846
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.2708333333333335,
+        3.8541666666666665
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 3.6749213836477983,
+      "dev": [
+        {
+          "mean": 79.9873378537736,
+          "se": 3.4922118050153874
+        },
+        {
+          "mean": 3.645636792452829,
+          "se": 0.12674448841678707
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.2708333333333335,
+        3.8541666666666665
+      ],
+      "w": 0.14473684210526308,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 84.81533717105263,
+          "se": 3.428229411393254
+        },
+        {
+          "mean": 2.3470394736842097,
+          "se": 0.16621971609105207
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        3.5625,
+        4.375
+      ],
+      "w": 0.05,
+      "calDowntime": 3.603125,
+      "dev": [
+        {
+          "mean": 87.1353125,
+          "se": 3.5522003321308846
+        },
+        {
+          "mean": 3.2734375000000004,
+          "se": 0.14504877715946574
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        3.5625,
+        4.375
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 3,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.7916666666666667,
+        4.375
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 3.0484234234234235,
+      "dev": [
+        {
+          "mean": 89.4745777027027,
+          "se": 3.5850734773999426
+        },
+        {
+          "mean": 2.8458614864864846,
+          "se": 0.08869307700513525
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.7916666666666667,
+        4.375
+      ],
+      "w": 0.27419354838709675,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 91.49301915322579,
+          "se": 3.646352741791182
+        },
+        {
+          "mean": 2.2653729838709684,
+          "se": 0.12070179509233915
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.2291666666666665,
+        3.8333333333333335
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 3.6517295597484276,
+      "dev": [
+        {
+          "mean": 85.25246167452823,
+          "se": 3.371139393859612
+        },
+        {
+          "mean": 3.561910377358489,
+          "se": 0.14137239343073285
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.2291666666666665,
+        3.8333333333333335
+      ],
+      "w": 0.1688311688311689,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 89.39532264610385,
+          "se": 3.354021103150109
+        },
+        {
+          "mean": 2.1708603896103904,
+          "se": 0.16048187323381846
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.3333333333333335,
+        4.208333333333333
+      ],
+      "w": 0.05,
+      "calDowntime": 2.4270833333333335,
+      "dev": [
+        {
+          "mean": 46.78714843749999,
+          "se": 3.2595285469181814
+        },
+        {
+          "mean": 2.2914062500000005,
+          "se": 0.1800178930683747
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.3333333333333335,
+        4.208333333333333
+      ],
+      "w": 0.08888888888888884,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 46.741302083333316,
+          "se": 3.2603061458969194
+        },
+        {
+          "mean": 2.3722222222222213,
+          "se": 0.17326658937467787
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.0416666666666667,
+        4.125
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 2.541666666666667,
+      "dev": [
+        {
+          "mean": 47.525760135135116,
+          "se": 3.2341573414735225
+        },
+        {
+          "mean": 2.557854729729729,
+          "se": 0.09590765905832141
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.0416666666666667,
+        4.125
+      ],
+      "w": 0.47297297297297297,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 47.573004645270245,
+          "se": 3.2356335517725774
+        },
+        {
+          "mean": 2.5141469594594588,
+          "se": 0.09725026610902787
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.125,
+        2.75
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 2.5660377358490565,
+      "dev": [
+        {
+          "mean": 46.04855542452829,
+          "se": 2.9829162804584173
+        },
+        {
+          "mean": 2.594044811320754,
+          "se": 0.18881069104859907
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.125,
+        2.75
+      ],
+      "w": 0.8461538461538461,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 46.16526442307691,
+          "se": 2.9831223061444834
+        },
+        {
+          "mean": 2.5324519230769225,
+          "se": 0.18512458305294927
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.6041666666666665,
+        4.354166666666667
+      ],
+      "w": 0.05,
+      "calDowntime": 2.6916666666666664,
+      "dev": [
+        {
+          "mean": 49.06253906249999,
+          "se": 3.236053129612778
+        },
+        {
+          "mean": 2.4757812499999994,
+          "se": 0.16836188535076485
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.6041666666666665,
+        4.354166666666667
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 5,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.1875,
+        4.416666666666667
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 2.7584459459459465,
+      "dev": [
+        {
+          "mean": 49.94546030405403,
+          "se": 3.3070348680996045
+        },
+        {
+          "mean": 2.709459459459458,
+          "se": 0.094521789718911
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.1875,
+        4.416666666666667
+      ],
+      "w": 0.4064516129032258,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 50.15686491935482,
+          "se": 3.306016137824679
+        },
+        {
+          "mean": 2.469354838709677,
+          "se": 0.10332126842296857
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        1.6875,
+        3.125
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 2.9622641509433962,
+      "dev": [
+        {
+          "mean": 48.658888561320744,
+          "se": 3.1877523607719715
+        },
+        {
+          "mean": 2.710495283018866,
+          "se": 0.166595249679389
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        1.6875,
+        3.125
+      ],
+      "w": 0.5652173913043478,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 49.43644701086955,
+          "se": 3.211100624943409
+        },
+        {
+          "mean": 2.2432065217391304,
+          "se": 0.15061223820434186
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        3.875,
+        4.479166666666667
+      ],
+      "w": 0.05,
+      "calDowntime": 3.9052083333333334,
+      "dev": [
+        {
+          "mean": 81.88878906249998,
+          "se": 3.4175360178982057
+        },
+        {
+          "mean": 3.7531249999999994,
+          "se": 0.13997978081743953
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        3.875,
+        4.479166666666667
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 6,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.1041666666666665,
+        4.4375
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 3.2393018018018016,
+      "dev": [
+        {
+          "mean": 86.93207347972972,
+          "se": 3.7533137321488668
+        },
+        {
+          "mean": 3.1283783783783767,
+          "se": 0.0953138829378083
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.1041666666666665,
+        4.4375
+      ],
+      "w": 0.1696428571428572,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 88.68238699776781,
+          "se": 3.790348957199571
+        },
+        {
+          "mean": 2.2917131696428577,
+          "se": 0.14990390718532284
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.2083333333333335,
+        3.875
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 3.686320754716981,
+      "dev": [
+        {
+          "mean": 82.50159198113205,
+          "se": 3.383762389690437
+        },
+        {
+          "mean": 3.884728773584904,
+          "se": 0.1135292900258836
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.2083333333333335,
+        3.875
+      ],
+      "w": 0.17499999999999993,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 86.57882812499997,
+          "se": 3.5075728663767727
+        },
+        {
+          "mean": 2.472265625000001,
+          "se": 0.15752959888508125
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "maximum_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        3.5625,
+        4.541666666666667
+      ],
+      "w": 0.05,
+      "calDowntime": 3.611458333333333,
+      "dev": [
+        {
+          "mean": 87.00296874999995,
+          "se": 3.6960839300052744
+        },
+        {
+          "mean": 3.4859375000000004,
+          "se": 0.13804217040821945
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "maximum_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        3.5625,
+        4.541666666666667
+      ],
+      "w": null,
+      "calDowntime": null,
+      "dev": null
+    },
+    {
+      "mask": 7,
+      "method": "distribution_1",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.0833333333333335,
+        4.541666666666667
+      ],
+      "w": 0.4864864864864865,
+      "calDowntime": 3.2792792792792795,
+      "dev": [
+        {
+          "mean": 90.24092060810813,
+          "se": 3.7654977319630545
+        },
+        {
+          "mean": 3.0202702702702684,
+          "se": 0.09835039508482289
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "distribution_1",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.0833333333333335,
+        4.541666666666667
+      ],
+      "w": 0.16949152542372875,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 92.54780190677968,
+          "se": 3.838789409276876
+        },
+        {
+          "mean": 2.212923728813559,
+          "se": 0.14729946297825638
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "distribution_2",
+      "mode": "fixed_transfer",
+      "calEndpointDowntime": [
+        2.4791666666666665,
+        3.9583333333333335
+      ],
+      "w": 0.8867924528301887,
+      "calDowntime": 3.790880503144654,
+      "dev": [
+        {
+          "mean": 86.78207547169808,
+          "se": 3.731884896807303
+        },
+        {
+          "mean": 3.527417452830188,
+          "se": 0.13020540902647812
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "distribution_2",
+      "mode": "reweighted",
+      "calEndpointDowntime": [
+        2.4791666666666665,
+        3.9583333333333335
+      ],
+      "w": 0.014084507042253619,
+      "calDowntime": 2.5,
+      "dev": [
+        {
+          "mean": 90.23336267605632,
+          "se": 3.5722475799845252
+        },
+        {
+          "mean": 1.9319982394366202,
+          "se": 0.18117137898880156
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "mask": 0,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.6047840507075467,
+          "se": 0.49600426212831306
+        },
+        {
+          "mean": -0.13558372641509445,
+          "se": 0.09594197263287954
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 0.33057031053557967,
+          "se": 0.4731160205240185
+        },
+        {
+          "mean": 0.1329303652250442,
+          "se": 0.08903329450775384
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.541187133477816,
+          "se": 0.4494503328368849
+        },
+        {
+          "mean": 0.20060715196328405,
+          "se": 0.1510417728827925
+        }
+      ]
+    },
+    {
+      "mask": 0,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 0.4675447789634153,
+          "se": 0.43507374866423326
+        },
+        {
+          "mean": 0.2361137576219515,
+          "se": 0.14177357795188766
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.530467275943395,
+          "se": 1.1170371330830662
+        },
+        {
+          "mean": -0.34413325471698125,
+          "se": 0.11039893921878033
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 1,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 1.7818587455379895,
+          "se": 0.5752336949392048
+        },
+        {
+          "mean": -0.009378187149413603,
+          "se": 0.14557876618959867
+        }
+      ]
+    },
+    {
+      "mask": 1,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 1.1966098484848513,
+          "se": 0.4724401624193637
+        },
+        {
+          "mean": 0.09952651515151506,
+          "se": 0.12700344034402408
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.18676370872641346,
+          "se": 1.4884541368553843
+        },
+        {
+          "mean": -0.046418042452830335,
+          "se": 0.10961773661597018
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 2,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 3.7902381597399235,
+          "se": 1.1356465642764253
+        },
+        {
+          "mean": -0.604251657317695,
+          "se": 0.11764327137896786
+        }
+      ]
+    },
+    {
+      "mask": 2,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 0.23685032894736568,
+          "se": 0.5723302933437274
+        },
+        {
+          "mean": 0.09671052631578973,
+          "se": 0.11416271602310787
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 1.8828508254716918,
+          "se": 1.2569589626401556
+        },
+        {
+          "mean": -0.28847287735849075,
+          "se": 0.11656928923020476
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 3,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 4.222116028174401,
+          "se": 1.1107305947218467
+        },
+        {
+          "mean": -0.7160488908720039,
+          "se": 0.12677144772915783
+        }
+      ]
+    },
+    {
+      "mask": 3,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 2.0976965071219142,
+          "se": 1.1442561843507948
+        },
+        {
+          "mean": 0.09451259426057795,
+          "se": 0.10318639924364326
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.7385930129716982,
+          "se": 0.7919664970705776
+        },
+        {
+          "mean": -0.3026385613207549,
+          "se": 0.10332985595655544
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 0.5760376602564147,
+          "se": 0.7744600856446936
+        },
+        {
+          "mean": -0.16022970085470098,
+          "se": 0.09918078283770657
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 1.4772047106068313,
+          "se": 0.6729779333968262
+        },
+        {
+          "mean": -0.036190081591025006,
+          "se": 0.15801986929434736
+        }
+      ]
+    },
+    {
+      "mask": 4,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 1.407740222193343,
+          "se": 0.651453972225241
+        },
+        {
+          "mean": -0.018304963617463643,
+          "se": 0.152438993266542
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.4036505011792435,
+          "se": 0.576619716068635
+        },
+        {
+          "mean": -0.23471403301886812,
+          "se": 0.09504287145282686
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 5,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 1.2865717427332999,
+          "se": 0.4811606409648098
+        },
+        {
+          "mean": -0.0010358235594085212,
+          "se": 0.13832152405501488
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 0.7204179084852712,
+          "se": 0.44173870347139976
+        },
+        {
+          "mean": 0.22614831697054688,
+          "se": 0.09997491341981748
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": -0.6128029186320801,
+          "se": 1.379721307645929
+        },
+        {
+          "mean": -0.13160377358490594,
+          "se": 0.09986969352378332
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 6,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 4.430481498597658,
+          "se": 1.6654107112606726
+        },
+        {
+          "mean": -0.7563503952065274,
+          "se": 0.12224518270072196
+        }
+      ]
+    },
+    {
+      "mask": 6,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 2.1035588727678602,
+          "se": 1.1206474708493621
+        },
+        {
+          "mean": -0.18055245535714257,
+          "se": 0.11003563469845544
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 0.22089327830188044,
+          "se": 1.2350480957774252
+        },
+        {
+          "mean": -0.04147995283018885,
+          "se": 0.11464856088586867
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "maximum_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": null
+    },
+    {
+      "mask": 7,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "fixed_transfer",
+      "delta": [
+        {
+          "mean": 3.458845136409995,
+          "se": 1.02936347801058
+        },
+        {
+          "mean": -0.5071471825599186,
+          "se": 0.12724307710142616
+        }
+      ]
+    },
+    {
+      "mask": 7,
+      "method": "distribution_1",
+      "ref": "distribution_2",
+      "mode": "reweighted",
+      "delta": [
+        {
+          "mean": 2.3144392307233206,
+          "se": 1.0705198903669875
+        },
+        {
+          "mean": 0.28092548937693923,
+          "se": 0.09316002245252282
+        }
+      ]
+    }
+  ],
+  "factorial": {
+    "maximum_1:fixed_transfer": [
+      {
+        "factors": [
+          "sensor"
+        ],
+        "effects": [
+          {
+            "mean": 0.530131006780658,
+            "se": 1.0168007422131875
+          },
+          {
+            "mean": -0.07313900353773588,
+            "se": 0.09187256858021027
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": -0.14994748673349462,
+            "se": 0.9251383071344615
+          },
+          {
+            "mean": 0.12727373231132072,
+            "se": 0.0764021920717086
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": 0.7347606500589614,
+            "se": 0.777792482400462
+          },
+          {
+            "mean": -0.0028265035377358413,
+            "se": 0.06789719265378974
+          }
+        ]
+      },
+      {
+        "factors": [
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.6136329967570763,
+            "se": 0.7131280450910753
+          },
+          {
+            "mean": 0.026042895047169803,
+            "se": 0.04782332328646586
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.2807541642099052,
+            "se": 0.5074390214641743
+          },
+          {
+            "mean": 0.1521631780660377,
+            "se": 0.04638006618911723
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.6171290905070763,
+            "se": 0.5004188972894827
+          },
+          {
+            "mean": 0.05486070165094342,
+            "se": 0.03298372113662001
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.15044129569575382,
+            "se": 0.43887250658065546
+          },
+          {
+            "mean": 0.013926149764150972,
+            "se": 0.03193107753911325
+          }
+        ]
+      }
+    ],
+    "distribution_1:fixed_transfer": [
+      {
+        "factors": [
+          "sensor"
+        ],
+        "effects": [
+          {
+            "mean": 0.12757003760836436,
+            "se": 0.8129304861576393
+          },
+          {
+            "mean": -0.009356275497195324,
+            "se": 0.08600070823632394
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": 2.7037146226415105,
+            "se": 0.7770405925800817
+          },
+          {
+            "mean": -0.6844502964048957,
+            "se": 0.11495932826005548
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": -0.39744928448495676,
+            "se": 0.6136320331036362
+          },
+          {
+            "mean": 0.07805926504334526,
+            "se": 0.0701296933872452
+          }
+        ]
+      },
+      {
+        "factors": [
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": 0.07942575535441335,
+            "se": 0.5699982431443544
+          },
+          {
+            "mean": -0.04291297488526267,
+            "se": 0.056700450015170406
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.7087047026389607,
+            "se": 0.44638398239723653
+          },
+          {
+            "mean": 0.15153501083630808,
+            "se": 0.04472512444004066
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.14093953180774926,
+            "se": 0.3993152262869093
+          },
+          {
+            "mean": 0.07131446009688937,
+            "se": 0.040339584440388855
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": 0.006947587327891663,
+            "se": 0.38787722069846947
+          },
+          {
+            "mean": 0.02896521226415097,
+            "se": 0.03407671415113366
+          }
+        ]
+      }
+    ],
+    "distribution_1:reweighted": [
+      {
+        "factors": [
+          "sensor"
+        ],
+        "effects": [
+          {
+            "mean": 0.5283673229858432,
+            "se": 0.6218668164280662
+          },
+          {
+            "mean": 0.14178651269911088,
+            "se": 0.08673907441135852
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": 0.7400580453583947,
+            "se": 0.6762566801051092
+          },
+          {
+            "mean": -0.06297186788259639,
+            "se": 0.10997862624519494
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process"
+        ],
+        "effects": [
+          {
+            "mean": 0.5074959450791611,
+            "se": 0.5344148045114835
+          },
+          {
+            "mean": 0.08785349364032394,
+            "se": 0.06662345290819789
+          }
+        ]
+      },
+      {
+        "factors": [
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": 0.6368636926630624,
+            "se": 0.4026535044874288
+          },
+          {
+            "mean": -0.05466175149423853,
+            "se": 0.052150446094777494
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.7665883008621489,
+            "se": 0.29488029475790273
+          },
+          {
+            "mean": 0.2111790999619351,
+            "se": 0.04446461364020358
+          }
+        ]
+      },
+      {
+        "factors": [
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": 0.4048619410478882,
+            "se": 0.37871224478082977
+          },
+          {
+            "mean": 0.009236708215953092,
+            "se": 0.027910548455187763
+          }
+        ]
+      },
+      {
+        "factors": [
+          "sensor",
+          "process",
+          "latency"
+        ],
+        "effects": [
+          {
+            "mean": -0.058394609247394855,
+            "se": 0.27803042508962517
+          },
+          {
+            "mean": 0.020658838432711622,
+            "se": 0.03338274275660304
+          }
+        ]
+      }
+    ]
+  }
+}
