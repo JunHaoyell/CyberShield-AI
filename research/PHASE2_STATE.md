@@ -1,3 +1,6 @@
 # CyberShield AI Phase II
 
 Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEILING/PHASE2.md) · [Q030](Q030-LOAD-BELIEF-PLANNING/REPORT.md) · [Q031 feasibility audit](Q031-PHASE2-FEASIBILITY-AUDIT/REPORT.md). Audit rechecked all 30 reports and selected raw comparisons; learned pilots worse, stronger delayed recovery planners are nonlearning baselines, and no formal candidate is justified. Next implement a unified 100-tick development benchmark and verifier for delay, service windows, and declared model misspecification, with strong deterministic and distribution-aware same-information planners. Preserve Phase I and untouched confirmation data.
+
+
+[Q032](Q032-UNIFIED-DEVELOPMENT-BENCHMARK/REPORT.md) ran a common 100-tick/5-tick-cap development benchmark with same nominal information, one-/two-step distribution planners, maximum-duration planner and window rule. 9984 archived simulations; zero cap excesses, seven checks and identical repeat. No RL training/formal input. Next isolate sensor, transition/recovery and duration probability shift on common windows (full factorial); address calibration transfer and compare at matched downtime against distribution_2 before a new learner.

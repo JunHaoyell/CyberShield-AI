@@ -1,0 +1,26 @@
+{
+  "runtime": "hosted V8 isolate",
+  "invocation": "new Function(source + '\\nreturn run32();')() executed twice; independent raw CSV reaggregation",
+  "repeat_identical": true,
+  "parent": "029772e15ea772e2e86044209edb18f17c76725c",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "inputs": {
+    "research/PHASE2_STATE.md": "dab7df90a7e33c1e717bcfed9e20c1004d3dbae0",
+    "research/Q031-PHASE2-FEASIBILITY-AUDIT/REPORT.md": "6a98b5081013196fc69c6e695433c0e9d5f9abbb",
+    "research/Q031-PHASE2-FEASIBILITY-AUDIT/audit.mjs": "6c1be15022fa92b37306bbd2b62028bd7841d05d",
+    "research/Q031-PHASE2-FEASIBILITY-AUDIT/numeric-audit.json": "7212c61afe604921055b691390b0fb7c0a366a9f",
+    "research/Q031-PHASE2-FEASIBILITY-AUDIT/execution.json": "27f94bf56d98a90eae4d1308ec52bd3f8b4d924a",
+    "research/Q025-BOUNDED-RECOVERY-LATENCY/study.mjs": "a361b1a0868f5caf7f859f7e056909858f5428f2",
+    "research/Q026-LATENCY-AWARE-PLANNING/study.mjs": "82abc385b69f6590354cfd10b658dae69decef79",
+    "research/Q009-MULTISTEP-RECOVERY-FIXTURE/model.mjs": "62c19460113f5794bc59fec8484f1a04d65d3073",
+    "research/Q019-DELAYED-RECOVERY-FIXTURE/study.mjs": "1cc1064b22edf421b4a9886721b1eaebc1480ca6"
+  },
+  "audit": {
+    "rows": 9984,
+    "aggregateChecks": 48,
+    "maxDowntime": 5,
+    "excess": 0
+  },
+  "formal_runs": 0,
+  "training_runs": 0
+}

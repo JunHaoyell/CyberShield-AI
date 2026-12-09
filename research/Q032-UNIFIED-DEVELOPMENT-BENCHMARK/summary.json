@@ -1,0 +1,531 @@
+{
+  "tests": {
+    "same_truth_replay": 144,
+    "legacy_deterministic_limit": 48,
+    "same_view_under_controlled_hidden_shift": 6,
+    "support_not_only_max": 1,
+    "zero_budget_and_end_horizon": 1,
+    "disjoint_cal_dev_tapes": 576,
+    "two_tick_belief_exact_reference": 12
+  },
+  "target": 2.5,
+  "prices": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    11,
+    17,
+    28,
+    50,
+    100
+  ],
+  "calCalls": 7680,
+  "devCalls": 2304,
+  "formal": 0,
+  "train": 0,
+  "over_cap": 0,
+  "selected": [
+    {
+      "id": "fixed",
+      "method": "maximum_1",
+      "lo": 2,
+      "hi": 1,
+      "w": 0.52,
+      "calRisk": 37.0775625,
+      "calDowntime": 2.5,
+      "devRisk": 36.266083333333334,
+      "devDowntime": 2.8475
+    },
+    {
+      "id": "fixed",
+      "method": "distribution_1",
+      "lo": 2,
+      "hi": 1,
+      "w": 0.52,
+      "calRisk": 37.0775625,
+      "calDowntime": 2.5,
+      "devRisk": 36.266083333333334,
+      "devDowntime": 2.8475
+    },
+    {
+      "id": "fixed",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.9818181818181818,
+      "calRisk": 37.312045454545455,
+      "calDowntime": 2.5,
+      "devRisk": 35.85513257575759,
+      "devDowntime": 2.901515151515152
+    },
+    {
+      "id": "fixed",
+      "method": "window_gain",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.17894736842105263,
+      "calRisk": 39.946562500000006,
+      "calDowntime": 2.5,
+      "devRisk": 39.43309210526316,
+      "devDowntime": 2.5114035087719295
+    },
+    {
+      "id": "variable",
+      "method": "maximum_1",
+      "lo": 1,
+      "hi": 0,
+      "w": 0.05,
+      "calRisk": 44.46335937499998,
+      "calDowntime": 2.4999999999999996,
+      "devRisk": 42.773281250000004,
+      "devDowntime": 2.2468749999999997
+    },
+    {
+      "id": "variable",
+      "method": "distribution_1",
+      "lo": 3,
+      "hi": 0,
+      "w": 0.4864864864864865,
+      "calRisk": 45.01718749999998,
+      "calDowntime": 2.5,
+      "devRisk": 45.09293355855855,
+      "devDowntime": 2.441441441441443
+    },
+    {
+      "id": "variable",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.8867924528301887,
+      "calRisk": 44.39472287735847,
+      "calDowntime": 2.5,
+      "devRisk": 42.669457547169806,
+      "devDowntime": 2.459512578616352
+    },
+    {
+      "id": "variable",
+      "method": "window_gain",
+      "lo": 3,
+      "hi": 1,
+      "w": 0.1780821917808219,
+      "calRisk": 44.43452482876711,
+      "calDowntime": 2.5,
+      "devRisk": 44.75009988584474,
+      "devDowntime": 2.8130707762557066
+    },
+    {
+      "id": "sensor_shift",
+      "method": "maximum_1",
+      "lo": 1,
+      "hi": 0,
+      "w": 0.06451612903225806,
+      "calRisk": 56.386592741935466,
+      "calDowntime": 2.5,
+      "devRisk": 45.9681451612903,
+      "devDowntime": 2.2762096774193545
+    },
+    {
+      "id": "sensor_shift",
+      "method": "distribution_1",
+      "lo": 2,
+      "hi": 1,
+      "w": 0.37142857142857144,
+      "calRisk": 58.08566964285713,
+      "calDowntime": 2.5,
+      "devRisk": 46.77639880952379,
+      "devDowntime": 2.4404761904761907
+    },
+    {
+      "id": "sensor_shift",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.8695652173913043,
+      "calRisk": 57.1845108695652,
+      "calDowntime": 2.5,
+      "devRisk": 47.27178442028983,
+      "devDowntime": 2.394021739130434
+    },
+    {
+      "id": "sensor_shift",
+      "method": "window_gain",
+      "lo": 5,
+      "hi": 3,
+      "w": 0.7526881720430108,
+      "calRisk": 59.20201612903223,
+      "calDowntime": 2.5,
+      "devRisk": 49.58112679211467,
+      "devDowntime": 2.4130824372759845
+    },
+    {
+      "id": "process_shift",
+      "method": "maximum_1",
+      "lo": 2,
+      "hi": 0,
+      "w": 0.23809523809523808,
+      "calRisk": 83.64925595238091,
+      "calDowntime": 2.5,
+      "devRisk": 87.656994047619,
+      "devDowntime": 2.8730158730158735
+    },
+    {
+      "id": "process_shift",
+      "method": "distribution_1",
+      "lo": 3,
+      "hi": 1,
+      "w": 0.42105263157894735,
+      "calRisk": 84.56126644736841,
+      "calDowntime": 2.5,
+      "devRisk": 86.86595394736838,
+      "devDowntime": 2.9418859649122795
+    },
+    {
+      "id": "process_shift",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 1,
+      "w": 0.32432432432432434,
+      "calRisk": 84.46913006756753,
+      "calDowntime": 2.5,
+      "devRisk": 87.14417229729726,
+      "devDowntime": 3.0489864864864855
+    },
+    {
+      "id": "process_shift",
+      "method": "window_gain",
+      "lo": 4,
+      "hi": 3,
+      "w": 0.43137254901960786,
+      "calRisk": 86.01470588235291,
+      "calDowntime": 2.5,
+      "devRisk": 89.71729983660127,
+      "devDowntime": 2.836192810457517
+    },
+    {
+      "id": "latency_shift",
+      "method": "maximum_1",
+      "lo": 2,
+      "hi": 1,
+      "w": 0.8604651162790697,
+      "calRisk": 53.051235465116264,
+      "calDowntime": 2.5,
+      "devRisk": 48.47298934108528,
+      "devDowntime": 2.3493217054263584
+    },
+    {
+      "id": "latency_shift",
+      "method": "distribution_1",
+      "lo": 2,
+      "hi": 0,
+      "w": 0.017543859649122806,
+      "calRisk": 53.40301535087718,
+      "calDowntime": 2.4999999999999996,
+      "devRisk": 47.89904970760235,
+      "devDowntime": 2.5716374269005855
+    },
+    {
+      "id": "latency_shift",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 1,
+      "w": 0.5671641791044776,
+      "calRisk": 51.603474813432825,
+      "calDowntime": 2.5,
+      "devRisk": 47.76512748756216,
+      "devDowntime": 2.461442786069652
+    },
+    {
+      "id": "latency_shift",
+      "method": "window_gain",
+      "lo": 4,
+      "hi": 3,
+      "w": 0.7073170731707317,
+      "calRisk": 52.93376524390243,
+      "calDowntime": 2.5,
+      "devRisk": 51.77068089430892,
+      "devDowntime": 2.202235772357724
+    },
+    {
+      "id": "joint",
+      "method": "maximum_1",
+      "lo": 2,
+      "hi": 1,
+      "w": 0.5735294117647058,
+      "calRisk": 73.89809283088232,
+      "calDowntime": 2.5,
+      "devRisk": 70.76871936274509,
+      "devDowntime": 2.397058823529411
+    },
+    {
+      "id": "joint",
+      "method": "distribution_1",
+      "lo": 3,
+      "hi": 0,
+      "w": 0.5166666666666667,
+      "calRisk": 74.70226562499997,
+      "calDowntime": 2.5000000000000004,
+      "devRisk": 71.33005208333329,
+      "devDowntime": 2.652430555555554
+    },
+    {
+      "id": "joint",
+      "method": "distribution_2",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.6623376623376623,
+      "calRisk": 74.07288961038958,
+      "calDowntime": 2.5,
+      "devRisk": 72.22610930735927,
+      "devDowntime": 2.5381493506493515
+    },
+    {
+      "id": "joint",
+      "method": "window_gain",
+      "lo": 3,
+      "hi": 2,
+      "w": 0.3448275862068966,
+      "calRisk": 75.04590517241375,
+      "calDowntime": 2.5,
+      "devRisk": 72.69331896551721,
+      "devDowntime": 2.5316091954022975
+    }
+  ],
+  "deltas": [
+    {
+      "id": "fixed",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0,
+        "se": 0
+      },
+      "downtime": {
+        "mean": 0,
+        "se": 0
+      }
+    },
+    {
+      "id": "fixed",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -0.4109507575757581,
+        "se": 0.4353867329963076
+      },
+      "downtime": {
+        "mean": 0.054015151515151544,
+        "se": 0.09199085522087837
+      }
+    },
+    {
+      "id": "fixed",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 3.1670087719298152,
+        "se": 0.8666954589212386
+      },
+      "downtime": {
+        "mean": -0.33609649122807017,
+        "se": 0.16586444313098186
+      }
+    },
+    {
+      "id": "variable",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -2.319652308558556,
+        "se": 0.961230722274249
+      },
+      "downtime": {
+        "mean": -0.1945664414414416,
+        "se": 0.19440116803691965
+      }
+    },
+    {
+      "id": "variable",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -2.4234760113887392,
+        "se": 0.9884698991623952
+      },
+      "downtime": {
+        "mean": 0.018071137174910674,
+        "se": 0.16910564393559693
+      }
+    },
+    {
+      "id": "variable",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -0.3428336727138159,
+        "se": 1.0900535174964874
+      },
+      "downtime": {
+        "mean": 0.37162933481426613,
+        "se": 0.1687784203101232
+      }
+    },
+    {
+      "id": "sensor_shift",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -0.8082536482334822,
+        "se": 0.5760147055485564
+      },
+      "downtime": {
+        "mean": -0.16426651305683568,
+        "se": 0.09346483617138615
+      }
+    },
+    {
+      "id": "sensor_shift",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0.49538561076604376,
+        "se": 0.6291454700789175
+      },
+      "downtime": {
+        "mean": -0.04645445134575573,
+        "se": 0.11729051930118796
+      }
+    },
+    {
+      "id": "sensor_shift",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 2.8047279825908773,
+        "se": 1.076061416135852
+      },
+      "downtime": {
+        "mean": -0.02739375320020493,
+        "se": 0.17835820352371473
+      }
+    },
+    {
+      "id": "process_shift",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0.7910401002506284,
+        "se": 1.7715321381775884
+      },
+      "downtime": {
+        "mean": -0.06887009189640762,
+        "se": 0.11643620901850185
+      }
+    },
+    {
+      "id": "process_shift",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0.2782183499288804,
+        "se": 1.096482471247301
+      },
+      "downtime": {
+        "mean": 0.1071005215742059,
+        "se": 0.0975925739501765
+      }
+    },
+    {
+      "id": "process_shift",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 2.8513458892328813,
+        "se": 2.0525385740368294
+      },
+      "downtime": {
+        "mean": -0.10569315445476422,
+        "se": 0.15889554166633574
+      }
+    },
+    {
+      "id": "latency_shift",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0.5739396334829349,
+        "se": 0.8115489073724849
+      },
+      "downtime": {
+        "mean": -0.22231572147422815,
+        "se": 0.11398074433605855
+      }
+    },
+    {
+      "id": "latency_shift",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -0.13392222004015167,
+        "se": 0.5577655682611832
+      },
+      "downtime": {
+        "mean": -0.11019464083093294,
+        "se": 0.14630999690542795
+      }
+    },
+    {
+      "id": "latency_shift",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 3.871631186706591,
+        "se": 1.5845193746495474
+      },
+      "downtime": {
+        "mean": -0.36940165454286117,
+        "se": 0.1924167851997531
+      }
+    },
+    {
+      "id": "joint",
+      "method": "maximum_1",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": -0.561332720588234,
+        "se": 0.7878941758438586
+      },
+      "downtime": {
+        "mean": -0.255371732026144,
+        "se": 0.12538300134967278
+      }
+    },
+    {
+      "id": "joint",
+      "method": "distribution_2",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 0.8960572240259754,
+        "se": 0.7411838139894867
+      },
+      "downtime": {
+        "mean": -0.11428120490620496,
+        "se": 0.1373972206667933
+      }
+    },
+    {
+      "id": "joint",
+      "method": "window_gain",
+      "ref": "distribution_1",
+      "risk": {
+        "mean": 1.3632668821839105,
+        "se": 0.7595092529301888
+      },
+      "downtime": {
+        "mean": -0.12082136015325684,
+        "se": 0.09633610600709615
+      }
+    }
+  ]
+}
