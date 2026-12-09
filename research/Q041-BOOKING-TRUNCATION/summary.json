@@ -1,0 +1,109 @@
+{
+  "history": {
+    "raw": 3648,
+    "diagnostic": 192,
+    "changes": 1
+  },
+  "checks": {
+    "deterministic": 216,
+    "bookingsMonotone": 144,
+    "low": 48,
+    "states": 926010,
+    "paths": 62796
+  },
+  "stats": [
+    {
+      "kind": "fixed",
+      "b": 2,
+      "n": 24,
+      "nonzero": 0,
+      "changes": 0,
+      "max": 0,
+      "max3": 0
+    },
+    {
+      "kind": "fixed",
+      "b": 3,
+      "n": 24,
+      "nonzero": 12,
+      "changes": 6,
+      "max": 1.0169361408981539,
+      "max3": 0
+    },
+    {
+      "kind": "fixed",
+      "b": 5,
+      "n": 24,
+      "nonzero": 18,
+      "changes": 12,
+      "max": 2.8046551516456626,
+      "max3": 1.0289981973046598
+    },
+    {
+      "kind": "variable",
+      "b": 2,
+      "n": 24,
+      "nonzero": 0,
+      "changes": 0,
+      "max": 0,
+      "max3": 0
+    },
+    {
+      "kind": "variable",
+      "b": 3,
+      "n": 24,
+      "nonzero": 0,
+      "changes": 0,
+      "max": 0,
+      "max3": 0
+    },
+    {
+      "kind": "variable",
+      "b": 5,
+      "n": 24,
+      "nonzero": 16,
+      "changes": 6,
+      "max": 1.6335482556818501,
+      "max3": 0.14960078859866366
+    }
+  ],
+  "fixed": [
+    {
+      "d": 1,
+      "n": 8,
+      "total": 8,
+      "mean": 0,
+      "max": 0
+    },
+    {
+      "d": 2,
+      "n": 8,
+      "total": 8,
+      "mean": 0,
+      "max": 0
+    },
+    {
+      "d": 3,
+      "n": 8,
+      "total": 8,
+      "mean": 0.45322411401121343,
+      "max": 1.42110841411057
+    },
+    {
+      "d": 4,
+      "n": 8,
+      "total": 8,
+      "mean": 6.185586097577007,
+      "max": 8.155310043664318
+    },
+    {
+      "d": 5,
+      "n": 0,
+      "total": 8,
+      "mean": null,
+      "max": null
+    }
+  ],
+  "formal": 0,
+  "train": 0
+}

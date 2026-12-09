@@ -1,0 +1,66 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('prev','cost','choices', verified Q038 core + Q039 code + return study39(prev,cost,choices)) twice",
+  "repeat_identical": true,
+  "parent": "3123e3aa71431440f13d87fad83c9f4fb7cd40e2",
+  "observed_main": "4b4bd5c310462da0648da117b30f35cdd93ca7af",
+  "main_ci": {
+    "merge": "2026-12-09T08:28:23Z",
+    "sha": "4b4bd5c310462da0648da117b30f35cdd93ca7af",
+    "job": 148155102393,
+    "lint": "2026-12-09T08:28:47.3002545Z ./research/R008-cloud-replay-20261205/historical/cybershield_phase01.py:29:13: F824 `nonlocal last` is unused: name is never assigned in scope",
+    "steps": [
+      [
+        "Set up job",
+        "success"
+      ],
+      [
+        "Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Set up Python 3.10",
+        "success"
+      ],
+      [
+        "Install dependencies",
+        "success"
+      ],
+      [
+        "Lint with flake8",
+        "failure"
+      ],
+      [
+        "Test with pytest",
+        "skipped"
+      ],
+      [
+        "Post Set up Python 3.10",
+        "skipped"
+      ],
+      [
+        "Post Run actions/checkout@v4",
+        "success"
+      ],
+      [
+        "Complete job",
+        "success"
+      ]
+    ]
+  },
+  "inputs": {
+    "research/PHASE2_STATE.md": "f14d3781660419632bb0a71f9f62b43177c3d4d5",
+    "research/Q038-CONTINUATION-BIAS/REPORT.md": "f9617902ad80aad68cc2d251e61d2e7b969f21da",
+    "research/Q038-CONTINUATION-BIAS/study.mjs": "2a64d9f91e61d4a6f66df4cbb7683bc7da3ff4f1",
+    "research/Q038-CONTINUATION-BIAS/summary.json": "298a9a77abb554139f238332b5a115abb03e8026",
+    "research/Q038-CONTINUATION-BIAS/execution.json": "30f2599e55d761199012d4c1d4e6cfd6cec342ce",
+    "research/Q038-CONTINUATION-BIAS/costs.csv": "8602480e42a6d7f87d9157776710a73a660ffee9",
+    "research/Q038-CONTINUATION-BIAS/choices.csv": "41a5f3412163a1f25bfd6f94dab47f08b9fca2c0"
+  },
+  "audit": {
+    "rows": 3696,
+    "means": 72
+  },
+  "formal": 0,
+  "train": 0
+}

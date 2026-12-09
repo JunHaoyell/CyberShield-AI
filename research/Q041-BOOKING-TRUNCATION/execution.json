@@ -1,0 +1,21 @@
+{
+  "parent": "b39098c1516337430a63fe40ef6ee99b738cfc96",
+  "observed_main": "4b4bd5c310462da0648da117b30f35cdd93ca7af",
+  "runtime": "hosted V8",
+  "invocation": "new Function('old','raw','diag', verified Q040 core + Q041 code + return study41(old,raw,diag)) twice",
+  "repeat_identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "6a1dc341ed0499b73530ffbf3ed658ebe10eba99",
+    "research/Q040-COMPLETION-RECOURSE/REPORT.md": "ff2cb6ba75b43c98bda3d8d59843464e98e3678a",
+    "research/Q040-COMPLETION-RECOURSE/study.mjs": "8fae8a4e1a4c9a2120dafc46566b6bf01dbb1ae2",
+    "research/Q040-COMPLETION-RECOURSE/summary.json": "4f30bb069180f9e10a938b4916e44f2f6094249c",
+    "research/Q040-COMPLETION-RECOURSE/execution.json": "ee9272de1c76697a106494325b3fce6d9bff8381",
+    "research/Q040-COMPLETION-RECOURSE/diagnostic.csv": "117e27e8cb922f5bcdc47f647f99e5aae0cbc1ca",
+    "research/Q040-COMPLETION-RECOURSE/raw-nominal.csv": "f1a25cab9c90b33d2a9a9099de57ebcb6ffae820",
+    "research/Q040-COMPLETION-RECOURSE/raw-known_noisy.csv": "d4910ac1bacae29fcf009ac73319a45357e66cab",
+    "research/Q040-COMPLETION-RECOURSE/raw-sensor_mismatch.csv": "4d1ce17e24c84daceac0570cd5df1474aab3b428",
+    "research/Q040-COMPLETION-RECOURSE/raw-process_mismatch.csv": "68af6fec8839ecf815ec3963313f8942683d586e"
+  },
+  "training": 0,
+  "formal": 0
+}

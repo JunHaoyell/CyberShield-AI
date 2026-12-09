@@ -1,0 +1,18 @@
+{
+  "parent": "797400687bd98ba11fe743bc8c673e373e35185d",
+  "observed_main": "4b4bd5c310462da0648da117b30f35cdd93ca7af",
+  "runtime": "hosted V8",
+  "invocation": "new Function('s','scalar','front', verified Q041 core + Q042 code + return study42(s,scalar,front)) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "00443195e56c87291718009be1ea2d8082d9b840",
+    "research/Q041-BOOKING-TRUNCATION/REPORT.md": "991966fbb9f80e0253f945b0070e289a4f068bfd",
+    "research/Q041-BOOKING-TRUNCATION/study.mjs": "cc794078cc9e8a4c05e8fd8b7c6de09c110cd30c",
+    "research/Q041-BOOKING-TRUNCATION/summary.json": "a0a9ab0ebcf7d747fcd739ae9d719b7ec2a47ecd",
+    "research/Q041-BOOKING-TRUNCATION/execution.json": "10e9b755f9eef50b408e1d073a6c39c6a7bbf710",
+    "research/Q041-BOOKING-TRUNCATION/scalar.csv": "60cfc58d85e619b1461ec6a88bc612afbb259d8a",
+    "research/Q041-BOOKING-TRUNCATION/fixed-equal-downtime.csv": "fd3b2dff1ea5ec43e7b225f920236704a24b9305"
+  },
+  "formal": 0,
+  "training": 0
+}
