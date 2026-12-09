@@ -1,0 +1,37 @@
+{
+  "parent": "67397afc9766ae9adab35615357dbfe8fca4aa5a",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "runtime": "hosted V8",
+  "invocation": "new Function('prev','raw34','raw35', verified Q035 core + Q036 code + return study36(prev,raw34,raw35)) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "8a0149496c4126988a7e4206395dc2fbcf4ed3cd",
+    "research/Q035-DOWNTIME-FRONTIER/REPORT.md": "10294e51ffa723f25fe879e8a9b3189a1eea9d2c",
+    "research/Q035-DOWNTIME-FRONTIER/study.mjs": "ab51572774536cdaae32252fdef9fdc38dea6e70",
+    "research/Q035-DOWNTIME-FRONTIER/summary.json": "38b8cd3de9923cb1b46002a855be7ad41942c79f",
+    "research/Q035-DOWNTIME-FRONTIER/execution.json": "2b8c44e0e2012509097ef8f090e4016f730e6e2b",
+    "research/Q035-DOWNTIME-FRONTIER/raw-0.csv": "407790b82eed649263fde3ff229220c6766aa683",
+    "research/Q035-DOWNTIME-FRONTIER/raw-1.csv": "e62a68fbf4e98a803091b5a845f1e7af1d9a9d59",
+    "research/Q035-DOWNTIME-FRONTIER/raw-2.csv": "c5382da43b75806950ee5ddfe36ccd2fc0e2b883",
+    "research/Q035-DOWNTIME-FRONTIER/raw-3.csv": "4dd44fbaabf251c4ab976056b9a387155731810c",
+    "research/Q035-DOWNTIME-FRONTIER/raw-4.csv": "0941cde4261b688aed8d60d3719819103dd5de12",
+    "research/Q035-DOWNTIME-FRONTIER/raw-5.csv": "0c875db40b6130f841f4385967b6bb9b21ab9058",
+    "research/Q035-DOWNTIME-FRONTIER/raw-6.csv": "e126c19c3735d0209877bcc3a9ab3ebd28d6e7b4",
+    "research/Q035-DOWNTIME-FRONTIER/raw-7.csv": "6509dfe47c50a98571e3cf541b8ef315cb00db29",
+    "research/Q034-CALIBRATION-OVERLAP/raw-0.csv": "9936a20e4392f0438dc37940b6d3d47feeae5dee",
+    "research/Q034-CALIBRATION-OVERLAP/raw-1.csv": "8145823e77945a6fabae57764c65c77aa56f2cae",
+    "research/Q034-CALIBRATION-OVERLAP/raw-2.csv": "a173f59f3cccad45076fee356c1b02ba8f545acf",
+    "research/Q034-CALIBRATION-OVERLAP/raw-3.csv": "ea1b968defc12910c88b7083eb5b48d4c3b837ee",
+    "research/Q034-CALIBRATION-OVERLAP/raw-4.csv": "929588f7e3a2a952ee4767bc5070e77b8e1ab667",
+    "research/Q034-CALIBRATION-OVERLAP/raw-5.csv": "6af3131de05103a1c7941090cfd445eff4bc60eb",
+    "research/Q034-CALIBRATION-OVERLAP/raw-6.csv": "53bab5a2058a30ddc0faa7095f8c0156c2b63a68",
+    "research/Q034-CALIBRATION-OVERLAP/raw-7.csv": "757bd6b49d3476ef4b7e31b2ee237ac4b2563395"
+  },
+  "audit": {
+    "rows": 5040,
+    "drawRows": 24576,
+    "bootstrapGroups": 72
+  },
+  "formal": 0,
+  "train": 0
+}
