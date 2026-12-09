@@ -1,0 +1,25 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('prev','old','boot', verified Q036 core + Q037 code + return study37(prev,old,boot)) twice",
+  "identical": true,
+  "parent": "1b0f86b4ed3f55e7d16af6cfbf8e6c6a6953b1bf",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "inputs": {
+    "research/PHASE2_STATE.md": "f5a5209bb0d5e9b9268ff4b1a3f68a9ddf943fcd",
+    "research/Q036-CALIBRATION-STABILITY/REPORT.md": "85b83dff7ccc304ddb84d6964ac403947bd477c8",
+    "research/Q036-CALIBRATION-STABILITY/study.mjs": "beeccf11ed8292d854f7315ce3401ddfccaf46a8",
+    "research/Q036-CALIBRATION-STABILITY/summary.json": "c9d91ecbb1cc27da084c530c82f8f9b72f86c204",
+    "research/Q036-CALIBRATION-STABILITY/execution.json": "8301a2c4c7c6871e9434c57351b097cd20399fa8",
+    "research/Q036-CALIBRATION-STABILITY/raw-0.csv": "6307b6fbc0a00c668928a48cb2c4b16ef9e653b0",
+    "research/Q036-CALIBRATION-STABILITY/raw-1.csv": "4c628480f8db2d6ec3f292f9041f336764633908",
+    "research/Q036-CALIBRATION-STABILITY/raw-4.csv": "705dbe5d2ceaa9a7482867f50ffc7a721f48c578",
+    "research/Q036-CALIBRATION-STABILITY/bootstrap-1-4.csv": "192bb7ae86f345fc5d1ec521a7833cd49cc4b372"
+  },
+  "audit": {
+    "raw": 1536,
+    "flips": 114,
+    "aggregateChecks": 24
+  },
+  "formal": 0,
+  "train": 0
+}
