@@ -1,0 +1,25 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('prev','raw', verified Q039 core + Q040 code + return study40(prev,raw)) twice",
+  "repeat_identical": true,
+  "parent": "01d42ae5bf53a1e51970cdc33d845d75b7706559",
+  "observed_main": "4b4bd5c310462da0648da117b30f35cdd93ca7af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "a96195bb4dae4a5725ccedadf25d4d541e3c8125",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/REPORT.md": "188f5fd9518412b23b979f1280e06c6a6814d546",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/study.mjs": "d678e508225428672547cda70ebfe557d9324e96",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/summary.json": "8368478a3221103d1b773f792bd0df72dc3abeb8",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/execution.json": "c4b03ce02359add40d4c31f664da5a8bec8c06fa",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/raw-nominal.csv": "30dff48e075269bc6a501b9424893091edc7fdc7",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/raw-known_noisy.csv": "2a4bc097539a86ec1bf76550dcbccb4ed42cee5d",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/raw-sensor_mismatch.csv": "a24a7124f54480cc9993f9350a17b10670ac18ab",
+    "research/Q039-FEASIBLE-SCHEDULE-TAIL/raw-process_mismatch.csv": "5555f931ae505063951d4478d8d83c1a285e3213"
+  },
+  "audit": {
+    "raw": 3648,
+    "probes": 192,
+    "checked": 72
+  },
+  "formal": 0,
+  "train": 0
+}
