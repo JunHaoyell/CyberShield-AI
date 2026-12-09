@@ -1,0 +1,185 @@
+{
+  "history": {
+    "rows": 1584,
+    "matchingMixtures": 9,
+    "pairedEndpoints": 528,
+    "changedEndpoints": 28
+  },
+  "validation": {
+    "fixedActionChecks": 512,
+    "independentComparisons": 8
+  },
+  "groups": [
+    {
+      "gap": 4,
+      "n": 398,
+      "short": [
+        3,
+        0.16125124568572602
+      ],
+      "mid": [
+        0,
+        0
+      ],
+      "ratio": 6.5740915081905476
+    },
+    {
+      "gap": 7,
+      "n": 265,
+      "short": [
+        13,
+        1.2836996835669399
+      ],
+      "mid": [
+        0,
+        0
+      ],
+      "ratio": 6.741718513536237
+    },
+    {
+      "gap": 9,
+      "n": 272,
+      "short": [
+        9,
+        1.5486717879645462
+      ],
+      "mid": [
+        4,
+        1.5231111679801155
+      ],
+      "ratio": 6.753813524757321
+    },
+    {
+      "gap": 11,
+      "n": 261,
+      "short": [
+        3,
+        1.2155383131199509
+      ],
+      "mid": [
+        2,
+        0.8878961204975555
+      ],
+      "ratio": 6.786015721969384
+    },
+    {
+      "gap": 13,
+      "n": 272,
+      "short": [
+        15,
+        1.9622552538088391
+      ],
+      "mid": [
+        0,
+        0
+      ],
+      "ratio": 6.7821277950187
+    }
+  ],
+  "exact": [
+    {
+      "peak": 0,
+      "gap": 5,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 0,
+      "gap": 8,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 0,
+      "gap": 11,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 0,
+      "gap": 14,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 6,
+      "gap": 5,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 6,
+      "gap": 8,
+      "n": 16,
+      "short": 0,
+      "mid": 0,
+      "max": 0
+    },
+    {
+      "peak": 6,
+      "gap": 11,
+      "n": 16,
+      "short": 1,
+      "mid": 0,
+      "max": 0.9692922895444398
+    },
+    {
+      "peak": 6,
+      "gap": 14,
+      "n": 16,
+      "short": 1,
+      "mid": 1,
+      "max": 0.895766921395623
+    }
+  ],
+  "tallies": [
+    {
+      "id": "nominal",
+      "price": 2,
+      "episodes": 48,
+      "maxDown": 5
+    },
+    {
+      "id": "sensor_mismatch",
+      "price": 2,
+      "episodes": 48,
+      "maxDown": 5
+    },
+    {
+      "id": "process_mismatch",
+      "price": 2,
+      "episodes": 48,
+      "maxDown": 5
+    },
+    {
+      "id": "nominal",
+      "price": 4,
+      "episodes": 48,
+      "maxDown": 5
+    },
+    {
+      "id": "sensor_mismatch",
+      "price": 4,
+      "episodes": 48,
+      "maxDown": 5
+    },
+    {
+      "id": "process_mismatch",
+      "price": 4,
+      "episodes": 48,
+      "maxDown": 5
+    }
+  ],
+  "formal": 0,
+  "train": 0
+}

@@ -26,3 +26,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q042](Q042-REACHABLE-BOOKING-PRUNING/REPORT.md) verified a reachable booking count cap on 922 public states; exact actions and costs at 108 medium-horizon roots preserved with fewer cached states. Next integrate it into a longer noisy-observation development planner and measure computation and fair outcomes. No training/formal inputs.
 
 [Q043](Q043-NOISY-ROLLING-BOOKING/REPORT.md) validated reachability-pruned jump recursion and compared two vs three planned bookings on the same 8-step forecast in a 100-tick noisy development benchmark. 1584 paths, empirical comparison against strong two-step QMDP; no formal or learning input. Next audit finite rolling horizon and late weighted service windows.
+
+[Q044](Q044-ROLLING-WINDOW-BIAS/REPORT.md) isolated finite booking lookahead with passive cost held fixed. 128 diagnostic roots and 1468 100-tick shadow states; alternate actions not executed. Next justify selective event-window expansion with matched downtime rather than tuning booking count. No training/formal tests.
