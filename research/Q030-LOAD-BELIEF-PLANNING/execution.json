@@ -1,0 +1,27 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function(exact Q030 module with console replaced by return), twice",
+  "identical": true,
+  "elapsed_ms_two_runs": 14803,
+  "checks": [
+    "perfect alerts yield the fully observed value in all three planners",
+    "uninformative alerts leave the joint product belief unchanged",
+    "binary-state belief forecast agrees with Q029 event sequence"
+  ],
+  "failed_preflights": [
+    {
+      "error": "reservation",
+      "fix": "explicit initial used=0"
+    },
+    {
+      "error": "full info lower bound",
+      "fix": "explicit initial pending=0"
+    }
+  ],
+  "policy_evaluations": 240,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "parent": "bcf6807fd83462cd277e1117087efa27606e61da",
+  "q029_blob": "7ab1f8e140e2033ec010a557c8435f5084ffce10"
+}
