@@ -1,0 +1,20 @@
+{
+  "parent": "3fd7599a85ff741e34ff22c4a73de61eec689821",
+  "observed_main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "actual_invocation": "new Function('s46','raw', source + '\\nreturn run47(s46,raw);')(q046Summary,q046Observations) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "cc0bd44598051afeada3a1a8ee7acee732e68831",
+    "research/Q046-SHARED-REGIME-SCREEN/REPORT.md": "6dad6fe912889059040c3a7c4e6216cf7938a038",
+    "research/Q046-SHARED-REGIME-SCREEN/study.mjs": "7b404b3405aff0b89152def7d7ec721679473467",
+    "research/Q046-SHARED-REGIME-SCREEN/execution.json": "443008ac5f0296ba13ab72fde2ab2e05fa1704b3",
+    "research/Q046-SHARED-REGIME-SCREEN/summary.json": "ace5b1dc35ae8ffd5941804030a7e0223e9e4e3c",
+    "research/Q046-SHARED-REGIME-SCREEN/observations.csv": "c9c9bb60716d5c09a8191abbdc82e1af6dfcff02"
+  },
+  "checks": 243,
+  "calibration": 768,
+  "development": 2304,
+  "training": 0,
+  "formal": 0
+}
