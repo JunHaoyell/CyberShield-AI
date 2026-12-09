@@ -1,0 +1,31 @@
+run,report_path,report_blob,topic,disposition,separate_execution_record
+1,research/Q001-HISTORY-CEILING/REPORT.md,a979f4115b47ec77624aa8b44e274e2c0ba68dd3,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,0
+2,research/Q002-MULTISTEP-CEILING/REPORT.md,5ccac81cfd479d011058092f58ced39b9882d313,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,1
+3,research/Q003-RECOVERY-TRANSITION/REPORT.md,6b4c00f1698b9b3d4aa04d0d5b61f5e11b643a7f,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,1
+4,research/Q004-BUDGET-LOOKAHEAD/REPORT.md,0a7e33c134be09087629f190f62261c09ce6b225,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,1
+5,research/Q005-SHARED-RECOVERY-SENSING/REPORT.md,1431fd4a29c764a33f3cbbdb5fb8d7235b93b140,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,1
+6,research/Q006-LATENT-CALIBRATION/REPORT.md,62b40dc0c3adc6c1e25dcea4eac4c1a611843871,有限模型与主动观测,强规则抹去或缩小大部分精确规划余量；不启动训练,1
+7,research/Q007-CALIBRATION-DRIFT-SIM/REPORT.md,e7cc036227e4cff281628084e3ee2466517f495d,跨轮标签校准,监督估计相对强规则仅 0.21 个百分点；不当作 RL,1
+8,research/Q008-STRONG-CALIBRATION-COMPARATORS/REPORT.md,54eb567e95ece63c095093251465deca4c1dff06,跨轮标签校准,监督估计相对强规则仅 0.21 个百分点；不当作 RL,1
+9,research/Q009-MULTISTEP-RECOVERY-FIXTURE/REPORT.md,38577959811379e1e4098b9d9b6a025583b331b8,实际学习与失败诊断,表格 Q 与一次偏离候选均增加风险；保留失败，不降低基线,1
+10,research/Q010-TABULAR-ALLOCATION-PILOT/REPORT.md,7a5b97cefab9edcb7dacfe73d46f9b52fab4ff67,实际学习与失败诊断,表格 Q 与一次偏离候选均增加风险；保留失败，不降低基线,1
+11,research/Q011-FROZEN-LEARNER-DIAGNOSTICS/REPORT.md,df93b7b6e5316c51703270a67ff4985534479ea9,实际学习与失败诊断,表格 Q 与一次偏离候选均增加风险；保留失败，不降低基线,1
+12,research/Q012-BASELINE-RELATIVE-PILOT/REPORT.md,4a740ea2c5ea2694f33c838ed6f1f88687c43edb,实际学习与失败诊断,表格 Q 与一次偏离候选均增加风险；保留失败，不降低基线,1
+13,research/Q013-SHORT-LOOKAHEAD-REFERENCE/REPORT.md,4cf71591643be44a08890feafd85d0f61d668605,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+14,research/Q014-MISSPECIFIED-MODEL/REPORT.md,120660f4acd9a2b23b98f759f468a73dbad4f3c8,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+15,research/Q015-ALERT-IDENTIFIABILITY/REPORT.md,860492916177a80f3e699c797cab42fc45acb17f,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+16,research/Q016-CROSS-EPISODE-SENSOR-FILTER/REPORT.md,a312c882bdc4c7123f98cb50014de89d12385949,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+17,research/Q017-SENSOR-TRACKING-RISK-PILOT/REPORT.md,721ec4a2a0d3b1c7e585acdb508858f0c3e7e14f,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+18,research/Q018-EXACT-BELIEF-COMPRESSION/REPORT.md,e0759ba05d7d5c1607034ffb68cb215d7486c225,短规划及观测错设,短规划成为强对照；跟踪与完整后验未证明稳定收益,1
+19,research/Q019-DELAYED-RECOVERY-FIXTURE/REPORT.md,707313c642a25d9d5b0d57e953d5057064f93844,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+20,research/Q020-WINDOW-RESERVATION/REPORT.md,38d5fa26ebbe4f8e52965ba36b3a759a6596d65a,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+21,research/Q021-DELAYED-LOOKAHEAD/REPORT.md,ea9f9dd7ba0c80ee5f8c51caac82ac7ac88348dd,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+22,research/Q022-OBSERVATION-LOOKAHEAD/REPORT.md,62067305aed5421127a71aa138e0a451cdc4ce2c,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+23,research/Q023-ADMISSIBLE-PRUNING/REPORT.md,fcc5918c7f9649b0aa81caaaf135c7919e1380d0,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+24,research/Q024-FORCED-ACTION-REUSE/REPORT.md,6457600f382167074a35d3cb273b9d48d5b1a8db,延迟恢复及计算代价,保留一步／两步规划；精确裁剪节省有限，不把运算次数算作实际速度,1
+25,research/Q025-BOUNDED-RECOVERY-LATENCY/REPORT.md,848347a2698944998fe27bf0add201fbbc4c7fff,未知恢复时长,保留硬预约、退款及分布规划；不再仅尝试短历史估计,1
+26,research/Q026-LATENCY-AWARE-PLANNING/REPORT.md,629594e874397e55ea9757d4c5c762d46ce948cd,未知恢复时长,保留硬预约、退款及分布规划；不再仅尝试短历史估计,1
+27,research/Q027-EMPIRICAL-LATENCY-ADAPTATION/REPORT.md,39864db57f94f994633896a72c2c961f8ee6fc16,未知恢复时长,保留硬预约、退款及分布规划；不再仅尝试短历史估计,1
+28,research/Q028-LATENCY-INFORMATION-CEILING/REPORT.md,f89a867b7ee40384e4fd46251ba1d09e36f4b22f,未知恢复时长,保留硬预约、退款及分布规划；不再仅尝试短历史估计,1
+29,research/Q029-PUBLIC-LOAD-RECOVERY/REPORT.md,abbaa03341b19c30d9f2d8dbd5e2df51db94d9d8,公开负载,完整观测和短时带噪夹具结论分开；不将最大差外推,1
+30,research/Q030-LOAD-BELIEF-PLANNING/REPORT.md,880a30b77b1f2e4bbd7866e27e59813ec0f2cc43,公开负载,完整观测和短时带噪夹具结论分开；不将最大差外推,1
