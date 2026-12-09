@@ -1,0 +1,23 @@
+{
+  "parent": "973d7f5feaed0ae3a898ce1c961b6acb46c2f730",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "runtime": "hosted V8",
+  "invocation": "new Function('s','raw','flips', verified Q037 core + Q038 code + return study38(s,raw,flips)) twice",
+  "repeat_identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "7192748994f4ce3f279dda6478c28ef4818e3a70",
+    "research/Q037-LOOKAHEAD-MECHANISM/REPORT.md": "a94cf1db49be333a4b9cd662b00b296bdcde5200",
+    "research/Q037-LOOKAHEAD-MECHANISM/study.mjs": "7a98eb1aa49aa76367e081e018842598f4630b1a",
+    "research/Q037-LOOKAHEAD-MECHANISM/summary.json": "b011d26d2f0b429301003186d432dae16c66f0c0",
+    "research/Q037-LOOKAHEAD-MECHANISM/execution.json": "2a384651a93d2d16b0e22ed41efd19f55590ed0e",
+    "research/Q037-LOOKAHEAD-MECHANISM/raw.csv": "85475270debb587c44f38a1bb71873044d55ca2b",
+    "research/Q037-LOOKAHEAD-MECHANISM/alert-flips.csv": "81eea2df6a8e19e871be76d41626de1b5b345e0f"
+  },
+  "audit": {
+    "rawRows": 432,
+    "choices": 432,
+    "root": 144
+  },
+  "training": 0,
+  "formal": 0
+}

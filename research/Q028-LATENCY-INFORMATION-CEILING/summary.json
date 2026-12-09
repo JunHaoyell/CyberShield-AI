@@ -1,0 +1,961 @@
+{
+  "episodes_per_series": 12,
+  "prices": [
+    0.4,
+    1
+  ],
+  "comparisons": [
+    {
+      "scene": "slow_critical",
+      "name": "known_0.4",
+      "regime": "pooled",
+      "n": 27,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.986754966887418
+      ],
+      "calD": 3.1111111111111116,
+      "dRisk": -0.09821355571907481,
+      "dDown": -0.006050200310686437
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_0.4",
+      "regime": "short",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.986754966887418
+      ],
+      "calD": 3.1111111111111116,
+      "dRisk": -0.47679666421388156,
+      "dDown": 0.11491292617120402
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_0.4",
+      "regime": "long",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.986754966887418
+      ],
+      "calD": 3.1111111111111116,
+      "dRisk": 0.3551017905322532,
+      "dDown": -0.19413784645572804
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_0.4",
+      "regime": "shift",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.986754966887418
+      ],
+      "calD": 3.1111111111111116,
+      "dRisk": -0.1729457934755961,
+      "dDown": 0.06107431935246469
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_1",
+      "regime": "pooled",
+      "n": 27,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.0860927152317885
+      ],
+      "calD": 2.5714285714285716,
+      "dRisk": -0.008371147085275175,
+      "dDown": 0.008462104488594429
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_1",
+      "regime": "short",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.0860927152317885
+      ],
+      "calD": 2.5714285714285716,
+      "dRisk": -0.07535871964679917,
+      "dDown": 0.114177090998283
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_1",
+      "regime": "long",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.0860927152317885
+      ],
+      "calD": 2.5714285714285716,
+      "dRisk": 0.19276428746627416,
+      "dDown": -0.07143733137110647
+    },
+    {
+      "scene": "slow_critical",
+      "name": "known_1",
+      "regime": "shift",
+      "n": 9,
+      "match": [
+        "adapt_1",
+        "roll_0.4",
+        0.0860927152317885
+      ],
+      "calD": 2.5714285714285716,
+      "dRisk": -0.14251900907530052,
+      "dDown": -0.01735344616139325
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_0.4",
+      "regime": "pooled",
+      "n": 27,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.4135338345864657
+      ],
+      "calD": 1.5238095238095237,
+      "dRisk": -0.38017961570593467,
+      "dDown": 0.09593428014480664
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_0.4",
+      "regime": "short",
+      "n": 9,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.4135338345864657
+      ],
+      "calD": 1.5238095238095237,
+      "dRisk": -0.8669381787802884,
+      "dDown": 0.2715121136173769
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_0.4",
+      "regime": "long",
+      "n": 9,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.4135338345864657
+      ],
+      "calD": 1.5238095238095237,
+      "dRisk": -0.04908451684767851,
+      "dDown": -0.16778056251740445
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_0.4",
+      "regime": "shift",
+      "n": 9,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.4135338345864657
+      ],
+      "calD": 1.5238095238095237,
+      "dRisk": -0.22451615148983706,
+      "dDown": 0.18407128933444744
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_1",
+      "regime": "pooled",
+      "n": 27,
+      "match": [
+        "fixed_1_0",
+        "fixed_1_0.75",
+        0.4940476190476188
+      ],
+      "calD": 0.9682539682539681,
+      "dRisk": -0.4635526895943524,
+      "dDown": 0.02952307466196373
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_1",
+      "regime": "short",
+      "n": 9,
+      "match": [
+        "fixed_1_0",
+        "fixed_1_0.75",
+        0.4940476190476188
+      ],
+      "calD": 0.9682539682539681,
+      "dRisk": -1.1711860670193945,
+      "dDown": 0.2576609347442683
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_1",
+      "regime": "long",
+      "n": 9,
+      "match": [
+        "fixed_1_0",
+        "fixed_1_0.75",
+        0.4940476190476188
+      ],
+      "calD": 0.9682539682539681,
+      "dRisk": -0.07645778218694706,
+      "dDown": -0.2181437389770721
+    },
+    {
+      "scene": "uncertain",
+      "name": "known_1",
+      "regime": "shift",
+      "n": 9,
+      "match": [
+        "fixed_1_0",
+        "fixed_1_0.75",
+        0.4940476190476188
+      ],
+      "calD": 0.9682539682539681,
+      "dRisk": -0.1430142195767156,
+      "dDown": 0.04905202821869502
+    }
+  ],
+  "information": [
+    {
+      "n": 0,
+      "accuracy": 0.5
+    },
+    {
+      "n": 1,
+      "accuracy": 0.75
+    },
+    {
+      "n": 2,
+      "accuracy": 0.75
+    },
+    {
+      "n": 3,
+      "accuracy": 0.84375
+    },
+    {
+      "n": 4,
+      "accuracy": 0.84375
+    },
+    {
+      "n": 5,
+      "accuracy": 0.896484375
+    },
+    {
+      "n": 6,
+      "accuracy": 0.896484375
+    },
+    {
+      "n": 7,
+      "accuracy": 0.929443359375
+    },
+    {
+      "n": 8,
+      "accuracy": 0.929443359375
+    },
+    {
+      "n": 9,
+      "accuracy": 0.9510726928710938
+    },
+    {
+      "n": 10,
+      "accuracy": 0.9510726928710938
+    },
+    {
+      "n": 11,
+      "accuracy": 0.965672492980957
+    },
+    {
+      "n": 12,
+      "accuracy": 0.965672492980957
+    },
+    {
+      "n": 13,
+      "accuracy": 0.975709855556488
+    },
+    {
+      "n": 14,
+      "accuracy": 0.975709855556488
+    },
+    {
+      "n": 15,
+      "accuracy": 0.9827001616358757
+    },
+    {
+      "n": 16,
+      "accuracy": 0.9827001616358757
+    },
+    {
+      "n": 17,
+      "accuracy": 0.9876152205979452
+    },
+    {
+      "n": 18,
+      "accuracy": 0.9876152205979449
+    },
+    {
+      "n": 19,
+      "accuracy": 0.9910967206960777
+    },
+    {
+      "n": 20,
+      "accuracy": 0.9910967206960777
+    },
+    {
+      "n": 21,
+      "accuracy": 0.9935772895159971
+    },
+    {
+      "n": 22,
+      "accuracy": 0.9935772895159971
+    },
+    {
+      "n": 23,
+      "accuracy": 0.9953531512848031
+    },
+    {
+      "n": 24,
+      "accuracy": 0.995353151284803
+    }
+  ],
+  "observed": [
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 3.5555555555555554,
+      "zero": 0,
+      "atLeastFive": 3,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 12.222222222222221,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 4,
+      "zero": 0,
+      "atLeastFive": 4,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 12.88888888888889,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 3.888888888888889,
+      "zero": 0,
+      "atLeastFive": 2,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 11.11111111111111,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 3.3333333333333335,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 10.222222222222221,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 3.3333333333333335,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 11.555555555555555,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 3.4444444444444446,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 10.11111111111111,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 3.111111111111111,
+      "zero": 1,
+      "atLeastFive": 2,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 10.222222222222221,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 3.6666666666666665,
+      "zero": 0,
+      "atLeastFive": 3,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 11.11111111111111,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 3,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 9.444444444444445,
+      "zero": 0,
+      "atLeastFive": 8,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 2.6666666666666665,
+      "zero": 1,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 8.11111111111111,
+      "zero": 0,
+      "atLeastFive": 8,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 2.6666666666666665,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 9.11111111111111,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 3,
+      "zero": 0,
+      "atLeastFive": 1,
+      "n": 9
+    },
+    {
+      "scene": "slow_critical",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 8.777777777777779,
+      "zero": 0,
+      "atLeastFive": 9,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 1.5555555555555556,
+      "zero": 1,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 5,
+      "zero": 0,
+      "atLeastFive": 6,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 2,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "short",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 6.555555555555555,
+      "zero": 0,
+      "atLeastFive": 8,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 1.3333333333333333,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 4.888888888888889,
+      "zero": 0,
+      "atLeastFive": 5,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 1.7777777777777777,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "long",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 4.333333333333333,
+      "zero": 0,
+      "atLeastFive": 4,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 2.111111111111111,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 5.444444444444445,
+      "zero": 0,
+      "atLeastFive": 6,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 2,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 0.4,
+      "regime": "shift",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 4.777777777777778,
+      "zero": 0,
+      "atLeastFive": 3,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 0.5555555555555556,
+      "zero": 5,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 3.111111111111111,
+      "zero": 0,
+      "atLeastFive": 2,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 1.3333333333333333,
+      "zero": 1,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "short",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 3.888888888888889,
+      "zero": 0,
+      "atLeastFive": 3,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 0.6666666666666666,
+      "zero": 4,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 2.7777777777777777,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 1.5555555555555556,
+      "zero": 1,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "long",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 2.6666666666666665,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        0,
+        2
+      ],
+      "mean": 1,
+      "zero": 2,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        0,
+        6
+      ],
+      "mean": 2.7777777777777777,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        6,
+        8
+      ],
+      "mean": 0.8888888888888888,
+      "zero": 3,
+      "atLeastFive": 0,
+      "n": 9
+    },
+    {
+      "scene": "uncertain",
+      "price": 1,
+      "regime": "shift",
+      "span": [
+        6,
+        12
+      ],
+      "mean": 2.5555555555555554,
+      "zero": 0,
+      "atLeastFive": 0,
+      "n": 9
+    }
+  ]
+}

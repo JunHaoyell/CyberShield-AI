@@ -1,0 +1,17 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function(exact Q029 module with console replaced by return), twice",
+  "identical": true,
+  "elapsed_ms_two_runs": 23947,
+  "checks": [
+    "two-tick late completion affects only the second tick",
+    "risk-free case makes waiting optimal and budget unspent",
+    "transition mass and marginal workload match the hand model"
+  ],
+  "policy_evaluations": 540,
+  "formal_episodes": 0,
+  "training_seeds": 0,
+  "main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "parent": "bcf68618deea5383d67e04647469325d47acd638",
+  "q028_blob": "0ca8d8c3921600065bba8dc86a4e5a7e1ec4e7e5"
+}

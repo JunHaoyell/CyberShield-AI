@@ -1,0 +1,233 @@
+{
+  "episodes_per_series": 12,
+  "prices": [
+    0.4,
+    1
+  ],
+  "comparisons": [
+    {
+      "scene": "slow_critical",
+      "name": "adapt_0.4",
+      "regime": "pooled",
+      "n": 30,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.5579710144927529
+      ],
+      "calD": 3.3541666666666665,
+      "dRisk": -0.18759359903381742,
+      "dDown": -0.032024959742350756
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_0.4",
+      "regime": "short",
+      "n": 10,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.5579710144927529
+      ],
+      "calD": 3.3541666666666665,
+      "dRisk": -0.31532004830918015,
+      "dDown": 0.09154589371980701
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_0.4",
+      "regime": "long",
+      "n": 10,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.5579710144927529
+      ],
+      "calD": 3.3541666666666665,
+      "dRisk": -0.4418327294685973,
+      "dDown": -0.259601449275362
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_0.4",
+      "regime": "shift",
+      "n": 10,
+      "match": [
+        "fixed_1_0.75",
+        "fixed_0.4_0.75",
+        0.5579710144927529
+      ],
+      "calD": 3.3541666666666665,
+      "dRisk": 0.19437198067632516,
+      "dDown": 0.07198067632850269
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_1",
+      "regime": "pooled",
+      "n": 30,
+      "match": [
+        "fixed_1_0.5",
+        "fixed_1_0.75",
+        0.24786324786324834
+      ],
+      "calD": 2.78125,
+      "dRisk": -0.3328549382716064,
+      "dDown": 0.09221272554605847
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_1",
+      "regime": "short",
+      "n": 10,
+      "match": [
+        "fixed_1_0.5",
+        "fixed_1_0.75",
+        0.24786324786324834
+      ],
+      "calD": 2.78125,
+      "dRisk": -0.46997507122507154,
+      "dDown": 0.30534188034188
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_1",
+      "regime": "long",
+      "n": 10,
+      "match": [
+        "fixed_1_0.5",
+        "fixed_1_0.75",
+        0.24786324786324834
+      ],
+      "calD": 2.78125,
+      "dRisk": 0.0956908831908807,
+      "dDown": -0.22179487179487206
+    },
+    {
+      "scene": "slow_critical",
+      "name": "adapt_1",
+      "regime": "shift",
+      "n": 10,
+      "match": [
+        "fixed_1_0.5",
+        "fixed_1_0.75",
+        0.24786324786324834
+      ],
+      "calD": 2.78125,
+      "dRisk": -0.6242806267806283,
+      "dDown": 0.1930911680911676
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_0.4",
+      "regime": "pooled",
+      "n": 30,
+      "match": [
+        "fixed_0.4_0",
+        "fixed_0.4_0.75",
+        0.4627659574468088
+      ],
+      "calD": 1.4722222222222223,
+      "dRisk": -0.01445848108746901,
+      "dDown": 0.08751477541371137
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_0.4",
+      "regime": "short",
+      "n": 10,
+      "match": [
+        "fixed_0.4_0",
+        "fixed_0.4_0.75",
+        0.4627659574468088
+      ],
+      "calD": 1.4722222222222223,
+      "dRisk": 0.09956338652482373,
+      "dDown": 0.12446808510638283
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_0.4",
+      "regime": "long",
+      "n": 10,
+      "match": [
+        "fixed_0.4_0",
+        "fixed_0.4_0.75",
+        0.4627659574468088
+      ],
+      "calD": 1.4722222222222223,
+      "dRisk": -0.31762411347517555,
+      "dDown": -0.01635638297872368
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_0.4",
+      "regime": "shift",
+      "n": 10,
+      "match": [
+        "fixed_0.4_0",
+        "fixed_0.4_0.75",
+        0.4627659574468088
+      ],
+      "calD": 1.4722222222222223,
+      "dRisk": 0.1746852836879448,
+      "dDown": 0.15443262411347503
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_1",
+      "regime": "pooled",
+      "n": 30,
+      "match": [
+        "fixed_1_0",
+        "fixed_0.4_0",
+        0.5000000000000002
+      ],
+      "calD": 0.9201388888888888,
+      "dRisk": 0.12034722222222279,
+      "dDown": -0.0027777777777779084
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_1",
+      "regime": "short",
+      "n": 10,
+      "match": [
+        "fixed_1_0",
+        "fixed_0.4_0",
+        0.5000000000000002
+      ],
+      "calD": 0.9201388888888888,
+      "dRisk": -0.14062500000000072,
+      "dDown": -0.004166666666666779
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_1",
+      "regime": "long",
+      "n": 10,
+      "match": [
+        "fixed_1_0",
+        "fixed_0.4_0",
+        0.5000000000000002
+      ],
+      "calD": 0.9201388888888888,
+      "dRisk": 0.15916666666666793,
+      "dDown": -0.10000000000000017
+    },
+    {
+      "scene": "uncertain",
+      "name": "adapt_1",
+      "regime": "shift",
+      "n": 10,
+      "match": [
+        "fixed_1_0",
+        "fixed_0.4_0",
+        0.5000000000000002
+      ],
+      "calD": 0.9201388888888888,
+      "dRisk": 0.34250000000000114,
+      "dDown": 0.09583333333333324
+    }
+  ]
+}

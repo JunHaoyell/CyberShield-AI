@@ -1,0 +1,784 @@
+{
+  "riskHorizon": 4,
+  "availabilityAccounting": 40,
+  "prices": [
+    0,
+    0.25,
+    0.6,
+    1.1,
+    1.8,
+    3,
+    8,
+    30
+  ],
+  "match": [
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 0,
+      "d": 2.0000000000000004,
+      "r": 1.2452884151517207,
+      "ruleRisk": 1.2452884151517207,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 0.25,
+      "d": 1.4189049473559154,
+      "r": 1.278662951791209,
+      "ruleRisk": 1.299228230048791,
+      "gap": 0.02056527825758203,
+      "match": [
+        "rolling2",
+        0.25,
+        "rolling2",
+        0,
+        0.16483603973984837
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 0.6,
+      "d": 0.663972219816887,
+      "r": 1.6357027971793083,
+      "ruleRisk": 1.6357027971793083,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0.6,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 1.1,
+      "d": 0.4871231185254839,
+      "r": 1.7791530217652476,
+      "ruleRisk": 1.7791530217652476,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "qmdp",
+        1.1,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 1.8,
+      "d": 0.39599999999999996,
+      "r": 1.888559128009125,
+      "ruleRisk": 1.888559128009125,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        1.8,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 3,
+      "d": 0,
+      "r": 2.6317622033294152,
+      "ruleRisk": 2.6317622033294152,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 8,
+      "d": 0,
+      "r": 2.6317622033294152,
+      "ruleRisk": 2.6317622033294152,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "moderate",
+      "price": 30,
+      "d": 0,
+      "r": 2.6317622033294152,
+      "ruleRisk": 2.6317622033294152,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 0,
+      "d": 2,
+      "r": 1.4731223410934708,
+      "ruleRisk": 1.4784171134896131,
+      "gap": 0.005294772396142289,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 0.25,
+      "d": 1.1840238260149998,
+      "r": 1.600300888850282,
+      "ruleRisk": 1.600300888850282,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0.25,
+        1
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 0.6,
+      "d": 1,
+      "r": 1.6538634200132438,
+      "ruleRisk": 1.7002753303995162,
+      "gap": 0.04641191038627235,
+      "match": [
+        "rolling2",
+        0.6,
+        "rolling2",
+        0.25,
+        0.5911202068095408
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 1.1,
+      "d": 0.4565,
+      "r": 2.0645809090060356,
+      "ruleRisk": 2.1123721141638594,
+      "gap": 0.04779120515782376,
+      "match": [
+        "rolling2",
+        1.1,
+        "qmdp",
+        0.6,
+        0.662704519590814
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 1.8,
+      "d": 0,
+      "r": 2.631762203329415,
+      "ruleRisk": 2.631762203329415,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 3,
+      "d": 0,
+      "r": 2.631762203329415,
+      "ruleRisk": 2.631762203329415,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 8,
+      "d": 0,
+      "r": 2.631762203329415,
+      "ruleRisk": 2.631762203329415,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "staggered",
+      "noise": "weak",
+      "price": 30,
+      "d": 0,
+      "r": 2.631762203329415,
+      "ruleRisk": 2.631762203329415,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 0,
+      "d": 2,
+      "r": 1.79860087227129,
+      "ruleRisk": 1.79860087227129,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "qmdp",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 0.25,
+      "d": 1.4753033281505394,
+      "r": 1.8340052588371263,
+      "ruleRisk": 1.8340052588371263,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0.25,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 0.6,
+      "d": 1.1436527560519678,
+      "r": 1.9754104902016523,
+      "ruleRisk": 1.9754104902016523,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0.6,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 1.1,
+      "d": 0.5069273190457435,
+      "r": 2.5395996463835453,
+      "ruleRisk": 2.5395996463835453,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        1.1,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 1.8,
+      "d": 0.25390725067407693,
+      "r": 2.9513068805437332,
+      "ruleRisk": 2.9513068805437332,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        1.8,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 3,
+      "d": 0.054414057360384,
+      "r": 3.34492639193291,
+      "ruleRisk": 3.34492639193291,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "qmdp",
+        3,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 8,
+      "d": 0,
+      "r": 3.5232126462318405,
+      "ruleRisk": 3.5232126462318405,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "moderate",
+      "price": 30,
+      "d": 0,
+      "r": 3.5232126462318405,
+      "ruleRisk": 3.5232126462318405,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 0,
+      "d": 2,
+      "r": 2.125627886158402,
+      "ruleRisk": 2.125627886158402,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 0.25,
+      "d": 1.5573730831845332,
+      "r": 2.192734448142867,
+      "ruleRisk": 2.2427408319083115,
+      "gap": 0.05000638376544453,
+      "match": [
+        "rolling2",
+        0.25,
+        "rolling2",
+        0,
+        0.2575398079452562
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 0.6,
+      "d": 1.0892378564471192,
+      "r": 2.3981579053035005,
+      "ruleRisk": 2.4433747988124077,
+      "gap": 0.04521689350890723,
+      "match": [
+        "rolling2",
+        0.6,
+        "rolling2",
+        0.25,
+        0.40674861107801785
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 1.1,
+      "d": 0.532560540668845,
+      "r": 2.8132862779924452,
+      "ruleRisk": 2.89768546335873,
+      "gap": 0.08439918536628488,
+      "match": [
+        "rolling2",
+        1.1,
+        "rolling2",
+        0.6,
+        0.4902748331758518
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 1.8,
+      "d": 0.03808602,
+      "r": 3.448305252518711,
+      "ruleRisk": 3.448305252518711,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        1.8,
+        1
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 3,
+      "d": 0,
+      "r": 3.52321264623184,
+      "ruleRisk": 3.52321264623184,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 8,
+      "d": 0,
+      "r": 3.52321264623184,
+      "ruleRisk": 3.52321264623184,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "bursty",
+      "noise": "weak",
+      "price": 30,
+      "d": 0,
+      "r": 3.52321264623184,
+      "ruleRisk": 3.52321264623184,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 0,
+      "d": 2.0000000000000004,
+      "r": 1.9899664145590064,
+      "ruleRisk": 1.9899664145590064,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 0.25,
+      "d": 1.517061127452107,
+      "r": 2.032761232066299,
+      "ruleRisk": 2.032943788767918,
+      "gap": 0.00018255670161915205,
+      "match": [
+        "rolling2",
+        0.25,
+        "rolling2",
+        0,
+        0.0011133965262142753
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 0.6,
+      "d": 1.081030758419359,
+      "r": 2.232354961235962,
+      "ruleRisk": 2.232354961235962,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0.6,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 1.1,
+      "d": 0.9457805489525642,
+      "r": 2.3457744400112936,
+      "ruleRisk": 2.3457744400112936,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        1.1,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 1.8,
+      "d": 0.2513223475145766,
+      "r": 3.258508796073753,
+      "ruleRisk": 3.270409580190768,
+      "gap": 0.011900784117015117,
+      "match": [
+        "qmdp",
+        1.8,
+        "qmdp",
+        1.1,
+        0.49125551546641605
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 3,
+      "d": 0.021556434321100004,
+      "r": 3.6958090803182095,
+      "ruleRisk": 3.6958090803182095,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "qmdp",
+        3,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 8,
+      "d": 0,
+      "r": 3.790738582446047,
+      "ruleRisk": 3.790738582446047,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "moderate",
+      "price": 30,
+      "d": 0,
+      "r": 3.790738582446047,
+      "ruleRisk": 3.790738582446047,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 0,
+      "d": 2.0000000000000004,
+      "r": 2.2796718647135727,
+      "ruleRisk": 2.2796718647135727,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        0,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 0.25,
+      "d": 1.8126188224177757,
+      "r": 2.305511633497874,
+      "ruleRisk": 2.333057936215444,
+      "gap": 0.027546302717570192,
+      "match": [
+        "rolling2",
+        0.25,
+        "rolling2",
+        0,
+        0.5877591235537377
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 0.6,
+      "d": 1.2843455460480697,
+      "r": 2.520560743070078,
+      "ruleRisk": 2.543384962017499,
+      "gap": 0.022824218947421038,
+      "match": [
+        "rolling2",
+        0.6,
+        "rolling2",
+        0.25,
+        0.3608243438359359
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 1.1,
+      "d": 0.5101568097908087,
+      "r": 3.1260420767895467,
+      "ruleRisk": 3.207448662208628,
+      "gap": 0.08140658541908108,
+      "match": [
+        "qmdp",
+        0.6,
+        "rolling2",
+        0.6,
+        0.23503063962266602
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 1.8,
+      "d": 0.052457489560395296,
+      "r": 3.6714012015070945,
+      "ruleRisk": 3.6736471567574194,
+      "gap": 0.0022459552503248936,
+      "match": [
+        "rolling2",
+        1.8,
+        "rolling2",
+        1.1,
+        0.08501840928221994
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 3,
+      "d": 0.007488324375000001,
+      "r": 3.7662444000671402,
+      "ruleRisk": 3.7662444000671402,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "rolling2",
+        3,
+        1
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 8,
+      "d": 0,
+      "r": 3.790738582446047,
+      "ruleRisk": 3.790738582446047,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    },
+    {
+      "scene": "persistent",
+      "noise": "weak",
+      "price": 30,
+      "d": 0,
+      "r": 3.790738582446047,
+      "ruleRisk": 3.790738582446047,
+      "gap": 0,
+      "match": [
+        "wait",
+        0,
+        "wait",
+        0,
+        0
+      ]
+    }
+  ]
+}

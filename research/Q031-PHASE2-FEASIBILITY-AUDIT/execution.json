@@ -1,0 +1,12 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('data', audit implementation + ';return audit(data);') twice on versioned CSV/JSON",
+  "identical": true,
+  "reports": 30,
+  "commits": 30,
+  "files": 236,
+  "formal_new_episodes": 0,
+  "parent": "b487e48d9c559fb64da8a04d20ff5478a32a6c4f",
+  "main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "phase1_base": "73566e26e3450eaf9795005f74f3dca7191ce5d0"
+}

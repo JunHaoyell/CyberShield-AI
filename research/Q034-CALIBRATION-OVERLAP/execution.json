@@ -1,0 +1,30 @@
+{
+  "parent": "3519f7e1a43156fb5db1475d1a351f33beeae966",
+  "observed_main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "runtime": "hosted V8",
+  "invocation": "new Function('q','raws', verified Q033 core + Q034 code + return study34(q,raws)) twice",
+  "repeat_identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "b1ff575e3a8e60b4cecea7edf8c2e56275829616",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/REPORT.md": "956e7df024023b9daef9d3dcc7d1002dc1cf047f",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/study.mjs": "079c9da8cbe274830bf236a06dddc8c5f598ff3c",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/summary.json": "85631583c8e2d530f181514ac0d5ea927883a9fe",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/execution.json": "0a5f1ec0b3a7c0e8b7ca971e6c2541602f25c848",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-0.csv": "e05c9ae153f7a1702b4d67c840b8e7e242d1f59e",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-1.csv": "3be77fc0988d62fb385dde7fd8eade314c4ec903",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-2.csv": "2caec363e661a8c4d4dc0d1af1a1776d3920c40d",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-3.csv": "3d463aa489a656f0b532d2e3ffaa668983e9c538",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-4.csv": "7bbb5cec3f5ed734b8ca4880537daaee7aafcf73",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-5.csv": "82e52c4ba4597776652cd626dd20903495e66835",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-6.csv": "69ae109b8e06e7e310b1e2c487a15bc133c34632",
+    "research/Q033-FACTORIAL-CALIBRATION-TRANSFER/raw-7.csv": "52fa5a12e9f78f3dee53da442e53748fbe5f8cec"
+  },
+  "audit": {
+    "rows": 10224,
+    "checks": 144,
+    "maxDowntime": 5,
+    "excess": 0
+  },
+  "formal": 0,
+  "training": 0
+}

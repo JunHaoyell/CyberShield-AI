@@ -1,0 +1,18 @@
+{
+  "runtime": "hosted V8",
+  "invocation": "new Function('uniform','posterior', exact saved Q028 study with return in place of console), twice",
+  "identical": true,
+  "elapsed_ms_two_runs": 55913,
+  "checks": [
+    "unobserved completion history cannot influence selected model",
+    "public start and finish reveal duration but not hidden repair success",
+    "fixed support implies same action admission under alternate probabilities",
+    "fixed-sample optimal likelihood decision agrees with manual counts"
+  ],
+  "episodes": 18432,
+  "formal_episodes": 0,
+  "main": "9e3c4e89f5ebce905c125679c9268a3bba9e9d53",
+  "parent": "12d0448c2065272231e3e1f4428ceef56328a01f",
+  "q027_source_blob": "878b9002b2fed2d0252c34aafe537f19c64682d9",
+  "q009_source_blob": "62c19460113f5794bc59fec8484f1a04d65d3073"
+}
