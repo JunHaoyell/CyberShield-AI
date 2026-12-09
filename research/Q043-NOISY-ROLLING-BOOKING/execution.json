@@ -1,0 +1,18 @@
+{
+  "parent": "7e0d82c52407724235956505f4a0d7d9e5a3019c",
+  "observed_main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('old','raw', verified Q042 core + Q043 code + return study43(old,raw)) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "97a81e300838e5f839c9ca32b2a60572175868d7",
+    "research/Q042-REACHABLE-BOOKING-PRUNING/REPORT.md": "3d7d73ffcd9d61db07c4b99f39d0b16251d1929c",
+    "research/Q042-REACHABLE-BOOKING-PRUNING/study.mjs": "fe7738539381a39f8cf0cc29ffee2f237be04fae",
+    "research/Q042-REACHABLE-BOOKING-PRUNING/summary.json": "aa2fc00cfd1b94a0c0d40f49170fea775ec250dc",
+    "research/Q042-REACHABLE-BOOKING-PRUNING/execution.json": "17137178027f2085766117766f26a3c5e4e357d9",
+    "research/Q042-REACHABLE-BOOKING-PRUNING/roots.csv": "1997b8033ee740b8ed39a07acd0ab8f5ab4ccf23"
+  },
+  "checked": 54,
+  "formal": 0,
+  "training": 0
+}
