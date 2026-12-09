@@ -1,0 +1,16 @@
+{
+  "parent": "a32fd706b12691c2b26be5e3216c3b097b55d663",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run53(Q);')(Q052Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "09ac8b4475df240c5a1045209d3253035177e8a3",
+    "research/Q052-CALIBRATION-TRANSFER/REPORT.md": "b6de05b4db7308c429c7a7b7a3cc97241d5774ad",
+    "research/Q052-CALIBRATION-TRANSFER/study.mjs": "049c49798c156e98260f91555aa6e055c33aeacf",
+    "research/Q052-CALIBRATION-TRANSFER/execution.json": "287c9a4d6a0541ddfa706b9c9564ee396ae6fa5c",
+    "research/Q052-CALIBRATION-TRANSFER/summary.json": "dc7aa4b1b59a4fce6003707135ead54f8ff7066d"
+  },
+  "formal": 0,
+  "training": 0
+}
