@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-10T23:11:06.445Z",
+  "head": "e70359d2daecac626e1fcbf18e1fbf1b309f6002",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "9a29bb03cdea5d732c1a97f192ecce73bbcbb0f3"
+    },
+    {
+      "path": "research/Q076-MARGINAL-ALLOCATION-BOUNDARY/study.mjs",
+      "blob": "953c07401ae6662f209b2f660269e5a0e654051b"
+    },
+    {
+      "path": "research/Q076-MARGINAL-ALLOCATION-BOUNDARY/summary.json",
+      "blob": "7247b1d653edc6953e976164431c5eff34c04365"
+    },
+    {
+      "path": "research/Q076-MARGINAL-ALLOCATION-BOUNDARY/REPORT.md",
+      "blob": "2f0e3b2ab36f2d475304b7a0a023d78dede76071"
+    },
+    {
+      "path": "research/Q076-MARGINAL-ALLOCATION-BOUNDARY/execution.json",
+      "blob": "85f11859fff05e1c155678c1940837df38889db9"
+    }
+  ],
+  "actual": "hosted V8 new Function q, run77(q) twice; identical serialized results",
+  "archiveAttempt": "Corrected cache shape after local archive assembly TypeError before any write",
+  "portableExecuted": false,
+  "formal": 0,
+  "training": 0,
+  "status": "complete"
+}
