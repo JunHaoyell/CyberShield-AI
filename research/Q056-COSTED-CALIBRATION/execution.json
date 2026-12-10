@@ -1,0 +1,25 @@
+{
+  "parent": "208d626b2b8c64eb5d7056b76ecde7a7c5abac42",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run56(Q);')(Q051toQ055Summaries) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "d0254db5391aa58f116bc30536f5061c5a62827d",
+    "research/Q051-IDENTIFIABILITY-BOUND/REPORT.md": "afd274690df4a68102418a2efcee9eeabc6f2902",
+    "research/Q051-IDENTIFIABILITY-BOUND/summary.json": "853702907bcbe992c36d3e0fba624d41c300f461",
+    "research/Q052-CALIBRATION-TRANSFER/REPORT.md": "b6de05b4db7308c429c7a7b7a3cc97241d5774ad",
+    "research/Q052-CALIBRATION-TRANSFER/summary.json": "dc7aa4b1b59a4fce6003707135ead54f8ff7066d",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/REPORT.md": "e10c79c71bed718e08e6d393ced77d02e6b73f3c",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/summary.json": "e58cd3f1dbb1bce5d184acebfbb8d2b9de0651a1",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/REPORT.md": "eebe02a4dfc22c3d9987aa408bd589f2ca6c74e5",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/summary.json": "c6c4358b80b82b6bcb6d6ab06be51f120aec288a",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/REPORT.md": "1abca9ca6de3a784b81f99a992224e730b92d8af",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/summary.json": "8713141f37691aee52ca674eee06cab2ae8eacbf",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/study.mjs": "989a7521d9a2986ac2befa8c1165ad5cdc261cdf",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/execution.json": "67ac4807c8166f7d52e01a0f5de699d73b58a133"
+  },
+  "schedules": 20736,
+  "formal": 0,
+  "training": 0
+}
