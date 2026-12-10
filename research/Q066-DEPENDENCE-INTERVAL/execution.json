@@ -1,0 +1,20 @@
+{
+  "parent": "82024fccdad55a4c2c920e86b0d63f23e9a39630",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q','raw',auditedQ064Base+source+'\\nreturn run66(Q,raw);')(Q065Summary,Q065Raw) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "21d036f4604cdb86bf0f34f8d647db3df4c47e52",
+    "research/Q064-DEPENDENCE-TAIL-RISK/study.mjs": "ec0ef11b5783f6b78e1198d23c5b2698635df9d9",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/REPORT.md": "ad5286f6cca585cb4e42480be8ae7e0a994ff103",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/study.mjs": "441587759dc8cd1a5d8d7a409759f027fa31aea4",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/execution.json": "18ab828948f615d222f9c614bd54fb1d632da7d4",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/summary.json": "69fce1ff0983848e011b656366e3ac35965e56e1",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/raw-32.csv": "5d8d10a32541d31b7b4a01351989b7268e9b4998",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/raw-128.csv": "f55f54d41dbde8dad831d12d90de1c3d15f23be9",
+    "research/Q065-EMPIRICAL-TAIL-ENVELOPE/raw-512.csv": "afc7887f38ba25e66f832ac417cb13d9e8a20eba"
+  },
+  "formal": 0,
+  "training": 0
+}
