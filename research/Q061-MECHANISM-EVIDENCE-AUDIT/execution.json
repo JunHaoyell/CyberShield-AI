@@ -1,0 +1,37 @@
+{
+  "parent": "c29dc98244cd6aa4368c149f4ae98ddd8ecd97ae",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": [
+    "new Function('Q', source+'\\nreturn screen(Q);')(ArchivedSummaries) twice",
+    "new Function('Q', recoveredQ060Source+'\\nreturn run60(Q);')(ArchivedSummaries) matched archived Q060 summary"
+  ],
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "b893093a9dff3dad259de8a8bf7a3e09ab417d78",
+    "research/Q051-IDENTIFIABILITY-BOUND/REPORT.md": "afd274690df4a68102418a2efcee9eeabc6f2902",
+    "research/Q051-IDENTIFIABILITY-BOUND/summary.json": "853702907bcbe992c36d3e0fba624d41c300f461",
+    "research/Q052-CALIBRATION-TRANSFER/REPORT.md": "b6de05b4db7308c429c7a7b7a3cc97241d5774ad",
+    "research/Q052-CALIBRATION-TRANSFER/summary.json": "dc7aa4b1b59a4fce6003707135ead54f8ff7066d",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/REPORT.md": "e10c79c71bed718e08e6d393ced77d02e6b73f3c",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/summary.json": "e58cd3f1dbb1bce5d184acebfbb8d2b9de0651a1",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/REPORT.md": "eebe02a4dfc22c3d9987aa408bd589f2ca6c74e5",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/summary.json": "c6c4358b80b82b6bcb6d6ab06be51f120aec288a",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/REPORT.md": "1abca9ca6de3a784b81f99a992224e730b92d8af",
+    "research/Q055-TARGET-ANCHOR-CONTAMINATION/summary.json": "8713141f37691aee52ca674eee06cab2ae8eacbf",
+    "research/Q056-COSTED-CALIBRATION/REPORT.md": "478e860a1fbe30af517993aede74f731cdf60402",
+    "research/Q056-COSTED-CALIBRATION/summary.json": "6c17d579913c13447a6fe8aa2bf2930b224701e2",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/REPORT.md": "653110710ed94784dcd464e4cdbbe03623a4d0e2",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/summary.json": "009ee172510e779c7cb607286fd9e4718297d109",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/REPORT.md": "12c5f4cf30603c925e96a2712ed6e468de3a2f94",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/summary.json": "a0a1fe70355de3d2f5c21296387c407ee05afd89",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/REPORT.md": "243f06833d49d9b8f17161ca4e559a065a22e16f",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/summary.json": "e4848f4c2247512efabfeda5c10b213f2cfb7894",
+    "research/Q060-PREEMPTIBLE-RESTORATION-QUEUE/REPORT.md": "8041038e027a0c8b3ddd3a8eae0eb372dab3dc1d",
+    "research/Q060-PREEMPTIBLE-RESTORATION-QUEUE/summary.json": "14ab176520329f00987496b6c86d1127c5b794d1",
+    "research/Q060-PREEMPTIBLE-RESTORATION-QUEUE/study.mjs": "3d08a6ff2c1c3f596c38d20cc718d2e1e89036c9",
+    "research/Q060-PREEMPTIBLE-RESTORATION-QUEUE/execution.json": "545167909f4bfa0ab9dc592be2312bcf5c5ea331"
+  },
+  "formal": 0,
+  "training": 0
+}

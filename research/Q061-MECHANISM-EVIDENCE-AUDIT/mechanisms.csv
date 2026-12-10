@@ -1,0 +1,11 @@
+round,mechanism,reference,configurations,result,unit,availability_definition
+"Q051","identifiability","privileged mode","120","52","count only","fixed five actions"
+"Q052","external calibration sensitivity","prior vs symmetric modeled channel","270","16","smallest tested sample grid cell","external labels not charged"
+"Q053","source to target transfer","source gate failure under reversed target","108","0.9858290479487906","wrong-direction pass probability","external labels not charged"
+"Q054","target anchor direction","two-orientation Bayes lower bound","180","8","labels per mode, tested grid","external labels not charged"
+"Q055","robust contamination","least favorable matched orientation","350","3.25","worst-case loss","external labels not charged"
+"Q056","costed calibration","no paid calibration","648","54","cases with gain at least one","five both-purpose slots"
+"Q057","adaptive stopping","same-information rolling recalibration","32","0","max risk difference","five both-purpose slots"
+"Q058","complementarity","best pair with rolling reselection","192","0.003696687991112002","max risk difference","2/40 fixed actual"
+"Q059","serial restoration","same-information rolling reselection","128","0.44112609999999997","max risk difference","5/100 actual serial busy"
+"Q060","preemption","same-action rolling queue","96","0.0030000000000001137","max risk difference","5/100 reserved, usage varies"
