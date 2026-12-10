@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-10T22:12:31.212Z",
+  "head": "8c8bbff3b66e03633bf894e55a90ec0bb6bca92f",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "41fd7db1aeb925fbb989a525d076246d6d6a5fc6"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/study.mjs",
+      "blob": "15e58228e13e37c9fcca7a96859911b6003af30a"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/summary.json",
+      "blob": "d3f21dc795a679829804c9dd1d304be766c599d7"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/REPORT.md",
+      "blob": "addc4b8d2285b7a2c7d861945841f841b04c466c"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/execution.json",
+      "blob": "f6e1ebbd613876255719fd82d5ffad89874557b3"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/results-50.json",
+      "blob": "4d164cbf8f3060e7804cde1bbec2ea81fe8a37e9"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/results-70.json",
+      "blob": "d6f7dce562c55fa66559e099f2533b599b2048ea"
+    },
+    {
+      "path": "research/Q075-IRREVERSIBLE-SETUP-RECOURSE/results-90.json",
+      "blob": "d51e9a8083b761c5989e80dc0f5fd9712bbe65a4"
+    }
+  ],
+  "actual": "hosted V8 new Function('q',code+'\\nreturn run76(q);')(Q075 raw rows) twice; identical full results",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
