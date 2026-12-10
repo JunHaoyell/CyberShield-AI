@@ -1,0 +1,16 @@
+{
+  "parent": "c51d8f6176bccf56f443b84ad1f6e3077a67b7c0",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run55(Q);')(Q054Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "c1b658979d3b6d91c0c3f2111fd3e6b8d52068bc",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/REPORT.md": "eebe02a4dfc22c3d9987aa408bd589f2ca6c74e5",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/study.mjs": "7cf7c011c28246b1b5904748f4703f4ddc2cd5cb",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/execution.json": "7ab7e414bf099e48319459ed1b368d6eb5786b7a",
+    "research/Q054-TARGET-ANCHOR-MINIMAX/summary.json": "c6c4358b80b82b6bcb6d6ab06be51f120aec288a"
+  },
+  "formal": 0,
+  "training": 0
+}
