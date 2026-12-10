@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-10T21:11:30.968Z",
+  "head": "6f61fabfbc4830408c00475fba2e1f18fd455904",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "f842992b77f6f0fba757ba6e949e34c7f65b8ae0"
+    },
+    {
+      "path": "research/Q074-SWITCHING-RECOVERY-MODE/study.mjs",
+      "blob": "75f5a6383fcafba51803adb1e1915054fa550b16"
+    },
+    {
+      "path": "research/Q074-SWITCHING-RECOVERY-MODE/summary.json",
+      "blob": "48466250283dac6f77c73aea9b89979ab98221fd"
+    },
+    {
+      "path": "research/Q074-SWITCHING-RECOVERY-MODE/REPORT.md",
+      "blob": "61106176f711f64fb25a29cb3442f15224ff35ba"
+    },
+    {
+      "path": "research/Q074-SWITCHING-RECOVERY-MODE/execution.json",
+      "blob": "27b5727faf864eed7c45f572aab518d750c61894"
+    }
+  ],
+  "actual": "V8 new Function('q',code+'\\nreturn run75(q);')(Q074) twice after correcting hand fixture; identical serialized output",
+  "failed": "hand oracle; 5 omitted the attainable fallback tick when both services are prepared. Checked by hand: 5.05.",
+  "portableExecuted": false,
+  "formal": 0,
+  "training": 0,
+  "status": "complete"
+}
