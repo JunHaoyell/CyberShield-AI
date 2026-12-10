@@ -1,0 +1,4908 @@
+{
+  "out": [
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.539267000000002,
+        "dynamic": 9.539267000000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.206520800000002,
+        "dynamic": 11.206520800000002,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.0741616,
+        "dynamic": 12.0741616,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.4735136,
+        "dynamic": 10.4735136,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.087464399999998,
+        "dynamic": 12.087464399999998,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837852,
+        "dynamic": 16.837852,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.499100000000002,
+        "dynamic": 13.499100000000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.539267000000002,
+        "dynamic": 9.539267000000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.28180112,
+        "dynamic": 11.28180112,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0.07528031999999918,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.1962128,
+        "dynamic": 10.1962128,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.08695679999999939,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.1962128,
+        "dynamic": 10.1962128,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.08695679999999939,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.0741616,
+        "dynamic": 12.0741616,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.4735136,
+        "dynamic": 10.4735136,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.22108776,
+        "dynamic": 12.22108776,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.1336233600000014,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837851999999998,
+        "dynamic": 16.837851999999998,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": -3.552713678800501e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.499100000000002,
+        "dynamic": 13.499100000000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.816938450000002,
+        "dynamic": 9.816938450000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.2776714499999997,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.553665200000001,
+        "dynamic": 11.70911345,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0.5025926499999986,
+      "rollGain": 0.15544824999999918
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.3548951,
+        "dynamic": 10.3548951,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.2456391,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.146424975000002,
+        "dynamic": 12.146424975000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.220836975000001,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.44849,
+        "dynamic": 10.44849,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.33923399999999937,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.328275000000001,
+        "dynamic": 12.328275000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.40268700000000024,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.44849,
+        "dynamic": 10.44849,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.33923399999999937,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.328275000000001,
+        "dynamic": 12.328275000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.40268700000000024,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.129912400000002,
+        "dynamic": 12.129912400000002,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.05575080000000199,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.8517572,
+        "dynamic": 10.8517572,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.37824359999999935,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.5245161,
+        "dynamic": 12.7439322,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.6564678000000015,
+      "rollGain": 0.2194161000000001
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837852,
+        "dynamic": 16.837852,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.6043025,
+        "dynamic": 13.6043025,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.1052024999999972,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 10.248075380000001,
+        "dynamic": 10.248075380000001,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.7088083799999989,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.825529280000003,
+        "dynamic": 12.266655380000003,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 1.0601345800000015,
+      "rollGain": 0.44112609999999997
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.817436270000002,
+        "dynamic": 10.817436270000002,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.7081802700000015,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.836016270000002,
+        "dynamic": 12.836016270000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.9104282700000006,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.98084,
+        "dynamic": 10.98084,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8715840000000004,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.99942,
+        "dynamic": 12.99942,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.0738319999999995,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.98084,
+        "dynamic": 10.98084,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8715840000000004,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.99942,
+        "dynamic": 12.99942,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.0738319999999995,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.655730560000002,
+        "dynamic": 12.655730560000002,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.581568960000002,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 14.674310560000002,
+        "dynamic": 14.674310560000002,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0.7838169600000029,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 11.354334240000002,
+        "dynamic": 11.354334240000002,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8808206400000014,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 13.145706,
+        "dynamic": 13.37291424,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.2854498400000018,
+      "rollGain": 0.2272082399999995
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.2541496,
+        "dynamic": 15.2541496,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.232629600000001,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 17.1866464,
+        "dynamic": 17.1866464,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.34879439999999917,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 12.016702800000001,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.13510280000000208,
+      "rollGain": 0.13510280000000208
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.881210000000001,
+        "dynamic": 13.933155600000003,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.43405560000000065,
+      "rollGain": 0.05194560000000159
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.040954249999999,
+        "dynamic": 11.040954249999999,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.398717999999999,
+        "dynamic": 9.398717999999999,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.443699999999998,
+        "dynamic": 9.443699999999998,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.443699999999998,
+        "dynamic": 9.443699999999998,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999999,
+        "dynamic": 10.973913999999999,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.705890499999999,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.241295,
+        "dynamic": 12.241295,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.117985399999998,
+        "dynamic": 11.117985399999998,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.07703114999999983,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.398717999999999,
+        "dynamic": 9.398717999999999,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.513672,
+        "dynamic": 9.513672,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.0699720000000017,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.513672,
+        "dynamic": 9.513672,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.0699720000000017,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999999,
+        "dynamic": 10.973913999999999,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.705890499999999,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.24298928,
+        "dynamic": 12.24298928,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.001694280000000603,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.2709344375,
+        "dynamic": 11.2709344375,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.2299801875000007,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.5389137375,
+        "dynamic": 9.5389137375,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.14019573750000092,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.6523665,
+        "dynamic": 9.6523665,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.20866650000000142,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.534000125,
+        "dynamic": 11.65405625,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.23027724999999855,
+      "rollGain": 0.12005612499999962
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.6523665,
+        "dynamic": 9.6523665,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.20866650000000142,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.534000125,
+        "dynamic": 11.65405625,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.23027724999999855,
+      "rollGain": 0.12005612499999962
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999997,
+        "dynamic": 10.973913999999997,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": -1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.767820125,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0.06192962500000121,
+      "rollGain": 0.06192962500000121
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.402090425,
+        "dynamic": 12.402090425,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.16079542500000166,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999996,
+        "dynamic": 15.068684499999996,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": -1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.473299325,
+        "dynamic": 9.473299325,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0.04130332500000122,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.423883475,
+        "dynamic": 11.57378375,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.5328295000000018,
+      "rollGain": 0.14990027500000025
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.70920552,
+        "dynamic": 9.70920552,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.31048752000000057,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.632605835000001,
+        "dynamic": 11.785757750000002,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.36197875000000046,
+      "rollGain": 0.15315191500000047
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.90087,
+        "dynamic": 9.90087,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.4571700000000014,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.729941150000002,
+        "dynamic": 12.044367500000003,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.620588500000002,
+      "rollGain": 0.3144263500000015
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.90087,
+        "dynamic": 9.90087,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.4571700000000014,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.729941150000002,
+        "dynamic": 12.044367500000003,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.620588500000002,
+      "rollGain": 0.3144263500000015
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 11.1907894,
+        "dynamic": 11.1907894,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.21687540000000105,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.990465699999998,
+        "dynamic": 13.1199875,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0.4140970000000017,
+      "rollGain": 0.12952180000000268
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999999,
+        "dynamic": 10.623019999999999,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.6354755,
+        "dynamic": 12.6354755,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.39418050000000093,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336708,
+        "dynamic": 13.336708,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.5042,
+        "dynamic": 12.5042,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    }
+  ],
+  "ablation": [
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.539267000000002,
+        "dynamic": 9.539267000000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.206520800000002,
+        "dynamic": 11.206520800000002,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.0741616,
+        "dynamic": 12.0741616,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.4735136,
+        "dynamic": 10.4735136,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.087464399999998,
+        "dynamic": 12.087464399999998,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837852,
+        "dynamic": 16.837852,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.499100000000002,
+        "dynamic": 13.499100000000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.539267000000002,
+        "dynamic": 9.539267000000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.28180112,
+        "dynamic": 11.28180112,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0.07528031999999918,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.109256,
+        "dynamic": 10.109256,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.1962128,
+        "dynamic": 10.1962128,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.08695679999999939,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.1962128,
+        "dynamic": 10.1962128,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.08695679999999939,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 11.925588000000001,
+        "dynamic": 11.925588000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.0741616,
+        "dynamic": 12.0741616,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.4735136,
+        "dynamic": 10.4735136,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.22108776,
+        "dynamic": 12.22108776,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.1336233600000014,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837851999999998,
+        "dynamic": 16.837851999999998,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": -3.552713678800501e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.499100000000002,
+        "dynamic": 13.499100000000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 9.816938450000002,
+        "dynamic": 9.816938450000002,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.2776714499999997,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.553665200000001,
+        "dynamic": 11.70911345,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 0.5025926499999986,
+      "rollGain": 0.15544824999999918
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.3548951,
+        "dynamic": 10.3548951,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.2456391,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.146424975000002,
+        "dynamic": 12.146424975000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.220836975000001,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.44849,
+        "dynamic": 10.44849,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.33923399999999937,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.328275000000001,
+        "dynamic": 12.328275000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.40268700000000024,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.44849,
+        "dynamic": 10.44849,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.33923399999999937,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.328275000000001,
+        "dynamic": 12.328275000000001,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.40268700000000024,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.129912400000002,
+        "dynamic": 12.129912400000002,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.05575080000000199,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 13.8904936,
+        "dynamic": 13.8904936,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 10.8517572,
+        "dynamic": 10.8517572,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.37824359999999935,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 12.5245161,
+        "dynamic": 12.7439322,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.6564678000000015,
+      "rollGain": 0.2194161000000001
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.021519999999999,
+        "dynamic": 15.021519999999999,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 16.837852,
+        "dynamic": 16.837852,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 11.881599999999999,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.6043025,
+        "dynamic": 13.6043025,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.1052024999999972,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.539267000000002,
+        "roll": 10.248075380000001,
+        "dynamic": 10.248075380000001,
+        "oracle": 11.727200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.7088083799999989,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.206520800000002,
+        "roll": 11.825529280000003,
+        "dynamic": 12.266655380000003,
+        "oracle": 14.076550000000001
+      },
+      "fixes": 20,
+      "fixGain": 1.0601345800000015,
+      "rollGain": 0.44112609999999997
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.817436270000002,
+        "dynamic": 10.817436270000002,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.7081802700000015,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.836016270000002,
+        "dynamic": 12.836016270000002,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.9104282700000006,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.98084,
+        "dynamic": 10.98084,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8715840000000004,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.99942,
+        "dynamic": 12.99942,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.0738319999999995,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.109256,
+        "roll": 10.98084,
+        "dynamic": 10.98084,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8715840000000004,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.925588000000001,
+        "roll": 12.99942,
+        "dynamic": 12.99942,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.0738319999999995,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 12.0741616,
+        "roll": 12.655730560000002,
+        "dynamic": 12.655730560000002,
+        "oracle": 15.752200000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.581568960000002,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 13.8904936,
+        "roll": 14.674310560000002,
+        "dynamic": 14.674310560000002,
+        "oracle": 18.10155
+      },
+      "fixes": 20,
+      "fixGain": 0.7838169600000029,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.4735136,
+        "roll": 11.354334240000002,
+        "dynamic": 11.354334240000002,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.8808206400000014,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.087464399999998,
+        "roll": 13.145706,
+        "dynamic": 13.37291424,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 1.2854498400000018,
+      "rollGain": 0.2272082399999995
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 15.021519999999999,
+        "roll": 15.2541496,
+        "dynamic": 15.2541496,
+        "oracle": 19.952199999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.232629600000001,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 16.837852,
+        "roll": 17.1866464,
+        "dynamic": 17.1866464,
+        "oracle": 22.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.34879439999999917,
+      "rollGain": 0
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 11.881599999999999,
+        "roll": 11.881599999999999,
+        "dynamic": 12.016702800000001,
+        "oracle": 12.9522
+      },
+      "fixes": 20,
+      "fixGain": 0.13510280000000208,
+      "rollGain": 0.13510280000000208
+    },
+    {
+      "m": 0,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 13.499100000000002,
+        "roll": 13.881210000000001,
+        "dynamic": 13.933155600000003,
+        "oracle": 15.301550000000002
+      },
+      "fixes": 20,
+      "fixGain": 0.43405560000000065,
+      "rollGain": 0.05194560000000159
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.040954249999999,
+        "dynamic": 11.040954249999999,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.398717999999999,
+        "dynamic": 9.398717999999999,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.443699999999998,
+        "dynamic": 9.443699999999998,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.443699999999998,
+        "dynamic": 9.443699999999998,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999999,
+        "dynamic": 10.973913999999999,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.705890499999999,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.241295,
+        "dynamic": 12.241295,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.5,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.117985399999998,
+        "dynamic": 11.117985399999998,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.07703114999999983,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.398717999999999,
+        "dynamic": 9.398717999999999,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.513672,
+        "dynamic": 9.513672,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.0699720000000017,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.513672,
+        "dynamic": 9.513672,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.0699720000000017,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999999,
+        "dynamic": 10.973913999999999,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.705890499999999,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.24298928,
+        "dynamic": 12.24298928,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.001694280000000603,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.6,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.431995999999998,
+        "dynamic": 9.431995999999998,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.2709344375,
+        "dynamic": 11.2709344375,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.2299801875000007,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.5389137375,
+        "dynamic": 9.5389137375,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.14019573750000092,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.423779000000001,
+        "dynamic": 11.423779000000001,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.6523665,
+        "dynamic": 9.6523665,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.20866650000000142,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.534000125,
+        "dynamic": 11.65405625,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.23027724999999855,
+      "rollGain": 0.12005612499999962
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.6523665,
+        "dynamic": 9.6523665,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.20866650000000142,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.534000125,
+        "dynamic": 11.65405625,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.23027724999999855,
+      "rollGain": 0.12005612499999962
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 10.973913999999997,
+        "dynamic": 10.973913999999997,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": -1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.705890499999999,
+        "dynamic": 12.767820125,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0.06192962500000121,
+      "rollGain": 0.06192962500000121
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999997,
+        "dynamic": 10.623019999999997,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.402090425,
+        "dynamic": 12.402090425,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.16079542500000166,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336707999999998,
+        "dynamic": 13.336707999999998,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999996,
+        "dynamic": 15.068684499999996,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": -1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.504199999999999,
+        "dynamic": 12.504199999999999,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.75,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.431995999999998,
+        "roll": 9.473299325,
+        "dynamic": 9.473299325,
+        "oracle": 10.077275
+      },
+      "fixes": 20,
+      "fixGain": 0.04130332500000122,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.040954249999999,
+        "roll": 11.423883475,
+        "dynamic": 11.57378375,
+        "oracle": 12.12155
+      },
+      "fixes": 20,
+      "fixGain": 0.5328295000000018,
+      "rollGain": 0.14990027500000025
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.398717999999999,
+        "roll": 9.70920552,
+        "dynamic": 9.70920552,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.31048752000000057,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": -0.35,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.632605835000001,
+        "dynamic": 11.785757750000002,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.36197875000000046,
+      "rollGain": 0.15315191500000047
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.90087,
+        "dynamic": 9.90087,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.4571700000000014,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.729941150000002,
+        "dynamic": 12.044367500000003,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.620588500000002,
+      "rollGain": 0.3144263500000015
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 9.443699999999998,
+        "roll": 9.90087,
+        "dynamic": 9.90087,
+        "oracle": 10.970299999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.4571700000000014,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 11.423779000000001,
+        "roll": 11.729941150000002,
+        "dynamic": 12.044367500000003,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.620588500000002,
+      "rollGain": 0.3144263500000015
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 10.973913999999999,
+        "roll": 11.1907894,
+        "dynamic": 11.1907894,
+        "oracle": 13.011499999999998
+      },
+      "fixes": 20,
+      "fixGain": 0.21687540000000105,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 12.705890499999999,
+        "roll": 12.990465699999998,
+        "dynamic": 13.1199875,
+        "oracle": 15.055774999999997
+      },
+      "fixes": 20,
+      "fixGain": 0.4140970000000017,
+      "rollGain": 0.12952180000000268
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 10.623019999999997,
+        "roll": 10.623019999999999,
+        "dynamic": 10.623019999999999,
+        "oracle": 10.975899999999998
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 0.8,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 12.241295,
+        "roll": 12.6354755,
+        "dynamic": 12.6354755,
+        "oracle": 13.014575
+      },
+      "fixes": 20,
+      "fixGain": 0.39418050000000093,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": false,
+      "res": {
+        "fixed": 13.336707999999998,
+        "roll": 13.336708,
+        "dynamic": 13.336708,
+        "oracle": 16.073299999999996
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 0,
+      "window": true,
+      "res": {
+        "fixed": 15.068684499999998,
+        "roll": 15.068684499999998,
+        "dynamic": 15.068684499999998,
+        "oracle": 18.117575
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": false,
+      "res": {
+        "fixed": 12.504199999999999,
+        "roll": 12.5042,
+        "dynamic": 12.5042,
+        "oracle": 12.504199999999999
+      },
+      "fixes": 20,
+      "fixGain": 1.7763568394002505e-15,
+      "rollGain": 0
+    },
+    {
+      "m": 1,
+      "rel": 0.9,
+      "bonus": 2,
+      "top": 1,
+      "window": true,
+      "res": {
+        "fixed": 14.122475,
+        "roll": 14.122475,
+        "dynamic": 14.122475,
+        "oracle": 14.122475
+      },
+      "fixes": 20,
+      "fixGain": 0,
+      "rollGain": 0
+    }
+  ],
+  "n": 128,
+  "maxRoll": {
+    "m": 0,
+    "rel": 0.9,
+    "bonus": -0.35,
+    "top": 0,
+    "window": true,
+    "res": {
+      "fixed": 11.206520800000002,
+      "roll": 11.825529280000003,
+      "dynamic": 12.266655380000003,
+      "oracle": 14.076550000000001
+    },
+    "fixes": 20,
+    "details": [
+      {
+        "u": 0,
+        "q": 0.33999999999999997,
+        "fix": [
+          4,
+          5
+        ],
+        "exact": 0,
+        "roll": 4,
+        "first": [
+          {
+            "ev": 11.604152200000001,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.6280000000000001,
+                "post": 0.054140127388535006,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.372,
+                "post": 0.8225806451612903,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 11.195585440000002,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.6280000000000001,
+                "post": 0.054140127388535006,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.372,
+                "post": 0.8225806451612903,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 10.656624881800003,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.43306000000000006,
+                "post": 0.00007851106082298056,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.19368,
+                "post": 0.006319702602230479,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.04859999999999999,
+                "post": 0.3399999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.10151999999999999,
+                "post": 0.976595744680851,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.22314000000000003,
+                "post": 0.9997042215649368,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 9.14321167168,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.43306000000000006,
+                "post": 0.00007851106082298056,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.19368,
+                "post": 0.006319702602230479,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.04859999999999999,
+                "post": 0.3399999999999999,
+                "j": 0
+              },
+              {
+                "y": 3,
+                "p": 0.10151999999999999,
+                "post": 0.976595744680851,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.22314000000000003,
+                "post": 0.9997042215649368,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.721900000000002,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.538,
+                "post": 0.006319702602230479,
+                "j": 5
+              },
+              {
+                "y": 1,
+                "p": 0.17999999999999997,
+                "post": 0.33999999999999997,
+                "j": 5
+              },
+              {
+                "y": 2,
+                "p": 0.282,
+                "post": 0.9765957446808511,
+                "j": 5
+              }
+            ]
+          },
+          {
+            "ev": 10.0423,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.4814800000000001,
+                "post": 0.0007061560189415961,
+                "j": 4
+              },
+              {
+                "y": 1,
+                "p": 0.16956,
+                "post": 0.054140127388535006,
+                "j": 4
+              },
+              {
+                "y": 2,
+                "p": 0.10043999999999997,
+                "post": 0.8225806451612904,
+                "j": 4
+              },
+              {
+                "y": 3,
+                "p": 0.24852,
+                "post": 0.9973442781265089,
+                "j": 4
+              }
+            ]
+          }
+        ],
+        "exactVal": 11.604152200000001,
+        "fixedVal": 10.721900000000002,
+        "rollVal": 10.721900000000002
+      },
+      {
+        "u": 1,
+        "q": 0.6599999999999999,
+        "fix": [
+          1,
+          3
+        ],
+        "exact": 1,
+        "roll": 1,
+        "first": [
+          {
+            "ev": 10.5424978,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.3720000000000001,
+                "post": 0.17741935483870955,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.628,
+                "post": 0.9458598726114649,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 12.929158560000005,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.3720000000000001,
+                "post": 0.17741935483870955,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.628,
+                "post": 0.9458598726114649,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 10.106954248200001,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.22314000000000012,
+                "post": 0.0002957784350631886,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.10152000000000001,
+                "post": 0.023404255319148918,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.048599999999999983,
+                "post": 0.6599999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.19367999999999996,
+                "post": 0.9936802973977695,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.43306,
+                "post": 0.9999214889391771,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.991958833279998,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.22314000000000012,
+                "post": 0.0002957784350631886,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.10152000000000001,
+                "post": 0.023404255319148918,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.048599999999999983,
+                "post": 0.6599999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.19367999999999996,
+                "post": 0.9936802973977695,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.43306,
+                "post": 0.9999214889391771,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.693100000000001,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.2820000000000001,
+                "post": 0.023404255319148914,
+                "j": 5
+              },
+              {
+                "y": 1,
+                "p": 0.17999999999999997,
+                "post": 0.6599999999999999,
+                "j": 5
+              },
+              {
+                "y": 2,
+                "p": 0.5379999999999999,
+                "post": 0.9936802973977696,
+                "j": 5
+              }
+            ]
+          },
+          {
+            "ev": 10.5127,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.24852000000000007,
+                "post": 0.002655721873491064,
+                "j": 4
+              },
+              {
+                "y": 1,
+                "p": 0.10044,
+                "post": 0.1774193548387096,
+                "j": 4
+              },
+              {
+                "y": 2,
+                "p": 0.16955999999999996,
+                "post": 0.945859872611465,
+                "j": 4
+              },
+              {
+                "y": 3,
+                "p": 0.48148,
+                "post": 0.9992938439810584,
+                "j": 4
+              }
+            ]
+          }
+        ],
+        "exactVal": 12.929158560000005,
+        "fixedVal": 11.691141600000002,
+        "rollVal": 12.929158560000005
+      }
+    ],
+    "fixGain": 1.0601345800000015,
+    "rollGain": 0.44112609999999997
+  },
+  "maxFixed": {
+    "m": 0,
+    "rel": 0.9,
+    "bonus": 0.8,
+    "top": 1,
+    "window": true,
+    "res": {
+      "fixed": 12.087464399999998,
+      "roll": 13.145706,
+      "dynamic": 13.37291424,
+      "oracle": 15.301550000000002
+    },
+    "fixes": 20,
+    "details": [
+      {
+        "u": 0,
+        "q": 0.33999999999999997,
+        "fix": [
+          1,
+          2
+        ],
+        "exact": 0,
+        "roll": 1,
+        "first": [
+          {
+            "ev": 12.669500400000002,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.6280000000000001,
+                "post": 0.054140127388535006,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.372,
+                "post": 0.8225806451612903,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 12.215083920000001,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.6280000000000001,
+                "post": 0.054140127388535006,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.372,
+                "post": 0.8225806451612903,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 11.77922388744,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.43306000000000006,
+                "post": 0.00007851106082298056,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.19368,
+                "post": 0.006319702602230479,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.04859999999999999,
+                "post": 0.3399999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.10151999999999999,
+                "post": 0.976595744680851,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.22314000000000003,
+                "post": 0.9997042215649368,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.108999004400003,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.43306000000000006,
+                "post": 0.00007851106082298056,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.19368,
+                "post": 0.006319702602230479,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.04859999999999999,
+                "post": 0.3399999999999999,
+                "j": 0
+              },
+              {
+                "y": 3,
+                "p": 0.10151999999999999,
+                "post": 0.976595744680851,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.22314000000000003,
+                "post": 0.9997042215649368,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.721900000000002,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.538,
+                "post": 0.006319702602230479,
+                "j": 5
+              },
+              {
+                "y": 1,
+                "p": 0.17999999999999997,
+                "post": 0.33999999999999997,
+                "j": 5
+              },
+              {
+                "y": 2,
+                "p": 0.282,
+                "post": 0.9765957446808511,
+                "j": 5
+              }
+            ]
+          },
+          {
+            "ev": 10.0423,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.4814800000000001,
+                "post": 0.0007061560189415961,
+                "j": 4
+              },
+              {
+                "y": 1,
+                "p": 0.16956,
+                "post": 0.054140127388535006,
+                "j": 4
+              },
+              {
+                "y": 2,
+                "p": 0.10043999999999997,
+                "post": 0.8225806451612904,
+                "j": 4
+              },
+              {
+                "y": 3,
+                "p": 0.24852,
+                "post": 0.9973442781265089,
+                "j": 4
+              }
+            ]
+          }
+        ],
+        "exactVal": 12.669500400000002,
+        "fixedVal": 11.579560799999996,
+        "rollVal": 12.215083920000001
+      },
+      {
+        "u": 1,
+        "q": 0.6599999999999999,
+        "fix": [
+          1,
+          3
+        ],
+        "exact": 1,
+        "roll": 1,
+        "first": [
+          {
+            "ev": 11.5639196,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.3720000000000001,
+                "post": 0.17741935483870955,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.628,
+                "post": 0.9458598726114649,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 14.07632808,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.3720000000000001,
+                "post": 0.17741935483870955,
+                "j": 2
+              },
+              {
+                "y": 1,
+                "p": 0.628,
+                "post": 0.9458598726114649,
+                "j": 3
+              }
+            ]
+          },
+          {
+            "ev": 11.21577115656,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.22314000000000012,
+                "post": 0.0002957784350631886,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.10152000000000001,
+                "post": 0.023404255319148918,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.048599999999999983,
+                "post": 0.6599999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.19367999999999996,
+                "post": 0.9936802973977695,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.43306,
+                "post": 0.9999214889391771,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 12.111950672400003,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.22314000000000012,
+                "post": 0.0002957784350631886,
+                "j": 0
+              },
+              {
+                "y": 1,
+                "p": 0.10152000000000001,
+                "post": 0.023404255319148918,
+                "j": 0
+              },
+              {
+                "y": 2,
+                "p": 0.048599999999999983,
+                "post": 0.6599999999999999,
+                "j": 1
+              },
+              {
+                "y": 3,
+                "p": 0.19367999999999996,
+                "post": 0.9936802973977695,
+                "j": 1
+              },
+              {
+                "y": 4,
+                "p": 0.43306,
+                "post": 0.9999214889391771,
+                "j": 1
+              }
+            ]
+          },
+          {
+            "ev": 10.693100000000001,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.2820000000000001,
+                "post": 0.023404255319148914,
+                "j": 5
+              },
+              {
+                "y": 1,
+                "p": 0.17999999999999997,
+                "post": 0.6599999999999999,
+                "j": 5
+              },
+              {
+                "y": 2,
+                "p": 0.5379999999999999,
+                "post": 0.9936802973977696,
+                "j": 5
+              }
+            ]
+          },
+          {
+            "ev": 10.5127,
+            "outcomes": [
+              {
+                "y": 0,
+                "p": 0.24852000000000007,
+                "post": 0.002655721873491064,
+                "j": 4
+              },
+              {
+                "y": 1,
+                "p": 0.10044,
+                "post": 0.1774193548387096,
+                "j": 4
+              },
+              {
+                "y": 2,
+                "p": 0.16955999999999996,
+                "post": 0.945859872611465,
+                "j": 4
+              },
+              {
+                "y": 3,
+                "p": 0.48148,
+                "post": 0.9992938439810584,
+                "j": 4
+              }
+            ]
+          }
+        ],
+        "exactVal": 14.07632808,
+        "fixedVal": 12.595368,
+        "rollVal": 14.07632808
+      }
+    ],
+    "fixGain": 1.2854498400000018,
+    "rollGain": 0.2272082399999995
+  },
+  "reach": 0,
+  "replayed": 5376,
+  "config": {
+    "N": 12,
+    "B": 5,
+    "H": 100,
+    "d": [
+      1,
+      1,
+      4,
+      4,
+      2,
+      3
+    ],
+    "R": [
+      [
+        [
+          0.65,
+          0.24,
+          0.72,
+          0.22,
+          0.55,
+          0.35
+        ],
+        [
+          0.25,
+          0.7,
+          0.28,
+          0.76,
+          0.3,
+          0.65
+        ]
+      ],
+      [
+        [
+          0.31,
+          0.6,
+          0.4,
+          0.69,
+          0.51,
+          0.38
+        ],
+        [
+          0.5,
+          0.33,
+          0.63,
+          0.35,
+          0.59,
+          0.31
+        ]
+      ]
+    ],
+    "W": [
+      1,
+      1,
+      1.18,
+      0.96,
+      1.2,
+      1.1
+    ],
+    "P": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  },
+  "formal": 0,
+  "training": 0
+}
