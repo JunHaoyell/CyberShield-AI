@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-10T16:10:09.087Z",
+  "parent": "057d3ae296328af7035b50fa54bcf97f4fe33939",
+  "mainAtStart": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "source": {
+    "path": "research/Q069-CHECKPOINT-CANCELLATION/summary.json",
+    "blob": "3a2a5b42e56e87ad94e2077606a860d4107063d0"
+  },
+  "environment": "hosted V8; no filesystem, network, or random sampling inside study",
+  "actual": "new Function('q', code + '\\nreturn run70(q);')(JSON.parse(Q069.summary)) × 2; serialized outputs equal",
+  "portable": "node research/Q070-DURATION-SHIFT-CERTIFICATE/study.mjs",
+  "portableExecuted": false,
+  "status": "completed",
+  "checks": [
+    "113 matched nominal exact/rolling pairs recovered",
+    "tag grammar and depth",
+    "every endpoint tree validated on eight forced binary outcomes, including support closure",
+    "nominal expected downtime and score reproduce stored endpoints",
+    "polynomial vs direct expectation at 5 p values per policy",
+    "analytic interval extrema checked against 101-point grids"
+  ],
+  "formal": 0,
+  "training": 0
+}
