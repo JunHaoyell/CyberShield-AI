@@ -1,0 +1,167 @@
+{
+  "agg": [
+    {
+      "h": 4,
+      "n": 108,
+      "maximumStrong": {
+        "H": 4,
+        "prior": 0.25,
+        "e0": 0,
+        "ed": 3,
+        "scale": 2,
+        "cost": 0.25,
+        "vals": {
+          "fixed": {
+            "gain": 4,
+            "diagnostic": 0,
+            "transitions": 16
+          },
+          "greedy": {
+            "gain": 4,
+            "diagnostic": 0,
+            "transitions": 16
+          },
+          "posterior": {
+            "gain": 2,
+            "diagnostic": 0,
+            "transitions": 32
+          },
+          "roll2": {
+            "gain": 4,
+            "diagnostic": 0,
+            "transitions": 16
+          },
+          "roll4": {
+            "gain": 4.457561728395061,
+            "diagnostic": 1.3055555555555554,
+            "transitions": 36
+          },
+          "exact": {
+            "gain": 4.457561728395061,
+            "diagnostic": 1.3055555555555554,
+            "transitions": 36
+          }
+        },
+        "first": 2,
+        "dStrong": 8.881784197001252e-16,
+        "dGreedy": 0.4575617283950617,
+        "dFixed": 0.4575617283950617
+      },
+      "maxGreedy": 4.416666666666666,
+      "maxFixed": 4.558888888888889,
+      "strongAt1Total": 0,
+      "strongAt1PerBlock": 0,
+      "diagnosticFirst": 21
+    },
+    {
+      "h": 8,
+      "n": 108,
+      "maximumStrong": {
+        "H": 8,
+        "prior": 0.25,
+        "e0": 0,
+        "ed": 3,
+        "scale": 2,
+        "cost": 1,
+        "vals": {
+          "fixed": {
+            "gain": 8,
+            "diagnostic": 0,
+            "transitions": 32
+          },
+          "greedy": {
+            "gain": 8,
+            "diagnostic": 0,
+            "transitions": 32
+          },
+          "posterior": {
+            "gain": 4,
+            "diagnostic": 0,
+            "transitions": 64
+          },
+          "roll2": {
+            "gain": 8,
+            "diagnostic": 0,
+            "transitions": 32
+          },
+          "roll4": {
+            "gain": 8,
+            "diagnostic": 0,
+            "transitions": 32
+          },
+          "exact": {
+            "gain": 10.587982014936753,
+            "diagnostic": 1.4344993141289435,
+            "transitions": 84
+          }
+        },
+        "first": 2,
+        "dStrong": 2.5879820149367454,
+        "dGreedy": 2.5879820149367454,
+        "dFixed": 2.5879820149367454
+      },
+      "maxGreedy": 10.638888888888888,
+      "maxFixed": 11.89158222222222,
+      "strongAt1Total": 4,
+      "strongAt1PerBlock": 0,
+      "diagnosticFirst": 37
+    },
+    {
+      "h": 12,
+      "n": 108,
+      "maximumStrong": {
+        "H": 12,
+        "prior": 0.25,
+        "e0": 0,
+        "ed": 3,
+        "scale": 2,
+        "cost": 1,
+        "vals": {
+          "fixed": {
+            "gain": 12,
+            "diagnostic": 0,
+            "transitions": 48
+          },
+          "greedy": {
+            "gain": 12,
+            "diagnostic": 0,
+            "transitions": 48
+          },
+          "posterior": {
+            "gain": 6,
+            "diagnostic": 0,
+            "transitions": 96
+          },
+          "roll2": {
+            "gain": 12,
+            "diagnostic": 0,
+            "transitions": 48
+          },
+          "roll4": {
+            "gain": 12,
+            "diagnostic": 0,
+            "transitions": 48
+          },
+          "exact": {
+            "gain": 17.923088073305284,
+            "diagnostic": 1.4484922963121858,
+            "transitions": 132
+          }
+        },
+        "first": 2,
+        "dStrong": 5.92308807330528,
+        "dGreedy": 5.92308807330528,
+        "dFixed": 5.92308807330528
+      },
+      "maxGreedy": 17.830064861386308,
+      "maxFixed": 19.690171305016182,
+      "strongAt1Total": 11,
+      "strongAt1PerBlock": 0,
+      "diagnosticFirst": 43
+    }
+  ],
+  "formal": 0,
+  "training": 0,
+  "n": 324,
+  "transitions": 296192
+}

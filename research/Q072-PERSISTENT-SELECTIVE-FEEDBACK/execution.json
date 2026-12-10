@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-10T18:10:26.268Z",
+  "parent": "68e5f5768fe50d90efd74835a8285e2f7be06e03",
+  "branchAtStart": "89369711ac0e245c8f63370b3af7200ec693ba17",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "7a1fce63909e5c740efb2d3f8eef7cb81763b2e1",
+      "ref": "68e5f5768fe50d90efd74835a8285e2f7be06e03"
+    },
+    {
+      "path": "research/Q071-COMPARATOR-LEDGER/REPORT.md",
+      "blob": "7b7e6a84616565a072244c29da88f016efc2c1a6",
+      "ref": "68e5f5768fe50d90efd74835a8285e2f7be06e03"
+    },
+    {
+      "path": "research/Q071-COMPARATOR-LEDGER/results.json",
+      "blob": "b4e6629ec3b49b998f7cc71384458dcbcb09881e",
+      "ref": "68e5f5768fe50d90efd74835a8285e2f7be06e03"
+    },
+    {
+      "path": "research/Q071-COMPARATOR-LEDGER/execution.json",
+      "blob": "58108aa49d7e2cc3262dc6dba254113d2646ac4d",
+      "ref": "68e5f5768fe50d90efd74835a8285e2f7be06e03"
+    }
+  ],
+  "actual": "hosted V8 new Function q, run72(q) twice with exact serialized equality",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
