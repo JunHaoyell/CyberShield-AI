@@ -1,0 +1,16 @@
+{
+  "parent": "a10021e9df004235cb09b24637d91c65fb8b0fdf",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run54(Q);')(Q053Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "cfbebb5636006c3f6caed424a0a4e28a6da455dd",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/REPORT.md": "e10c79c71bed718e08e6d393ced77d02e6b73f3c",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/study.mjs": "dcbf272b6a3ed3fc085731804bee32f141e0f725",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/execution.json": "28b97668fc0d4362510f4f1de8e7ac5f066ec955",
+    "research/Q053-LABELED-ANCHOR-TRANSFER/summary.json": "e58cd3f1dbb1bce5d184acebfbb8d2b9de0651a1"
+  },
+  "formal": 0,
+  "training": 0
+}
