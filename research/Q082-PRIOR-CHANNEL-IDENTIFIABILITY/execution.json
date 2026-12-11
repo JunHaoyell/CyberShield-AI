@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-11T04:46:22.293Z",
+  "head": "461f627e6b414f1deb0b84697ee9307d8101b6e4",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "1f2a59d15d83e4629247664bf760daa1733a2df2"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/study.mjs",
+      "blob": "492295422386f0e270b5ff2b431bbbfa67f3691b"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/summary.json",
+      "blob": "fcb5cdfac45b13714d369828681f12f3b54b4d2a"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/REPORT.md",
+      "blob": "992ed16b10b738b9fb92bf46b9dbd25bcf37398d"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/execution.json",
+      "blob": "cee7d68c1023c5848c8413bc666dcd27453f41ec"
+    }
+  ],
+  "actual": "hosted V8 new Function q run82(q) twice; identical serialized output",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

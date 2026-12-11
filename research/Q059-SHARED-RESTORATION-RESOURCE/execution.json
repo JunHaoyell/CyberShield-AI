@@ -1,0 +1,17 @@
+{
+  "parent": "aef0361e8a7e14c2e875fbfa7e909199f31722c3",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q','raw',source+'\\nreturn run59(Q,raw);')(Q058Summary,Q058Witness) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "e69b97b8cdba231755947c93ee3298f38e8302e2",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/REPORT.md": "12c5f4cf30603c925e96a2712ed6e468de3a2f94",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/study.mjs": "a1f60bc685b18be4d7dec7919e6b2c3ea278f86a",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/execution.json": "29a4e6e19f72a036a92341202c42541debb374f4",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/summary.json": "a0a1fe70355de3d2f5c21296387c407ee05afd89",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/max-rollout-gap.csv": "385b6a337e17721f001c24dd127d93899c7a5a55"
+  },
+  "formal": 0,
+  "training": 0
+}

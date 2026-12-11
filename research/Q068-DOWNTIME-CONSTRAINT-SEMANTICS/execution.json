@@ -1,0 +1,16 @@
+{
+  "parent": "ecde04e06f8534593e47531660e08574d85d3764",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run68(Q);')(Q067Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "d903a51d223f9b314ac5f805679a99f38e179902",
+    "research/Q067-ADAPTIVE-TAIL-ALLOCATION/REPORT.md": "d242e58dabebac8ec16423f4c616ecf29a7c8365",
+    "research/Q067-ADAPTIVE-TAIL-ALLOCATION/study.mjs": "581e112b90ac19278ab056108d23ede09535b048",
+    "research/Q067-ADAPTIVE-TAIL-ALLOCATION/execution.json": "177def4abd3e96fb71c1f17ff9e519f0d8501f32",
+    "research/Q067-ADAPTIVE-TAIL-ALLOCATION/summary.json": "f59189d8d74e7528cda668860bc0443f6cc15fc4"
+  },
+  "formal": 0,
+  "training": 0
+}

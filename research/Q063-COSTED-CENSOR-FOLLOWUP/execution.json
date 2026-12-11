@@ -1,0 +1,17 @@
+{
+  "parent": "1f7fc59eb622e7af555c6742d2b3437341b8836d",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q','raw',source+'\\nreturn run63(Q,raw);')(Q062Summary,Q062Witness) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "324005134e7873bcb47268194a32f02d1ff5f84b",
+    "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/REPORT.md": "a4bafd16e3ae1b5df1df4a653bcbae35a7309192",
+    "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/study.mjs": "86bc791095993bb9a7e30d62ee19dbd6843f0b82",
+    "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/execution.json": "de916c64d717e5bafdb04fd985b0d6172d31db76",
+    "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/summary.json": "b714eb033cd522417fee1aaee71f98b5691c6008",
+    "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/max-sharing-contexts.csv": "dc092ae444ed35f8918e89df9369026c6ba5c266"
+  },
+  "formal": 0,
+  "training": 0
+}

@@ -1,0 +1,2409 @@
+{
+  "n": 180,
+  "rows": [
+    {
+      "p": 0.5,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2500000000000013
+    },
+    {
+      "p": 0.5,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000001
+    },
+    {
+      "p": 0.5,
+      "m": 1,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 1,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999999
+    },
+    {
+      "p": 0.5,
+      "m": 1,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999999
+    },
+    {
+      "p": 0.5,
+      "m": 2,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 2,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999999
+    },
+    {
+      "p": 0.5,
+      "m": 2,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 4,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 4,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000002
+    },
+    {
+      "p": 0.5,
+      "m": 4,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2500000000000018
+    },
+    {
+      "p": 0.5,
+      "m": 8,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 8,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999996
+    },
+    {
+      "p": 0.5,
+      "m": 8,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999989
+    },
+    {
+      "p": 0.5,
+      "m": 16,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 16,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999947
+    },
+    {
+      "p": 0.5,
+      "m": 16,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999995
+    },
+    {
+      "p": 0.5,
+      "m": 32,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999982
+    },
+    {
+      "p": 0.5,
+      "m": 32,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.5,
+      "m": 32,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000007
+    },
+    {
+      "p": 0.5,
+      "m": 64,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000005
+    },
+    {
+      "p": 0.5,
+      "m": 64,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999933
+    },
+    {
+      "p": 0.5,
+      "m": 64,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999947
+    },
+    {
+      "p": 0.5,
+      "m": 128,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999925
+    },
+    {
+      "p": 0.5,
+      "m": 128,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000012
+    },
+    {
+      "p": 0.5,
+      "m": 128,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.5,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999742
+    },
+    {
+      "p": 0.5,
+      "m": 256,
+      "n": 16,
+      "eA": 0.5000000000000001,
+      "eD": 0.5,
+      "targetAnchored": 3.249999999999999,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000005
+    },
+    {
+      "p": 0.5,
+      "m": 256,
+      "n": 64,
+      "eA": 0.5000000000000001,
+      "eD": 0.5,
+      "targetAnchored": 3.249999999999999,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999654
+    },
+    {
+      "p": 0.5,
+      "m": 256,
+      "n": 256,
+      "eA": 0.5000000000000001,
+      "eD": 0.5,
+      "targetAnchored": 3.249999999999999,
+      "oppositeSource": 3.25,
+      "knownOrientation": 3.25,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999685
+    },
+    {
+      "p": 0.52,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.25,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.52,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.25,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.52,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.261206144067915,
+      "targetAnchored": 3.25,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999982
+    },
+    {
+      "p": 0.52,
+      "m": 1,
+      "n": 16,
+      "eA": 0.48,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.233721955908704,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2337219559087043
+    },
+    {
+      "p": 0.52,
+      "m": 1,
+      "n": 64,
+      "eA": 0.48,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.217476249999395,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.217476249999394
+    },
+    {
+      "p": 0.52,
+      "m": 1,
+      "n": 256,
+      "eA": 0.48,
+      "eD": 0.261206144067915,
+      "targetAnchored": 3.187913597457658,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.187913597457657
+    },
+    {
+      "p": 0.52,
+      "m": 2,
+      "n": 16,
+      "eA": 0.470016,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.225595956298329,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.225595956298328
+    },
+    {
+      "p": 0.52,
+      "m": 2,
+      "n": 64,
+      "eA": 0.470016,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.2012403939990923,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.201240393999093
+    },
+    {
+      "p": 0.52,
+      "m": 2,
+      "n": 256,
+      "eA": 0.470016,
+      "eD": 0.261206144067915,
+      "targetAnchored": 3.1569200653085208,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.1569200653085177
+    },
+    {
+      "p": 0.52,
+      "m": 4,
+      "n": 16,
+      "eA": 0.4563199328255999,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.214448697031217,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2144486970312145
+    },
+    {
+      "p": 0.52,
+      "m": 4,
+      "n": 64,
+      "eA": 0.4563199328255999,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.1789680207605073,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.178968020760507
+    },
+    {
+      "p": 0.52,
+      "m": 4,
+      "n": 256,
+      "eA": 0.4563199328255999,
+      "eD": 0.261206144067915,
+      "targetAnchored": 3.1144030883166827,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.1144030883166782
+    },
+    {
+      "p": 0.52,
+      "m": 8,
+      "n": 16,
+      "eA": 0.43739213811039956,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.1990433231849655,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.199043323184966
+    },
+    {
+      "p": 0.52,
+      "m": 8,
+      "n": 64,
+      "eA": 0.43739213811039956,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.14818787759151,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.148187877591506
+    },
+    {
+      "p": 0.52,
+      "m": 8,
+      "n": 256,
+      "eA": 0.43739213811039956,
+      "eD": 0.261206144067915,
+      "targetAnchored": 3.0556451542203455,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.0556451542203322
+    },
+    {
+      "p": 0.52,
+      "m": 16,
+      "n": 16,
+      "eA": 0.41114379442842924,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.1776797383960353,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.177679738396032
+    },
+    {
+      "p": 0.52,
+      "m": 16,
+      "n": 64,
+      "eA": 0.41114379442842924,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.1055031491993907,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.105503149199393
+    },
+    {
+      "p": 0.52,
+      "m": 16,
+      "n": 256,
+      "eA": 0.41114379442842924,
+      "eD": 0.261206144067915,
+      "targetAnchored": 2.9741618926249185,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.974161892624911
+    },
+    {
+      "p": 0.52,
+      "m": 32,
+      "n": 16,
+      "eA": 0.3749086538438248,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.14818787759151,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.148187877591509
+    },
+    {
+      "p": 0.52,
+      "m": 32,
+      "n": 64,
+      "eA": 0.3749086538438248,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 3.0465780165188674,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.046578016518858
+    },
+    {
+      "p": 0.52,
+      "m": 32,
+      "n": 256,
+      "eA": 0.3749086538438248,
+      "eD": 0.261206144067915,
+      "targetAnchored": 2.861676416399213,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.8616764163991957
+    },
+    {
+      "p": 0.52,
+      "m": 64,
+      "n": 16,
+      "eA": 0.3256898672870473,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.108128598706944,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.1081285987069354
+    },
+    {
+      "p": 0.52,
+      "m": 64,
+      "n": 64,
+      "eA": 0.3256898672870473,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 2.966539041053577,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.966539041053565
+    },
+    {
+      "p": 0.52,
+      "m": 64,
+      "n": 256,
+      "eA": 0.3256898672870473,
+      "eD": 0.261206144067915,
+      "targetAnchored": 2.708885546658727,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.7088855466587036
+    },
+    {
+      "p": 0.52,
+      "m": 128,
+      "n": 16,
+      "eA": 0.261206144067915,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 3.0556451542203455,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.055645154220335
+    },
+    {
+      "p": 0.52,
+      "m": 128,
+      "n": 64,
+      "eA": 0.261206144067915,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 2.861676416399213,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.8616764163991943
+    },
+    {
+      "p": 0.52,
+      "m": 128,
+      "n": 256,
+      "eA": 0.261206144067915,
+      "eD": 0.261206144067915,
+      "targetAnchored": 2.508707426798126,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.5087074267980705
+    },
+    {
+      "p": 0.52,
+      "m": 256,
+      "n": 16,
+      "eA": 0.18272816902427452,
+      "eD": 0.43739213811039956,
+      "targetAnchored": 2.991771757322545,
+      "oppositeSource": 3.656951102282403,
+      "knownOrientation": 2.843048897717597,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.9917717573225553
+    },
+    {
+      "p": 0.52,
+      "m": 256,
+      "n": 64,
+      "eA": 0.18272816902427452,
+      "eD": 0.3749086538438248,
+      "targetAnchored": 2.734056514355556,
+      "oppositeSource": 4.063093750015138,
+      "knownOrientation": 2.4369062499848613,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.7340565143555273
+    },
+    {
+      "p": 0.52,
+      "m": 256,
+      "n": 256,
+      "eA": 0.18272816902427452,
+      "eD": 0.261206144067915,
+      "targetAnchored": 2.2650866693347593,
+      "oppositeSource": 4.802160063558553,
+      "knownOrientation": 1.6978399364414474,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.2650866693347016
+    },
+    {
+      "p": 0.55,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 3.25,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2500000000000004
+    },
+    {
+      "p": 0.55,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 3.2499999999999996,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999996
+    },
+    {
+      "p": 0.55,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 3.2499999999999996,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2500000000000013
+    },
+    {
+      "p": 0.55,
+      "m": 1,
+      "n": 16,
+      "eA": 0.44999999999999996,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 3.150222448654389,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.1502224486543877
+    },
+    {
+      "p": 0.55,
+      "m": 1,
+      "n": 64,
+      "eA": 0.44999999999999996,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 3.0629156941690647,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.062915694169062
+    },
+    {
+      "p": 0.55,
+      "m": 1,
+      "n": 256,
+      "eA": 0.44999999999999996,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 2.9604427078086903,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.960442707808693
+    },
+    {
+      "p": 0.55,
+      "m": 2,
+      "n": 16,
+      "eA": 0.4252499999999999,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 3.1008325607383114,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.1008325607383114
+    },
+    {
+      "p": 0.55,
+      "m": 2,
+      "n": 64,
+      "eA": 0.4252499999999999,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 2.970308962782752,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.9703089627827564
+    },
+    {
+      "p": 0.55,
+      "m": 2,
+      "n": 256,
+      "eA": 0.4252499999999999,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 2.817111848173992,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.8171118481739894
+    },
+    {
+      "p": 0.55,
+      "m": 4,
+      "n": 16,
+      "eA": 0.39171220312499994,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 3.0339061757440313,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.033906175744034
+    },
+    {
+      "p": 0.55,
+      "m": 4,
+      "n": 64,
+      "eA": 0.39171220312499994,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 2.8448210538335874,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.8448210538335874
+    },
+    {
+      "p": 0.55,
+      "m": 4,
+      "n": 256,
+      "eA": 0.39171220312499994,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 2.6228895751902495,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.6228895751902486
+    },
+    {
+      "p": 0.55,
+      "m": 8,
+      "n": 16,
+      "eA": 0.3464960748529061,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.94367508453766,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.9436750845376647
+    },
+    {
+      "p": 0.55,
+      "m": 8,
+      "n": 64,
+      "eA": 0.3464960748529061,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 2.6756364944306443,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.6756364944306403
+    },
+    {
+      "p": 0.55,
+      "m": 8,
+      "n": 256,
+      "eA": 0.3464960748529061,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 2.361036381873402,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.361036381873403
+    },
+    {
+      "p": 0.55,
+      "m": 16,
+      "n": 16,
+      "eA": 0.28682008961155747,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.8245886109072886,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.8245886109072917
+    },
+    {
+      "p": 0.55,
+      "m": 16,
+      "n": 64,
+      "eA": 0.28682008961155747,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 2.4523476889575475,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.452347688957547
+    },
+    {
+      "p": 0.55,
+      "m": 16,
+      "n": 256,
+      "eA": 0.28682008961155747,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 2.0154440479667333,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.015444047966737
+    },
+    {
+      "p": 0.55,
+      "m": 32,
+      "n": 16,
+      "eA": 0.21217799102933138,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.6756364944306443,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.6756364944306426
+    },
+    {
+      "p": 0.55,
+      "m": 32,
+      "n": 64,
+      "eA": 0.21217799102933138,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 2.173060384977149,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.1730603849771404
+    },
+    {
+      "p": 0.55,
+      "m": 32,
+      "n": 256,
+      "eA": 0.21217799102933138,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 1.5831807689878106,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.583180768987803
+    },
+    {
+      "p": 0.55,
+      "m": 64,
+      "n": 16,
+      "eA": 0.12881648529932951,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.50928435606619,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.5092843560661886
+    },
+    {
+      "p": 0.55,
+      "m": 64,
+      "n": 64,
+      "eA": 0.12881648529932951,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 1.8611477963267709,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.8611477963267615
+    },
+    {
+      "p": 0.55,
+      "m": 64,
+      "n": 256,
+      "eA": 0.12881648529932951,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 1.1004221315444176,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.1004221315444083
+    },
+    {
+      "p": 0.55,
+      "m": 128,
+      "n": 16,
+      "eA": 0.0545272427826014,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.361036381873402,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.361036381873401
+    },
+    {
+      "p": 0.55,
+      "m": 128,
+      "n": 64,
+      "eA": 0.0545272427826014,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 1.5831807689878106,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.5831807689878026
+    },
+    {
+      "p": 0.55,
+      "m": 128,
+      "n": 256,
+      "eA": 0.0545272427826014,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 0.6702022935026724,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.6702022935026622
+    },
+    {
+      "p": 0.55,
+      "m": 256,
+      "n": 16,
+      "eA": 0.011685251610798178,
+      "eD": 0.3464960748529061,
+      "targetAnchored": 2.275543002395546,
+      "oppositeSource": 4.24777551345611,
+      "knownOrientation": 2.2522244865438896,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.275543002395537
+    },
+    {
+      "p": 0.55,
+      "m": 256,
+      "n": 64,
+      "eA": 0.011685251610798178,
+      "eD": 0.21217799102933138,
+      "targetAnchored": 1.4228794854119737,
+      "oppositeSource": 5.1208430583093465,
+      "knownOrientation": 1.379156941690654,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.4228794854119589
+    },
+    {
+      "p": 0.55,
+      "m": 256,
+      "n": 256,
+      "eA": 0.011685251610798178,
+      "eD": 0.0545272427826014,
+      "targetAnchored": 0.42209807438684616,
+      "oppositeSource": 6.145572921913091,
+      "knownOrientation": 0.3544270780869091,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.4220980743868424
+    },
+    {
+      "p": 0.6,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 3.25,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999996
+    },
+    {
+      "p": 0.6,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999999
+    },
+    {
+      "p": 0.6,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999987
+    },
+    {
+      "p": 0.6,
+      "m": 1,
+      "n": 16,
+      "eA": 0.4,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 2.8770341373935615,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.877034137393561
+    },
+    {
+      "p": 0.6,
+      "m": 1,
+      "n": 64,
+      "eA": 0.4,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 2.6697977479887394,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.6697977479887407
+    },
+    {
+      "p": 0.6,
+      "m": 1,
+      "n": 256,
+      "eA": 0.4,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 2.600805853266721,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.600805853266716
+    },
+    {
+      "p": 0.6,
+      "m": 2,
+      "n": 16,
+      "eA": 0.3520000000000001,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 2.6980105233424716,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.6980105233424707
+    },
+    {
+      "p": 0.6,
+      "m": 2,
+      "n": 64,
+      "eA": 0.3520000000000001,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 2.391300667023335,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.3913006670233394
+    },
+    {
+      "p": 0.6,
+      "m": 2,
+      "n": 256,
+      "eA": 0.3520000000000001,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 2.289192662834748,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.2891926628347483
+    },
+    {
+      "p": 0.6,
+      "m": 4,
+      "n": 16,
+      "eA": 0.28979200000000005,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 2.4659959195322583,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.465995919532258
+    },
+    {
+      "p": 0.6,
+      "m": 4,
+      "n": 64,
+      "eA": 0.28979200000000005,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 2.03036845009217,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.0303684500921713
+    },
+    {
+      "p": 0.6,
+      "m": 4,
+      "n": 256,
+      "eA": 0.28979200000000005,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 1.8853419680349095,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.8853419680349115
+    },
+    {
+      "p": 0.6,
+      "m": 8,
+      "n": 16,
+      "eA": 0.21310318261043207,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 2.17997281023258,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.179972810232577
+    },
+    {
+      "p": 0.6,
+      "m": 8,
+      "n": 64,
+      "eA": 0.21310318261043207,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 1.585418204557093,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.5854182045570935
+    },
+    {
+      "p": 0.6,
+      "m": 8,
+      "n": 256,
+      "eA": 0.21310318261043207,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 1.3874826543428618,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.3874826543428607
+    },
+    {
+      "p": 0.6,
+      "m": 16,
+      "n": 16,
+      "eA": 0.12838172769518108,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 1.8639907050951892,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.8639907050951876
+    },
+    {
+      "p": 0.6,
+      "m": 16,
+      "n": 64,
+      "eA": 0.12838172769518108,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 1.0938624152021024,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.093862415202095
+    },
+    {
+      "p": 0.6,
+      "m": 16,
+      "n": 256,
+      "eA": 0.12838172769518108,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 0.8374759280057786,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.8374759280057763
+    },
+    {
+      "p": 0.6,
+      "m": 32,
+      "n": 16,
+      "eA": 0.05369057537595344,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 1.585418204557093,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.5854182045570953
+    },
+    {
+      "p": 0.6,
+      "m": 32,
+      "n": 64,
+      "eA": 0.05369057537595344,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 0.6605026673927825,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.6605026673927811
+    },
+    {
+      "p": 0.6,
+      "m": 32,
+      "n": 256,
+      "eA": 0.05369057537595344,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 0.3525853390217152,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.3525853390217149
+    },
+    {
+      "p": 0.6,
+      "m": 64,
+      "n": 16,
+      "eA": 0.011261566154337686,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 1.4271724843183287,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.427172484318326
+    },
+    {
+      "p": 0.6,
+      "m": 64,
+      "n": 64,
+      "eA": 0.011261566154337686,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 0.4143286003829025,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.4143286003829011
+    },
+    {
+      "p": 0.6,
+      "m": 64,
+      "n": 256,
+      "eA": 0.011261566154337686,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 0.0771386946380627,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.07713869463806253
+    },
+    {
+      "p": 0.6,
+      "m": 128,
+      "n": 16,
+      "eA": 0.0006198871282471446,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 1.3874826543428618,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.3874826543428604
+    },
+    {
+      "p": 0.6,
+      "m": 128,
+      "n": 64,
+      "eA": 0.0006198871282471446,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 0.3525853390217152,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.35258533902171196
+    },
+    {
+      "p": 0.6,
+      "m": 128,
+      "n": 256,
+      "eA": 0.0006198871282471446,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 0.008053537286539916,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.008053537286539809
+    },
+    {
+      "p": 0.6,
+      "m": 256,
+      "n": 16,
+      "eA": 0.000002444191434524023,
+      "eD": 0.21310318261043207,
+      "targetAnchored": 1.385179802967476,
+      "oppositeSource": 5.114829313032192,
+      "knownOrientation": 1.3851706869678084,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.385179802967475
+    },
+    {
+      "p": 0.6,
+      "m": 256,
+      "n": 64,
+      "eA": 0.000002444191434524023,
+      "eD": 0.05369057537595344,
+      "targetAnchored": 0.3490029211974439,
+      "oppositeSource": 6.151011260056302,
+      "knownOrientation": 0.34898873994369733,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.34900292119743936
+    },
+    {
+      "p": 0.6,
+      "m": 256,
+      "n": 256,
+      "eA": 0.000002444191434524023,
+      "eD": 0.0006198871282471446,
+      "targetAnchored": 0.004045133881334326,
+      "oppositeSource": 6.495970733666394,
+      "knownOrientation": 0.00402926633360644,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.004045133881334208
+    },
+    {
+      "p": 0.65,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 3.2499999999999996,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999999
+    },
+    {
+      "p": 0.65,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.250000000000001
+    },
+    {
+      "p": 0.65,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.249999999999998
+    },
+    {
+      "p": 0.65,
+      "m": 1,
+      "n": 16,
+      "eA": 0.35,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 2.4958007050123503,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.49580070501235
+    },
+    {
+      "p": 0.65,
+      "m": 1,
+      "n": 64,
+      "eA": 0.35,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 2.2890332151090003,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.2890332151090003
+    },
+    {
+      "p": 0.65,
+      "m": 1,
+      "n": 256,
+      "eA": 0.35,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 2.2750008932231656,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.275000893223166
+    },
+    {
+      "p": 0.65,
+      "m": 2,
+      "n": 16,
+      "eA": 0.28174999999999994,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 2.1526400257929694,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 2.152640025792968
+    },
+    {
+      "p": 0.65,
+      "m": 2,
+      "n": 64,
+      "eA": 0.28174999999999994,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 1.8517933279835952,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.851793327983594
+    },
+    {
+      "p": 0.65,
+      "m": 2,
+      "n": 256,
+      "eA": 0.28174999999999994,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 1.8313762996397054,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.8313762996397045
+    },
+    {
+      "p": 0.65,
+      "m": 4,
+      "n": 16,
+      "eA": 0.19984573437499992,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 1.7408257631872615,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.7408257631872617
+    },
+    {
+      "p": 0.65,
+      "m": 4,
+      "n": 64,
+      "eA": 0.19984573437499992,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 1.3270781359401638,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.3270781359401647
+    },
+    {
+      "p": 0.65,
+      "m": 4,
+      "n": 256,
+      "eA": 0.19984573437499992,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 1.2989990608024549,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.298999060802458
+    },
+    {
+      "p": 0.65,
+      "m": 8,
+      "n": 16,
+      "eA": 0.11323113077556429,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 1.3053279433850675,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.3053279433850677
+    },
+    {
+      "p": 0.65,
+      "m": 8,
+      "n": 64,
+      "eA": 0.11323113077556429,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.7721864216364434,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7721864216364419
+    },
+    {
+      "p": 0.65,
+      "m": 8,
+      "n": 256,
+      "eA": 0.11323113077556429,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.7360046531805928,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7360046531805892
+    },
+    {
+      "p": 0.65,
+      "m": 16,
+      "n": 16,
+      "eA": 0.04237081579038193,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 0.9490426126888853,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.9490426126888857
+    },
+    {
+      "p": 0.65,
+      "m": 16,
+      "n": 64,
+      "eA": 0.04237081579038193,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.31822369451861526,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.3182236945186166
+    },
+    {
+      "p": 0.65,
+      "m": 16,
+      "n": 256,
+      "eA": 0.04237081579038193,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.2754130277374066,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.27541302773740384
+    },
+    {
+      "p": 0.65,
+      "m": 32,
+      "n": 16,
+      "eA": 0.007196520568718119,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 0.7721864216364434,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7721864216364418
+    },
+    {
+      "p": 0.65,
+      "m": 32,
+      "n": 64,
+      "eA": 0.007196520568718119,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.09288149858548778,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.09288149858548735
+    },
+    {
+      "p": 0.65,
+      "m": 32,
+      "n": 256,
+      "eA": 0.007196520568718119,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.04678031825322734,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.04678031825322698
+    },
+    {
+      "p": 0.65,
+      "m": 64,
+      "n": 16,
+      "eA": 0.0002624479828412658,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 0.7373219372653667,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7373219372653644
+    },
+    {
+      "p": 0.65,
+      "m": 64,
+      "n": 64,
+      "eA": 0.0002624479828412658,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.04845874232514844,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.04845874232514841
+    },
+    {
+      "p": 0.65,
+      "m": 64,
+      "n": 256,
+      "eA": 0.0002624479828412658,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.0017088877361895656,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.0017088877361895476
+    },
+    {
+      "p": 0.65,
+      "m": 128,
+      "n": 16,
+      "eA": 4.580631618653967e-7,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 0.7360046531805928,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7360046531805875
+    },
+    {
+      "p": 0.65,
+      "m": 128,
+      "n": 64,
+      "eA": 4.580631618653967e-7,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.04678031825322734,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.04678031825322709
+    },
+    {
+      "p": 0.65,
+      "m": 128,
+      "n": 256,
+      "eA": 4.580631618653967e-7,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.000005954818376565974,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.000005954818376565939
+    },
+    {
+      "p": 0.65,
+      "m": 256,
+      "n": 16,
+      "eA": 1.8852881356093225e-12,
+      "eD": 0.11323113077556429,
+      "targetAnchored": 0.7360023500506471,
+      "oppositeSource": 5.763997649958832,
+      "knownOrientation": 0.7360023500411679,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.7360023500506494
+    },
+    {
+      "p": 0.65,
+      "m": 256,
+      "n": 64,
+      "eA": 1.8852881356093225e-12,
+      "eD": 0.007196520568718119,
+      "targetAnchored": 0.04677738370874576,
+      "oppositeSource": 6.453222616303332,
+      "knownOrientation": 0.04677738369666777,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.0467773837087454
+    },
+    {
+      "p": 0.65,
+      "m": 256,
+      "n": 256,
+      "eA": 1.8852881356093225e-12,
+      "eD": 4.580631618653967e-7,
+      "targetAnchored": 0.000002977422806486734,
+      "oppositeSource": 6.499997022589448,
+      "knownOrientation": 0.0000029774105521250786,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.0000029774228064866624
+    },
+    {
+      "p": 0.75,
+      "m": 0,
+      "n": 16,
+      "eA": 0.5,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.25
+    },
+    {
+      "p": 0.75,
+      "m": 0,
+      "n": 64,
+      "eA": 0.5,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 3.2499999999999996,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2500000000000004
+    },
+    {
+      "p": 0.75,
+      "m": 0,
+      "n": 256,
+      "eA": 0.5,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 3.25,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2499999999999987
+    },
+    {
+      "p": 0.75,
+      "m": 1,
+      "n": 16,
+      "eA": 0.25,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 1.681224474683404,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.681224474683404
+    },
+    {
+      "p": 0.75,
+      "m": 1,
+      "n": 64,
+      "eA": 0.25,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 1.6250311218723805,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.6250311218723827
+    },
+    {
+      "p": 0.75,
+      "m": 1,
+      "n": 256,
+      "eA": 0.25,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 1.625,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.6249999999999967
+    },
+    {
+      "p": 0.75,
+      "m": 2,
+      "n": 16,
+      "eA": 0.15625,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 1.0929336526896805,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.0929336526896805
+    },
+    {
+      "p": 0.75,
+      "m": 2,
+      "n": 64,
+      "eA": 0.15625,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 1.015667792574523,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.015667792574523
+    },
+    {
+      "p": 0.75,
+      "m": 2,
+      "n": 256,
+      "eA": 0.15625,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 1.015625,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 1.0156249999999987
+    },
+    {
+      "p": 0.75,
+      "m": 4,
+      "n": 16,
+      "eA": 0.070556640625,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.5551990732110426,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.5551990732110426
+    },
+    {
+      "p": 0.75,
+      "m": 4,
+      "n": 64,
+      "eA": 0.070556640625,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.45867162438820025,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.45867162438820014
+    },
+    {
+      "p": 0.75,
+      "m": 4,
+      "n": 256,
+      "eA": 0.070556640625,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 0.4586181640625,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.458618164062499
+    },
+    {
+      "p": 0.75,
+      "m": 8,
+      "n": 16,
+      "eA": 0.017299838364124298,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.22100720143709313,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.22100720143709307
+    },
+    {
+      "p": 0.75,
+      "m": 8,
+      "n": 64,
+      "eA": 0.017299838364124298,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.11250903949812147,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.11250903949812177
+    },
+    {
+      "p": 0.75,
+      "m": 8,
+      "n": 256,
+      "eA": 0.017299838364124298,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 0.11244894936680797,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.1124489493668076
+    },
+    {
+      "p": 0.75,
+      "m": 16,
+      "n": 16,
+      "eA": 0.0013016253995430695,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.12061678164654235,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.12061678164654235
+    },
+    {
+      "p": 0.75,
+      "m": 16,
+      "n": 64,
+      "eA": 0.0013016253995430695,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.008522646805712278,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.008522646805712294
+    },
+    {
+      "p": 0.75,
+      "m": 16,
+      "n": 256,
+      "eA": 0.0013016253995430695,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 0.008460565097029984,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.008460565097029908
+    },
+    {
+      "p": 0.75,
+      "m": 32,
+      "n": 16,
+      "eA": 0.000009575960732402096,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.11250903949812147,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.11250903949812159
+    },
+    {
+      "p": 0.75,
+      "m": 32,
+      "n": 64,
+      "eA": 0.000009575960732402096,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.00012448629743391592,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.00012448629743391586
+    },
+    {
+      "p": 0.75,
+      "m": 32,
+      "n": 256,
+      "eA": 0.000009575960732402096,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 0.00006224374476064623,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.00006224374476064527
+    },
+    {
+      "p": 0.75,
+      "m": 64,
+      "n": 16,
+      "eA": 6.948626353765571e-10,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.11244895372714193,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.11244895372714218
+    },
+    {
+      "p": 0.75,
+      "m": 64,
+      "n": 64,
+      "eA": 6.948626353765571e-10,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.00006224826128124187,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.00006224826128124153
+    },
+    {
+      "p": 0.75,
+      "m": 64,
+      "n": 256,
+      "eA": 6.948626353765571e-10,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 4.516607162549224e-9,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 4.516607162549131e-9
+    },
+    {
+      "p": 0.75,
+      "m": 128,
+      "n": 16,
+      "eA": 5.0156311317823096e-18,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.11244894936680797,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.11244894936680776
+    },
+    {
+      "p": 0.75,
+      "m": 128,
+      "n": 64,
+      "eA": 5.0156311317823096e-18,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.00006224374476064623,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.0000622437447606455
+    },
+    {
+      "p": 0.75,
+      "m": 128,
+      "n": 256,
+      "eA": 5.0156311317823096e-18,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 6.520320471317002e-17,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 6.52032047131686e-17
+    },
+    {
+      "p": 0.75,
+      "m": 256,
+      "n": 16,
+      "eA": 3.633100932333367e-34,
+      "eD": 0.017299838364124298,
+      "targetAnchored": 0.11244894936680794,
+      "oppositeSource": 6.387551050633192,
+      "knownOrientation": 0.11244894936680794,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.1124489493668079
+    },
+    {
+      "p": 0.75,
+      "m": 256,
+      "n": 64,
+      "eA": 3.633100932333367e-34,
+      "eD": 0.000009575960732402096,
+      "targetAnchored": 0.00006224374476061363,
+      "oppositeSource": 6.49993775625524,
+      "knownOrientation": 0.00006224374476061363,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 0.00006224374476061331
+    },
+    {
+      "p": 0.75,
+      "m": 256,
+      "n": 256,
+      "eA": 3.633100932333367e-34,
+      "eD": 5.0156311317823096e-18,
+      "targetAnchored": 3.260160235658501e-17,
+      "oppositeSource": 6.5,
+      "knownOrientation": 3.260160235658501e-17,
+      "blind": 3.25,
+      "twoOrientationBayesLowerBound": 3.2601602356584444e-17
+    }
+  ],
+  "examples": [
+    {
+      "p": 0.5,
+      "first": [
+        {
+          "n": 16,
+          "m": null
+        },
+        {
+          "n": 64,
+          "m": null
+        },
+        {
+          "n": 256,
+          "m": null
+        }
+      ],
+      "offer": [
+        [
+          8,
+          3.25,
+          3.25
+        ],
+        [
+          32,
+          3.25,
+          3.25
+        ],
+        [
+          128,
+          3.25,
+          3.25
+        ]
+      ]
+    },
+    {
+      "p": 0.52,
+      "first": [
+        {
+          "n": 16,
+          "m": null
+        },
+        {
+          "n": 64,
+          "m": null
+        },
+        {
+          "n": 256,
+          "m": null
+        }
+      ],
+      "offer": [
+        [
+          8,
+          3.0556451542203455,
+          1.6978399364414474
+        ],
+        [
+          32,
+          2.861676416399213,
+          1.6978399364414474
+        ],
+        [
+          128,
+          2.508707426798126,
+          1.6978399364414474
+        ]
+      ]
+    },
+    {
+      "p": 0.55,
+      "first": [
+        {
+          "n": 16,
+          "m": null
+        },
+        {
+          "n": 64,
+          "m": null
+        },
+        {
+          "n": 256,
+          "m": 128
+        }
+      ],
+      "offer": [
+        [
+          8,
+          2.361036381873402,
+          0.3544270780869091
+        ],
+        [
+          32,
+          1.5831807689878106,
+          0.3544270780869091
+        ],
+        [
+          128,
+          0.6702022935026724,
+          0.3544270780869091
+        ]
+      ]
+    },
+    {
+      "p": 0.6,
+      "first": [
+        {
+          "n": 16,
+          "m": null
+        },
+        {
+          "n": 64,
+          "m": 32
+        },
+        {
+          "n": 256,
+          "m": 16
+        }
+      ],
+      "offer": [
+        [
+          8,
+          1.3874826543428618,
+          0.00402926633360644
+        ],
+        [
+          32,
+          0.3525853390217152,
+          0.00402926633360644
+        ],
+        [
+          128,
+          0.008053537286539916,
+          0.00402926633360644
+        ]
+      ]
+    },
+    {
+      "p": 0.65,
+      "first": [
+        {
+          "n": 16,
+          "m": 16
+        },
+        {
+          "n": 64,
+          "m": 8
+        },
+        {
+          "n": 256,
+          "m": 8
+        }
+      ],
+      "offer": [
+        [
+          8,
+          0.7360046531805928,
+          0.0000029774105521250786
+        ],
+        [
+          32,
+          0.04678031825322734,
+          0.0000029774105521250786
+        ],
+        [
+          128,
+          0.000005954818376565974,
+          0.0000029774105521250786
+        ]
+      ]
+    },
+    {
+      "p": 0.75,
+      "first": [
+        {
+          "n": 16,
+          "m": 4
+        },
+        {
+          "n": 64,
+          "m": 4
+        },
+        {
+          "n": 256,
+          "m": 4
+        }
+      ],
+      "offer": [
+        [
+          8,
+          0.11244894936680797,
+          3.260160235658501e-17
+        ],
+        [
+          32,
+          0.00006224374476064623,
+          3.260160235658501e-17
+        ],
+        [
+          128,
+          6.520320471317002e-17,
+          3.260160235658501e-17
+        ]
+      ]
+    }
+  ],
+  "comparisons": [
+    "blind",
+    "oppositeSource",
+    "targetAnchored",
+    "knownOrientation"
+  ],
+  "config": {
+    "accuracies": [
+      0.5,
+      0.52,
+      0.55,
+      0.6,
+      0.65,
+      0.75
+    ],
+    "ms": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "ns": [
+      16,
+      64,
+      256
+    ],
+    "loss": 6.5,
+    "horizon": 100,
+    "downtime": 5
+  },
+  "training": 0,
+  "formal": 0
+}

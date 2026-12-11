@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-11T02:11:08.948Z",
+  "head": "fe97698c459a9a65685b436d008587129aced724",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "352fc569cbac0a06efe2771a2b2315560c4bec36"
+    },
+    {
+      "path": "research/Q079-COMPARATOR-SCOPE-AUDIT/audit.mjs",
+      "blob": "8d4ca50e0e566b526ccebaaaf6b587e3b84c85ba"
+    },
+    {
+      "path": "research/Q079-COMPARATOR-SCOPE-AUDIT/summary.json",
+      "blob": "bc028d6f0a68a51d4c55eee8900c4a9c88db27e9"
+    },
+    {
+      "path": "research/Q079-COMPARATOR-SCOPE-AUDIT/REPORT.md",
+      "blob": "f2cdf494152897307755b6c03f9b46202e1c6d9b"
+    },
+    {
+      "path": "research/Q079-COMPARATOR-SCOPE-AUDIT/execution.json",
+      "blob": "bdd632ee5b9974be874dbafee60141a573d1469d"
+    },
+    {
+      "path": "research/Q079-COMPARATOR-SCOPE-AUDIT/ledger.csv",
+      "blob": "9acad185cd7762f863ea2b98182b0277066ec2e1"
+    }
+  ],
+  "actual": "hosted V8 new Function q run80(q) twice; identical final output",
+  "failed": "Intermediate source edit for randomized comparator left trailing comment fragments as code, SyntaxError: Unexpected token 'of'. Corrected literal replacement and reran twice.",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

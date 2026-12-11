@@ -1,0 +1,65 @@
+{
+  "utc": "2026-12-10T17:14:16.291Z",
+  "parent": "89369711ac0e245c8f63370b3af7200ec693ba17",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/Q061-MECHANISM-EVIDENCE-AUDIT/REPORT.md",
+      "blob": "68861d3f3d2153c20a9598b3c6585f3d35fd5d39"
+    },
+    {
+      "path": "research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/REPORT.md",
+      "blob": "a4bafd16e3ae1b5df1df4a653bcbae35a7309192"
+    },
+    {
+      "path": "research/Q063-COSTED-CENSOR-FOLLOWUP/REPORT.md",
+      "blob": "1d23231b3eb27b3e51e2a6a54a67dd80ab8e7d0e"
+    },
+    {
+      "path": "research/Q064-DEPENDENCE-TAIL-RISK/REPORT.md",
+      "blob": "ab14e240a75ede409ac45db852d7dd143b468edf"
+    },
+    {
+      "path": "research/Q065-EMPIRICAL-TAIL-ENVELOPE/REPORT.md",
+      "blob": "ad5286f6cca585cb4e42480be8ae7e0a994ff103"
+    },
+    {
+      "path": "research/Q066-DEPENDENCE-INTERVAL/REPORT.md",
+      "blob": "e5b45865c0edaad1c96e8464fc16e5391047327a"
+    },
+    {
+      "path": "research/Q067-ADAPTIVE-TAIL-ALLOCATION/REPORT.md",
+      "blob": "d242e58dabebac8ec16423f4c616ecf29a7c8365"
+    },
+    {
+      "path": "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/REPORT.md",
+      "blob": "e2647e4abcd958e8c9a20095a99d6e5b7f65e364"
+    },
+    {
+      "path": "research/Q069-CHECKPOINT-CANCELLATION/REPORT.md",
+      "blob": "56eaa5c50d33855d6b3f5b8fde7f29823f201745"
+    },
+    {
+      "path": "research/Q070-DURATION-SHIFT-CERTIFICATE/REPORT.md",
+      "blob": "3e50ea17a444c09b173d407eca18f37e3bd03739"
+    },
+    {
+      "path": "research/Q070-DURATION-SHIFT-CERTIFICATE/results.json",
+      "blob": "a8a14ede4aa216579d688ee82095ec84a83f6cd3"
+    },
+    {
+      "path": "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/summary.json",
+      "blob": "d64f780535f36185e7e47473d64c11e239808b2d"
+    },
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "19a527cd1d5b4f2f75840ddf884dd3a718f9282c"
+    }
+  ],
+  "actual": "hosted V8 new Function r,p audit twice; output identical",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete",
+  "archiveAttempt": "Initial GitHub archive chain returned Action failed (UNKNOWN); branch rechecked unchanged; retried using exact prior branch lease."
+}

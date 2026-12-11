@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-10T20:12:38.899Z",
+  "head": "2778202b8e6b3d5e1c49462db70f8c52d7965577",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "a82796662bb26b72c9dce3343682006b5190fd33"
+    },
+    {
+      "path": "research/Q073-INFORMATION-DIRECTED-COMPARATORS/study.mjs",
+      "blob": "3fbe7c023d2e751ac1846b4bdb7ac74415163bc6"
+    },
+    {
+      "path": "research/Q073-INFORMATION-DIRECTED-COMPARATORS/summary.json",
+      "blob": "224164ccd4b2bf92f1bc6338c604d0d47bef00e9"
+    },
+    {
+      "path": "research/Q073-INFORMATION-DIRECTED-COMPARATORS/REPORT.md",
+      "blob": "7e448d158450b1fdc4488aeeedb2fd1fcc2a4513"
+    },
+    {
+      "path": "research/Q073-INFORMATION-DIRECTED-COMPARATORS/execution.json",
+      "blob": "1d38d397edb28b32bfe911b112506bdd795b3e26"
+    }
+  ],
+  "actual": "hosted V8 new Function('q',code+'\\nreturn run74(q);')(Q073 summary) twice; identical serialized output",
+  "portableExecuted": false,
+  "formal": 0,
+  "training": 0,
+  "status": "complete"
+}

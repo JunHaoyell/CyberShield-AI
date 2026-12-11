@@ -1,0 +1,19 @@
+{
+  "parent": "01a1bdd789df9069b940daec96c2c2901ff86e7d",
+  "observed_main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('previous','exact','shadow', verified Q044 core + Q045 code + return study45(previous,exact,shadow)) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "4b55741d054c72bf3b585492905455cdbbb0dc8c",
+    "research/Q044-ROLLING-WINDOW-BIAS/REPORT.md": "a077634cbae70b54453fa48332d52038d9aaf32c",
+    "research/Q044-ROLLING-WINDOW-BIAS/study.mjs": "f37d113be9ba531b3394138be54465a5023eee17",
+    "research/Q044-ROLLING-WINDOW-BIAS/summary.json": "9181e099f459252964cd0110bf6e0336addb658b",
+    "research/Q044-ROLLING-WINDOW-BIAS/execution.json": "6fa27e877e33947db3c10a01cd0c6be1e0c6d6bd",
+    "research/Q044-ROLLING-WINDOW-BIAS/exact.csv": "d7091d602ce97317e3be1ef0716a299ae2919897",
+    "research/Q044-ROLLING-WINDOW-BIAS/shadow.csv": "79bb6e29696cd633990a4b582ef514d5d4287e5e"
+  },
+  "checked": 72,
+  "formal": 0,
+  "training": 0
+}

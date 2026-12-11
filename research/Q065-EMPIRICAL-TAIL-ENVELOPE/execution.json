@@ -1,0 +1,16 @@
+{
+  "parent": "5f341222a858a720734910bf5e170a84de9918af",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',auditedQ064Base+source+'\\nreturn run65(Q);')(Q064Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "89eb18d177c16f39d47cb06c7388cc070a81edc8",
+    "research/Q064-DEPENDENCE-TAIL-RISK/REPORT.md": "ab14e240a75ede409ac45db852d7dd143b468edf",
+    "research/Q064-DEPENDENCE-TAIL-RISK/study.mjs": "ec0ef11b5783f6b78e1198d23c5b2698635df9d9",
+    "research/Q064-DEPENDENCE-TAIL-RISK/execution.json": "84209e9c317cdbf5172a1d9fad60c871dad75815",
+    "research/Q064-DEPENDENCE-TAIL-RISK/summary.json": "63c113caa851acca946879014fe3ddfe6757abd8"
+  },
+  "formal": 0,
+  "training": 0
+}

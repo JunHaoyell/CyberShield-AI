@@ -1,0 +1,23 @@
+{
+  "parent": "b901401c0ccbebdda775f10297a81808791558d1",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "first_attempt": "ReferenceError: ne is not defined in unit-duration control; fixed helper name before rerun",
+  "invocation": "new Function('Q',source+'\\nreturn run60(Q);')(Q056toQ059Summaries) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "18ac3c96f47b8adf796b9929c2e6c7085a96cb1c",
+    "research/Q056-COSTED-CALIBRATION/REPORT.md": "478e860a1fbe30af517993aede74f731cdf60402",
+    "research/Q056-COSTED-CALIBRATION/summary.json": "6c17d579913c13447a6fe8aa2bf2930b224701e2",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/REPORT.md": "653110710ed94784dcd464e4cdbbe03623a4d0e2",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/summary.json": "009ee172510e779c7cb607286fd9e4718297d109",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/REPORT.md": "12c5f4cf30603c925e96a2712ed6e468de3a2f94",
+    "research/Q058-RESTORATION-COMPLEMENTARITY/summary.json": "a0a1fe70355de3d2f5c21296387c407ee05afd89",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/REPORT.md": "243f06833d49d9b8f17161ca4e559a065a22e16f",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/summary.json": "e4848f4c2247512efabfeda5c10b213f2cfb7894",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/study.mjs": "ea0f83e5d58696f058f99775de87d9846b9d8744",
+    "research/Q059-SHARED-RESTORATION-RESOURCE/execution.json": "c72cca2dcace4a50853a313c3ea2f13d72625de9"
+  },
+  "formal": 0,
+  "training": 0
+}

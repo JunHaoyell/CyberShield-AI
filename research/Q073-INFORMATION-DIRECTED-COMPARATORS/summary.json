@@ -1,0 +1,199 @@
+{
+  "agg": [
+    {
+      "H": 4,
+      "count": 108,
+      "screen": 0,
+      "perWindow": 0,
+      "idsHelps": 0,
+      "stopExact": 98,
+      "maxOld": 8.881784197001252e-16,
+      "maxNew": {
+        "H": 4,
+        "prior": 0.75,
+        "e0": 1,
+        "ed": 3,
+        "scale": 1,
+        "cost": 0.25,
+        "vals": {
+          "fixed": {
+            "gain": 1.9999999999999996,
+            "diagnostic": 0,
+            "transitions": 40
+          },
+          "greedy": {
+            "gain": 2.1481481481481484,
+            "diagnostic": 0,
+            "transitions": 40
+          },
+          "posterior": {
+            "gain": 1.3644055944055942,
+            "diagnostic": 0,
+            "transitions": 80
+          },
+          "roll2": {
+            "gain": 2.1581790123456788,
+            "diagnostic": 0.19444444444444448,
+            "transitions": 40
+          },
+          "roll4": {
+            "gain": 2.293981481481481,
+            "diagnostic": 0.4166666666666667,
+            "transitions": 44
+          },
+          "exact": {
+            "gain": 2.293981481481481,
+            "diagnostic": 0.4166666666666667,
+            "transitions": 44
+          },
+          "ids": {
+            "gain": 2.170972859832719,
+            "diagnostic": 0.7683046322242918,
+            "transitions": 88
+          }
+        },
+        "stop": 2.1481481481481484,
+        "first": 1,
+        "dStrong": 8.881784197001252e-16,
+        "dGreedy": 0.14583333333333348,
+        "dFixed": 0.2939814814814823,
+        "gapId": 0.1230086216487618,
+        "gapStop": 0.1458333333333326,
+        "idsDelta": -0.12300862164876092,
+        "gapNew": 8.881784197001252e-16
+      },
+      "maxIdGain": 0
+    },
+    {
+      "H": 8,
+      "count": 108,
+      "screen": 0,
+      "perWindow": 0,
+      "idsHelps": 8,
+      "stopExact": 83,
+      "maxOld": 2.5879820149367454,
+      "maxNew": {
+        "H": 8,
+        "prior": 0.25,
+        "e0": 1,
+        "ed": 3,
+        "scale": 1,
+        "cost": 1,
+        "vals": {
+          "fixed": {
+            "gain": 4.000000000000002,
+            "diagnostic": 0,
+            "transitions": 144
+          },
+          "greedy": {
+            "gain": 4.847736625514406,
+            "diagnostic": 0,
+            "transitions": 144
+          },
+          "posterior": {
+            "gain": 3.5007227644424366,
+            "diagnostic": 0,
+            "transitions": 288
+          },
+          "roll2": {
+            "gain": 4.847736625514406,
+            "diagnostic": 0,
+            "transitions": 144
+          },
+          "roll4": {
+            "gain": 4.847736625514406,
+            "diagnostic": 0,
+            "transitions": 144
+          },
+          "exact": {
+            "gain": 5.09304983996342,
+            "diagnostic": 0.5092592592592593,
+            "transitions": 164
+          },
+          "ids": {
+            "gain": 4.88226993745708,
+            "diagnostic": 0.3385896794933929,
+            "transitions": 196
+          }
+        },
+        "stop": 4.847736625514404,
+        "first": 0,
+        "dStrong": 0.24531321444901444,
+        "dGreedy": 0.24531321444901444,
+        "dFixed": 1.0930498399634185,
+        "gapId": 0.21077990250634038,
+        "gapStop": 0.24531321444901621,
+        "idsDelta": 0.03453331194267406,
+        "gapNew": 0.21077990250634038
+      },
+      "maxIdGain": 0.7715029678584102
+    },
+    {
+      "H": 12,
+      "count": 108,
+      "screen": 0,
+      "perWindow": 0,
+      "idsHelps": 21,
+      "stopExact": 79,
+      "maxOld": 5.92308807330528,
+      "maxNew": {
+        "H": 12,
+        "prior": 0.75,
+        "e0": 1,
+        "ed": 2,
+        "scale": 2,
+        "cost": 1,
+        "vals": {
+          "fixed": {
+            "gain": 12.000000000000002,
+            "diagnostic": 0,
+            "transitions": 312
+          },
+          "greedy": {
+            "gain": 15.84832935358771,
+            "diagnostic": 0,
+            "transitions": 312
+          },
+          "posterior": {
+            "gain": 12.304940094434173,
+            "diagnostic": 0,
+            "transitions": 624
+          },
+          "roll2": {
+            "gain": 15.84832935358771,
+            "diagnostic": 0,
+            "transitions": 312
+          },
+          "roll4": {
+            "gain": 15.84832935358771,
+            "diagnostic": 0,
+            "transitions": 312
+          },
+          "exact": {
+            "gain": 16.483164289544842,
+            "diagnostic": 0.8111284865112026,
+            "transitions": 596
+          },
+          "ids": {
+            "gain": 16.11584242500329,
+            "diagnostic": 0.5354831282333655,
+            "transitions": 688
+          }
+        },
+        "stop": 15.85674795508815,
+        "first": 1,
+        "dStrong": 0.6348349359571355,
+        "dGreedy": 0.6348349359571355,
+        "dFixed": 4.483164289544844,
+        "gapId": 0.3673218645415517,
+        "gapStop": 0.6264163344566924,
+        "idsDelta": 0.2675130714155838,
+        "gapNew": 0.3673218645415517
+      },
+      "maxIdGain": 3.5515791164675825
+    }
+  ],
+  "formal": 0,
+  "training": 0,
+  "n": 324
+}

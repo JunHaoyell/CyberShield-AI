@@ -1,0 +1,18 @@
+{
+  "parent": "58e4f0d600a244189f6d9988994e37ac5848260b",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q','L',auditedQ064Base+source+'\\nreturn run67(Q,L);')(Q066Summary,Q064Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "77a1428556e1a7441fb13488505a359c28f26bad",
+    "research/Q064-DEPENDENCE-TAIL-RISK/study.mjs": "ec0ef11b5783f6b78e1198d23c5b2698635df9d9",
+    "research/Q064-DEPENDENCE-TAIL-RISK/summary.json": "63c113caa851acca946879014fe3ddfe6757abd8",
+    "research/Q066-DEPENDENCE-INTERVAL/REPORT.md": "e5b45865c0edaad1c96e8464fc16e5391047327a",
+    "research/Q066-DEPENDENCE-INTERVAL/study.mjs": "a8d75fbd2d2d4bb192685932d63da213eeeccedb",
+    "research/Q066-DEPENDENCE-INTERVAL/execution.json": "bb8a96d6fb51e2dca90360df9c0dbd04626fdb4b",
+    "research/Q066-DEPENDENCE-INTERVAL/summary.json": "cb8d160f0ca8760b954643bdf8988bb7926e0a3d"
+  },
+  "formal": 0,
+  "training": 0
+}

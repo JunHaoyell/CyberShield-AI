@@ -1,0 +1,17 @@
+{
+  "parent": "442d63a3826451cdf8639774edcd2e8bd05b346c",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "first_attempt": "fair exact bound; float-near duplicate downtime endpoints grouped before taking upper hull, then full rerun",
+  "invocation": "new Function('Q',source+'\\nreturn run69(Q);')(Q068Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "c3781a019ea748a237222759dd04a209f73ce456",
+    "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/REPORT.md": "e2647e4abcd958e8c9a20095a99d6e5b7f65e364",
+    "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/study.mjs": "23fc5d2abd47fdf5b925bf52d6672933611b4ed9",
+    "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/execution.json": "b3edb8477042b3fd627c17c6c56d0b27843c3ce3",
+    "research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/summary.json": "d64f780535f36185e7e47473d64c11e239808b2d"
+  },
+  "formal": 0,
+  "training": 0
+}

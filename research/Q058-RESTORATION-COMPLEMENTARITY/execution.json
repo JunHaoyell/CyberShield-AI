@@ -1,0 +1,16 @@
+{
+  "parent": "f0135765d7cae764efd4816d827ecd4649e93d3d",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run58(Q);')(Q057Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "0fe5cd5d71f7c035c7f1a6c8c4ba3e00fbd6ee87",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/REPORT.md": "653110710ed94784dcd464e4cdbbe03623a4d0e2",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/study.mjs": "e12b109de59909486e4c689db8e5a5a6f207e98d",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/execution.json": "cee96a2d6d0974c0d4f0c74b6fd5a0f87ae15a43",
+    "research/Q057-ADAPTIVE-CALIBRATION-STOP/summary.json": "009ee172510e779c7cb607286fd9e4718297d109"
+  },
+  "formal": 0,
+  "training": 0
+}

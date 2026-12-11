@@ -1,0 +1,18 @@
+{
+  "parent": "5ecfcbe8184c1c593bf3f63c2f270225048ff917",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "actual_invocation": "new Function('Q','raw',source+'\\nreturn run49(Q,raw);')(Q048Summary,Q048Raw) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "78a8019ebe21f52008b61ea8a348f1707fd3952b",
+    "research/Q048-TIMING-PROTECTION/REPORT.md": "8b05715ef2ddc886455b5479537469a35a347db9",
+    "research/Q048-TIMING-PROTECTION/study.mjs": "2dddf98f161775faacfc3e90037f50f6a1e8d959",
+    "research/Q048-TIMING-PROTECTION/summary.json": "eee53dda9d901751043d61ece417e52c2fe5f87e",
+    "research/Q048-TIMING-PROTECTION/execution.json": "02fdeeab4dc7f4d7536486a3465fcd6e1bdd31f8",
+    "research/Q048-TIMING-PROTECTION/paths-max-rollout.csv": "00e83a8d0dc39e058c4277870a9098c1e1b2e3f6",
+    "research/Q048-TIMING-PROTECTION/paths-max-fixed.csv": "9ecc9e8338f741d576409132f5bdb606275442fb"
+  },
+  "training": 0,
+  "formal": 0
+}

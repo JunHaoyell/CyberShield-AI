@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-10T19:11:15.287Z",
+  "head": "2d7c34914915e2e851a2b5f2ddaff1320e34601f",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "c0d56775ba5ffe91f9bcbb282d58cbdd20a65581"
+    },
+    {
+      "path": "research/Q072-PERSISTENT-SELECTIVE-FEEDBACK/study.mjs",
+      "blob": "4e38a089f506764e4c2bd7159a631c51c5e73969"
+    },
+    {
+      "path": "research/Q072-PERSISTENT-SELECTIVE-FEEDBACK/results.json",
+      "blob": "ff36e0d5a5846b0c58f7374955ee4aa8dae7d5e0"
+    },
+    {
+      "path": "research/Q072-PERSISTENT-SELECTIVE-FEEDBACK/REPORT.md",
+      "blob": "3caa0c9acb1117ee443b410e60c59d1179036fd4"
+    },
+    {
+      "path": "research/Q072-PERSISTENT-SELECTIVE-FEEDBACK/execution.json",
+      "blob": "1ab4ffec96b2eac1cee08d60d457283659f6c9aa"
+    },
+    {
+      "path": "research/Q071-COMPARATOR-LEDGER/results.json",
+      "blob": "b4e6629ec3b49b998f7cc71384458dcbcb09881e"
+    }
+  ],
+  "actual": "hosted V8 new Function('q',code+'\\nreturn run73(q);')(Q072 rows) twice after IDS numeric guard repair; byte-equal serialized results",
+  "failedAttempt": "IDS grid; original ratio used a hard information cutoff and absolute grid tolerance. Changed exact-zero handling and relative numeric check.",
+  "portableExecuted": false,
+  "formal": 0,
+  "training": 0,
+  "status": "complete"
+}

@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-11T06:10:57.065Z",
+  "head": "dedbefbdf5ff4b0e33a7c98ef2574f3b7a04a7ac",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "c86dc1a71c77fb8c6b981a8759f9d8d7daa25204"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/study.mjs",
+      "blob": "f19d77052876f33653d9f5c1cdcb48c4eae8bacc"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/summary.json",
+      "blob": "7236ab0c1956d85882dbc6a4b38bc892b37b8eab"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/REPORT.md",
+      "blob": "f41adbc5f8181deab4665232368ca62651295f33"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/execution.json",
+      "blob": "75c6e1838b5a61410be40c103b7996dd218305bf"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/results.json",
+      "blob": "52ac320ad8806eede408e5c968d4667c2ce15e41"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/results.json",
+      "blob": "90b4b28721f3bbe75a8526b19236043a00583416"
+    }
+  ],
+  "actual": "hosted V8 new Function('s','prev','raw', code+'\\nreturn run84(s,prev,raw);') twice; serialized full results identical",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

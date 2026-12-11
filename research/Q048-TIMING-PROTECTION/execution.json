@@ -1,0 +1,26 @@
+{
+  "parent": "ffc2eb40ff7af8b676e4c5dfdc5a97d69425c7ba",
+  "observed_main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "actual_invocation": "new Function('Q','raw',source+'\\nreturn run48(Q,raw);')(q047Summary,q047Raw) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "83e8eccbc75d27f185cd9f3ef0caa253683612ce",
+    "research/Q047-PERSISTENT-REGIME-FILTER/REPORT.md": "3e11d02a749d2856937e4bbfff82ec712ccb34a8",
+    "research/Q047-PERSISTENT-REGIME-FILTER/study.mjs": "6a478955fae838bdf334c131a3f9e3c04200e04a",
+    "research/Q047-PERSISTENT-REGIME-FILTER/execution.json": "c9b04533e0c018db39524ac2e7a54663514afcd3",
+    "research/Q047-PERSISTENT-REGIME-FILTER/summary.json": "cdf2640dd93e40fdd6d55ffeb9e6016c2f077523",
+    "research/Q047-PERSISTENT-REGIME-FILTER/raw-same.csv": "cbb0e397971f40cbb39b9835e71c2aea4fc06f17",
+    "research/Q047-PERSISTENT-REGIME-FILTER/raw-weak.csv": "5ad96b0cb54018f936b0a2ffd472cf98d462c904",
+    "research/Q047-PERSISTENT-REGIME-FILTER/raw-shift.csv": "725699c1198056b09dcce8e43808dc80dcdac0e0"
+  },
+  "training": 0,
+  "formal": 0,
+  "seed_count": 0,
+  "checks": 4320,
+  "full_output_reproduction": "node research/Q048-TIMING-PROTECTION/study.mjs --all",
+  "supplemental_raw_ids": [
+    3,
+    9
+  ]
+}

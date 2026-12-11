@@ -1,0 +1,16 @@
+{
+  "parent": "5162e258f6cfede04dfc799e3e874cbae536818f",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run52(Q);')(Q051Summary) twice after relative tie tolerance correction",
+  "repeat_identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "27fac78364150f0610f9a661b99c6b5dc454bb03",
+    "research/Q051-IDENTIFIABILITY-BOUND/REPORT.md": "afd274690df4a68102418a2efcee9eeabc6f2902",
+    "research/Q051-IDENTIFIABILITY-BOUND/study.mjs": "e218b7229a4560297e6f7bd9eb6e0c729726b06e",
+    "research/Q051-IDENTIFIABILITY-BOUND/execution.json": "a0bfc87b8428f3f7b4bacb30acfa90a0fbbe076e",
+    "research/Q051-IDENTIFIABILITY-BOUND/summary.json": "853702907bcbe992c36d3e0fba624d41c300f461"
+  },
+  "formal": 0,
+  "training": 0
+}

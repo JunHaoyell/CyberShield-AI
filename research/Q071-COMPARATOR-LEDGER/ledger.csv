@@ -1,0 +1,11 @@
+round,metric,reference,interpretation,report_path,blob_sha
+Q061,审计,十轮与Q060复跑,不把特权信息或动作权限写作算法,research/Q061-MECHANISM-EVIDENCE-AUDIT/REPORT.md,68861d3f3d2153c20a9598b3c6585f3d35fd5d39
+Q062,主要期望,正确删失同信息规则,已知关联≤0.215901；错误共享增加风险,research/Q062-CENSORED-CROSS-SERVICE-FEEDBACK/REPORT.md,a4bafd16e3ae1b5df1df4a653bcbae35a7309192
+Q063,主要期望,固定与滚动追查,同预算同信息差为零,research/Q063-COSTED-CENSOR-FOLLOWUP/REPORT.md,1d23231b3eb27b3e51e2a6a54a67dd80ab8e7d0e
+Q064,次要CVaR,独立尾部及平均规则,场景最坏尾部差不等于主要风险差,research/Q064-DEPENDENCE-TAIL-RISK/REPORT.md,ab14e240a75ede409ac45db852d7dd143b468edf
+Q065,次要CVaR,经验同分位规则,最大配置平均0.3575；校准种子非训练,research/Q065-EMPIRICAL-TAIL-ENVELOPE/REPORT.md,ad5286f6cca585cb4e42480be8ae7e0a994ff103
+Q066,次要CVaR,同信息点估计,覆盖证书不保证改进,research/Q066-DEPENDENCE-INTERVAL/REPORT.md,e5b45865c0edaad1c96e8464fc16e5391047327a
+Q067,次要CVaR,条件CVaR滚动,最大0.480；条件与整体目标不等同,research/Q067-ADAPTIVE-TAIL-ALLOCATION/REPORT.md,d242e58dabebac8ec16423f4c616ecf29a7c8365
+Q068,主要期望,不同可行性条件,平均5%时68.5%违反；硬上限未改,research/Q068-DOWNTIME-CONSTRAINT-SEMANTICS/REPORT.md,e2647e4abcd958e8c9a20095a99d6e5b7f65e364
+Q069,主要期望,同权限滚动,同平均停机最大0.005494；大差来自权限,research/Q069-CHECKPOINT-CANCELLATION/REPORT.md,56eaa5c50d33855d6b3f5b8fde7f29823f201745
+Q070,主要期望,冻结同权限策略,20百分点漂移有1个失配；非正式测试,research/Q070-DURATION-SHIFT-CERTIFICATE/REPORT.md,3e50ea17a444c09b173d407eca18f37e3bd03739

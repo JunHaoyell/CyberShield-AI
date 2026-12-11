@@ -1,0 +1,17 @@
+{
+  "parent": "bfa9a4716278bbb8f2f67cdeedebb44dbce95790",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run62(Q);')(Q061Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "73634cf80879bc3228e33470b1d1ed6b317a31d6",
+    "research/Q061-MECHANISM-EVIDENCE-AUDIT/REPORT.md": "68861d3f3d2153c20a9598b3c6585f3d35fd5d39",
+    "research/Q061-MECHANISM-EVIDENCE-AUDIT/study.mjs": "0ad2adf872e595de06f4e6b63fcf5160fcc98de9",
+    "research/Q061-MECHANISM-EVIDENCE-AUDIT/execution.json": "ae7c7e20eb0130b6d0f39e460a306dc847d49176",
+    "research/Q061-MECHANISM-EVIDENCE-AUDIT/summary.json": "8a7d44287754db792daf05bf7bcdc4124eeda4f2",
+    "research/Q061-MECHANISM-EVIDENCE-AUDIT/mechanisms.csv": "0ab51c28aa5f4039372f8cc8844e7165ca3dffde"
+  },
+  "formal": 0,
+  "training": 0
+}

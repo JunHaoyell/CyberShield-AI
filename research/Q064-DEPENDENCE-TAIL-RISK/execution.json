@@ -1,0 +1,16 @@
+{
+  "parent": "0e191e4269ce6e787c1f5e208c8f5e5cb8729750",
+  "main_seen": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "runtime": "hosted V8",
+  "invocation": "new Function('Q',source+'\\nreturn run64(Q);')(Q063Summary) twice",
+  "identical": true,
+  "inputs": {
+    "research/PHASE2_STATE.md": "84097c8a7af43271a96a470c7dc1be726f3d8ad8",
+    "research/Q063-COSTED-CENSOR-FOLLOWUP/REPORT.md": "1d23231b3eb27b3e51e2a6a54a67dd80ab8e7d0e",
+    "research/Q063-COSTED-CENSOR-FOLLOWUP/study.mjs": "8f767317eb5f53aa9443ca9626a67d721e8c4b26",
+    "research/Q063-COSTED-CENSOR-FOLLOWUP/execution.json": "72132fcb36164f9bd1eb8fbe64974af85bc4d322",
+    "research/Q063-COSTED-CENSOR-FOLLOWUP/summary.json": "93192036e124953fd4875801d918230a880b948c"
+  },
+  "formal": 0,
+  "training": 0
+}
