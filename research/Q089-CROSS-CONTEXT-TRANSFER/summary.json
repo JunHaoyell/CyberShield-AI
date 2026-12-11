@@ -1,0 +1,194 @@
+{
+  "n": 540,
+  "tests": [
+    {
+      "rho": 0,
+      "n": 108,
+      "pool": {
+        "maxGain": -0.24749563931180238,
+        "worstGain": -8.989411639296005,
+        "practical": 0,
+        "harm": 83
+      },
+      "partial": {
+        "maxGain": -0.00030201921946232326,
+        "worstGain": -4.560000000000003,
+        "practical": 0,
+        "harm": 25
+      },
+      "known": {
+        "maxGain": 4.560000000000003,
+        "worstGain": 0.00038171086600750903,
+        "practical": 24,
+        "harm": 0
+      }
+    },
+    {
+      "rho": 0.25,
+      "n": 108,
+      "pool": {
+        "maxGain": -0.14194921980807573,
+        "worstGain": -6.709411639296003,
+        "practical": 0,
+        "harm": 61
+      },
+      "partial": {
+        "maxGain": -0.00015100960973116168,
+        "worstGain": -2.280000000000004,
+        "practical": 0,
+        "harm": 10
+      },
+      "known": {
+        "maxGain": 2.2800000000000016,
+        "worstGain": 0.00015100960973116182,
+        "practical": 9,
+        "harm": 0
+      }
+    },
+    {
+      "rho": 0.5,
+      "n": 108,
+      "pool": {
+        "maxGain": 0,
+        "worstGain": -4.429411639296002,
+        "practical": 0,
+        "harm": 37
+      },
+      "partial": {
+        "maxGain": 0,
+        "worstGain": -0.3449116586226775,
+        "practical": 0,
+        "harm": 0
+      },
+      "known": {
+        "maxGain": 0,
+        "worstGain": 0,
+        "practical": 0,
+        "harm": 0
+      }
+    },
+    {
+      "rho": 0.75,
+      "n": 108,
+      "pool": {
+        "maxGain": 2.2800000000000016,
+        "worstGain": -2.149411639296001,
+        "practical": 9,
+        "harm": 15
+      },
+      "partial": {
+        "maxGain": 2.2800000000000016,
+        "worstGain": 0.00015100960973116182,
+        "practical": 9,
+        "harm": 0
+      },
+      "known": {
+        "maxGain": 2.2800000000000016,
+        "worstGain": 0.00015100960973116182,
+        "practical": 9,
+        "harm": 0
+      }
+    },
+    {
+      "rho": 1,
+      "n": 108,
+      "pool": {
+        "maxGain": 4.560000000000003,
+        "worstGain": 0.0003817108660075092,
+        "practical": 24,
+        "harm": 0
+      },
+      "partial": {
+        "maxGain": 4.560000000000003,
+        "worstGain": 0.0003020192194623235,
+        "practical": 21,
+        "harm": 0
+      },
+      "known": {
+        "maxGain": 4.560000000000003,
+        "worstGain": 0.0003817108660075092,
+        "practical": 24,
+        "harm": 0
+      }
+    }
+  ],
+  "witness": [
+    {
+      "nt": 2,
+      "sourcePerContext": 16,
+      "g": 0.25,
+      "rho": 0,
+      "W": 24,
+      "costLocal": 5,
+      "costPool": 5,
+      "costPartial": 5,
+      "costKnown": 5,
+      "local": 1.4999999999999991,
+      "pool": 5.998621745899922,
+      "partial": 2.624754735969718,
+      "known": 0.00048160486980097837
+    },
+    {
+      "nt": 2,
+      "sourcePerContext": 16,
+      "g": 0.25,
+      "rho": 0.25,
+      "W": 24,
+      "costLocal": 5,
+      "costPool": 5,
+      "costPartial": 5,
+      "costKnown": 5,
+      "local": 1.4999999999999996,
+      "pool": 4.499086710642393,
+      "partial": 2.062377367984859,
+      "known": 0.9376226320151416
+    },
+    {
+      "nt": 2,
+      "sourcePerContext": 16,
+      "g": 0.25,
+      "rho": 0.5,
+      "W": 24,
+      "costLocal": 5,
+      "costPool": 5,
+      "costPartial": 5,
+      "costKnown": 5,
+      "local": 1.5,
+      "pool": 2.999551675384862,
+      "partial": 1.5,
+      "known": 1.5
+    },
+    {
+      "nt": 2,
+      "sourcePerContext": 16,
+      "g": 0.25,
+      "rho": 0.75,
+      "W": 24,
+      "costLocal": 5,
+      "costPool": 5,
+      "costPartial": 5,
+      "costKnown": 5,
+      "local": 1.4999999999999996,
+      "pool": 1.5000166401273312,
+      "partial": 0.9376226320151415,
+      "known": 0.9376226320151415
+    },
+    {
+      "nt": 2,
+      "sourcePerContext": 16,
+      "g": 0.25,
+      "rho": 1,
+      "W": 24,
+      "costLocal": 5,
+      "costPool": 5,
+      "costPartial": 5,
+      "costKnown": 5,
+      "local": 1.4999999999999991,
+      "pool": 0.00048160486980097837,
+      "partial": 0.3752452640302818,
+      "known": 0.00048160486980097837
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}
