@@ -1,0 +1,108 @@
+{
+  "n": 1296,
+  "by": [
+    {
+      "n": 8,
+      "m": 0,
+      "fixtures": 144,
+      "unbalancedError": 0.2523301889656355,
+      "balancedError": 0.2523301889656355,
+      "balancedAt1VsPrior": 1,
+      "maxBalancedVsPrior": 1.1017336211880266,
+      "maxDesignGain": 0,
+      "worstUnbalancedVsPrior": 0.22178781999512243
+    },
+    {
+      "n": 8,
+      "m": 0.5,
+      "fixtures": 144,
+      "unbalancedError": 0.5,
+      "balancedError": 0.24822958527660305,
+      "balancedAt1VsPrior": 1,
+      "maxBalancedVsPrior": 1.1380552638657,
+      "maxDesignGain": 2.224212166175179,
+      "worstUnbalancedVsPrior": 1.8231347129806235
+    },
+    {
+      "n": 8,
+      "m": 0.75,
+      "fixtures": 144,
+      "unbalancedError": 0.6330368666190052,
+      "balancedError": 0.24270815289373393,
+      "balancedAt1VsPrior": 2,
+      "maxBalancedVsPrior": 1.187095587175441,
+      "maxDesignGain": 3.6266560917528583,
+      "worstUnbalancedVsPrior": 3.157497317046011
+    },
+    {
+      "n": 32,
+      "m": 0,
+      "fixtures": 144,
+      "unbalancedError": 0.11102118732532414,
+      "balancedError": 0.11102118732532414,
+      "balancedAt1VsPrior": 11,
+      "maxBalancedVsPrior": 1.7339743540561385,
+      "maxDesignGain": 0,
+      "worstUnbalancedVsPrior": 0.04026266233974951
+    },
+    {
+      "n": 32,
+      "m": 0.5,
+      "fixtures": 144,
+      "unbalancedError": 0.5000000000000001,
+      "balancedError": 0.10853497927744284,
+      "balancedAt1VsPrior": 11,
+      "maxBalancedVsPrior": 1.7508212674419639,
+      "maxDesignGain": 3.172936435591625,
+      "worstUnbalancedVsPrior": 2.0438194914696863
+    },
+    {
+      "n": 32,
+      "m": 0.75,
+      "fixtures": 144,
+      "unbalancedError": 0.7485306532621776,
+      "balancedError": 0.10548031156294455,
+      "balancedAt1VsPrior": 11,
+      "maxBalancedVsPrior": 1.7711639416277625,
+      "maxDesignGain": 5.6139888519838035,
+      "worstUnbalancedVsPrior": 4.4631668882778905
+    },
+    {
+      "n": 128,
+      "m": 0,
+      "fixtures": 144,
+      "unbalancedError": 0.02154591728405175,
+      "balancedError": 0.02154591728405175,
+      "balancedAt1VsPrior": 13,
+      "maxBalancedVsPrior": 1.8515877085705679,
+      "maxDesignGain": 0,
+      "worstUnbalancedVsPrior": -0.00057820915973128
+    },
+    {
+      "n": 128,
+      "m": 0.5,
+      "fixtures": 144,
+      "unbalancedError": 0.5000000000000001,
+      "balancedError": 0.021079622823289266,
+      "balancedAt1VsPrior": 13,
+      "maxBalancedVsPrior": 1.8516803459125053,
+      "maxDesignGain": 3.4079640833928377,
+      "worstUnbalancedVsPrior": 2.1564420687142434
+    },
+    {
+      "n": 128,
+      "m": 0.75,
+      "fixtures": 144,
+      "unbalancedError": 0.8885839962388073,
+      "balancedError": 0.020501395483898243,
+      "balancedAt1VsPrior": 13,
+      "maxBalancedVsPrior": 1.85175058538344,
+      "maxDesignGain": 6.830277429668979,
+      "worstUnbalancedVsPrior": 5.581499726018211
+    }
+  ],
+  "knownPriorRegretMax": 1.8518074022880007,
+  "exactAliasAlwaysZeroInformation": true,
+  "training": 0,
+  "formal": 0
+}
