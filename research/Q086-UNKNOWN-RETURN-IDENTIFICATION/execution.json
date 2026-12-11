@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-11T08:12:13.936Z",
+  "head": "ee41eecd44ba7b62a90a5ceb4c70f50732af4401",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "661352d5379d6dcd7c7349824bd6dcdfbd4ef8df"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/study.mjs",
+      "blob": "0a6f91e78b2e6d85d55125e0750ab89e99365843"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/summary.json",
+      "blob": "9357609d62290f4c2a68873ecb15226aa5ab5868"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/REPORT.md",
+      "blob": "7f64fad1fc55191930effbb6c841a8faaff0d53a"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/execution.json",
+      "blob": "7d2db869ecac250421b08fb2d7ed2b95ce6ac756"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/results.json",
+      "blob": "90b4b28721f3bbe75a8526b19236043a00583416"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/summary.json",
+      "blob": "7236ab0c1956d85882dbc6a4b38bc892b37b8eab"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/summary.json",
+      "blob": "760a10615f29c218c70ed7ef6dcf7dfa08c640fd"
+    }
+  ],
+  "actual": "hosted V8 new Function s,q,target run86(s,q,target) twice; identical serialized output",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

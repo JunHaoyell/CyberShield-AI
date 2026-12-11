@@ -1,0 +1,52 @@
+{
+  "n": 1440,
+  "agg": [
+    {
+      "rho": 0,
+      "n": 288,
+      "indistinct": 288,
+      "exactAt1": 65,
+      "floor2": 65,
+      "floor8": 65,
+      "maxFloor8": 2.6414549457994565
+    },
+    {
+      "rho": 0.25,
+      "n": 288,
+      "indistinct": 128,
+      "exactAt1": 0,
+      "floor2": 42,
+      "floor8": 23,
+      "maxFloor8": 1.612329239552927
+    },
+    {
+      "rho": 0.5,
+      "n": 288,
+      "indistinct": 0,
+      "exactAt1": 0,
+      "floor2": 16,
+      "floor8": 0,
+      "maxFloor8": 0.7902690476749167
+    },
+    {
+      "rho": 0.75,
+      "n": 288,
+      "indistinct": 0,
+      "exactAt1": 0,
+      "floor2": 0,
+      "floor8": 0,
+      "maxFloor8": 0.442665946336989
+    },
+    {
+      "rho": 1,
+      "n": 288,
+      "indistinct": 0,
+      "exactAt1": 0,
+      "floor2": 0,
+      "floor8": 0,
+      "maxFloor8": 0.2906219337367768
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}
