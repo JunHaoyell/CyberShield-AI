@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-11T07:13:21.593Z",
+  "head": "9b0783ab81a46be40cc47a76ec9cccd8942d5438",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "535a3fdad35de73f3ce1c66de1689a535ee90108"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/study.mjs",
+      "blob": "cbba129dbfb4791eeeba8274d6b953e5b92d2736"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/summary.json",
+      "blob": "760a10615f29c218c70ed7ef6dcf7dfa08c640fd"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/REPORT.md",
+      "blob": "78b620402761d4d7391a0e39d0049be7f9d61377"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/execution.json",
+      "blob": "e50daf2281a3d3ddabbce4bdc7c3a5930ebd8a7e"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/results.json",
+      "blob": "030efef904387c030085983f9ffafdee1651d3e2"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/study.mjs",
+      "blob": "f19d77052876f33653d9f5c1cdcb48c4eae8bacc"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/results.json",
+      "blob": "52ac320ad8806eede408e5c968d4667c2ce15e41"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/results.json",
+      "blob": "90b4b28721f3bbe75a8526b19236043a00583416"
+    }
+  ],
+  "actual": "hosted V8 new Function q,r84,r83,raw run85 twice after correcting replay comparator scope; full serialized outputs identical",
+  "failed": "original replay assertion equated compulsory fixed design to Q084 class that may skip purchase and randomize schedules; changed to exact Q083 replay plus nesting check against Q084",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
