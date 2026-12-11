@@ -1,0 +1,45 @@
+{
+  "sizes": [
+    1152,
+    6912,
+    1152,
+    1728,
+    1296,
+    3456
+  ],
+  "archivedRows": 15696,
+  "crossChecks": [
+    288,
+    144,
+    1296,
+    288
+  ],
+  "q94": {
+    "weakAt1": 154,
+    "strongAt1": 0,
+    "strongMax": 0.4066080000000002
+  },
+  "q95": {
+    "strongAt1": 0,
+    "strongMax": 0.17690759999999983,
+    "infoMax": 0.522739584
+  },
+  "q96": {
+    "weakAt1": 215,
+    "strongAt1": 0,
+    "strongMax": 0.7541666376623999
+  },
+  "q97": {
+    "strongAt1": 0,
+    "strongMax": 0.5206443323207424
+  },
+  "q98": {
+    "aliasBalancedMean": 0.021079622823289266
+  },
+  "q99": {
+    "paidAt1": 0,
+    "paidMax": 0.9916383412127576
+  },
+  "training": 0,
+  "formal": 0
+}
