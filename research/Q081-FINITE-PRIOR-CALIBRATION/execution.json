@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-11T03:08:18.397Z",
+  "head": "b8b5ab89dce677ea611f7f056f87246353522515",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "9a667aa72fabdc6761f65fade27c68b6f280a1a7"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/study.mjs",
+      "blob": "1956be20a41aeeff8c3c7d6accaf8587cbeffa03"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/summary.json",
+      "blob": "c9dc782ac9fa1ecde438bf639a967c1f8ff29aae"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/REPORT.md",
+      "blob": "0ce84d10d9fa7b36135618a1619553e9975ef3a2"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/execution.json",
+      "blob": "b931876c1f2ad8f59a078cd72e754e758bdbc243"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/results-concave.json",
+      "blob": "26c5b0ae6e93e46a3a6f7ae6127c74263a77c831"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/results-gate.json",
+      "blob": "a679a05a3e566aa25250df98ce01cb6fea26237d"
+    }
+  ],
+  "actual": "hosted V8 new Function q,old run81(q,old) twice after stable binomial correction; serialized results identical",
+  "failed": "binomial normalization: tail inversion approached p≈1; use bin(n,1-p).reverse() for p>.5",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
