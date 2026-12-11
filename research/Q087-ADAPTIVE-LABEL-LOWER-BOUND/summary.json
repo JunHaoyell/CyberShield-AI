@@ -1,0 +1,47 @@
+{
+  "n": 1440,
+  "agg": [
+    {
+      "rho": 0,
+      "n": 288,
+      "atLeast1By2": 65,
+      "atLeast1By8": 65,
+      "max8": 2.641454945799457,
+      "adaptFaster8": 0
+    },
+    {
+      "rho": 0.25,
+      "n": 288,
+      "atLeast1By2": 42,
+      "atLeast1By8": 22,
+      "max8": 1.5888280125220395,
+      "adaptFaster8": 144
+    },
+    {
+      "rho": 0.5,
+      "n": 288,
+      "atLeast1By2": 16,
+      "atLeast1By8": 0,
+      "max8": 0.7404711754455604,
+      "adaptFaster8": 160
+    },
+    {
+      "rho": 0.75,
+      "n": 288,
+      "atLeast1By2": 0,
+      "atLeast1By8": 0,
+      "max8": 0.44068935089801814,
+      "adaptFaster8": 288
+    },
+    {
+      "rho": 1,
+      "n": 288,
+      "atLeast1By2": 0,
+      "atLeast1By8": 0,
+      "max8": 0.28339580506651507,
+      "adaptFaster8": 224
+    }
+  ],
+  "formal": 0,
+  "training": 0
+}

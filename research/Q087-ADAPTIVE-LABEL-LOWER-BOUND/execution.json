@@ -1,0 +1,107 @@
+{
+  "utc": "2026-12-11T09:15:21.640Z",
+  "head": "61d6cf4e3f2a7b79e9ae325e742418f42ca9af78",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "f1770a15d8fa59c2c2b34782752e5fd2519b9b63"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/summary.json",
+      "blob": "c9dc782ac9fa1ecde438bf639a967c1f8ff29aae"
+    },
+    {
+      "path": "research/Q080-PRIOR-AMBIGUITY-MINIMAX/REPORT.md",
+      "blob": "0ce84d10d9fa7b36135618a1619553e9975ef3a2"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/summary.json",
+      "blob": "fcb5cdfac45b13714d369828681f12f3b54b4d2a"
+    },
+    {
+      "path": "research/Q081-FINITE-PRIOR-CALIBRATION/REPORT.md",
+      "blob": "992ed16b10b738b9fb92bf46b9dbd25bcf37398d"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/summary.json",
+      "blob": "74cb5779999f79b66ef40cd368357ff294a72d04"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/REPORT.md",
+      "blob": "65d25330f833e98bc076ed63408f2e7f846cbfad"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/summary.json",
+      "blob": "7236ab0c1956d85882dbc6a4b38bc892b37b8eab"
+    },
+    {
+      "path": "research/Q083-COSTED-STRATIFIED-ANCHORS/REPORT.md",
+      "blob": "f41adbc5f8181deab4665232368ca62651295f33"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/summary.json",
+      "blob": "760a10615f29c218c70ed7ef6dcf7dfa08c640fd"
+    },
+    {
+      "path": "research/Q084-INCREMENTAL-ANCHOR-STOPPING/REPORT.md",
+      "blob": "78b620402761d4d7391a0e39d0049be7f9d61377"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/summary.json",
+      "blob": "9357609d62290f4c2a68873ecb15226aa5ab5868"
+    },
+    {
+      "path": "research/Q085-ANCHOR-QUALITY-DEGRADATION/REPORT.md",
+      "blob": "7f64fad1fc55191930effbb6c841a8faaff0d53a"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/summary.json",
+      "blob": "affcae35555126ae8357f04513e2ad90a7f5e75e"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/REPORT.md",
+      "blob": "1051f62c02e0f2a317225a1444475f7825620699"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/study.mjs",
+      "blob": "7318f34964e05b5a3defa25ca916b27ec97d16c0"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/execution.json",
+      "blob": "ed4a404e7a3a7005ade55905b25fac02d2954bb7"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/results-0.json",
+      "blob": "b56471deb39bf34f1720e024f3866c9722e3a290"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/results-25.json",
+      "blob": "6a6bdfbe16a1ecdddb9ee956f45697bf044e1171"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/results-50.json",
+      "blob": "9e6104cc50a4a894f173967b3320884033262543"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/results-75.json",
+      "blob": "aa8e0e9d80249faae66b89ec3e26cc8c00648347"
+    },
+    {
+      "path": "research/Q086-UNKNOWN-RETURN-IDENTIFICATION/results-100.json",
+      "blob": "1dcc6b70237328af1a52585744e142d21d123924"
+    },
+    {
+      "path": "research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/results.json",
+      "blob": "90b4b28721f3bbe75a8526b19236043a00583416"
+    }
+  ],
+  "actual": [
+    "hosted V8 new Function raw,q, run87(raw,q) twice; complete output identical",
+    "independently invoked fetched Q086 source without Node entry; all five immutable result shards exactly reconstructed"
+  ],
+  "portableExecuted": false,
+  "formal": 0,
+  "training": 0,
+  "status": "complete"
+}
