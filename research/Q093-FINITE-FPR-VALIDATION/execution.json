@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-11T15:09:07.283Z",
+  "head": "7f3c8ffddb9d6c62b8cd95cda0cba953ee01997a",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "627e11ccb7a23321c8a323ac74074be8bfc48688"
+    },
+    {
+      "path": "research/Q092-FREE-SCREEN-SUPPORT/study.mjs",
+      "blob": "b8e034f992c6c6554a02b1888ade58a0fd6d6f96"
+    },
+    {
+      "path": "research/Q092-FREE-SCREEN-SUPPORT/REPORT.md",
+      "blob": "e6add719e457cb0e9633300720e513d0874d7776"
+    },
+    {
+      "path": "research/Q092-FREE-SCREEN-SUPPORT/results.csv",
+      "blob": "1840c9146c069638121dd50e5a4ce3c786d82228"
+    },
+    {
+      "path": "research/Q092-FREE-SCREEN-SUPPORT/summary.json",
+      "blob": "39a5c9d056b8de261cc2a16c990fa48c8584fe72"
+    },
+    {
+      "path": "research/Q092-FREE-SCREEN-SUPPORT/execution.json",
+      "blob": "d929733d52bcb28a0b59955407d6ee74ba6a314d"
+    },
+    {
+      "path": "research/Q091-TRANSFER-CALIBRATION-AUDIT/summary.json",
+      "blob": "7db3cc915559ac0b706620fbb7b851c9506e9071"
+    }
+  ],
+  "actual": "Hosted V8 sanitized Q092 Node CLI/import wrapper after source inspection, used archived Q091 summary and verified all 864 serialized CSV rows; new study twice full JSON equal",
+  "checks": [
+    "independent truncated Bernoulli convolution",
+    "exact CDF inversion",
+    "zero-error sample boundary",
+    "false-certification tail",
+    "dependence counterexample"
+  ],
+  "portable": "node research/Q093-FINITE-FPR-VALIDATION/study.mjs /tmp/q093-rows.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
