@@ -1,0 +1,132 @@
+{
+  "overall": {
+    "n": 720,
+    "netLocalPractical": 66,
+    "netPartialPractical": 89,
+    "maxNetLocal": 3.559999999294594,
+    "maxNetPartial": 8.119999998589192,
+    "maxBayesVsPlug": 2.7683822403244314,
+    "minBayesVsPlug": -0.10727059869818362,
+    "worstNetLocal": -1.1868394509878972,
+    "practicalVsBoth": 33
+  },
+  "byC": [
+    {
+      "c": -1,
+      "n": 144,
+      "netLocalPractical": 29,
+      "netPartialPractical": 58,
+      "maxNetLocal": 3.559999999294594,
+      "maxNetPartial": 8.119999998589192,
+      "maxBayesVsPlug": 1.3345818639395413,
+      "minBayesVsPlug": -0.10727059869818356,
+      "worstNetLocal": -0.9737527188919876,
+      "practicalVsBoth": 29
+    },
+    {
+      "c": -0.5,
+      "n": 144,
+      "netLocalPractical": 4,
+      "netPartialPractical": 31,
+      "maxNetLocal": 1.278305644247685,
+      "maxNetPartial": 3.5583056438949825,
+      "maxBayesVsPlug": 2.404626350846404,
+      "minBayesVsPlug": 0,
+      "worstNetLocal": -0.9933334698249596,
+      "practicalVsBoth": 4
+    },
+    {
+      "c": 0,
+      "n": 144,
+      "netLocalPractical": 0,
+      "netPartialPractical": 0,
+      "maxNetLocal": -1,
+      "maxNetPartial": -1,
+      "maxBayesVsPlug": 2.7683822403244314,
+      "minBayesVsPlug": 0,
+      "worstNetLocal": -1.1868394509878972,
+      "practicalVsBoth": 0
+    },
+    {
+      "c": 0.5,
+      "n": 144,
+      "netLocalPractical": 4,
+      "netPartialPractical": 0,
+      "maxNetLocal": 1.278305644247685,
+      "maxNetPartial": -1.0006042710131056,
+      "maxBayesVsPlug": 2.4046263508464034,
+      "minBayesVsPlug": 0,
+      "worstNetLocal": -0.9933334698249596,
+      "practicalVsBoth": 0
+    },
+    {
+      "c": 1,
+      "n": 144,
+      "netLocalPractical": 29,
+      "netPartialPractical": 0,
+      "maxNetLocal": 3.559999999294594,
+      "maxNetPartial": -0.6313913810425638,
+      "maxBayesVsPlug": 1.3345818639395413,
+      "minBayesVsPlug": -0.10727059869818362,
+      "worstNetLocal": -0.9737527188919876,
+      "practicalVsBoth": 0
+    }
+  ],
+  "byH": [
+    {
+      "h": 0.25,
+      "n": 360,
+      "netLocalPractical": 22,
+      "netPartialPractical": 39,
+      "maxNetLocal": 3.3642785866404363,
+      "maxNetPartial": 7.924278585935033,
+      "maxBayesVsPlug": 2.7683822403244314,
+      "minBayesVsPlug": -0.09128090804992284,
+      "worstNetLocal": -1.0252750760838962,
+      "practicalVsBoth": 11
+    },
+    {
+      "h": 0.45,
+      "n": 360,
+      "netLocalPractical": 44,
+      "netPartialPractical": 50,
+      "maxNetLocal": 3.559999999294594,
+      "maxNetPartial": 8.119999998589192,
+      "maxBayesVsPlug": 0.5887003939492376,
+      "minBayesVsPlug": -0.10727059869818362,
+      "worstNetLocal": -1.1868394509878972,
+      "practicalVsBoth": 22
+    }
+  ],
+  "witness": {
+    "nt": 0,
+    "ns": 48,
+    "d": 0.38,
+    "count": 64,
+    "h": 0.45,
+    "c": 1,
+    "W": 24,
+    "downtime": 5,
+    "offlineCharge": 1,
+    "local": 4.5600000000000005,
+    "partial": 7.054054530543945e-10,
+    "oracle": 7.054054530543945e-10,
+    "bayes": 7.054062660305581e-10,
+    "plug": 8.961094342254739e-10,
+    "netLocal": 3.559999999294594,
+    "netPartial": -1.0000000000000009,
+    "sameData": 1.9070316819491575e-10
+  },
+  "training": 0,
+  "formal": 0,
+  "grouped": {
+    "practicalAll": 0,
+    "maxMinAll": 0.19421325222271735,
+    "uniformN": 144,
+    "uniformAt1": 8,
+    "maxUniform": 1.7353222574169116,
+    "worstUniform": -0.9868344754867788,
+    "minRobust": -1.1868394509878972,
+    "maxRobust": -1
+  }
+}

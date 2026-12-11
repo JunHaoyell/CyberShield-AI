@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-11T12:15:49.633Z",
+  "head": "c5e582725c082385dcbcfba4fa1035a3272a12d4",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "2e3a90e6318321909018a49bc91aec90f8eb33f9"
+    },
+    {
+      "path": "research/Q089-CROSS-CONTEXT-TRANSFER/study.mjs",
+      "blob": "9c6f1d3e7fc666ff0fdb91b5cfbcae9f0a3b563f"
+    },
+    {
+      "path": "research/Q089-CROSS-CONTEXT-TRANSFER/REPORT.md",
+      "blob": "4b0659b00c7f12f0049cf1597f16449e21aa3829"
+    },
+    {
+      "path": "research/Q089-CROSS-CONTEXT-TRANSFER/results.json",
+      "blob": "f7a9a84ad0ae5aceaf38745f70dcc006b9fcd8a6"
+    },
+    {
+      "path": "research/Q089-CROSS-CONTEXT-TRANSFER/summary.json",
+      "blob": "159aacc8429da5810119e7ad12b338b2bde6ef78"
+    },
+    {
+      "path": "research/Q089-CROSS-CONTEXT-TRANSFER/execution.json",
+      "blob": "beb46f1743564d9ce0bed6d510f8c485074123c9"
+    }
+  ],
+  "actual": "Hosted V8 new Function('old', code + '\\nreturn study(old);')(Q089 raw rows) twice, full JSON identical; separate grouped JavaScript audit repeated",
+  "portable": "node research/Q090-COSTED-PAIRED-CALIBRATION/study.mjs /tmp/q090-rows.jsonl",
+  "portableExecuted": false,
+  "checks": [
+    "normalized count masses",
+    "calibration symmetry",
+    "oracle direct joint-mass minimum",
+    "replay Q089 60 distinct no-calibration cases (12 configurations times five relations) repeatedly across calibration grid",
+    "oracle order across policies",
+    "null-relation no gross improvement",
+    "paired grouped robustness"
+  ],
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
