@@ -1,0 +1,163 @@
+{
+  "ledger": [
+    [
+      "Q069",
+      "Cancellation rights vs same-rights rolling",
+      1.3432941176470594,
+      0.005494393476044301,
+      "common 100-tick, mean matched within hard cap"
+    ],
+    [
+      "Q070",
+      "Duration-shift mismatch",
+      0.26490825688073283,
+      0.1940592321971346,
+      "matched drift value independently refined in Q071"
+    ],
+    [
+      "Q071",
+      "Analytic sensitivity audit",
+      null,
+      0.1940592321971346,
+      "same frozen policies as Q070; not new independent points"
+    ],
+    [
+      "Q072",
+      "Persistent response and short-horizon control",
+      5.92308807330528,
+      0.3673218645415517,
+      "12 windows; Q073 result must be divided by 12 for per-100"
+    ],
+    [
+      "Q073",
+      "IDS and diagnostic-stop references",
+      null,
+      0.3673218645415517,
+      "12 windows; not evidence of RL"
+    ],
+    [
+      "Q074",
+      "Unobserved switching",
+      null,
+      0.1123688271604939,
+      "total over 5 or 7 windows; per-100 needs its own maximum"
+    ],
+    [
+      "Q075",
+      "Setup and recourse",
+      3.5,
+      0.6000000000000014,
+      "strong baseline includes reallocation"
+    ],
+    [
+      "Q076",
+      "Concavity boundary",
+      5.600000000000001,
+      0,
+      "DP matches brute-force; algorithmic exactness, not RL"
+    ],
+    [
+      "Q077",
+      "Carry permission",
+      5.7010000000000005,
+      0,
+      "blocked completion if carry is forbidden"
+    ],
+    [
+      "Q078",
+      "Delayed signal vs deeper rolling",
+      1.9000000000000008,
+      0.219870000000002,
+      "same 100-tick model and hard five"
+    ]
+  ],
+  "rawN": 192,
+  "weakN": 1,
+  "strongN": 0,
+  "decisive": {
+    "T": [
+      3,
+      3
+    ],
+    "p": 0.5,
+    "acc": [
+      0.5,
+      0.5,
+      0.5,
+      0.9,
+      0.9
+    ],
+    "L": 5,
+    "scale": 5,
+    "fade": 1,
+    "profile": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "exact": 5.500000000000001,
+    "r0": 3.6,
+    "r1": 3.6,
+    "r2": 3.6,
+    "r3": 5.500000000000001,
+    "none": 0.24999999999999997,
+    "gap3": 0,
+    "gap": 1.9000000000000008,
+    "ablation": 5.250000000000001,
+    "paths": 384,
+    "considered": 6481,
+    "H": 6,
+    "slots": 1,
+    "name": "late",
+    "gap1": 1.9000000000000008,
+    "b2": 1.9000000000000008,
+    "b3": 0
+  },
+  "largestStrong": {
+    "T": [
+      3,
+      3
+    ],
+    "p": 0.5,
+    "acc": [
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7
+    ],
+    "L": 5,
+    "scale": 5,
+    "fade": 0,
+    "profile": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "exact": 5.239869999999998,
+    "r0": 5.019999999999996,
+    "r1": 5.019999999999996,
+    "r2": 5.019999999999996,
+    "r3": 5.019999999999996,
+    "none": 0.24999999999999997,
+    "gap3": 0.219870000000002,
+    "gap": 0.219870000000002,
+    "ablation": 4.989869999999998,
+    "paths": 384,
+    "considered": 8180,
+    "H": 6,
+    "slots": 1,
+    "name": "flat",
+    "gap1": 0.219870000000002,
+    "b2": 0.219870000000002,
+    "b3": 0.219870000000002
+  },
+  "formal": 0,
+  "training": 0
+}

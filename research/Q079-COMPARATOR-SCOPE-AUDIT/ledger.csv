@@ -1,0 +1,11 @@
+round,contrast,initial_or_weaker_gain,strong_comparison_gain,scope
+"Q069","Cancellation rights vs same-rights rolling","1.3432941176470594","0.005494393476044301","common 100-tick, mean matched within hard cap"
+"Q070","Duration-shift mismatch","0.26490825688073283","0.1940592321971346","matched drift value independently refined in Q071"
+"Q071","Analytic sensitivity audit","","0.1940592321971346","same frozen policies as Q070; not new independent points"
+"Q072","Persistent response and short-horizon control","5.92308807330528","0.3673218645415517","12 windows; Q073 result must be divided by 12 for per-100"
+"Q073","IDS and diagnostic-stop references","","0.3673218645415517","12 windows; not evidence of RL"
+"Q074","Unobserved switching","","0.1123688271604939","total over 5 or 7 windows; per-100 needs its own maximum"
+"Q075","Setup and recourse","3.5","0.6000000000000014","strong baseline includes reallocation"
+"Q076","Concavity boundary","5.600000000000001","0","DP matches brute-force; algorithmic exactness, not RL"
+"Q077","Carry permission","5.7010000000000005","0","blocked completion if carry is forbidden"
+"Q078","Delayed signal vs deeper rolling","1.9000000000000008","0.219870000000002","same 100-tick model and hard five"
