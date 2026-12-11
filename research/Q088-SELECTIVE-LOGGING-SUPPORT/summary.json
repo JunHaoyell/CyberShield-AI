@@ -1,0 +1,128 @@
+{
+  "n": 405,
+  "counts": [
+    {
+      "logging": 0,
+      "n": 81,
+      "reachable": 12,
+      "practical": 0,
+      "residualAt1": 12,
+      "best": {
+        "N": 16,
+        "prevalence": 0.1,
+        "logging": 0,
+        "gamma": 0.1,
+        "scale": 8,
+        "cost": 5,
+        "s": 0,
+        "e": 0.5,
+        "miss": 1,
+        "information": 0,
+        "expectedInformative": 0,
+        "oracleGap": 0.08000000000000002,
+        "regret": 0.04000000000000001,
+        "agnostic": 0.04000000000000001,
+        "gain": 0
+      }
+    },
+    {
+      "logging": 0.02,
+      "n": 81,
+      "reachable": 12,
+      "practical": 2,
+      "residualAt1": 4,
+      "best": {
+        "N": 256,
+        "prevalence": 0.5,
+        "logging": 0.02,
+        "gamma": 0.35,
+        "scale": 24,
+        "cost": 5,
+        "s": 0.01,
+        "e": 0.1303757106119016,
+        "miss": 0.0763149839065938,
+        "information": 0.7392485787761969,
+        "expectedInformative": 2.56,
+        "oracleGap": 4.199999999999999,
+        "regret": 0.5475779845699866,
+        "agnostic": 2.0999999999999996,
+        "gain": 1.552422015430013
+      }
+    },
+    {
+      "logging": 0.1,
+      "n": 81,
+      "reachable": 12,
+      "practical": 5,
+      "residualAt1": 1,
+      "best": {
+        "N": 256,
+        "prevalence": 0.5,
+        "logging": 0.1,
+        "gamma": 0.35,
+        "scale": 24,
+        "cost": 5,
+        "s": 0.05,
+        "e": 0.0036591882159989824,
+        "miss": 0.000001982635845999037,
+        "information": 0.992681623568002,
+        "expectedInformative": 12.8,
+        "oracleGap": 4.199999999999999,
+        "regret": 0.015368590507195724,
+        "agnostic": 2.0999999999999996,
+        "gain": 2.084631409492804
+      }
+    },
+    {
+      "logging": 0.25,
+      "n": 81,
+      "reachable": 12,
+      "practical": 7,
+      "residualAt1": 0,
+      "best": {
+        "N": 256,
+        "prevalence": 0.5,
+        "logging": 0.25,
+        "gamma": 0.35,
+        "scale": 24,
+        "cost": 5,
+        "s": 0.125,
+        "e": 0.00000865377043573495,
+        "miss": 1.4258097287392477e-15,
+        "information": 0.9999826924591285,
+        "expectedInformative": 32,
+        "oracleGap": 4.199999999999999,
+        "regret": 0.00003634583583008679,
+        "agnostic": 2.0999999999999996,
+        "gain": 2.0999636541641697
+      }
+    },
+    {
+      "logging": 0.5,
+      "n": 81,
+      "reachable": 12,
+      "practical": 10,
+      "residualAt1": 0,
+      "best": {
+        "N": 256,
+        "prevalence": 0.5,
+        "logging": 0.5,
+        "gamma": 0.35,
+        "scale": 24,
+        "cost": 5,
+        "s": 0.25,
+        "e": 3.8839262922696996e-10,
+        "miss": 1.0367724023455627e-32,
+        "information": 0.9999999992232147,
+        "expectedInformative": 64,
+        "oracleGap": 4.199999999999999,
+        "regret": 1.6312490427532736e-9,
+        "agnostic": 2.0999999999999996,
+        "gain": 2.0999999983687507
+      }
+    }
+  ],
+  "theoreticallyReachable": 60,
+  "formal": 0,
+  "training": 0
+}

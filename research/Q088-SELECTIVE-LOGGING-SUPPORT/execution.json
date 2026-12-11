@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-11T10:10:33.811Z",
+  "head": "db252b3bffa0e7a06d23482283b1ceb7e165fc43",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "367c97c1a96b6fc91ea45b4426aa35e014e5fd7a"
+    },
+    {
+      "path": "research/Q087-ADAPTIVE-LABEL-LOWER-BOUND/study.mjs",
+      "blob": "a07fa207fb7d975d2f0ed13c37fc930da68549e4"
+    },
+    {
+      "path": "research/Q087-ADAPTIVE-LABEL-LOWER-BOUND/summary.json",
+      "blob": "956b6027e0541132d06ba0ff3a2f6a00ffe587b2"
+    },
+    {
+      "path": "research/Q087-ADAPTIVE-LABEL-LOWER-BOUND/REPORT.md",
+      "blob": "53f9c0636eeb7ab23bcb092e1bd2a204f4a65271"
+    },
+    {
+      "path": "research/Q087-ADAPTIVE-LABEL-LOWER-BOUND/execution.json",
+      "blob": "b3bc94c28764c390f235b5c98aaf813d3a1d70f8"
+    },
+    {
+      "path": "research/Q087-ADAPTIVE-LABEL-LOWER-BOUND/EVIDENCE_NOTE.md",
+      "blob": "7f9d7a920e61093ebdceac7fda6463dc828166c0"
+    }
+  ],
+  "actual": "hosted V8 new Function('q',code+'\\nreturn run88(q);')(Q087 summary) twice; complete serialized output identical",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
