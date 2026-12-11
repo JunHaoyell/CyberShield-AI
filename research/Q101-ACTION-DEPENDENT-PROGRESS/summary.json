@@ -1,0 +1,80 @@
+{
+  "n": 216,
+  "one": 0,
+  "two": 0,
+  "blind": 30,
+  "maxOne": {
+    "theta": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "w": [
+      5,
+      9
+    ],
+    "decay": 0,
+    "q": 0.9,
+    "p": 0.25,
+    "downtime": 5,
+    "blind": 12.75,
+    "rolling0": 13.200000000000001,
+    "rolling1": 13.200000000000001,
+    "rolling2": 13.695,
+    "exact": 13.695,
+    "oneGap": 0.4949999999999992,
+    "twoGap": 0,
+    "blindGap": 0.9450000000000003
+  },
+  "maxTwo": {
+    "theta": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "w": [
+      5,
+      9
+    ],
+    "decay": 0,
+    "q": 0.9,
+    "p": 0.75,
+    "downtime": 5,
+    "blind": 11.75,
+    "rolling0": 13.534999999999997,
+    "rolling1": 13.534999999999997,
+    "rolling2": 13.534999999999997,
+    "exact": 13.535,
+    "oneGap": 3.552713678800501e-15,
+    "twoGap": 3.552713678800501e-15,
+    "blindGap": 1.7850000000000001
+  },
+  "maxBlind": {
+    "theta": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "w": [
+      5,
+      5
+    ],
+    "decay": 0,
+    "q": 1,
+    "p": 0.5,
+    "downtime": 5,
+    "blind": 7.5,
+    "rolling0": 10,
+    "rolling1": 10,
+    "rolling2": 10,
+    "exact": 10,
+    "oneGap": 0,
+    "twoGap": 0,
+    "blindGap": 2.5
+  },
+  "training": 0,
+  "formal": 0
+}
