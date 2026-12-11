@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-11T00:07:02.225Z",
+  "head": "e7f28551a1cd30f9d22c06c4d941655651f3d06f",
+  "main": "0c955ab9963b0c53b3957d43d37efea2ef327d3b",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "8f9f63a917c9f9995e2e07769551f8163f5b43a2"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/study.mjs",
+      "blob": "2cfb2ec58a6f0cb976e8f1c7b8bacdadfe8bf3d1"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/summary.json",
+      "blob": "b5ead3228ba2179f6c03cbdd13a3c30a6de0dccd"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/REPORT.md",
+      "blob": "15bae38acb7aa07b488473bd40d3d7da1bfff2f0"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/execution.json",
+      "blob": "eebc8ad161734fcbcac68b5b56df06fa2ed97b37"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/results.json",
+      "blob": "e5718ea29334ddfbe510a99829338a52cea62a4d"
+    }
+  ],
+  "actual": "hosted V8 new Function q, run78(q); initial timing sweep, then stronger lookahead, then corrected replay path counter; final two full serialized results identical",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
