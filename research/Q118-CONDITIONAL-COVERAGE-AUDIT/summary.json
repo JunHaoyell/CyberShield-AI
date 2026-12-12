@@ -1,0 +1,44 @@
+{
+  "n": 1188,
+  "analyticChecks": 324,
+  "anchors": 108,
+  "upperBounds": 24,
+  "q114Feasible": 189,
+  "unsafeMaxQ117": 0.02856167975588889,
+  "focused": [
+    {
+      "N": 64,
+      "p": 0.05,
+      "tau": 0.15,
+      "minMinority": 21,
+      "maxMinority": 43,
+      "ceiling": 2.405417876071712e-12
+    },
+    {
+      "N": 64,
+      "p": 0.05,
+      "tau": 0.25,
+      "minMinority": 10,
+      "maxMinority": 54,
+      "ceiling": 0.0012367131222428094
+    },
+    {
+      "N": 64,
+      "p": 0.05,
+      "tau": 0.35,
+      "minMinority": 6,
+      "maxMinority": 58,
+      "ceiling": 0.10009699086051145
+    },
+    {
+      "N": 64,
+      "p": 0.05,
+      "tau": 0.45,
+      "minMinority": 3,
+      "maxMinority": 61,
+      "ceiling": 0.6265256726162299
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}
