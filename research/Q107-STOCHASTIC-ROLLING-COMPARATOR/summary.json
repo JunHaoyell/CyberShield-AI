@@ -1,0 +1,76 @@
+{
+  "n": 240,
+  "slices": [
+    {
+      "h": 0,
+      "n": 48,
+      "matched": 48,
+      "gapAt1": 0,
+      "matchedAt1": 0,
+      "maxGap": 0.17052769999999384,
+      "maxMatched": 0.17052769999999384
+    },
+    {
+      "h": 0.25,
+      "n": 96,
+      "matched": 96,
+      "gapAt1": 0,
+      "matchedAt1": 0,
+      "maxGap": 0.1356046199798584,
+      "maxMatched": 0.1356046199798584
+    },
+    {
+      "h": 0.75,
+      "n": 96,
+      "matched": 96,
+      "gapAt1": 0,
+      "matchedAt1": 0,
+      "maxGap": 0.15587554024658168,
+      "maxMatched": 0.8378144531250005
+    }
+  ],
+  "biggest": {
+    "i": 59,
+    "cap": 2,
+    "h": 0,
+    "oracle": {
+      "gain": 37.56589104999999,
+      "spent": 5,
+      "realStates": 162,
+      "planStates": 944
+    },
+    "policies": [
+      {
+        "gain": 37.39536335,
+        "spent": 5,
+        "realStates": 182,
+        "planStates": 2078,
+        "forecastStates": 1896
+      },
+      {
+        "gain": 37.39536335,
+        "spent": 5,
+        "realStates": 182,
+        "planStates": 2078,
+        "forecastStates": 1658
+      },
+      {
+        "gain": 37.39536335,
+        "spent": 5,
+        "realStates": 182,
+        "planStates": 2078,
+        "forecastStates": 1372
+      }
+    ],
+    "gap": 0.17052769999999384,
+    "matchedGap": 0.17052769999999384
+  },
+  "countPlan": [
+    166656,
+    555238,
+    595920,
+    647942
+  ],
+  "training": 0,
+  "formal": 0
+}
