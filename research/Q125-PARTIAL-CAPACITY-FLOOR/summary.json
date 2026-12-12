@@ -1,0 +1,17 @@
+{
+  "n": 243,
+  "matched": 240,
+  "floorMatched": 243,
+  "maxGap": 4.625,
+  "maxFloorGap": 0.234375,
+  "at1": 8,
+  "floorAt1": 0,
+  "maxRights": 4.000000000000085,
+  "oneStepMax": 0.484375,
+  "oneStepAt1": 0,
+  "oneStepFloorMax": 0.203125,
+  "capacityOptEverZero": 243,
+  "maxCapWall": 10,
+  "training": 0,
+  "formal": 0
+}
