@@ -1,0 +1,47 @@
+{
+  "utc": "2026-12-12T16:13:39.854Z",
+  "head": "b773c74d9a1a0949147af9960b50ff7d27b0e0e0",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "7a1a84ad4bd2e632a19ea360de7f55ec73e1adaf"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/audit.mjs",
+      "blob": "58997053e373c80af2c32ef4f76c0eaa17a51f73"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/EVIDENCE_NOTE.md",
+      "blob": "f0232cbbc1a3500878bace75a27778ff62016854"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/REPORT.md",
+      "blob": "40acd8dc82d77ee9e6bfeccdd5e5b14faa2e7037"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/results.json",
+      "blob": "c65bb8a295f26f3ea0b04cd0b4b5f441480f9040"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/summary.json",
+      "blob": "d326577c2f5c7e3ee8fff3d929cdb073186241df"
+    },
+    {
+      "path": "research/Q118-CONDITIONAL-COVERAGE-AUDIT/execution.json",
+      "blob": "29d4f17e8a171d182c4aa644e8f33e26f8e03d20"
+    }
+  ],
+  "actual": "Hosted V8 two full identical executions of finite belief recursion plus separate forward latent-state evaluator",
+  "checks": [
+    "forward and backward value equality",
+    "uninformative-signal ablation",
+    "finite one-tick-per-action occupancy"
+  ],
+  "portable": "node research/Q119-RECOVERY-WEAR-LOOKAHEAD/study.mjs /tmp/q119.json",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "errors": [],
+  "status": "complete"
+}
