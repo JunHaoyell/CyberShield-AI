@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-12T11:10:56.780Z",
+  "head": "ea5f9bd121bcdcb0751b93983c845bbdd8873859",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "c0201cb43175d02959be6ee5d8b984eef7d9c9bb"
+    },
+    {
+      "path": "research/Q113-REPORT-IDENTIFIABILITY-AUDIT/audit.mjs",
+      "blob": "e92e400dd493ebffbde1fdb81c8b3b9e6c76c5be"
+    },
+    {
+      "path": "research/Q113-REPORT-IDENTIFIABILITY-AUDIT/REPORT.md",
+      "blob": "8f82a0dc92a0b7fee0a32f43c97c559cbfbe92b4"
+    },
+    {
+      "path": "research/Q113-REPORT-IDENTIFIABILITY-AUDIT/EVIDENCE_NOTE.md",
+      "blob": "9e2db57f39a46c71f3fe0a3d33a75e20f5ca956c"
+    },
+    {
+      "path": "research/Q113-REPORT-IDENTIFIABILITY-AUDIT/summary.json",
+      "blob": "4dc552fe190c5dc9851b88f7364cd7045a0fa66f"
+    },
+    {
+      "path": "research/Q113-REPORT-IDENTIFIABILITY-AUDIT/execution.json",
+      "blob": "540ca37d7c95dc60819b99c89c3d4dbe35b1ff54"
+    }
+  ],
+  "actual": "Hosted V8 new Function('p',code+'\\nreturn run(p);')(Q113 summary) twice after fix; identical output",
+  "checks": [
+    "rectangle plus linear inequalities vertices",
+    "independent elimination for aggregate and conditional feasibility",
+    "deterministic policy membership and optimum ordering"
+  ],
+  "portable": "node research/Q114-CONDITIONAL-SERVICE-RISK/study.mjs /tmp/q114.json",
+  "portableExecuted": false,
+  "errors": [
+    {
+      "error": "TypeError: undefined is not iterable",
+      "cause": "first implementation assumed the pooled risk cap was always feasible",
+      "resolution": "represent infeasible pooled cases explicitly and confirm by separate constraint elimination"
+    }
+  ],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
