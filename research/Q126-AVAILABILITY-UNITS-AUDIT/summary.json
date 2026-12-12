@@ -1,0 +1,11 @@
+{
+  "archive": 324,
+  "schedules": 36864,
+  "capNotUnion": 14325,
+  "floorNotUnion": 2153,
+  "maxFloorWall": 10,
+  "sameRightsGap": 0.484375,
+  "floorSameRightsGap": 0.203125,
+  "formal": 0,
+  "training": 0
+}
