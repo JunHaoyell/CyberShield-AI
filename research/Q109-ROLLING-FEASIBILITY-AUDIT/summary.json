@@ -1,0 +1,14 @@
+{
+  "archived": 768,
+  "deterministicCrossChecks": 48,
+  "oracleCrossChecks": 240,
+  "knownMatchedAt1": 0,
+  "knownMatchedMax": 0.8378144531250005,
+  "unknownMax": 0.013448238372802734,
+  "retiredGap": 2.2296562499999997,
+  "retiredWithStrong": 0,
+  "rollingWitness": 216,
+  "checkedExtensions": 6819,
+  "training": 0,
+  "formal": 0
+}
