@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-12T14:16:43.668Z",
+  "head": "93247e2e86f0c33e69c8cf9e076d6da3bee8d19b",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "fc2e6d872605cbbcae3fed83f33187858e1a525e"
+    },
+    {
+      "path": "research/Q116-SPLIT-CONDITIONAL-TEST/study.mjs",
+      "blob": "69456ff19a91038ce7056e86746de9cb514b1a46"
+    },
+    {
+      "path": "research/Q116-SPLIT-CONDITIONAL-TEST/REPORT.md",
+      "blob": "75bffa890f3c8f2e72461b98966766ffe61c16ae"
+    },
+    {
+      "path": "research/Q116-SPLIT-CONDITIONAL-TEST/results.json",
+      "blob": "49ef5b81dc563bfb2565f0a0a72fc17de8c9e1dd"
+    },
+    {
+      "path": "research/Q116-SPLIT-CONDITIONAL-TEST/summary.json",
+      "blob": "8f1a181ddefe592f0ac9ea9d81932699abcbad12"
+    },
+    {
+      "path": "research/Q116-SPLIT-CONDITIONAL-TEST/execution.json",
+      "blob": "460a333aa82f967f9159fccbb49d728131d5978c"
+    },
+    {
+      "path": "research/Q115-FINITE-CONDITIONAL-CERTIFICATE/results.json",
+      "blob": "c0261c9b30db64c06ba086d863f27d446a949600"
+    }
+  ],
+  "actual": "Hosted V8 exact integration across class-count allocations, two full runs with identical JSON after envelope correction",
+  "checks": [
+    "72 Q116 balanced replays",
+    "per-allocation unsafe declaration ≤.05",
+    "integer budgets and feasible candidate envelope"
+  ],
+  "portable": "node research/Q117-IMBALANCED-CALIBRATION-COST/study.mjs /tmp/q117.json",
+  "portableExecuted": false,
+  "errors": [
+    {
+      "error": "fixed allocation envelope",
+      "cause": "initial code mistakenly assumed every exhaustive full-spend allocation would dominate a balanced policy that can leave some budget unused",
+      "resolution": "include balanced candidate and report 27 rows where full-spend-only envelope was weaker"
+    }
+  ],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
