@@ -1,0 +1,43 @@
+{
+  "n": 108,
+  "by": [
+    {
+      "n": 16,
+      "nrows": 36,
+      "actual": 21,
+      "cpPowerAvg": 0.22269654392982183,
+      "nominalPowerAvg": 0.8811149776858891,
+      "cpFalseFeasibleMax": 0.00031237978702302824,
+      "nominalFalseFeasibleMax": 0.4644167581635019,
+      "cpBadMax": 0.01822925267144567,
+      "nominalBadMax": 0.8071397245160182,
+      "minCoverage": 0.971823976331154
+    },
+    {
+      "n": 32,
+      "nrows": 36,
+      "actual": 21,
+      "cpPowerAvg": 0.42332712040510706,
+      "nominalPowerAvg": 0.9066257844465853,
+      "cpFalseFeasibleMax": 0.0009269187847795337,
+      "nominalFalseFeasibleMax": 0.43453296845754835,
+      "cpBadMax": 0.024821905058564082,
+      "nominalBadMax": 0.7770100846945842,
+      "minCoverage": 0.9593426441346788
+    },
+    {
+      "n": 64,
+      "nrows": 36,
+      "actual": 21,
+      "cpPowerAvg": 0.589150420890775,
+      "nominalPowerAvg": 0.9270518688218379,
+      "cpFalseFeasibleMax": 0.0013278830211398132,
+      "nominalFalseFeasibleMax": 0.39579545993330617,
+      "cpBadMax": 0.03412678635662301,
+      "nominalBadMax": 0.841125425853865,
+      "minCoverage": 0.96465646646504
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}
