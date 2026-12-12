@@ -1,0 +1,14 @@
+{
+  "n": 432,
+  "actionEvaluations": [
+    1584522,
+    140346,
+    140346
+  ],
+  "fractionAvoided": 0.9114269161299118,
+  "memoOnlyFractionAvoided": 0.9114269161299118,
+  "mergedOverMemoFractionAvoided": 0,
+  "identicalRootActions": 1296,
+  "training": 0,
+  "formal": 0
+}

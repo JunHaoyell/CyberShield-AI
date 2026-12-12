@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-12T00:12:46.781Z",
+  "head": "23e6bc99625896be25e63ddce4611447b6453d42",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "01aace5a1c5874707092944b433f0547ed14d749"
+    },
+    {
+      "path": "research/Q102-THIRD-RECOVERY-JOB/study.mjs",
+      "blob": "706a032f1a16a0341186a3e19beb4ae4b21df244"
+    },
+    {
+      "path": "research/Q102-THIRD-RECOVERY-JOB/REPORT.md",
+      "blob": "e94c4acaff3218dc60303a8eca5ad6bd92a2eace"
+    },
+    {
+      "path": "research/Q102-THIRD-RECOVERY-JOB/results.json",
+      "blob": "798aa6cffbe59e8dcfbf7c10b805c3137e51fffa"
+    },
+    {
+      "path": "research/Q102-THIRD-RECOVERY-JOB/summary.json",
+      "blob": "c656cfb54a3d1d1a17b91a6522c04f59a6599cf9"
+    },
+    {
+      "path": "research/Q102-THIRD-RECOVERY-JOB/execution.json",
+      "blob": "20e9517d3b017c81e17702b67a76e272a7ad548f"
+    }
+  ],
+  "actual": "Hosted V8 new Function('r',code+'\\nreturn run(r);')(Q102 archive) twice; entire serialized result identical",
+  "checks": [
+    "1296 initial action-value comparisons, 432 archived optimal scores, stable counting, hard cap inherited by unchanged transition system"
+  ],
+  "portable": "node research/Q103-EXACT-BELIEF-CACHE/study.mjs /tmp/q103.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
