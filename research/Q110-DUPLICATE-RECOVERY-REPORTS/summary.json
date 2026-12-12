@@ -1,0 +1,37 @@
+{
+  "n": 216,
+  "agg": [
+    {
+      "rho": 0,
+      "n": 72,
+      "limitsAt1": 14,
+      "maxLimit": 4,
+      "betterAt1": 8,
+      "worseAt1": 4,
+      "maxBenefit": 2.2693280317781745,
+      "maxHarm": 2.663434491914644
+    },
+    {
+      "rho": 0.25,
+      "n": 72,
+      "limitsAt1": 10,
+      "maxLimit": 3.3496932515337425,
+      "betterAt1": 3,
+      "worseAt1": 2,
+      "maxBenefit": 1.3702160451801735,
+      "maxHarm": 1.7802951681000434
+    },
+    {
+      "rho": 0.5,
+      "n": 72,
+      "limitsAt1": 2,
+      "maxLimit": 1.345454545454546,
+      "betterAt1": 1,
+      "worseAt1": 4,
+      "maxBenefit": 1.4009282272754726,
+      "maxHarm": 1.5327801565442796
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}
