@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-12T08:13:12.858Z",
+  "head": "389bd3a021f353a1c5c45cda5ef4972e63f21033",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "2ffd5230892b3623c51bc4d2639dc1b910b642b6"
+    },
+    {
+      "path": "research/Q110-DUPLICATE-RECOVERY-REPORTS/study.mjs",
+      "blob": "0ac9e612599fc46a762d9d431c6bd471981970d6"
+    },
+    {
+      "path": "research/Q110-DUPLICATE-RECOVERY-REPORTS/REPORT.md",
+      "blob": "fe18cc0ac786278c98347f295363a8df95c650b5"
+    },
+    {
+      "path": "research/Q110-DUPLICATE-RECOVERY-REPORTS/results.json",
+      "blob": "f755dbb8aa3a8937202ad09776dbe8538603f140"
+    },
+    {
+      "path": "research/Q110-DUPLICATE-RECOVERY-REPORTS/summary.json",
+      "blob": "e7143459d319345de6ab1bb8cba50e850eeadb7c"
+    },
+    {
+      "path": "research/Q110-DUPLICATE-RECOVERY-REPORTS/execution.json",
+      "blob": "baf3a0dc0b7f8ec860608e0a2d437c5d84eff3e9"
+    }
+  ],
+  "actual": "Hosted V8 exact binomial integration and minimax primal-dual check, two runs with identical serialized result",
+  "checks": [
+    "Q110 no-audit risk bound",
+    "conditional probabilities",
+    "equal observation mixture normalization",
+    "minimax ordered likelihood threshold and dual bound"
+  ],
+  "portable": "node research/Q111-COSTED-NEGATIVE-REPORT-AUDIT/study.mjs /tmp/q111.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
