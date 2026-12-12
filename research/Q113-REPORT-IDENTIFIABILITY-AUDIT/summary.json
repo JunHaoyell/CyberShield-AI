@@ -1,0 +1,14 @@
+{
+  "rows": 2130,
+  "q110Bounds": 26,
+  "q111FreeNet": 25,
+  "q111PaidNet": 24,
+  "q112PaidAt1": 0,
+  "q112PaidMax": 0.698098265673097,
+  "legacy": 198,
+  "comparisons": 594,
+  "strict": 399,
+  "maxLoss": 0.24272961741748533,
+  "training": 0,
+  "formal": 0
+}
