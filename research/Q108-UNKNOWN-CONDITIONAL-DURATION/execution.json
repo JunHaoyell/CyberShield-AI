@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-12T05:07:22.454Z",
+  "head": "f0dc7bf5d3b9ce37e0cdbb25fcb2295e2a641854",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "af259c8231b89ae8eab14141e7d53a01b0eb2bc2"
+    },
+    {
+      "path": "research/Q107-STOCHASTIC-ROLLING-COMPARATOR/study.mjs",
+      "blob": "414e4f3f2d8dd57dbf3bc0cc3e2006e773a7f4f2"
+    },
+    {
+      "path": "research/Q107-STOCHASTIC-ROLLING-COMPARATOR/REPORT.md",
+      "blob": "d3bf823994b84675ab67da2a07a924bc4405bcef"
+    },
+    {
+      "path": "research/Q107-STOCHASTIC-ROLLING-COMPARATOR/results.json",
+      "blob": "6b436b7f1401fdb15ff7fd345c95749506230010"
+    },
+    {
+      "path": "research/Q107-STOCHASTIC-ROLLING-COMPARATOR/summary.json",
+      "blob": "4c6f8aa699d33cb2d0598e7fb782939bebe5057b"
+    },
+    {
+      "path": "research/Q107-STOCHASTIC-ROLLING-COMPARATOR/execution.json",
+      "blob": "6cc142ce91095e3aff763a449c51558d2a34e811"
+    },
+    {
+      "path": "research/Q105-ROLLING-DOWNTIME-CAP/results.json",
+      "blob": "fb51f488070fa5ed109b42f313b6e77d5645ad96"
+    }
+  ],
+  "actual": "Hosted V8 new Function('base','old',code+'\\nreturn run(base,old);') twice; full JSON identical",
+  "checks": [
+    "posterior recursion vs two latent-mode physical replays",
+    "same hard guard on all reachable paths",
+    "probability normalization and Bayesian optimum order",
+    "mean downtime matching"
+  ],
+  "portable": "node research/Q108-UNKNOWN-CONDITIONAL-DURATION/study.mjs /tmp/q108.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
