@@ -1,0 +1,10 @@
+{
+  "n": 108,
+  "ambiguity": 44,
+  "boundAt1": 21,
+  "maxBound": 5.264471385601514,
+  "robustVsMidAt1": 11,
+  "maxRobustVsMid": 4.866974519352986,
+  "training": 0,
+  "formal": 0
+}
