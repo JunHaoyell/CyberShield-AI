@@ -1,0 +1,66 @@
+{
+  "n": 108,
+  "fixedSoftViolationRange": [
+    0.36973506212234497,
+    0.37976882252513383
+  ],
+  "positiveLowerBound": 70,
+  "maxAnyLower": 0.33479144243200015,
+  "largestRelaxGap": {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "meanRelax": 20,
+    "hardExact": 17.9235546875,
+    "hardQuantile": 17.53492063492063,
+    "offlineHardOracle": 18.146980907000007,
+    "formal": 0,
+    "relaxPathwiseFailure": 0.376953125,
+    "violationLowerAnyExpectedOptimal": 0,
+    "relaxGapHard": 2.076445312499999,
+    "oracleComponent": 1.853019093,
+    "oracleGapLower": 1.845703125,
+    "quantileGap": 0.3886340525793699,
+    "relaxAverageDown": 5,
+    "hardPathDown": 5
+  },
+  "largestHardQuantileGap": {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "meanRelax": 20,
+    "hardExact": 19.73532368896,
+    "hardQuantile": 18.928535353535356,
+    "offlineHardOracle": 19.772183080959998,
+    "formal": 0,
+    "relaxPathwiseFailure": 0.37976882252513383,
+    "violationLowerAnyExpectedOptimal": 0,
+    "relaxGapHard": 0.2646763110399988,
+    "oracleComponent": 0.2278169190400001,
+    "oracleGapLower": 0.2271687475200001,
+    "quantileGap": 0.8067883354246455,
+    "relaxAverageDown": 5,
+    "hardPathDown": 5
+  },
+  "hardAt1": 0,
+  "formal": 0,
+  "training": 0
+}
