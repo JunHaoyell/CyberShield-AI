@@ -218,3 +218,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q138](Q138-SEED-EVALUATION-BUDGET/REPORT.md) replays Q137 and screens 144 feasible compute-budget designs with at least 10 independent seeds. At a fixed synthetic cost, low versus high cluster dependence favors different workloads; this is illustrative planning, not a final sample size. No training/formal. Close stylized allocation sweep and return to primary cumulative risk.
 
 [Q139](Q139-BACKLOG-CUMULATIVE-RISK/REPORT.md) returned to primary synthetic cumulative risk on 96 backlogged-service fixtures, hard 5/100. Exact versus two-state rolling is mean matched in 94, max .087398, no ≥1. No training/formal. Consider distinct job deadlines or observability, not rescaling this benchmark.
+
+[Q140](Q140-DEADLINE-BACKLOG/REPORT.md) added per-job expiration to Q139’s synthetic queue. Same-rights exact vs two-state rolling: 94/96 matched by downtime, max .134565 and none ≥1, all pathwise ≤5/100. No formal/training. Avoid retuning deadline weights; only a well-defined different observation or complementary structural mechanism warrants more screening.
