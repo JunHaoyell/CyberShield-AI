@@ -1,0 +1,43 @@
+{
+  "archive": 564,
+  "by": [
+    {
+      "delta": 0,
+      "n": 108,
+      "feasible": 72,
+      "flip": 0,
+      "unequalFlip": 0
+    },
+    {
+      "delta": 0.05,
+      "n": 108,
+      "feasible": 108,
+      "flip": 24,
+      "unequalFlip": 0
+    },
+    {
+      "delta": 0.15,
+      "n": 108,
+      "feasible": 108,
+      "flip": 24,
+      "unequalFlip": 0
+    },
+    {
+      "delta": 0.3,
+      "n": 108,
+      "feasible": 108,
+      "flip": 36,
+      "unequalFlip": 12
+    },
+    {
+      "delta": 1,
+      "n": 108,
+      "feasible": 108,
+      "flip": 44,
+      "unequalFlip": 20
+    }
+  ],
+  "maxCalibrationVsStrong": 0.14361727845692296,
+  "training": 0,
+  "formal": 0
+}
