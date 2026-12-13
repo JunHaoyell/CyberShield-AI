@@ -1,0 +1,19 @@
+{
+  "experiment": "Q146-E01",
+  "scheduledUTC": "2026-12-13T19:10:07Z",
+  "parent": "845b61adfe3f049cd71923e1d3d6236fddac0fa0",
+  "observedMain": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "43e1d22af9a475556d96ab86af6da7222667419a",
+    "research/Q145-COMPLEMENTARY-RECOVERY/REPORT.md": "abfccd59ede02f8256ca01be36e9405bdafd826d",
+    "research/Q145-COMPLEMENTARY-RECOVERY/results.json": "241657a7026f17286c8263728ccad3115b77f9bd",
+    "research/Q145-COMPLEMENTARY-RECOVERY/summary.json": "aee1d2026ba2ccff610f616ee6e4f269cef0706a",
+    "research/Q145-COMPLEMENTARY-RECOVERY/study.mjs": "a88fd0be71be32b1e4abd3022a933739f35c95fb",
+    "research/Q145-COMPLEMENTARY-RECOVERY/execution.json": "ab5ae79bb561bd5441de80fe43f57dc6974841a4"
+  },
+  "actual": "Hosted V8 run(q145Rows), integer audit first rejected archive match, corrected to denominator 10 and reran twice with identical serialization",
+  "failure": "prior record mismatch (first implementation used probability denominator 5; does not encode p=.5)",
+  "nodeExecuted": false,
+  "training": 0,
+  "formal": 0
+}
