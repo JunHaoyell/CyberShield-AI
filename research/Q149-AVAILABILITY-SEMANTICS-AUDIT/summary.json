@@ -1,0 +1,11 @@
+{
+  "archivedRows": 216,
+  "distinctFixtures": 108,
+  "hardEqualsSoft": 18,
+  "hardStrictlyBelowSoft": 90,
+  "closedFormBoundary": 18,
+  "forcedAllAtOrAbove": 10,
+  "extraBeyondOldWitness": 20,
+  "training": 0,
+  "formal": 0
+}
