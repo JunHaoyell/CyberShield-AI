@@ -1,0 +1,46 @@
+{
+  "n": 120,
+  "traceEvaluations": 122880,
+  "results": {
+    "gapNoBundle": {
+      "max": 10,
+      "at1": 30
+    },
+    "gapLen": {
+      "max": 0.903455999999986,
+      "at1": 0
+    },
+    "gapPlus": {
+      "max": 5,
+      "at1": 8
+    },
+    "gapBest": {
+      "max": 0.66796875,
+      "at1": 0
+    }
+  },
+  "largestStrongGap": {
+    "p": 0.5,
+    "bonus": 6,
+    "len": 2,
+    "low": 0.5,
+    "high": 1.5,
+    "risk": {
+      "2": 15.0625,
+      "3": 15.05859375,
+      "none": 17.68359375,
+      "exact": 14.390625
+    },
+    "gapNoBundle": 3.29296875,
+    "gapLen": 0.671875,
+    "gapPlus": 0.66796875,
+    "gapBest": 0.66796875,
+    "completed": 1.4375,
+    "downtimeTicks": 5,
+    "clockTicks": 100,
+    "memoStates": 270
+  },
+  "downtimeViolations": 0,
+  "training": 0,
+  "formal": 0
+}
