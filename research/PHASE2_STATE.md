@@ -222,3 +222,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q140](Q140-DEADLINE-BACKLOG/REPORT.md) added per-job expiration to Q139’s synthetic queue. Same-rights exact vs two-state rolling: 94/96 matched by downtime, max .134565 and none ≥1, all pathwise ≤5/100. No formal/training. Avoid retuning deadline weights; only a well-defined different observation or complementary structural mechanism warrants more screening.
 
 [Q141](Q141-BACKLOG-FIXTURE-AUDIT/REPORT.md) audited 192 Q139–Q140 rows, discovered and recovered a Q140 duplicate field that omitted the burst parameter, preserved original data, and confirmed 96 inputs via a source replay. A first-five-high-events rule exactly verified 32 deadline-one optimal values. No formal/training. Close the homogeneous deadline/backlog family.
+
+[Q142](Q142-PERMANENT-REPAIR-CHANGE/REPORT.md) tested 96 permanent synthetic changepoint fixtures at fixed 5/100. Exact exceeds no-feedback calendar by max 1.3218 (3 ≥1), but same-feedback short rolling is exact. Action-recoded symmetric reports explain the equality. No training/formal. Only structurally asymmetric feedback warrants follow-up.
