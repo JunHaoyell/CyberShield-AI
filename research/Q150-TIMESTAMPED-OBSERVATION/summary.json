@@ -1,0 +1,51 @@
+{
+  "n": 108,
+  "weightedLatentReportPairs": 110592,
+  "posteriorChecks": 17280,
+  "gaps": {
+    "calendarGap": {
+      "max": 8.345103200000015,
+      "at1": 72
+    },
+    "arrivalGap": {
+      "max": 0.9664000000000508,
+      "at1": 0
+    },
+    "twoGap": {
+      "max": 0.8031812500000513,
+      "at1": 0
+    },
+    "threeGap": {
+      "max": 0.13696625000007856,
+      "at1": 0
+    }
+  },
+  "worstArrival": {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.079999999999988,
+      "latest2": 4.079999999999988,
+      "latest3": 4.079999999999988,
+      "arrival": 5.046400000000038,
+      "calendar": 9.000319999999974
+    },
+    "calendarGap": 4.920319999999986,
+    "arrivalGap": 0.9664000000000508,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  "training": 0,
+  "formal": 0
+}
