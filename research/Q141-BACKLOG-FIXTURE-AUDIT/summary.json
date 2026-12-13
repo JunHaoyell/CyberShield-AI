@@ -1,0 +1,9 @@
+{
+  "archive": 192,
+  "exactDeadline": 32,
+  "recoveredBurst": 96,
+  "backlogMaxMatched": 0.08739840000000143,
+  "deadlineMaxMatched": 0.13456511999997645,
+  "training": 0,
+  "formal": 0
+}

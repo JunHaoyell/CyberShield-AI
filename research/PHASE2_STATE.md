@@ -220,3 +220,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q139](Q139-BACKLOG-CUMULATIVE-RISK/REPORT.md) returned to primary synthetic cumulative risk on 96 backlogged-service fixtures, hard 5/100. Exact versus two-state rolling is mean matched in 94, max .087398, no ≥1. No training/formal. Consider distinct job deadlines or observability, not rescaling this benchmark.
 
 [Q140](Q140-DEADLINE-BACKLOG/REPORT.md) added per-job expiration to Q139’s synthetic queue. Same-rights exact vs two-state rolling: 94/96 matched by downtime, max .134565 and none ≥1, all pathwise ≤5/100. No formal/training. Avoid retuning deadline weights; only a well-defined different observation or complementary structural mechanism warrants more screening.
+
+[Q141](Q141-BACKLOG-FIXTURE-AUDIT/REPORT.md) audited 192 Q139–Q140 rows, discovered and recovered a Q140 duplicate field that omitted the burst parameter, preserved original data, and confirmed 96 inputs via a source replay. A first-five-high-events rule exactly verified 32 deadline-one optimal values. No formal/training. Close the homogeneous deadline/backlog family.
