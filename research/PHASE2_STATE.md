@@ -216,3 +216,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q137](Q137-SEED-CLUSTER-INFERENCE/REPORT.md) exact 27 clustered paired-win designs; nominal pooled 5% rejection can reach .37231 with 10 independent seeds and 31 correlated evaluations. Cluster and seed-level tests control size in this stipulated model. No actual training/formal; preserve independent seed inference, assess budget allocation separately before any new confirmatory work.
 
 [Q138](Q138-SEED-EVALUATION-BUDGET/REPORT.md) replays Q137 and screens 144 feasible compute-budget designs with at least 10 independent seeds. At a fixed synthetic cost, low versus high cluster dependence favors different workloads; this is illustrative planning, not a final sample size. No training/formal. Close stylized allocation sweep and return to primary cumulative risk.
+
+[Q139](Q139-BACKLOG-CUMULATIVE-RISK/REPORT.md) returned to primary synthetic cumulative risk on 96 backlogged-service fixtures, hard 5/100. Exact versus two-state rolling is mean matched in 94, max .087398, no ≥1. No training/formal. Consider distinct job deadlines or observability, not rescaling this benchmark.
