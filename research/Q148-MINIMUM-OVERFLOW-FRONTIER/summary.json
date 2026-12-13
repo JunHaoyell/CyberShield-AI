@@ -1,0 +1,14 @@
+{
+  "n": 108,
+  "unavoidableExactMean": 90,
+  "unavoidableAtMostMean": 90,
+  "oldWitnessCount": 70,
+  "newBeyondOld": 65,
+  "exactMeanMax": 0.376953125,
+  "atMostMeanMax": 0.376953125,
+  "maxHull": 44,
+  "positivePrice": 100,
+  "zeroPriceDifferences": 0,
+  "training": 0,
+  "formal": 0
+}
