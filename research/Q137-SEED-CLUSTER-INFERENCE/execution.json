@@ -1,0 +1,48 @@
+{
+  "head": "52301b430b6dcb5c8bf3867a71fd93c860fa90ae",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "utc": "2026-12-13T10:06:57.620Z",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "55bb8f84a405b7064391f88b95d159043f84698e"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/audit.mjs",
+      "blob": "ad804a3534766720c2705c3cceb29150b14e70cd"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/EVIDENCE_NOTE.md",
+      "blob": "5092d071f19d789bdfac1716e4196582bd9d3f9a"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/REPORT.md",
+      "blob": "7ee39ffbf172aaafa51807c4af060a4e947a59ca"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/results.json",
+      "blob": "a96e5d0644f9b7897d29b83aa5eba55cd9f6236b"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/summary.json",
+      "blob": "dbb1487c8644bbbcf763627de279d21d40899135"
+    },
+    {
+      "path": "research/Q136-PROXY-CALIBRATION-AUDIT/execution.json",
+      "blob": "f2cb010d8a6d6440dd8527cd529ce14b5f28a54d"
+    }
+  ],
+  "actual": "Hosted V8 binomial mixtures and exact convolutions; twice identical complete JSON",
+  "checks": [
+    "mass",
+    "analytic ICC variance",
+    "independent limiting cases",
+    "exact rejection ceilings"
+  ],
+  "portable": "node research/Q137-SEED-CLUSTER-INFERENCE/study.mjs /tmp/q137.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}
