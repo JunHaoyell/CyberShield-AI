@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-13T03:13:48.127Z",
+  "head": "32c1d7b3079cb98f857a8d2b27526ac20f4b3aa9",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "d37118a7095d54466c4fe493274dfd135bb92fbb"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/audit.mjs",
+      "blob": "f0fea23b7d04af0d0c1c1d02cc0ee84b999f2713"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/REPORT.md",
+      "blob": "35bdb2395f58dd22ae6c60a59e81541eb0be4eb1"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/EVIDENCE_NOTE.md",
+      "blob": "82893fdcb58544c7abc0afa37f0a69af002f1566"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/results.json",
+      "blob": "c1111e10601efb2d48f898d8d66599f0ee166bee"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/summary.json",
+      "blob": "b8dd9f988c5e8b1273c58766b4099d73ba33a6c5"
+    },
+    {
+      "path": "research/Q129-ALERT-COMPRESSION-CERTIFICATE/execution.json",
+      "blob": "52c20210c1017db19f5da2ec05635aea9e86ced1"
+    }
+  ],
+  "actual": "Hosted V8 finite posterior recursion and closed-loop probability replay, twice identical",
+  "checks": [
+    "posterior probabilities",
+    "budget counter",
+    "full plan vs replay",
+    "uninformative alert case"
+  ],
+  "portable": "node research/Q130-DELAYED-REPAIR-DEADLINES/study.mjs /tmp/q130.json",
+  "portableExecuted": false,
+  "training": 0,
+  "formal": 0,
+  "errors": [],
+  "status": "complete"
+}
