@@ -282,3 +282,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q170](Q170-TAIL-RISK-COMMITMENT/REPORT.md) separates static precommitment, repeated conditional CVaR, and nested CVaR under 5/100. Reoptimizing fixed confidence increases ex-ante tail risk by up to 2.2374 (16/216 ≥1); nested uses a different objective. Prior Q168/Q169 values reproduced, no training/formal.
 
 [Q171](Q171-TAIL-RISK-STATE-COMPRESSION/REPORT.md) proves and verifies an exact saturated shortfall state for fixed-threshold nonnegative CVaR under 5/100; 870,672 state/action equalities, 216 archived objectives matched, 68.93% fewer memo entries (not measured speed). No formal/training.
+
+[Q172](Q172-SIGNED-TAIL-RISK-BOUNDARY/REPORT.md) closes tail-state compression: naïve clipping can reverse decisions with signed increments; support-bound linear/zero pruning matches all 91,968 values/actions. Across 81 fixtures max fixed-threshold hinge gap 1.8828125 at unequal downtime and .75 under equal mean downtime; hard 5/100, no training/holdouts, not CVaR optimization or primary risk. Next: a distinct mechanism for primary risk.

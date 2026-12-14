@@ -1,0 +1,55 @@
+{
+  "fixtures": 81,
+  "thresholds": 4293,
+  "nonzeroRegret": 1913,
+  "affectedFixtures": 74,
+  "worst": {
+    "severity": 3,
+    "credit": 4,
+    "p0": 2,
+    "shape": 2,
+    "thresholds": 49,
+    "diff": 38,
+    "maxGap": 1.8828125,
+    "maxAt": {
+      "eta": -21,
+      "fullHinge": 18.5,
+      "naiveHinge": 20.3828125,
+      "exactMeanTicks": 5,
+      "naiveMeanTicks": 4.8359375
+    },
+    "fullMemo": 1051,
+    "boundedMemo": 363
+  },
+  "states": 32292,
+  "checks": 91968,
+  "collapsed": 60891,
+  "trajectories": 549504,
+  "caseStudy": {
+    "eta": 0,
+    "s": 2,
+    "futureChoices": [
+      [
+        -4,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "trueMeans": [
+      1.5,
+      2
+    ],
+    "naiveMeans": [
+      2.5,
+      2
+    ]
+  },
+  "matchedMeanTicks": {
+    "thresholds": 2526,
+    "nonzeroRegret": 254,
+    "maxGap": 0.75
+  }
+}
