@@ -1,0 +1,38 @@
+{
+  "head": "cd9909ff74123ee0ff6c3481cc3d8f6deece13bb",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "utc": "2026-12-13T11:11:16.594Z",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "ab0843db3e16af102b1526888ac51c3e54582c6f"
+    },
+    {
+      "path": "research/Q137-SEED-CLUSTER-INFERENCE/study.mjs",
+      "blob": "94469d98323358fe99f53c90fff895948885b38b"
+    },
+    {
+      "path": "research/Q137-SEED-CLUSTER-INFERENCE/REPORT.md",
+      "blob": "574b80a42c08cbba4ca168f18a4faa49081d3890"
+    },
+    {
+      "path": "research/Q137-SEED-CLUSTER-INFERENCE/results.json",
+      "blob": "fb9294c9cdda6a28e441a4508b54b4ad26c37ca7"
+    },
+    {
+      "path": "research/Q137-SEED-CLUSTER-INFERENCE/summary.json",
+      "blob": "673fbdc7fbfabd885a27278fae533e84ad54b3fe"
+    },
+    {
+      "path": "research/Q137-SEED-CLUSTER-INFERENCE/execution.json",
+      "blob": "1545a014ca54be58c316026c572fcd0a60bda04e"
+    }
+  ],
+  "actual": "Hosted V8 exact binomial cluster convolution twice with identical full outputs; 27 Q137 power cross-checks",
+  "portable": "node research/Q138-SEED-EVALUATION-BUDGET/study.mjs /tmp/q138.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

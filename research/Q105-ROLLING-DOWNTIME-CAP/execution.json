@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-12T02:13:28.032Z",
+  "head": "054a0b1709b489f53b41c5a15065c344b396321b",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "e324240a61a45a5f0252149895851fd211272618"
+    },
+    {
+      "path": "research/Q104-PLANNING-TIMING/benchmark.mjs",
+      "blob": "c3e97e3eddc134de831dc8564427db87c594355f"
+    },
+    {
+      "path": "research/Q104-PLANNING-TIMING/REPORT.md",
+      "blob": "5833e66ca6416c33852a9752de6db0e50a422391"
+    },
+    {
+      "path": "research/Q104-PLANNING-TIMING/timings.json",
+      "blob": "c716d4c8826a595a92a75fac8e54481a2dac15f3"
+    },
+    {
+      "path": "research/Q104-PLANNING-TIMING/summary.json",
+      "blob": "43ca5a76f309fff618237c06ad8eeba1b864686c"
+    },
+    {
+      "path": "research/Q104-PLANNING-TIMING/execution.json",
+      "blob": "fca713501d962a89dfd3b07b8161d2b042866c98"
+    }
+  ],
+  "actual": "Hosted V8 new Function('p',code+'\\nreturn study(p);')(Q104 archive), twice identical full JSON",
+  "checks": [
+    "normalized 256 paths per case",
+    "exact expected gains versus forward enumeration",
+    "5/100 cap for every policy/path",
+    "sliding cap for every same-rights policy/path"
+  ],
+  "portable": "node research/Q105-ROLLING-DOWNTIME-CAP/study.mjs /tmp/q105.json",
+  "portableExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

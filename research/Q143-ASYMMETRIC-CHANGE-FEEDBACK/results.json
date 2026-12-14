@@ -1,0 +1,6946 @@
+[
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000002,
+      "greedy": 7.000000000000002,
+      "short": 7.000000000000002,
+      "tail": 7.000000000000002,
+      "two": 7.000000000000002,
+      "exact": 7.000000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.65,
+      "greedy": 6.65,
+      "short": 6.65,
+      "tail": 6.65,
+      "two": 6.65,
+      "exact": 6.65
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000002,
+      "greedy": 7.000000000000002,
+      "short": 7.000000000000002,
+      "tail": 7.000000000000002,
+      "two": 7.000000000000002,
+      "exact": 7.000000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.65,
+      "greedy": 6.65,
+      "short": 6.65,
+      "tail": 6.65,
+      "two": 6.65,
+      "exact": 6.65
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.999999999999998,
+      "greedy": 6.999999999999998,
+      "short": 6.999999999999998,
+      "tail": 6.999999999999998,
+      "two": 6.999999999999998,
+      "exact": 6.999999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999999,
+      "greedy": 6.649999999999999,
+      "short": 6.649999999999999,
+      "tail": 6.649999999999999,
+      "two": 6.649999999999999,
+      "exact": 6.649999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.999999999999998,
+      "greedy": 6.999999999999998,
+      "short": 6.999999999999998,
+      "tail": 6.999999999999998,
+      "two": 6.999999999999998,
+      "exact": 6.999999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999999,
+      "greedy": 6.649999999999999,
+      "short": 6.649999999999999,
+      "tail": 6.649999999999999,
+      "two": 6.649999999999999,
+      "exact": 6.649999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000002,
+      "greedy": 7.000000000000002,
+      "short": 7.000000000000002,
+      "tail": 7.000000000000002,
+      "two": 7.000000000000002,
+      "exact": 7.000000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.65,
+      "greedy": 6.65,
+      "short": 6.65,
+      "tail": 6.65,
+      "two": 6.65,
+      "exact": 6.65
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000002,
+      "greedy": 7.000000000000002,
+      "short": 7.000000000000002,
+      "tail": 7.000000000000002,
+      "two": 7.000000000000002,
+      "exact": 7.000000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.65,
+      "greedy": 6.65,
+      "short": 6.65,
+      "tail": 6.65,
+      "two": 6.65,
+      "exact": 6.65
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.999999999999998,
+      "greedy": 6.999999999999998,
+      "short": 6.999999999999998,
+      "tail": 6.999999999999998,
+      "two": 6.999999999999998,
+      "exact": 6.999999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999999,
+      "greedy": 6.649999999999999,
+      "short": 6.649999999999999,
+      "tail": 6.649999999999999,
+      "two": 6.649999999999999,
+      "exact": 6.649999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.999999999999998,
+      "greedy": 6.999999999999998,
+      "short": 6.999999999999998,
+      "tail": 6.999999999999998,
+      "two": 6.999999999999998,
+      "exact": 6.999999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999999,
+      "greedy": 6.649999999999999,
+      "short": 6.649999999999999,
+      "tail": 6.649999999999999,
+      "two": 6.649999999999999,
+      "exact": 6.649999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000005,
+      "greedy": 7.000000000000005,
+      "short": 7.000000000000005,
+      "tail": 7.000000000000005,
+      "two": 7.000000000000005,
+      "exact": 7.000000000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.649999999999993,
+      "greedy": 6.649999999999993,
+      "short": 6.649999999999993,
+      "tail": 6.649999999999993,
+      "two": 6.649999999999993,
+      "exact": 6.649999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999997,
+      "greedy": 3.799999999999997,
+      "short": 3.799999999999997,
+      "tail": 3.799999999999997,
+      "two": 3.799999999999997,
+      "exact": 3.799999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999997,
+      "greedy": 3.799999999999997,
+      "short": 3.799999999999997,
+      "tail": 3.799999999999997,
+      "two": 3.799999999999997,
+      "exact": 3.799999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999999,
+      "greedy": 3.799999999999999,
+      "short": 3.799999999999999,
+      "tail": 3.799999999999999,
+      "two": 3.799999999999999,
+      "exact": 3.799999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999999,
+      "greedy": 3.799999999999999,
+      "short": 3.799999999999999,
+      "tail": 3.799999999999999,
+      "two": 3.799999999999999,
+      "exact": 3.799999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999997,
+      "greedy": 3.799999999999997,
+      "short": 3.799999999999997,
+      "tail": 3.799999999999997,
+      "two": 3.799999999999997,
+      "exact": 3.799999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999997,
+      "greedy": 3.799999999999997,
+      "short": 3.799999999999997,
+      "tail": 3.799999999999997,
+      "two": 3.799999999999997,
+      "exact": 3.799999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999999,
+      "greedy": 3.799999999999999,
+      "short": 3.799999999999999,
+      "tail": 3.799999999999999,
+      "two": 3.799999999999999,
+      "exact": 3.799999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4,
+      "greedy": 4,
+      "short": 4,
+      "tail": 4,
+      "two": 4,
+      "exact": 4
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.799999999999999,
+      "greedy": 3.799999999999999,
+      "short": 3.799999999999999,
+      "tail": 3.799999999999999,
+      "two": 3.799999999999999,
+      "exact": 3.799999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 4.0000000000000036,
+      "greedy": 4.0000000000000036,
+      "short": 4.0000000000000036,
+      "tail": 4.0000000000000036,
+      "two": 4.0000000000000036,
+      "exact": 4.0000000000000036
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 3.7999999999999954,
+      "greedy": 3.7999999999999954,
+      "short": 3.7999999999999954,
+      "tail": 3.7999999999999954,
+      "two": 3.7999999999999954,
+      "exact": 3.7999999999999954
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085880000000003,
+      "greedy": 8.0531674,
+      "short": 8.0531674,
+      "tail": 8.0531674,
+      "two": 8.0531674,
+      "exact": 8.0531674
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.9387510999999975,
+      "short": 7.9387510999999975,
+      "tail": 7.9387510999999975,
+      "two": 7.9387510999999975,
+      "exact": 7.9387510999999975
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085880000000003,
+      "greedy": 8.085880000000003,
+      "short": 8.085880000000003,
+      "tail": 8.085880000000003,
+      "two": 8.085880000000003,
+      "exact": 8.085880000000003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987069259999998,
+      "short": 7.987069259999998,
+      "tail": 7.987069259999998,
+      "two": 7.987069259999998,
+      "exact": 7.987069259999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085879999999996,
+      "greedy": 8.084414125839999,
+      "short": 8.084414125839999,
+      "tail": 8.084414125839999,
+      "two": 8.084414125839999,
+      "exact": 8.084414125839999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.9878199999999975,
+      "greedy": 7.985621188759998,
+      "short": 7.985621188759998,
+      "tail": 7.985621188759998,
+      "two": 7.985621188759998,
+      "exact": 7.985621188759998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085879999999996,
+      "greedy": 8.085879999999996,
+      "short": 8.085879999999996,
+      "tail": 8.085879999999996,
+      "two": 8.085879999999996,
+      "exact": 8.085879999999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.9878199999999975,
+      "greedy": 7.9878199999999975,
+      "short": 7.9878199999999975,
+      "tail": 7.9878199999999975,
+      "two": 7.9878199999999975,
+      "exact": 7.9878199999999975
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085880000000003,
+      "greedy": 8.0531674,
+      "short": 8.0531674,
+      "tail": 8.0531674,
+      "two": 8.0531674,
+      "exact": 8.0531674
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.9387510999999975,
+      "short": 7.9387510999999975,
+      "tail": 7.9387510999999975,
+      "two": 7.9387510999999975,
+      "exact": 7.9387510999999975
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085880000000003,
+      "greedy": 8.085880000000003,
+      "short": 8.085880000000003,
+      "tail": 8.085880000000003,
+      "two": 8.085880000000003,
+      "exact": 8.085880000000003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987069259999998,
+      "short": 7.987069259999998,
+      "tail": 7.987069259999998,
+      "two": 7.987069259999998,
+      "exact": 7.987069259999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085879999999996,
+      "greedy": 8.084414125839999,
+      "short": 8.084414125839999,
+      "tail": 8.084414125839999,
+      "two": 8.084414125839999,
+      "exact": 8.084414125839999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.9878199999999975,
+      "greedy": 7.985621188759998,
+      "short": 7.985621188759998,
+      "tail": 7.985621188759998,
+      "two": 7.985621188759998,
+      "exact": 7.985621188759998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.085879999999996,
+      "greedy": 8.085879999999996,
+      "short": 8.085879999999996,
+      "tail": 8.085879999999996,
+      "two": 8.085879999999996,
+      "exact": 8.085879999999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.9878199999999975,
+      "greedy": 7.9878199999999975,
+      "short": 7.9878199999999975,
+      "tail": 7.9878199999999975,
+      "two": 7.9878199999999975,
+      "exact": 7.9878199999999975
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.08588,
+      "greedy": 8.08588,
+      "short": 8.08588,
+      "tail": 8.08588,
+      "two": 8.08588,
+      "exact": 8.08588
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.987819999999999,
+      "greedy": 7.987819999999999,
+      "short": 7.987819999999999,
+      "tail": 7.987819999999999,
+      "two": 7.987819999999999,
+      "exact": 7.987819999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 5.761125759999997,
+      "short": 5.761125759999997,
+      "tail": 5.761125759999997,
+      "two": 5.761125759999997,
+      "exact": 5.761125759999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.4756399999999985,
+      "greedy": 5.859688639999998,
+      "short": 5.859688639999998,
+      "tail": 5.859688639999998,
+      "two": 5.859688639999998,
+      "exact": 5.859688639999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 5.9161112,
+      "short": 5.9161112,
+      "tail": 5.9161112,
+      "two": 5.9161112,
+      "exact": 5.9161112
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.4756399999999985,
+      "greedy": 6.021636639999997,
+      "short": 6.021636639999997,
+      "tail": 6.021636639999997,
+      "two": 6.021636639999997,
+      "exact": 6.021636639999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 6.061931392,
+      "short": 6.061931392,
+      "tail": 6.061931392,
+      "two": 6.061931392,
+      "exact": 6.061931392
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.475639999999995,
+      "greedy": 6.310897087999994,
+      "short": 6.310897087999994,
+      "tail": 6.310897087999994,
+      "two": 6.310897087999994,
+      "exact": 6.310897087999994
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 6.133807677439998,
+      "short": 6.133807677439998,
+      "tail": 6.133807677439998,
+      "two": 6.133807677439998,
+      "exact": 6.133807677439998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.475639999999995,
+      "greedy": 6.400139420159995,
+      "short": 6.400139420159995,
+      "tail": 6.400139420159995,
+      "two": 6.400139420159995,
+      "exact": 6.400139420159995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 5.766728319999997,
+      "short": 5.766728319999997,
+      "tail": 5.766728319999997,
+      "two": 5.766728319999997,
+      "exact": 5.766728319999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.4756399999999985,
+      "greedy": 5.868092479999998,
+      "short": 5.868092479999998,
+      "tail": 5.868092479999998,
+      "two": 5.868092479999998,
+      "exact": 5.868092479999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 5.941541759999996,
+      "short": 5.941541759999996,
+      "tail": 5.941541759999996,
+      "two": 5.941541759999996,
+      "exact": 5.941541759999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.4756399999999985,
+      "greedy": 6.049868479999997,
+      "short": 6.049868479999997,
+      "tail": 6.049868479999997,
+      "two": 6.049868479999997,
+      "exact": 6.049868479999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 6.061931392,
+      "short": 6.061931392,
+      "tail": 6.061931392,
+      "two": 6.061931392,
+      "exact": 6.061931392
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.475639999999995,
+      "greedy": 6.310897087999994,
+      "short": 6.310897087999994,
+      "tail": 6.310897087999994,
+      "two": 6.310897087999994,
+      "exact": 6.310897087999994
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171759999999999,
+      "greedy": 6.133807677439998,
+      "short": 6.133807677439998,
+      "tail": 6.133807677439998,
+      "two": 6.133807677439998,
+      "exact": 6.133807677439998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.475639999999995,
+      "greedy": 6.400139420159995,
+      "short": 6.400139420159995,
+      "tail": 6.400139420159995,
+      "two": 6.400139420159995,
+      "exact": 6.400139420159995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.171760000000001,
+      "greedy": 6.171760000000001,
+      "short": 6.171760000000001,
+      "tail": 6.171760000000001,
+      "two": 6.171760000000001,
+      "exact": 6.171760000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 6.47564,
+      "greedy": 6.47564,
+      "short": 6.47564,
+      "tail": 6.47564,
+      "two": 6.47564,
+      "exact": 6.47564
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.7109375,
+      "greedy": 8.604998828125002,
+      "short": 8.604998828125002,
+      "tail": 8.604998828125002,
+      "two": 8.604998828125002,
+      "exact": 8.604998828125002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656249999999,
+      "greedy": 8.3918732421875,
+      "short": 8.3918732421875,
+      "tail": 8.3918732421875,
+      "two": 8.3918732421875,
+      "exact": 8.3918732421875
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.3390625,
+      "greedy": 9.198592187500005,
+      "short": 9.198592187500005,
+      "tail": 9.198592187500005,
+      "two": 9.198592187500005,
+      "exact": 9.198592187500005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906250000002,
+      "greedy": 9.0584724609375,
+      "short": 9.0584724609375,
+      "tail": 9.0584724609375,
+      "two": 9.0584724609375,
+      "exact": 9.0584724609375
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.7109375,
+      "greedy": 8.698311250000001,
+      "short": 8.698311250000001,
+      "tail": 8.698311250000001,
+      "two": 8.698311250000001,
+      "exact": 8.698311250000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.52265625,
+      "greedy": 8.503716875,
+      "short": 8.503716875,
+      "tail": 8.503716875,
+      "two": 8.503716875,
+      "exact": 8.503716875
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.339062500000002,
+      "greedy": 9.280636487500002,
+      "short": 9.280636487500002,
+      "tail": 9.280636487500002,
+      "two": 9.280636487500002,
+      "exact": 9.280636487500002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906249999999,
+      "greedy": 9.198422031249999,
+      "short": 9.198422031249999,
+      "tail": 9.198422031249999,
+      "two": 9.198422031249999,
+      "exact": 9.198422031249999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.710937499999993,
+      "greedy": 8.710937499999993,
+      "short": 8.710937499999993,
+      "tail": 8.710937499999993,
+      "two": 8.710937499999993,
+      "exact": 8.710937499999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656250000004,
+      "greedy": 8.522656250000004,
+      "short": 8.522656250000004,
+      "tail": 8.522656250000004,
+      "two": 8.522656250000004,
+      "exact": 8.522656250000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.339062500000004,
+      "greedy": 9.339062500000004,
+      "short": 9.339062500000004,
+      "tail": 9.339062500000004,
+      "two": 9.339062500000004,
+      "exact": 9.339062500000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906250000004,
+      "greedy": 9.303906250000004,
+      "short": 9.303906250000004,
+      "tail": 9.303906250000004,
+      "two": 9.303906250000004,
+      "exact": 9.303906250000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.7109375,
+      "greedy": 8.604998828125003,
+      "short": 8.604998828125003,
+      "tail": 8.604998828125003,
+      "two": 8.604998828125003,
+      "exact": 8.604998828125003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656249999997,
+      "greedy": 8.391873242187499,
+      "short": 8.391873242187499,
+      "tail": 8.391873242187499,
+      "two": 8.391873242187499,
+      "exact": 8.391873242187499
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.3390625,
+      "greedy": 9.198592187500003,
+      "short": 9.198592187500003,
+      "tail": 9.198592187500003,
+      "two": 9.198592187500003,
+      "exact": 9.198592187500003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906250000002,
+      "greedy": 9.058472460937502,
+      "short": 9.058472460937502,
+      "tail": 9.058472460937502,
+      "two": 9.058472460937502,
+      "exact": 9.058472460937502
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.710937499999996,
+      "greedy": 8.710937499999996,
+      "short": 8.710937499999996,
+      "tail": 8.710937499999996,
+      "two": 8.710937499999996,
+      "exact": 8.710937499999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656250000002,
+      "greedy": 8.522656250000002,
+      "short": 8.522656250000002,
+      "tail": 8.522656250000002,
+      "two": 8.522656250000002,
+      "exact": 8.522656250000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.339062500000004,
+      "greedy": 9.339062500000004,
+      "short": 9.339062500000004,
+      "tail": 9.339062500000004,
+      "two": 9.339062500000004,
+      "exact": 9.339062500000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906250000004,
+      "greedy": 9.303906250000004,
+      "short": 9.303906250000004,
+      "tail": 9.303906250000004,
+      "two": 9.303906250000004,
+      "exact": 9.303906250000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.710937499999998,
+      "greedy": 8.69831125,
+      "short": 8.69831125,
+      "tail": 8.69831125,
+      "two": 8.69831125,
+      "exact": 8.69831125
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656249999999,
+      "greedy": 8.503716875,
+      "short": 8.503716875,
+      "tail": 8.503716875,
+      "two": 8.503716875,
+      "exact": 8.503716875
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.339062500000002,
+      "greedy": 9.280636487500002,
+      "short": 9.280636487500002,
+      "tail": 9.280636487500002,
+      "two": 9.280636487500002,
+      "exact": 9.280636487500002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906249999999,
+      "greedy": 9.198422031249999,
+      "short": 9.198422031249999,
+      "tail": 9.198422031249999,
+      "two": 9.198422031249999,
+      "exact": 9.198422031249999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.710937499999993,
+      "greedy": 8.710937499999993,
+      "short": 8.710937499999993,
+      "tail": 8.710937499999993,
+      "two": 8.710937499999993,
+      "exact": 8.710937499999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.522656250000002,
+      "greedy": 8.522656250000002,
+      "short": 8.522656250000002,
+      "tail": 8.522656250000002,
+      "two": 8.522656250000002,
+      "exact": 8.522656250000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.339062500000004,
+      "greedy": 9.339062500000004,
+      "short": 9.339062500000004,
+      "tail": 9.339062500000004,
+      "two": 9.339062500000004,
+      "exact": 9.339062500000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 9.303906250000004,
+      "greedy": 9.303906250000004,
+      "short": 9.303906250000004,
+      "tail": 9.303906250000004,
+      "two": 9.303906250000004,
+      "exact": 9.303906250000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.421874999999995,
+      "greedy": 6.557874999999996,
+      "short": 6.557874999999996,
+      "tail": 6.557874999999996,
+      "two": 6.557874999999996,
+      "exact": 6.557874999999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312499999994,
+      "greedy": 6.474312499999995,
+      "short": 6.474312499999995,
+      "tail": 6.474312499999995,
+      "two": 6.474312499999995,
+      "exact": 6.474312499999995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296874999999998,
+      "greedy": 7.292674999999997,
+      "short": 7.292674999999997,
+      "tail": 7.292674999999997,
+      "two": 7.292674999999997,
+      "exact": 7.292674999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.545312499999998,
+      "greedy": 7.2235124999999965,
+      "short": 7.2235124999999965,
+      "tail": 7.2235124999999965,
+      "two": 7.2235124999999965,
+      "exact": 7.2235124999999965
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.421875,
+      "greedy": 7.090868199999999,
+      "short": 7.090868199999999,
+      "tail": 7.090868199999999,
+      "two": 7.090868199999999,
+      "exact": 7.090868199999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312499999998,
+      "greedy": 7.1388023,
+      "short": 7.1388023,
+      "tail": 7.1388023,
+      "two": 7.1388023,
+      "exact": 7.1388023
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296875,
+      "greedy": 7.847530299999997,
+      "short": 7.847530299999997,
+      "tail": 7.847530299999997,
+      "two": 7.847530299999997,
+      "exact": 7.847530299999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.545312499999998,
+      "greedy": 7.884629999999998,
+      "short": 7.884629999999998,
+      "tail": 7.884629999999998,
+      "two": 7.884629999999998,
+      "exact": 7.884629999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.4218749999999964,
+      "greedy": 7.4218749999999964,
+      "short": 7.4218749999999964,
+      "tail": 7.4218749999999964,
+      "two": 7.4218749999999964,
+      "exact": 7.4218749999999964
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312500000003,
+      "greedy": 7.545312500000003,
+      "short": 7.545312500000003,
+      "tail": 7.545312500000003,
+      "two": 7.545312500000003,
+      "exact": 7.545312500000003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296874999999996,
+      "greedy": 8.296874999999996,
+      "short": 8.296874999999996,
+      "tail": 8.296874999999996,
+      "two": 8.296874999999996,
+      "exact": 8.296874999999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.545312500000001,
+      "greedy": 8.545312500000001,
+      "short": 8.545312500000001,
+      "tail": 8.545312500000001,
+      "two": 8.545312500000001,
+      "exact": 8.545312500000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.4218749999999964,
+      "greedy": 6.5890749999999905,
+      "short": 6.5890749999999905,
+      "tail": 6.5890749999999905,
+      "two": 6.5890749999999905,
+      "exact": 6.5890749999999905
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312499999998,
+      "greedy": 6.521112499999996,
+      "short": 6.521112499999996,
+      "tail": 6.521112499999996,
+      "two": 6.521112499999996,
+      "exact": 6.521112499999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296874999999998,
+      "greedy": 7.443074999999997,
+      "short": 7.443074999999997,
+      "tail": 7.443074999999997,
+      "two": 7.440125000000002,
+      "exact": 7.440125000000002
+    },
+    "gapGreedy": 0.002949999999994901,
+    "gapShort": 0.002949999999994901,
+    "gapTail": 0.002949999999994901,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.5453125,
+      "greedy": 7.375112499999997,
+      "short": 7.284562499999996,
+      "tail": 7.284562499999996,
+      "two": 7.284562499999996,
+      "exact": 7.284562499999996
+    },
+    "gapGreedy": 0.09055000000000035,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.421875,
+      "greedy": 7.294375000000002,
+      "short": 7.391874999999999,
+      "tail": 7.391874999999999,
+      "two": 7.294375000000002,
+      "exact": 7.294375000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0.09749999999999659,
+    "gapTail": 0.09749999999999659,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312499999998,
+      "greedy": 7.3540624999999995,
+      "short": 7.275312499999998,
+      "tail": 7.275312499999998,
+      "two": 7.275312499999998,
+      "exact": 7.275312499999998
+    },
+    "gapGreedy": 0.07875000000000121,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296874999999996,
+      "greedy": 8.296874999999996,
+      "short": 8.067812500000002,
+      "tail": 8.067812500000002,
+      "two": 8.067812500000002,
+      "exact": 8.067812500000002
+    },
+    "gapGreedy": 0.22906249999999417,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.545312499999996,
+      "greedy": 8.1275,
+      "short": 8.350312499999996,
+      "tail": 8.350312499999996,
+      "two": 8.1275,
+      "exact": 8.1275
+    },
+    "gapGreedy": 0,
+    "gapShort": 0.2228124999999963,
+    "gapTail": 0.2228124999999963,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.4218750000000036,
+      "greedy": 7.090868200000003,
+      "short": 7.090868200000003,
+      "tail": 7.090868200000003,
+      "two": 7.090868200000003,
+      "exact": 7.090868200000003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.545312499999998,
+      "greedy": 7.138802299999995,
+      "short": 7.138802299999995,
+      "tail": 7.138802299999995,
+      "two": 7.138802299999995,
+      "exact": 7.138802299999995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296875,
+      "greedy": 7.849257499999995,
+      "short": 7.849257499999995,
+      "tail": 7.849257499999995,
+      "two": 7.849257499999995,
+      "exact": 7.849257499999995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.5453125,
+      "greedy": 7.884629999999998,
+      "short": 7.884629999999998,
+      "tail": 7.884629999999998,
+      "two": 7.884629999999998,
+      "exact": 7.884629999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.421875,
+      "greedy": 7.421875,
+      "short": 7.421875,
+      "tail": 7.421875,
+      "two": 7.421875,
+      "exact": 7.421875
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.5453125,
+      "greedy": 7.5453125,
+      "short": 7.5453125,
+      "tail": 7.5453125,
+      "two": 7.5453125,
+      "exact": 7.5453125
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.296874999999996,
+      "greedy": 8.296874999999996,
+      "short": 8.285687500000005,
+      "tail": 8.285687500000005,
+      "two": 8.285687500000005,
+      "exact": 8.285687500000005
+    },
+    "gapGreedy": 0.011187499999991246,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.545312500000003,
+      "greedy": 8.459000000000001,
+      "short": 8.459000000000001,
+      "tail": 8.459000000000001,
+      "two": 8.459000000000001,
+      "exact": 8.459000000000001
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.125000000000002,
+      "greedy": 8.125000000000002,
+      "short": 8.125000000000002,
+      "tail": 8.125000000000002,
+      "two": 8.125000000000002,
+      "exact": 8.125000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512499999999999,
+      "greedy": 7.512499999999999,
+      "short": 7.512499999999999,
+      "tail": 7.512499999999999,
+      "two": 7.512499999999999,
+      "exact": 7.512499999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.625,
+      "greedy": 9.585,
+      "short": 9.585,
+      "tail": 9.585,
+      "two": 9.585,
+      "exact": 9.585
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962500000000002,
+      "greedy": 8.920000000000002,
+      "short": 8.920000000000002,
+      "tail": 8.920000000000002,
+      "two": 8.920000000000002,
+      "exact": 8.920000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.125000000000002,
+      "greedy": 8.125000000000002,
+      "short": 8.125000000000002,
+      "tail": 8.125000000000002,
+      "two": 8.125000000000002,
+      "exact": 8.125000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512499999999996,
+      "greedy": 7.512499999999996,
+      "short": 7.512499999999996,
+      "tail": 7.512499999999996,
+      "two": 7.512499999999996,
+      "exact": 7.512499999999996
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.625000000000002,
+      "greedy": 9.621,
+      "short": 9.621,
+      "tail": 9.621,
+      "two": 9.621,
+      "exact": 9.621
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962499999999999,
+      "greedy": 8.947,
+      "short": 8.947,
+      "tail": 8.947,
+      "two": 8.947,
+      "exact": 8.947
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.124999999999993,
+      "greedy": 8.124999999999993,
+      "short": 8.124999999999993,
+      "tail": 8.124999999999993,
+      "two": 8.124999999999993,
+      "exact": 8.124999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512500000000005,
+      "greedy": 7.512500000000005,
+      "short": 7.512500000000005,
+      "tail": 7.512500000000005,
+      "two": 7.512500000000005,
+      "exact": 7.512500000000005
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.624999999999993,
+      "greedy": 9.624999999999993,
+      "short": 9.624999999999993,
+      "tail": 9.624999999999993,
+      "two": 9.624999999999993,
+      "exact": 9.624999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962500000000006,
+      "greedy": 8.962500000000006,
+      "short": 8.962500000000006,
+      "tail": 8.962500000000006,
+      "two": 8.962500000000006,
+      "exact": 8.962500000000006
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.125000000000004,
+      "greedy": 8.125000000000004,
+      "short": 8.125000000000004,
+      "tail": 8.125000000000004,
+      "two": 8.125000000000004,
+      "exact": 8.125000000000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512499999999999,
+      "greedy": 7.512499999999999,
+      "short": 7.512499999999999,
+      "tail": 7.512499999999999,
+      "two": 7.512499999999999,
+      "exact": 7.512499999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.624999999999998,
+      "greedy": 9.585000000000003,
+      "short": 9.585000000000003,
+      "tail": 9.585000000000003,
+      "two": 9.585000000000003,
+      "exact": 9.585000000000003
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962499999999999,
+      "greedy": 8.919999999999998,
+      "short": 8.919999999999998,
+      "tail": 8.919999999999998,
+      "two": 8.919999999999998,
+      "exact": 8.919999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.124999999999998,
+      "greedy": 8.124999999999998,
+      "short": 8.124999999999998,
+      "tail": 8.124999999999998,
+      "two": 8.124999999999998,
+      "exact": 8.124999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.5124999999999975,
+      "greedy": 7.5124999999999975,
+      "short": 7.5124999999999975,
+      "tail": 7.5124999999999975,
+      "two": 7.5124999999999975,
+      "exact": 7.5124999999999975
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.624999999999998,
+      "greedy": 9.624999999999998,
+      "short": 9.624999999999998,
+      "tail": 9.624999999999998,
+      "two": 9.624999999999998,
+      "exact": 9.624999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962499999999997,
+      "greedy": 8.962499999999997,
+      "short": 8.962499999999997,
+      "tail": 8.962499999999997,
+      "two": 8.962499999999997,
+      "exact": 8.962499999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.124999999999998,
+      "greedy": 8.124999999999998,
+      "short": 8.124999999999998,
+      "tail": 8.124999999999998,
+      "two": 8.124999999999998,
+      "exact": 8.124999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512499999999999,
+      "greedy": 7.512499999999999,
+      "short": 7.512499999999999,
+      "tail": 7.512499999999999,
+      "two": 7.512499999999999,
+      "exact": 7.512499999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.625000000000004,
+      "greedy": 9.621,
+      "short": 9.621,
+      "tail": 9.621,
+      "two": 9.621,
+      "exact": 9.621
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.962499999999999,
+      "greedy": 8.947,
+      "short": 8.947,
+      "tail": 8.947,
+      "two": 8.947,
+      "exact": 8.947
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 8.125000000000002,
+      "greedy": 8.125000000000002,
+      "short": 8.125000000000002,
+      "tail": 8.125000000000002,
+      "two": 8.125000000000002,
+      "exact": 8.125000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.512499999999999,
+      "greedy": 7.512499999999999,
+      "short": 7.512499999999999,
+      "tail": 7.512499999999999,
+      "two": 7.512499999999999,
+      "exact": 7.512499999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 9.625000000000004,
+      "greedy": 9.625000000000004,
+      "short": 9.625000000000004,
+      "tail": 9.625000000000004,
+      "two": 9.625000000000004,
+      "exact": 9.625000000000004
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 8.9625,
+      "greedy": 8.9625,
+      "short": 8.9625,
+      "tail": 8.9625,
+      "two": 8.9625,
+      "exact": 8.9625
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.249999999999998,
+      "greedy": 6.249999999999998,
+      "short": 6.249999999999998,
+      "tail": 6.249999999999998,
+      "two": 6.249999999999998,
+      "exact": 6.249999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.524999999999999,
+      "greedy": 5.524999999999999,
+      "short": 5.524999999999999,
+      "tail": 5.524999999999999,
+      "two": 5.524999999999999,
+      "exact": 5.524999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.749999999999998,
+      "greedy": 7.739999999999997,
+      "short": 7.739999999999997,
+      "tail": 7.739999999999997,
+      "two": 7.739999999999997,
+      "exact": 7.739999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.024999999999999,
+      "greedy": 6.954999999999998,
+      "short": 6.954999999999998,
+      "tail": 6.954999999999998,
+      "two": 6.954999999999998,
+      "exact": 6.954999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.249999999999998,
+      "greedy": 6.249999999999998,
+      "short": 6.249999999999998,
+      "tail": 6.249999999999998,
+      "two": 6.249999999999998,
+      "exact": 6.249999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.524999999999997,
+      "greedy": 5.524999999999997,
+      "short": 5.524999999999997,
+      "tail": 5.524999999999997,
+      "two": 5.524999999999997,
+      "exact": 5.524999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.749999999999998,
+      "greedy": 7.749999999999998,
+      "short": 7.749999999999998,
+      "tail": 7.749999999999998,
+      "two": 7.749999999999998,
+      "exact": 7.749999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.024999999999999,
+      "greedy": 7.024999999999999,
+      "short": 7.024999999999999,
+      "tail": 7.024999999999999,
+      "two": 7.024999999999999,
+      "exact": 7.024999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.249999999999989,
+      "greedy": 6.249999999999989,
+      "short": 6.249999999999989,
+      "tail": 6.249999999999989,
+      "two": 6.249999999999989,
+      "exact": 6.249999999999989
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.525000000000006,
+      "greedy": 5.525000000000006,
+      "short": 5.525000000000006,
+      "tail": 5.525000000000006,
+      "two": 5.525000000000006,
+      "exact": 5.525000000000006
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.749999999999993,
+      "greedy": 7.749999999999993,
+      "short": 7.749999999999993,
+      "tail": 7.749999999999993,
+      "two": 7.749999999999993,
+      "exact": 7.749999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.025000000000006,
+      "greedy": 7.025000000000006,
+      "short": 7.025000000000006,
+      "tail": 7.025000000000006,
+      "two": 7.025000000000006,
+      "exact": 7.025000000000006
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.25,
+      "greedy": 6.25,
+      "short": 6.25,
+      "tail": 6.25,
+      "two": 6.25,
+      "exact": 6.25
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.524999999999993,
+      "greedy": 5.524999999999993,
+      "short": 5.524999999999993,
+      "tail": 5.524999999999993,
+      "two": 5.524999999999993,
+      "exact": 5.524999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.75,
+      "greedy": 7.740000000000002,
+      "short": 7.740000000000002,
+      "tail": 7.740000000000002,
+      "two": 7.740000000000002,
+      "exact": 7.740000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.025,
+      "greedy": 6.955,
+      "short": 6.955,
+      "tail": 6.955,
+      "two": 6.955,
+      "exact": 6.955
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.249999999999998,
+      "greedy": 6.249999999999998,
+      "short": 6.249999999999998,
+      "tail": 6.249999999999998,
+      "two": 6.249999999999998,
+      "exact": 6.249999999999998
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.524999999999997,
+      "greedy": 5.524999999999997,
+      "short": 5.524999999999997,
+      "tail": 5.524999999999997,
+      "two": 5.524999999999997,
+      "exact": 5.524999999999997
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.7499999999999964,
+      "greedy": 7.7499999999999964,
+      "short": 7.7499999999999964,
+      "tail": 7.7499999999999964,
+      "two": 7.7499999999999964,
+      "exact": 7.7499999999999964
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.024999999999999,
+      "greedy": 7.024999999999999,
+      "short": 7.024999999999999,
+      "tail": 7.024999999999999,
+      "two": 7.024999999999999,
+      "exact": 7.024999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.25,
+      "greedy": 6.25,
+      "short": 6.25,
+      "tail": 6.25,
+      "two": 6.25,
+      "exact": 6.25
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.525000000000002,
+      "greedy": 5.525000000000002,
+      "short": 5.525000000000002,
+      "tail": 5.525000000000002,
+      "two": 5.525000000000002,
+      "exact": 5.525000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.749999999999993,
+      "greedy": 7.749999999999993,
+      "short": 7.749999999999993,
+      "tail": 7.749999999999993,
+      "two": 7.749999999999993,
+      "exact": 7.749999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.024999999999999,
+      "greedy": 7.024999999999999,
+      "short": 7.024999999999999,
+      "tail": 7.024999999999999,
+      "two": 7.024999999999999,
+      "exact": 7.024999999999999
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 6.249999999999995,
+      "greedy": 6.249999999999995,
+      "short": 6.249999999999995,
+      "tail": 6.249999999999995,
+      "two": 6.249999999999995,
+      "exact": 6.249999999999995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 5.524999999999995,
+      "greedy": 5.524999999999995,
+      "short": 5.524999999999995,
+      "tail": 5.524999999999995,
+      "two": 5.524999999999995,
+      "exact": 5.524999999999995
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.7499999999999964,
+      "greedy": 7.7499999999999964,
+      "short": 7.7499999999999964,
+      "tail": 7.7499999999999964,
+      "two": 7.7499999999999964,
+      "exact": 7.7499999999999964
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "risk": {
+      "calendar": 7.024999999999993,
+      "greedy": 7.024999999999993,
+      "short": 7.024999999999993,
+      "tail": 7.024999999999993,
+      "two": 7.024999999999993,
+      "exact": 7.024999999999993
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  }
+]

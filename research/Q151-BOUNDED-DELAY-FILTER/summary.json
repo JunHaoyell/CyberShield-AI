@@ -1,0 +1,39 @@
+{
+  "archiveFixtures": 108,
+  "archivePosteriorChecks": 17280,
+  "longTapes": 128,
+  "longPosteriorChecks": 12800,
+  "by": {
+    "0": {
+      "peakReportSlots": 1,
+      "stageEvaluations": 6368,
+      "fullStageEvaluations": 161600,
+      "ratio": 0.039405940594059406,
+      "maxError": 0
+    },
+    "1": {
+      "peakReportSlots": 2,
+      "stageEvaluations": 9504,
+      "fullStageEvaluations": 161600,
+      "ratio": 0.05881188118811881,
+      "maxError": 0
+    },
+    "3": {
+      "peakReportSlots": 4,
+      "stageEvaluations": 15680,
+      "fullStageEvaluations": 161600,
+      "ratio": 0.09702970297029703,
+      "maxError": 0
+    },
+    "8": {
+      "peakReportSlots": 9,
+      "stageEvaluations": 30560,
+      "fullStageEvaluations": 161600,
+      "ratio": 0.1891089108910891,
+      "maxError": 0
+    }
+  },
+  "maxAbsError": 0,
+  "training": 0,
+  "formal": 0
+}

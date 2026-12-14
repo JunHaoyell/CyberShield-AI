@@ -1,0 +1,14 @@
+{
+  "n": 324,
+  "feasible": 189,
+  "pooledFeasible": 276,
+  "deterministic": 162,
+  "randomizationRequired": 27,
+  "pooledViolations": 181,
+  "pooledViolationsAmongFeasible": 94,
+  "maxOver": 0.85,
+  "gapAt1": 5,
+  "maxGap": 2.4399999999999995,
+  "training": 0,
+  "formal": 0
+}

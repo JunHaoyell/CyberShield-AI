@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-11T22:09:14.966Z",
+  "head": "8cb55248c749794ce99e92611282fbcb00ff6e9c",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "4dc3f5b7bee89105e212524bd0dc99f50fc84eec"
+    },
+    {
+      "path": "research/Q100-RECOVERY-EVIDENCE-AUDIT/audit.mjs",
+      "blob": "cef5533bc5d7e485e87b7f54546f3093c7ddd812"
+    },
+    {
+      "path": "research/Q100-RECOVERY-EVIDENCE-AUDIT/EVIDENCE_NOTE.md",
+      "blob": "05e3fce196c08acc1e6951702850b468a1e3d6e2"
+    },
+    {
+      "path": "research/Q100-RECOVERY-EVIDENCE-AUDIT/REPORT.md",
+      "blob": "aa14768173855063fcf0e321c613b0542ee3b648"
+    },
+    {
+      "path": "research/Q100-RECOVERY-EVIDENCE-AUDIT/summary.json",
+      "blob": "f39f5c1686ce44af57b42c62955dc0085806f752"
+    },
+    {
+      "path": "research/Q100-RECOVERY-EVIDENCE-AUDIT/execution.json",
+      "blob": "83cc8f5093048c82788c06496908516f4897aade"
+    },
+    {
+      "path": "research/Q060-PREEMPTIBLE-RESTORATION-QUEUE/REPORT.md",
+      "blob": "8041038e027a0c8b3ddd3a8eae0eb372dab3dc1d"
+    },
+    {
+      "path": "research/Q077-CARRIED-THRESHOLD-PROGRESS/REPORT.md",
+      "blob": "15bae38acb7aa07b488473bd40d3d7da1bfff2f0"
+    }
+  ],
+  "actual": "Hosted V8 new Function('old',code+'\\nreturn study(old);')(Q100 summary), twice identical; then again twice with hidden-mode forward checks, identical to first output",
+  "checks": [
+    "forward hidden-mode replay of all rolling policies",
+    "full horizon replay agrees with Bellman",
+    "uninformative clue bound",
+    "fixed five-slot horizon"
+  ],
+  "portable": "node research/Q101-ACTION-DEPENDENT-PROGRESS/study.mjs /tmp/q101.json",
+  "portableExecuted": false,
+  "errors": [],
+  "status": "complete",
+  "training": 0,
+  "formal": 0
+}

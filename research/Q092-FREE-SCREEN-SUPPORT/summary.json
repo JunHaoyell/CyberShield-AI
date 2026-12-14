@@ -1,0 +1,77 @@
+{
+  "n": 864,
+  "config": {
+    "ns": [
+      0,
+      6,
+      24
+    ],
+    "delta": [
+      0.25,
+      0.38
+    ],
+    "W": [
+      16,
+      24
+    ],
+    "h": [
+      0.25,
+      0.45
+    ],
+    "n": [
+      4,
+      16,
+      64
+    ],
+    "s": [
+      0.5,
+      0.9
+    ],
+    "f": [
+      0,
+      0.02,
+      0.1
+    ],
+    "cost": [
+      0.5,
+      1
+    ],
+    "tolerance": 0.02
+  },
+  "downtime": 5,
+  "horizon": 100,
+  "byF": [
+    {
+      "f": 0,
+      "n": 288,
+      "practicalStrict": 96,
+      "maxStrict": 3.65397265473812,
+      "practicalTolerance": 98,
+      "maxTolerance": 3.670212533203623,
+      "practicalBayesVsNoFlag": 0,
+      "maxBayesVsNoFlag": 0.44916578795161555
+    },
+    {
+      "f": 0.02,
+      "n": 288,
+      "practicalStrict": 0,
+      "maxStrict": 0,
+      "practicalTolerance": 96,
+      "maxTolerance": 3.662258307016438,
+      "practicalBayesVsNoFlag": 0,
+      "maxBayesVsNoFlag": 0.43916578795161554
+    },
+    {
+      "f": 0.1,
+      "n": 288,
+      "practicalStrict": 0,
+      "maxStrict": 0,
+      "practicalTolerance": 8,
+      "maxTolerance": 1.4615890618952478,
+      "practicalBayesVsNoFlag": 0,
+      "maxBayesVsNoFlag": 0.39916578795161556
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

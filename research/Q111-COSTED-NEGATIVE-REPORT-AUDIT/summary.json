@@ -1,0 +1,24 @@
+{
+  "n": 528,
+  "pairsAndScales": 33,
+  "summaries": [
+    {
+      "scan": 0,
+      "n": 264,
+      "netAt1": 25,
+      "vsRandomAt1": 0,
+      "maxNet": 3.4498699326594426,
+      "maxVsRandom": 0.7100074232212492
+    },
+    {
+      "scan": 0.05,
+      "n": 264,
+      "netAt1": 24,
+      "vsRandomAt1": 0,
+      "maxNet": 3.4287495692983527,
+      "maxVsRandom": 0.6929608258360666
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

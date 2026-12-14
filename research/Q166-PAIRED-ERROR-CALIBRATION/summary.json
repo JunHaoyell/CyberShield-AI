@@ -1,0 +1,50 @@
+{
+  "archive": 1215,
+  "archivedDependentFixtures": 243,
+  "total": 450,
+  "unpairedError": 0.5,
+  "byN": [
+    {
+      "n": 1,
+      "minBest": 0.38,
+      "maxBest": 0.44,
+      "atMost10": 0,
+      "maxDiscard": 0.06,
+      "maxDirectional": 0.68
+    },
+    {
+      "n": 4,
+      "minBest": 0.2940224,
+      "maxBest": 0.3664472,
+      "atMost10": 0,
+      "maxDiscard": 0.09141119999999997,
+      "maxDirectional": 0.46963792
+    },
+    {
+      "n": 8,
+      "minBest": 0.229007444099072,
+      "maxBest": 0.305414657114468,
+      "atMost10": 0,
+      "maxDiscard": 0.10664986101350402,
+      "maxDirectional": 0.357090288069816
+    },
+    {
+      "n": 16,
+      "minBest": 0.14778220402603445,
+      "maxBest": 0.23461581614927088,
+      "atMost10": 0,
+      "maxDiscard": 0.12728236155557335,
+      "maxDirectional": 0.2654846460704714
+    },
+    {
+      "n": 24,
+      "minBest": 0.10059314413308205,
+      "maxBest": 0.1855309806110262,
+      "atMost10": 0,
+      "maxDiscard": 0.13575199938423332,
+      "maxDirectional": 0.23718173311718585
+    }
+  ],
+  "formal": 0,
+  "training": 0
+}

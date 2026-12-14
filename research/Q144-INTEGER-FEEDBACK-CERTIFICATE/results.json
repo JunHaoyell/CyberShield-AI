@@ -1,0 +1,5602 @@
+[
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7,
+    "riskTwo": 7,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.65,
+    "riskTwo": 6.65,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 4,
+    "riskTwo": 4,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 3.8000000000000007,
+    "riskTwo": 3.8000000000000007,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.0531674,
+    "riskTwo": 8.0531674,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.938751099999999,
+    "riskTwo": 7.938751099999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.98706926,
+    "riskTwo": 7.98706926,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.084414125839999,
+    "riskTwo": 8.084414125839999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.98562118876,
+    "riskTwo": 7.98562118876,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.0531674,
+    "riskTwo": 8.0531674,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.938751099999999,
+    "riskTwo": 7.938751099999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.98706926,
+    "riskTwo": 7.98706926,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.084414125839999,
+    "riskTwo": 8.084414125839999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.98562118876,
+    "riskTwo": 7.98562118876,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.08588,
+    "riskTwo": 8.08588,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.987819999999999,
+    "riskTwo": 7.987819999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.7611257600000005,
+    "riskTwo": 5.7611257600000005,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.85968864,
+    "riskTwo": 5.85968864,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.9161112,
+    "riskTwo": 5.9161112,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.0216366400000005,
+    "riskTwo": 6.0216366400000005,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.061931392,
+    "riskTwo": 6.061931392,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.310897088000001,
+    "riskTwo": 6.310897088000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.13380767744,
+    "riskTwo": 6.13380767744,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.40013942016,
+    "riskTwo": 6.40013942016,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.76672832,
+    "riskTwo": 5.76672832,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.86809248,
+    "riskTwo": 5.86809248,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 5.94154176,
+    "riskTwo": 5.94154176,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.049868480000001,
+    "riskTwo": 6.049868480000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.061931392,
+    "riskTwo": 6.061931392,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.310897088000001,
+    "riskTwo": 6.310897088000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.13380767744,
+    "riskTwo": 6.13380767744,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.40013942016,
+    "riskTwo": 6.40013942016,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.171760000000001,
+    "riskTwo": 6.171760000000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.1,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.47564,
+    "riskTwo": 6.47564,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.604998828125,
+    "riskTwo": 8.604998828125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.391873242187499,
+    "riskTwo": 8.391873242187499,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.1985921875,
+    "riskTwo": 9.1985921875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.0584724609375,
+    "riskTwo": 9.0584724609375,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.69831125,
+    "riskTwo": 8.69831125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.503716875,
+    "riskTwo": 8.503716875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.280636487499999,
+    "riskTwo": 9.280636487499999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.19842203125,
+    "riskTwo": 9.19842203125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.7109375,
+    "riskTwo": 8.7109375,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.522656249999999,
+    "riskTwo": 8.522656249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.3390625,
+    "riskTwo": 9.3390625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.303906249999999,
+    "riskTwo": 9.303906249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.604998828125,
+    "riskTwo": 8.604998828125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.391873242187499,
+    "riskTwo": 8.391873242187499,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.1985921875,
+    "riskTwo": 9.1985921875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.0584724609375,
+    "riskTwo": 9.0584724609375,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.7109375,
+    "riskTwo": 8.7109375,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.522656249999999,
+    "riskTwo": 8.522656249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.3390625,
+    "riskTwo": 9.3390625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.303906249999999,
+    "riskTwo": 9.303906249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.69831125,
+    "riskTwo": 8.69831125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.503716875,
+    "riskTwo": 8.503716875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.280636487499999,
+    "riskTwo": 9.280636487499999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.19842203125,
+    "riskTwo": 9.19842203125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.7109375,
+    "riskTwo": 8.7109375,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.522656249999999,
+    "riskTwo": 8.522656249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.3390625,
+    "riskTwo": 9.3390625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.303906249999999,
+    "riskTwo": 9.303906249999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.557874999999999,
+    "riskTwo": 6.557874999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.4743125,
+    "riskTwo": 6.4743125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.292674999999999,
+    "riskTwo": 7.292674999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.2235125,
+    "riskTwo": 7.2235125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.090868199999999,
+    "riskTwo": 7.090868199999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.1388023,
+    "riskTwo": 7.1388023,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.847530300000001,
+    "riskTwo": 7.847530300000001,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.88463,
+    "riskTwo": 7.88463,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.421875,
+    "riskTwo": 7.421875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.5453125,
+    "riskTwo": 7.5453125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.296875,
+    "riskTwo": 8.296875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.5453125,
+    "riskTwo": 8.5453125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.589074999999999,
+    "riskTwo": 6.589074999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.521112499999999,
+    "riskTwo": 6.521112499999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.440125,
+    "riskTwo": 7.440125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.2845625,
+    "riskTwo": 7.2845625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.2943750000000005,
+    "riskTwo": 7.2943750000000005,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.2753125,
+    "riskTwo": 7.2753125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.0678125,
+    "riskTwo": 8.0678125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.1275,
+    "riskTwo": 8.1275,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.090868199999999,
+    "riskTwo": 7.090868199999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.1388023,
+    "riskTwo": 7.1388023,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.8492575,
+    "riskTwo": 7.8492575,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.88463,
+    "riskTwo": 7.88463,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.421875,
+    "riskTwo": 7.421875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.5453125,
+    "riskTwo": 7.5453125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.2856875,
+    "riskTwo": 8.2856875,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.25,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.459,
+    "riskTwo": 8.459,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.585,
+    "riskTwo": 9.585,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.92,
+    "riskTwo": 8.92,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.621,
+    "riskTwo": 9.621,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.947,
+    "riskTwo": 8.947,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.625,
+    "riskTwo": 9.625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.9625,
+    "riskTwo": 8.9625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.585,
+    "riskTwo": 9.585,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.92,
+    "riskTwo": 8.92,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.625,
+    "riskTwo": 9.625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.9625,
+    "riskTwo": 8.9625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.621,
+    "riskTwo": 9.621,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.947,
+    "riskTwo": 8.947,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 8.125,
+    "riskTwo": 8.125,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 7.512499999999999,
+    "riskTwo": 7.512499999999999,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 9.625,
+    "riskTwo": 9.625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.15,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 8.9625,
+    "riskTwo": 8.9625,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.74,
+    "riskTwo": 7.74,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.955,
+    "riskTwo": 6.955,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.75,
+    "riskTwo": 7.75,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.025,
+    "riskTwo": 7.025,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.75,
+    "riskTwo": 7.75,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.025,
+    "riskTwo": 7.025,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.74,
+    "riskTwo": 7.74,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 6.955,
+    "riskTwo": 6.955,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.75,
+    "riskTwo": 7.75,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.025,
+    "riskTwo": 7.025,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.75,
+    "riskTwo": 7.75,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.2,
+      0.5
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.025,
+    "riskTwo": 7.025,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 6.25,
+    "riskTwo": 6.25,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 4,
+    "witness": null,
+    "riskExact": 5.525,
+    "riskTwo": 5.525,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.75,
+    "riskTwo": 7.75,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  },
+  {
+    "h": 0.5,
+    "g": 0.3,
+    "noise": [
+      0.5,
+      0.2
+    ],
+    "pen": 0.5,
+    "w": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "nodes": 341,
+    "strict": 0,
+    "off": 0,
+    "ties": 0,
+    "witness": null,
+    "riskExact": 7.025,
+    "riskTwo": 7.025,
+    "rootRiskGapNumerator": "0",
+    "rootRiskGapDenominator": "1000000000000000000"
+  }
+]

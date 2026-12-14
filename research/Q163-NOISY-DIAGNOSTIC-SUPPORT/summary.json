@@ -1,0 +1,36 @@
+{
+  "archiveFixtures": 135,
+  "configurations": 3240,
+  "groups": {
+    "perfect": {
+      "rows": 540,
+      "histories": 5562,
+      "openingHistories": 5373,
+      "maxGain": 3.8,
+      "maxNet": 1.884615384615385,
+      "netWorse": 358
+    },
+    "oneSided": {
+      "rows": 1080,
+      "histories": 21681,
+      "openingHistories": 17280,
+      "maxGain": 3.1811840147735997,
+      "maxNet": 1.2898692382526158,
+      "netWorse": 893
+    },
+    "fullSupport": {
+      "rows": 1620,
+      "histories": 34830,
+      "openingHistories": 0,
+      "maxGain": 0,
+      "maxNet": -0.5,
+      "netWorse": 1620
+    }
+  },
+  "stateDependentCounterexample": {
+    "freeOrPaidBlind": 0.5,
+    "paidNoisy": 0.9
+  },
+  "formal": 0,
+  "training": 0
+}

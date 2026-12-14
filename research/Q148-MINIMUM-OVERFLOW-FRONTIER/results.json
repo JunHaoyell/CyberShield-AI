@@ -1,0 +1,2486 @@
+[
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.20056382978723405,
+    "atMostMeanMinV": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "129025218750000",
+    "exactDenominator": "643312500000000",
+    "mixRight": "648625/6433125"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.20056382978723405,
+    "atMostMeanMinV": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "129025218750000",
+    "exactDenominator": "643312500000000",
+    "mixRight": "648625/6433125"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.20056382978723405,
+    "atMostMeanMinV": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "129025218750000",
+    "exactDenominator": "643312500000000",
+    "mixRight": "648625/6433125"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.20056382978723405,
+    "atMostMeanMinV": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "129025218750000",
+    "exactDenominator": "643312500000000",
+    "mixRight": "648625/6433125"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.20056382978723405,
+    "atMostMeanMinV": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "129025218750000",
+    "exactDenominator": "643312500000000",
+    "mixRight": "648625/6433125"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 18,
+    "maxStateVertices": 18,
+    "exactMeanMinV": 0.20095865055555556,
+    "atMostMeanMinV": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "416881486066080",
+    "exactDenominator": "2074464000000000",
+    "mixRight": "16792212/20744640"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 18,
+    "maxStateVertices": 18,
+    "exactMeanMinV": 0.20095865055555556,
+    "atMostMeanMinV": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "416881486066080",
+    "exactDenominator": "2074464000000000",
+    "mixRight": "16792212/20744640"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 18,
+    "maxStateVertices": 18,
+    "exactMeanMinV": 0.20095865055555556,
+    "atMostMeanMinV": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "416881486066080",
+    "exactDenominator": "2074464000000000",
+    "mixRight": "16792212/20744640"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 18,
+    "maxStateVertices": 18,
+    "exactMeanMinV": 0.20095865055555556,
+    "atMostMeanMinV": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "416881486066080",
+    "exactDenominator": "2074464000000000",
+    "mixRight": "16792212/20744640"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 18,
+    "maxStateVertices": 18,
+    "exactMeanMinV": 0.20095865055555556,
+    "atMostMeanMinV": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "416881486066080",
+    "exactDenominator": "2074464000000000",
+    "mixRight": "16792212/20744640"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.14453125,
+    "atMostMeanMinV": 0.14453125,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1767120361328125",
+    "exactDenominator": "12226562500000000",
+    "mixRight": "100000000/122265625"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.14453125,
+    "atMostMeanMinV": 0.14453125,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1767120361328125",
+    "exactDenominator": "12226562500000000",
+    "mixRight": "100000000/122265625"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.14453125,
+    "atMostMeanMinV": 0.14453125,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1767120361328125",
+    "exactDenominator": "12226562500000000",
+    "mixRight": "100000000/122265625"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.14453125,
+    "atMostMeanMinV": 0.14453125,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1767120361328125",
+    "exactDenominator": "12226562500000000",
+    "mixRight": "100000000/122265625"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.14453125,
+    "atMostMeanMinV": 0.14453125,
+    "oldLower": 0.14453125,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1767120361328125",
+    "exactDenominator": "12226562500000000",
+    "mixRight": "100000000/122265625"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.06019141416068813,
+    "atMostMeanMinV": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "40382395683840",
+    "exactDenominator": "670899600000000",
+    "mixRight": "5605016/6708996"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.06019141416068813,
+    "atMostMeanMinV": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "40382395683840",
+    "exactDenominator": "670899600000000",
+    "mixRight": "5605016/6708996"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.06019141416068813,
+    "atMostMeanMinV": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "40382395683840",
+    "exactDenominator": "670899600000000",
+    "mixRight": "5605016/6708996"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.06019141416068813,
+    "atMostMeanMinV": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "40382395683840",
+    "exactDenominator": "670899600000000",
+    "mixRight": "5605016/6708996"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.06019141416068813,
+    "atMostMeanMinV": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "40382395683840",
+    "exactDenominator": "670899600000000",
+    "mixRight": "5605016/6708996"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.04980736,
+    "atMostMeanMinV": 0.04980736,
+    "oldLower": 0.04980736,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "932764824109056",
+    "exactDenominator": "18727449600000000",
+    "mixRight": "180000000/187274496"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.04980736,
+    "atMostMeanMinV": 0.04980736,
+    "oldLower": 0.04980736,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "932764824109056",
+    "exactDenominator": "18727449600000000",
+    "mixRight": "180000000/187274496"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.04980736,
+    "atMostMeanMinV": 0.04980736,
+    "oldLower": 0.04980736,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "932764824109056",
+    "exactDenominator": "18727449600000000",
+    "mixRight": "180000000/187274496"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.04980736,
+    "atMostMeanMinV": 0.04980736,
+    "oldLower": 0.04980736,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "932764824109056",
+    "exactDenominator": "18727449600000000",
+    "mixRight": "180000000/187274496"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "rootVertices": 8,
+    "maxStateVertices": 8,
+    "exactMeanMinV": 0.04980736,
+    "atMostMeanMinV": 0.04980736,
+    "oldLower": 0.04980736,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "932764824109056",
+    "exactDenominator": "18727449600000000",
+    "mixRight": "180000000/187274496"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "0",
+    "exactDenominator": "100000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.31539456,
+    "atMostMeanMinV": 0.31539456,
+    "oldLower": 0.31539456,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1136494271397888",
+    "exactDenominator": "3603404800000000",
+    "mixRight": "20000000/36034048"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.31539456,
+    "atMostMeanMinV": 0.31539456,
+    "oldLower": 0.31539456,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1136494271397888",
+    "exactDenominator": "3603404800000000",
+    "mixRight": "20000000/36034048"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.31539456,
+    "atMostMeanMinV": 0.31539456,
+    "oldLower": 0.31539456,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1136494271397888",
+    "exactDenominator": "3603404800000000",
+    "mixRight": "20000000/36034048"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.31539456,
+    "atMostMeanMinV": 0.31539456,
+    "oldLower": 0.31539456,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1136494271397888",
+    "exactDenominator": "3603404800000000",
+    "mixRight": "20000000/36034048"
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 20,
+    "maxStateVertices": 20,
+    "exactMeanMinV": 0.31539456,
+    "atMostMeanMinV": 0.31539456,
+    "oldLower": 0.31539456,
+    "iidOverflow": 0.36973506212234497,
+    "exactNumerator": "1136494271397888",
+    "exactDenominator": "3603404800000000",
+    "mixRight": "20000000/36034048"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 30,
+    "maxStateVertices": 30,
+    "exactMeanMinV": 0.16266976179889964,
+    "atMostMeanMinV": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2750372312382112320",
+    "exactDenominator": "16907704800000000000",
+    "mixRight": "110650728/1690770480"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 30,
+    "maxStateVertices": 30,
+    "exactMeanMinV": 0.16266976179889964,
+    "atMostMeanMinV": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2750372312382112320",
+    "exactDenominator": "16907704800000000000",
+    "mixRight": "110650728/1690770480"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 30,
+    "maxStateVertices": 30,
+    "exactMeanMinV": 0.16266976179889964,
+    "atMostMeanMinV": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2750372312382112320",
+    "exactDenominator": "16907704800000000000",
+    "mixRight": "110650728/1690770480"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 30,
+    "maxStateVertices": 30,
+    "exactMeanMinV": 0.16266976179889964,
+    "atMostMeanMinV": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2750372312382112320",
+    "exactDenominator": "16907704800000000000",
+    "mixRight": "110650728/1690770480"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 30,
+    "maxStateVertices": 30,
+    "exactMeanMinV": 0.16266976179889964,
+    "atMostMeanMinV": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2750372312382112320",
+    "exactDenominator": "16907704800000000000",
+    "mixRight": "110650728/1690770480"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.376953125,
+    "atMostMeanMinV": 0.376953125,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "3769531250",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.04901909858474337,
+    "atMostMeanMinV": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2398634912004423680",
+    "exactDenominator": "48932660560000000000",
+    "mixRight": "216940176/4893266056"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.04901909858474337,
+    "atMostMeanMinV": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2398634912004423680",
+    "exactDenominator": "48932660560000000000",
+    "mixRight": "216940176/4893266056"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.04901909858474337,
+    "atMostMeanMinV": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2398634912004423680",
+    "exactDenominator": "48932660560000000000",
+    "mixRight": "216940176/4893266056"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.04901909858474337,
+    "atMostMeanMinV": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2398634912004423680",
+    "exactDenominator": "48932660560000000000",
+    "mixRight": "216940176/4893266056"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 32,
+    "maxStateVertices": 32,
+    "exactMeanMinV": 0.04901909858474337,
+    "atMostMeanMinV": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2398634912004423680",
+    "exactDenominator": "48932660560000000000",
+    "mixRight": "216940176/4893266056"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "rootVertices": 11,
+    "maxStateVertices": 11,
+    "exactMeanMinV": 0.1662386176,
+    "atMostMeanMinV": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "22248315205856526336",
+    "exactDenominator": "133833615360000000000",
+    "mixRight": "10000000000/13383361536"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "rootVertices": 11,
+    "maxStateVertices": 11,
+    "exactMeanMinV": 0.1662386176,
+    "atMostMeanMinV": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "22248315205856526336",
+    "exactDenominator": "133833615360000000000",
+    "mixRight": "10000000000/13383361536"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 11,
+    "maxStateVertices": 11,
+    "exactMeanMinV": 0.1662386176,
+    "atMostMeanMinV": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "22248315205856526336",
+    "exactDenominator": "133833615360000000000",
+    "mixRight": "10000000000/13383361536"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 11,
+    "maxStateVertices": 11,
+    "exactMeanMinV": 0.1662386176,
+    "atMostMeanMinV": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "22248315205856526336",
+    "exactDenominator": "133833615360000000000",
+    "mixRight": "10000000000/13383361536"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "rootVertices": 11,
+    "maxStateVertices": 11,
+    "exactMeanMinV": 0.1662386176,
+    "atMostMeanMinV": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "22248315205856526336",
+    "exactDenominator": "133833615360000000000",
+    "mixRight": "10000000000/13383361536"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "0",
+    "exactDenominator": "10000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.07395858285714285,
+    "atMostMeanMinV": 0.07395858285714285,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2318811023278080000",
+    "exactDenominator": "31352832000000000000",
+    "mixRight": "764472320/3135283200"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.07395858285714285,
+    "atMostMeanMinV": 0.07395858285714285,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2318811023278080000",
+    "exactDenominator": "31352832000000000000",
+    "mixRight": "764472320/3135283200"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.07395858285714285,
+    "atMostMeanMinV": 0.07395858285714285,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2318811023278080000",
+    "exactDenominator": "31352832000000000000",
+    "mixRight": "764472320/3135283200"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.07395858285714285,
+    "atMostMeanMinV": 0.07395858285714285,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2318811023278080000",
+    "exactDenominator": "31352832000000000000",
+    "mixRight": "764472320/3135283200"
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "rootVertices": 7,
+    "maxStateVertices": 7,
+    "exactMeanMinV": 0.07395858285714285,
+    "atMostMeanMinV": 0.07395858285714285,
+    "oldLower": 0,
+    "iidOverflow": 0.376953125,
+    "exactNumerator": "2318811023278080000",
+    "exactDenominator": "31352832000000000000",
+    "mixRight": "764472320/3135283200"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.08349609375,
+    "atMostMeanMinV": 0.08349609375,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "20547866821289062500000",
+    "exactDenominator": "246093750000000000000000",
+    "mixRight": "62988281250/246093750000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.08349609375,
+    "atMostMeanMinV": 0.08349609375,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "20547866821289062500000",
+    "exactDenominator": "246093750000000000000000",
+    "mixRight": "62988281250/246093750000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.08349609375,
+    "atMostMeanMinV": 0.08349609375,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "20547866821289062500000",
+    "exactDenominator": "246093750000000000000000",
+    "mixRight": "62988281250/246093750000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.08349609375,
+    "atMostMeanMinV": 0.08349609375,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "20547866821289062500000",
+    "exactDenominator": "246093750000000000000000",
+    "mixRight": "62988281250/246093750000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.08349609375,
+    "atMostMeanMinV": 0.08349609375,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "20547866821289062500000",
+    "exactDenominator": "246093750000000000000000",
+    "mixRight": "62988281250/246093750000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 42,
+    "maxStateVertices": 42,
+    "exactMeanMinV": 0.16267288872179103,
+    "atMostMeanMinV": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3859742504155842501120",
+    "exactDenominator": "23727017664000000000000",
+    "mixRight": "8596501080/23727017664"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 42,
+    "maxStateVertices": 42,
+    "exactMeanMinV": 0.16267288872179103,
+    "atMostMeanMinV": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3859742504155842501120",
+    "exactDenominator": "23727017664000000000000",
+    "mixRight": "8596501080/23727017664"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 42,
+    "maxStateVertices": 42,
+    "exactMeanMinV": 0.16267288872179103,
+    "atMostMeanMinV": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3859742504155842501120",
+    "exactDenominator": "23727017664000000000000",
+    "mixRight": "8596501080/23727017664"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 42,
+    "maxStateVertices": 42,
+    "exactMeanMinV": 0.16267288872179103,
+    "atMostMeanMinV": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3859742504155842501120",
+    "exactDenominator": "23727017664000000000000",
+    "mixRight": "8596501080/23727017664"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 42,
+    "maxStateVertices": 42,
+    "exactMeanMinV": 0.16267288872179103,
+    "atMostMeanMinV": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3859742504155842501120",
+    "exactDenominator": "23727017664000000000000",
+    "mixRight": "8596501080/23727017664"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.20687688420942243,
+    "atMostMeanMinV": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "27230529849843750000000",
+    "exactDenominator": "131626740000000000000000",
+    "mixRight": "92679927500/131626740000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.20687688420942243,
+    "atMostMeanMinV": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "27230529849843750000000",
+    "exactDenominator": "131626740000000000000000",
+    "mixRight": "92679927500/131626740000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.20687688420942243,
+    "atMostMeanMinV": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "27230529849843750000000",
+    "exactDenominator": "131626740000000000000000",
+    "mixRight": "92679927500/131626740000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.20687688420942243,
+    "atMostMeanMinV": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "27230529849843750000000",
+    "exactDenominator": "131626740000000000000000",
+    "mixRight": "92679927500/131626740000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.20687688420942243,
+    "atMostMeanMinV": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "27230529849843750000000",
+    "exactDenominator": "131626740000000000000000",
+    "mixRight": "92679927500/131626740000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.04459975065857102,
+    "atMostMeanMinV": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "6793426447632673013760",
+    "exactDenominator": "152319830208000000000000",
+    "mixRight": "68727204480/152319830208"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.04459975065857102,
+    "atMostMeanMinV": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "6793426447632673013760",
+    "exactDenominator": "152319830208000000000000",
+    "mixRight": "68727204480/152319830208"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.04459975065857102,
+    "atMostMeanMinV": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "6793426447632673013760",
+    "exactDenominator": "152319830208000000000000",
+    "mixRight": "68727204480/152319830208"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.04459975065857102,
+    "atMostMeanMinV": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "6793426447632673013760",
+    "exactDenominator": "152319830208000000000000",
+    "mixRight": "68727204480/152319830208"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "rootVertices": 44,
+    "maxStateVertices": 44,
+    "exactMeanMinV": 0.04459975065857102,
+    "atMostMeanMinV": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "6793426447632673013760",
+    "exactDenominator": "152319830208000000000000",
+    "mixRight": "68727204480/152319830208"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "rootVertices": 14,
+    "maxStateVertices": 14,
+    "exactMeanMinV": 0.334791442432,
+    "atMostMeanMinV": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "374842363091940450238464",
+    "exactDenominator": "1119629463552000000000000",
+    "mixRight": "200000000000/1119629463552"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "rootVertices": 14,
+    "maxStateVertices": 14,
+    "exactMeanMinV": 0.334791442432,
+    "atMostMeanMinV": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "374842363091940450238464",
+    "exactDenominator": "1119629463552000000000000",
+    "mixRight": "200000000000/1119629463552"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 14,
+    "maxStateVertices": 14,
+    "exactMeanMinV": 0.334791442432,
+    "atMostMeanMinV": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "374842363091940450238464",
+    "exactDenominator": "1119629463552000000000000",
+    "mixRight": "200000000000/1119629463552"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "rootVertices": 14,
+    "maxStateVertices": 14,
+    "exactMeanMinV": 0.334791442432,
+    "atMostMeanMinV": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "374842363091940450238464",
+    "exactDenominator": "1119629463552000000000000",
+    "mixRight": "200000000000/1119629463552"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "rootVertices": 14,
+    "maxStateVertices": 14,
+    "exactMeanMinV": 0.334791442432,
+    "atMostMeanMinV": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "374842363091940450238464",
+    "exactDenominator": "1119629463552000000000000",
+    "mixRight": "200000000000/1119629463552"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "rootVertices": 3,
+    "maxStateVertices": 3,
+    "exactMeanMinV": 0,
+    "atMostMeanMinV": 0,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "0",
+    "exactDenominator": "1000000000000",
+    "mixRight": "0"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.01646150344347826,
+    "atMostMeanMinV": 0.01646150344347826,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3532928361431040000000",
+    "exactDenominator": "214617600000000000000000",
+    "mixRight": "75722915840/214617600000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.01646150344347826,
+    "atMostMeanMinV": 0.01646150344347826,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3532928361431040000000",
+    "exactDenominator": "214617600000000000000000",
+    "mixRight": "75722915840/214617600000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.01646150344347826,
+    "atMostMeanMinV": 0.01646150344347826,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3532928361431040000000",
+    "exactDenominator": "214617600000000000000000",
+    "mixRight": "75722915840/214617600000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.01646150344347826,
+    "atMostMeanMinV": 0.01646150344347826,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3532928361431040000000",
+    "exactDenominator": "214617600000000000000000",
+    "mixRight": "75722915840/214617600000"
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "rootVertices": 9,
+    "maxStateVertices": 9,
+    "exactMeanMinV": 0.01646150344347826,
+    "atMostMeanMinV": 0.01646150344347826,
+    "oldLower": 0,
+    "iidOverflow": 0.37976882252513383,
+    "exactNumerator": "3532928361431040000000",
+    "exactDenominator": "214617600000000000000000",
+    "mixRight": "75722915840/214617600000"
+  }
+]

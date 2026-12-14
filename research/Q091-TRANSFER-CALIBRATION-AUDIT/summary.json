@@ -1,0 +1,15 @@
+{
+  "support": 81,
+  "sharing": 24,
+  "unrelatedHarm": 37,
+  "sharingNear": 26,
+  "unrelatedHarmNear": 38,
+  "both": 33,
+  "all": 0,
+  "jointMax": 0.19421325222271735,
+  "fixtures": 48,
+  "minPenalty": 0.5000032148554298,
+  "maxPenalty": 1,
+  "training": 0,
+  "formal": 0
+}

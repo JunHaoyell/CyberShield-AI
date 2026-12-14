@@ -1,0 +1,42 @@
+{
+  "n": 135,
+  "histories": 138105,
+  "gaps": {
+    "timingGap": {
+      "max": 5.9782834000000085,
+      "at1": 78
+    },
+    "twoGap": {
+      "max": 0.7125796874999688,
+      "at1": 0
+    },
+    "threeGap": {
+      "max": 0.2558334000000144,
+      "at1": 0
+    }
+  },
+  "largestTiming": {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.0217165999999755,
+      "ignoreTiming": 9.999999999999984,
+      "timed2": 4.439999999999967,
+      "timed3": 4.27754999999999,
+      "ignoreReports": 9.999999999999984
+    },
+    "timingGap": 5.9782834000000085,
+    "twoGap": 0.4182833999999911,
+    "threeGap": 0.2558334000000144,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  "training": 0,
+  "formal": 0
+}

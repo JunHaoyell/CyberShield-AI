@@ -1,0 +1,21 @@
+{
+  "id": "Q164-E01",
+  "scheduledUTC": "2026-12-14T13:10:07Z",
+  "parent": "12867499f546bc7ec49c615b478e5aa427646673",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "e005a0052887fa03c6ce9b1f24ef4e7eb986887c",
+    "research/Q163-NOISY-DIAGNOSTIC-SUPPORT/REPORT.md": "31b9dfa05c6b19130ff6e602e6be49d26d5e7ba4",
+    "research/Q163-NOISY-DIAGNOSTIC-SUPPORT/study.mjs": "c3a541f8a3aa435705e0d92223ce3dc12306d53d",
+    "research/Q163-NOISY-DIAGNOSTIC-SUPPORT/summary.json": "4bab036b00b07dd88ad00b444e53a3fbe0e4fc6b",
+    "research/Q163-NOISY-DIAGNOSTIC-SUPPORT/execution.json": "0de2ef59227b4f91cf186bbdf0d2833e8f7ceb80",
+    "research/Q163-NOISY-DIAGNOSTIC-SUPPORT/results.tsv": "efa0b26955812206c92b8c6fef6e479f61e466c9"
+  },
+  "actual": "Hosted V8 twice; exact integer recursion, complete forward replay and identical serialization",
+  "errors": [
+    "Initial uncached V8 execution manually terminated for runtime, no output; production implementation caches by ternary evidence state."
+  ],
+  "nodeExecuted": false,
+  "formal": 0,
+  "training": 0
+}

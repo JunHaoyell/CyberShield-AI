@@ -1,0 +1,13 @@
+{
+  "n": 135,
+  "matched": 135,
+  "adaptiveMax": 0.2787878787878788,
+  "adaptiveAllMax": 0.2787878787878788,
+  "adaptiveAt1": 0,
+  "netAt1": 2,
+  "netWorse": 78,
+  "netMax": 1.0769230769230769,
+  "paidBlindMax": 2.687878787878788,
+  "training": 0,
+  "formal": 0
+}

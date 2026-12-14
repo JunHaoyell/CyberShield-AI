@@ -1,0 +1,19 @@
+{
+  "experiment": "Q162-E01",
+  "scheduledUTC": "2026-12-14T11:10:07Z",
+  "parent": "23d75726f431e60ca5bb9b970c5bac5f283eb565",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "e4430385aac53ec7e4b6ea31f6c62f0c589982f8",
+    "research/Q161-PARTIAL-OUTAGE-OBSERVATION/REPORT.md": "1cb691db08e2f6a5e77889d30ec1fd57e94ee80e",
+    "research/Q161-PARTIAL-OUTAGE-OBSERVATION/study.mjs": "dd4602f497e1ea3ea017433d1a3039f859d90cf4",
+    "research/Q161-PARTIAL-OUTAGE-OBSERVATION/execution.json": "f92021999de616c44b772803092be7dcad638d8f",
+    "research/Q161-PARTIAL-OUTAGE-OBSERVATION/results.json": "f46bd4ad05a5edfa0cf608599a73b5423bed6c37",
+    "research/Q161-PARTIAL-OUTAGE-OBSERVATION/summary.json": "00b12add185febfa5f4f8db01980aeaffcb2ff19"
+  },
+  "actual": "Hosted V8 twice, identical serialization; exact finite branching and forward cap replay",
+  "nodeExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0
+}

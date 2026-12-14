@@ -1,0 +1,11 @@
+{
+  "n": 32,
+  "candidates": 29129,
+  "safe": 22424,
+  "extra": 15918,
+  "possibleFalsePermissions": 2341,
+  "zeroCertified": true,
+  "fullCertifiedWrong": 0,
+  "formal": 0,
+  "training": 0
+}

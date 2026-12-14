@@ -1,0 +1,2972 @@
+[
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 2.02497169999999,
+      "ignoreTiming": 2.02497169999999,
+      "timed2": 2.3286200000000057,
+      "timed3": 2.091385999999999,
+      "ignoreReports": 6.723920000000035
+    },
+    "timingGap": 0,
+    "twoGap": 0.30364830000001586,
+    "threeGap": 0.06641430000000925,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 1.8956615023338739,
+      "ignoreTiming": 2.6208351200000024,
+      "timed2": 2.0805948399999985,
+      "timed3": 1.9211276219999982,
+      "ignoreReports": 6.723920000000002
+    },
+    "timingGap": 0.7251736176661285,
+    "twoGap": 0.18493333766612463,
+    "threeGap": 0.02546611966612433,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 1.4871849253947493,
+      "ignoreTiming": 1.9055069599999985,
+      "timed2": 1.6826451600000003,
+      "timed3": 1.5172415819999998,
+      "ignoreReports": 6.723919999999995
+    },
+    "timingGap": 0.4183220346052492,
+    "twoGap": 0.19546023460525097,
+    "threeGap": 0.030056656605250476,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 2.565778870935038,
+      "ignoreTiming": 2.8669014240000004,
+      "timed2": 2.803747200000001,
+      "timed3": 2.623755092480001,
+      "ignoreReports": 6.72391999999999
+    },
+    "timingGap": 0.30112255306496216,
+    "twoGap": 0.2379683290649628,
+    "threeGap": 0.05797622154496285,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 1.992981198112254,
+      "ignoreTiming": 2.294638895999996,
+      "timed2": 2.424823936000001,
+      "timed3": 2.044199301119996,
+      "ignoreReports": 6.723919999999997
+    },
+    "timingGap": 0.3016576978877419,
+    "twoGap": 0.43184273788774696,
+    "threeGap": 0.05121810300774188,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 4.173954687499986,
+      "ignoreTiming": 4.173954687499986,
+      "timed2": 4.629394999999974,
+      "timed3": 4.322089999999965,
+      "ignoreReports": 6.723919999999958
+    },
+    "timingGap": 0,
+    "twoGap": 0.45544031249998795,
+    "threeGap": 0.1481353124999787,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.9050585019908213,
+      "ignoreTiming": 4.6600717812500045,
+      "timed2": 3.3360832500000006,
+      "timed3": 3.0318102146875026,
+      "ignoreReports": 6.723919999999995
+    },
+    "timingGap": 1.7550132792591833,
+    "twoGap": 0.43102474800917934,
+    "threeGap": 0.12675171269668128,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.676084602622656,
+      "ignoreTiming": 3.9859427187500054,
+      "timed2": 3.0418310500000016,
+      "timed3": 2.767194513125002,
+      "ignoreReports": 6.7239199999999855
+    },
+    "timingGap": 1.3098581161273493,
+    "twoGap": 0.3657464473773455,
+    "threeGap": 0.09110991050234585,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 3.806213424849999,
+      "ignoreTiming": 4.791395625000001,
+      "timed2": 4.435076399999999,
+      "timed3": 3.9637604600000014,
+      "ignoreReports": 6.723919999999995
+    },
+    "timingGap": 0.9851822001500019,
+    "twoGap": 0.6288629751500001,
+    "threeGap": 0.15754703515000257,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 3.2420113475000067,
+      "ignoreTiming": 4.252092375000006,
+      "timed2": 3.710394000000006,
+      "timed3": 3.372986200000005,
+      "ignoreReports": 6.723919999999995
+    },
+    "timingGap": 1.0100810274999996,
+    "twoGap": 0.46838265249999944,
+    "threeGap": 0.1309748524999983,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 6.723920000000038,
+      "ignoreTiming": 6.723920000000038,
+      "timed2": 6.723920000000038,
+      "timed3": 6.723920000000038,
+      "ignoreReports": 6.723920000000038
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 3.666060371800015,
+      "ignoreTiming": 6.723920000000019,
+      "timed2": 4.339184000000019,
+      "timed3": 3.7574603200000145,
+      "ignoreReports": 6.723920000000019
+    },
+    "timingGap": 3.057859628200004,
+    "twoGap": 0.6731236282000039,
+    "threeGap": 0.09139994819999941,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.048581622699994,
+      "ignoreTiming": 6.723919999999959,
+      "timed2": 4.250597600000003,
+      "timed3": 4.250123600000003,
+      "ignoreReports": 6.723919999999959
+    },
+    "timingGap": 2.6753383772999646,
+    "twoGap": 0.2020159773000092,
+    "threeGap": 0.20154197730000867,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.827120307199949,
+      "ignoreTiming": 6.723919999999948,
+      "timed2": 5.078793599999933,
+      "timed3": 5.016485759999926,
+      "ignoreReports": 6.723919999999948
+    },
+    "timingGap": 1.8967996927999993,
+    "twoGap": 0.2516732927999845,
+    "threeGap": 0.18936545279997752,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.566825497599975,
+      "ignoreTiming": 6.723920000000033,
+      "timed2": 5.144361600000021,
+      "timed3": 4.634606719999999,
+      "ignoreReports": 6.723920000000033
+    },
+    "timingGap": 2.1570945024000583,
+    "twoGap": 0.577536102400046,
+    "threeGap": 0.06778122240002382,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 2.8400000000000065,
+      "ignoreTiming": 2.8400000000000065,
+      "timed2": 2.8400000000000065,
+      "timed3": 2.8400000000000065,
+      "ignoreReports": 8.155520000000024
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 3.060378223900004,
+      "ignoreTiming": 3.8232640000000044,
+      "timed2": 3.068056000000004,
+      "timed3": 3.060684552000004,
+      "ignoreReports": 8.155520000000005
+    },
+    "timingGap": 0.7628857761000005,
+    "twoGap": 0.007677776099999978,
+    "threeGap": 0.00030632810000019717,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.3277315159275,
+      "ignoreTiming": 2.8647359999999975,
+      "timed2": 2.3311039999999985,
+      "timed3": 2.3278467480000002,
+      "ignoreReports": 8.155520000000022
+    },
+    "timingGap": 0.5370044840724977,
+    "twoGap": 0.0033724840724986827,
+    "threeGap": 0.00011523207250041523,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.271399102971907,
+      "ignoreTiming": 4.399411200000006,
+      "timed2": 4.3528151040000065,
+      "timed3": 4.275929415680002,
+      "ignoreReports": 8.155520000000003
+    },
+    "timingGap": 0.12801209702809846,
+    "twoGap": 0.08141600102809932,
+    "threeGap": 0.004530312708094897,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 3.404550360788984,
+      "ignoreTiming": 3.6325887999999944,
+      "timed2": 3.5339816959999917,
+      "timed3": 3.406462474239994,
+      "ignoreReports": 8.15552000000001
+    },
+    "timingGap": 0.2280384392110104,
+    "twoGap": 0.1294313352110077,
+    "threeGap": 0.0019121134510098337,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 5.44999999999999,
+      "ignoreTiming": 5.44999999999999,
+      "timed2": 5.44999999999999,
+      "timed3": 5.44999999999999,
+      "ignoreReports": 8.155520000000006
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.007557188981255,
+      "ignoreTiming": 6.207040000000004,
+      "timed2": 4.067821600000002,
+      "timed3": 4.008243700000004,
+      "ignoreReports": 8.155519999999996
+    },
+    "timingGap": 2.1994828110187488,
+    "twoGap": 0.06026441101874713,
+    "threeGap": 0.0006865110187490586,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 3.6496047482390637,
+      "ignoreTiming": 5.232959999999991,
+      "timed2": 3.6666784000000017,
+      "timed3": 3.6524820500000006,
+      "ignoreReports": 8.155519999999996
+    },
+    "timingGap": 1.5833552517609277,
+    "twoGap": 0.017073651760938002,
+    "threeGap": 0.0028773017609369234,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.364114287600012,
+      "ignoreTiming": 6.469632000000003,
+      "timed2": 5.432486400000012,
+      "timed3": 5.370004960000013,
+      "ignoreReports": 8.155520000000008
+    },
+    "timingGap": 1.1055177123999913,
+    "twoGap": 0.06837211239999963,
+    "threeGap": 0.005890672400000518,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.601813406000001,
+      "ignoreTiming": 5.690368000000011,
+      "timed2": 4.674912000000004,
+      "timed3": 4.6140608000000025,
+      "ignoreReports": 8.155520000000006
+    },
+    "timingGap": 1.0885545940000103,
+    "twoGap": 0.07309859400000374,
+    "threeGap": 0.012247394000001854,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 8.155519999999854,
+      "ignoreTiming": 8.155519999999854,
+      "timed2": 8.155519999999854,
+      "timed3": 8.155519999999854,
+      "ignoreReports": 8.155519999999854
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.58590415999996,
+      "ignoreTiming": 8.155519999999962,
+      "timed2": 4.631103999999986,
+      "timed3": 4.58590415999996,
+      "ignoreReports": 8.155519999999962
+    },
+    "timingGap": 3.5696158400000018,
+    "twoGap": 0.04519984000002619,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 5.1262958399999325,
+      "ignoreTiming": 8.155519999999935,
+      "timed2": 5.233311999999963,
+      "timed3": 5.1262958399999325,
+      "ignoreReports": 8.155519999999935
+    },
+    "timingGap": 3.0292241600000027,
+    "twoGap": 0.10701616000003078,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.8884929535999575,
+      "ignoreTiming": 8.155519999999974,
+      "timed2": 5.974809599999952,
+      "timed3": 5.889879039999968,
+      "ignoreReports": 8.155519999999974
+    },
+    "timingGap": 2.267027046400017,
+    "twoGap": 0.08631664639999492,
+    "threeGap": 0.0013860864000108108,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.592744960000006,
+      "ignoreTiming": 8.155520000000006,
+      "timed2": 5.631104000000015,
+      "timed3": 5.592744960000006,
+      "ignoreReports": 8.155520000000006
+    },
+    "timingGap": 2.56277504,
+    "twoGap": 0.03835904000000845,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 3.479999999999998,
+      "ignoreTiming": 3.479999999999998,
+      "timed2": 3.479999999999998,
+      "timed3": 3.479999999999998,
+      "ignoreReports": 9.000319999999977
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.8999360000000007,
+      "ignoreTiming": 4.867744000000002,
+      "timed2": 2.8999360000000007,
+      "timed3": 2.8999360000000007,
+      "ignoreReports": 9.000319999999984
+    },
+    "timingGap": 1.9678080000000011,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.500064,
+      "ignoreTiming": 3.8682559999999997,
+      "timed2": 2.500064,
+      "timed3": 2.500064,
+      "ignoreReports": 9.000320000000022
+    },
+    "timingGap": 1.3681919999999996,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.07985920000003,
+      "ignoreTiming": 5.951795200000031,
+      "timed2": 5.07985920000003,
+      "timed3": 5.07985920000003,
+      "ignoreReports": 9.000320000000002
+    },
+    "timingGap": 0.8719360000000016,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.360140800000006,
+      "ignoreTiming": 5.152204800000005,
+      "timed2": 4.360140800000006,
+      "timed3": 4.360140800000006,
+      "ignoreReports": 9.000319999999997
+    },
+    "timingGap": 0.792063999999999,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 5.849999999999987,
+      "ignoreTiming": 5.849999999999987,
+      "timed2": 5.849999999999987,
+      "timed3": 5.849999999999987,
+      "ignoreReports": 9.000320000000062
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.410257599999991,
+      "ignoreTiming": 6.859839999999992,
+      "timed2": 4.410257599999991,
+      "timed3": 4.410257599999991,
+      "ignoreReports": 9.000320000000006
+    },
+    "timingGap": 2.4495824000000015,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.1811924,
+      "ignoreTiming": 5.86016000000002,
+      "timed2": 4.1811924,
+      "timed3": 4.1811924,
+      "ignoreReports": 9.000320000000004
+    },
+    "timingGap": 1.6789676000000204,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.938791147599996,
+      "ignoreTiming": 7.439871999999997,
+      "timed2": 5.940902399999995,
+      "timed3": 5.938827359999997,
+      "ignoreReports": 9.000320000000002
+    },
+    "timingGap": 1.5010808524000003,
+    "twoGap": 0.0021112523999988753,
+    "threeGap": 0.0000362124000004016,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.40209099600001,
+      "ignoreTiming": 6.640128,
+      "timed2": 5.404112000000005,
+      "timed3": 5.402124800000008,
+      "ignoreReports": 9.000320000000002
+    },
+    "timingGap": 1.23803700399999,
+    "twoGap": 0.0020210039999950524,
+    "threeGap": 0.0000338039999983053,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 9.00032,
+      "ignoreTiming": 9.00032,
+      "timed2": 9.00032,
+      "timed3": 9.00032,
+      "ignoreReports": 9.00032
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.800063999999984,
+      "ignoreTiming": 9.000319999999945,
+      "timed2": 4.800063999999984,
+      "timed3": 4.800063999999984,
+      "ignoreReports": 9.000319999999945
+    },
+    "timingGap": 4.200255999999961,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 5.199936000000094,
+      "ignoreTiming": 9.000319999999979,
+      "timed2": 5.199936000000094,
+      "timed3": 5.199936000000094,
+      "ignoreReports": 9.000319999999979
+    },
+    "timingGap": 3.8003839999998847,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 6.039936000000015,
+      "ignoreTiming": 9.000319999999956,
+      "timed2": 6.039936000000015,
+      "timed3": 6.039936000000015,
+      "ignoreReports": 9.000319999999956
+    },
+    "timingGap": 2.960383999999941,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.800063999999972,
+      "ignoreTiming": 9.000320000000013,
+      "timed2": 5.800063999999972,
+      "timed3": 5.800063999999972,
+      "ignoreReports": 9.000320000000013
+    },
+    "timingGap": 3.2002560000000404,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 2.2512225999999798,
+      "ignoreTiming": 2.2512225999999798,
+      "timed2": 2.559999999999976,
+      "timed3": 2.318799999999977,
+      "ignoreReports": 10
+    },
+    "timingGap": 0,
+    "twoGap": 0.3087773999999963,
+    "threeGap": 0.06757739999999712,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 1.698660832180625,
+      "ignoreTiming": 3.1090180800000056,
+      "timed2": 1.8823999999999985,
+      "timed3": 1.733549600000001,
+      "ignoreReports": 10.000000000000007
+    },
+    "timingGap": 1.4103572478193807,
+    "twoGap": 0.1837391678193736,
+    "threeGap": 0.03488876781937611,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 1.6986608321806247,
+      "ignoreTiming": 2.109018080000002,
+      "timed2": 1.8823999999999983,
+      "timed3": 1.7335496000000008,
+      "ignoreReports": 9.999999999999984
+    },
+    "timingGap": 0.4103572478193773,
+    "twoGap": 0.1837391678193736,
+    "threeGap": 0.03488876781937611,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 2.386067890741761,
+      "ignoreTiming": 3.486078720000002,
+      "timed2": 2.7327999999999983,
+      "timed3": 2.44630144,
+      "ignoreReports": 9.999999999999964
+    },
+    "timingGap": 1.100010829258241,
+    "twoGap": 0.3467321092582374,
+    "threeGap": 0.060233549258239094,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 2.38606789074176,
+      "ignoreTiming": 2.6860787199999994,
+      "timed2": 2.732799999999998,
+      "timed3": 2.4463014399999987,
+      "ignoreReports": 9.999999999999991
+    },
+    "timingGap": 0.3000108292582393,
+    "twoGap": 0.34673210925823783,
+    "threeGap": 0.06023354925823865,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 4.637420312500015,
+      "ignoreTiming": 4.637420312500015,
+      "timed2": 5.349999999999984,
+      "timed3": 4.804375000000008,
+      "ignoreReports": 10.000000000000004
+    },
+    "timingGap": 0,
+    "twoGap": 0.7125796874999688,
+    "threeGap": 0.16695468749999343,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 3.046078120910404,
+      "ignoreTiming": 5.40178125,
+      "timed2": 3.551000000000004,
+      "timed3": 3.189721250000006,
+      "ignoreReports": 10.000000000000004
+    },
+    "timingGap": 2.355703129089596,
+    "twoGap": 0.5049218790896002,
+    "threeGap": 0.14364312908960208,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 3.0460781209104035,
+      "ignoreTiming": 4.401781250000001,
+      "timed2": 3.5510000000000037,
+      "timed3": 3.1897212500000056,
+      "ignoreReports": 10.000000000000005
+    },
+    "timingGap": 1.3557031290895973,
+    "twoGap": 0.5049218790896002,
+    "threeGap": 0.14364312908960208,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 3.9018368578750047,
+      "ignoreTiming": 5.6542625000000015,
+      "timed2": 4.5320000000000045,
+      "timed3": 4.0950050000000005,
+      "ignoreReports": 10.000000000000027
+    },
+    "timingGap": 1.7524256421249969,
+    "twoGap": 0.6301631421249998,
+    "threeGap": 0.19316814212499578,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 3.901836857875005,
+      "ignoreTiming": 4.8542625000000035,
+      "timed2": 4.531999999999995,
+      "timed3": 4.0950050000000005,
+      "ignoreReports": 10.00000000000001
+    },
+    "timingGap": 0.9524256421249984,
+    "twoGap": 0.6301631421249896,
+    "threeGap": 0.19316814212499533,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 10,
+      "ignoreTiming": 10,
+      "timed2": 10,
+      "timed3": 10,
+      "ignoreReports": 10
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.0217165999999755,
+      "ignoreTiming": 9.999999999999877,
+      "timed2": 4.439999999999967,
+      "timed3": 4.27754999999999,
+      "ignoreReports": 9.999999999999877
+    },
+    "timingGap": 5.978283399999902,
+    "twoGap": 0.4182833999999911,
+    "threeGap": 0.2558334000000144,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.0217165999999755,
+      "ignoreTiming": 9.999999999999984,
+      "timed2": 4.439999999999967,
+      "timed3": 4.27754999999999,
+      "ignoreReports": 9.999999999999984
+    },
+    "timingGap": 5.9782834000000085,
+    "twoGap": 0.4182833999999911,
+    "threeGap": 0.2558334000000144,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.090574079999955,
+      "ignoreTiming": 10.00000000000003,
+      "timed2": 5.55199999999992,
+      "timed3": 5.338879999999931,
+      "ignoreReports": 10.00000000000003
+    },
+    "timingGap": 4.909425920000075,
+    "twoGap": 0.4614259199999644,
+    "threeGap": 0.24830591999997598,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.090574079999955,
+      "ignoreTiming": 10.000000000000096,
+      "timed2": 5.55199999999992,
+      "timed3": 5.338879999999931,
+      "ignoreReports": 10.000000000000096
+    },
+    "timingGap": 4.909425920000141,
+    "twoGap": 0.4614259199999644,
+    "threeGap": 0.24830591999997598,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 3.0399999999999983,
+      "ignoreTiming": 3.0399999999999983,
+      "timed2": 3.0399999999999983,
+      "timed3": 3.0399999999999983,
+      "ignoreReports": 9.999999999999963
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.6945202854234975,
+      "ignoreTiming": 4.1640000000000015,
+      "timed2": 2.699999999999999,
+      "timed3": 2.694726299999998,
+      "ignoreReports": 10.000000000000018
+    },
+    "timingGap": 1.469479714576504,
+    "twoGap": 0.0054797145765013155,
+    "threeGap": 0.00020601457650037958,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.694520285423497,
+      "ignoreTiming": 3.164000000000002,
+      "timed2": 2.699999999999999,
+      "timed3": 2.6947262999999975,
+      "ignoreReports": 10.000000000000012
+    },
+    "timingGap": 0.46947971457650484,
+    "twoGap": 0.00547971457650176,
+    "threeGap": 0.00020601457650037958,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 3.9471403377049556,
+      "ignoreTiming": 4.895999999999988,
+      "timed2": 4.065279999999995,
+      "timed3": 3.9503718399999967,
+      "ignoreReports": 9.999999999999991
+    },
+    "timingGap": 0.9488596622950327,
+    "twoGap": 0.11813966229503947,
+    "threeGap": 0.0032315022950411,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 3.947140337704956,
+      "ignoreTiming": 4.0959999999999965,
+      "timed2": 4.065279999999994,
+      "timed3": 3.950371839999997,
+      "ignoreReports": 10.000000000000007
+    },
+    "timingGap": 0.14885966229504044,
+    "twoGap": 0.11813966229503814,
+    "threeGap": 0.0032315022950411,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 5.6499999999999275,
+      "ignoreTiming": 5.6499999999999275,
+      "timed2": 5.6499999999999275,
+      "timed3": 5.6499999999999275,
+      "ignoreReports": 9.999999999999984
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 3.9798119581249938,
+      "ignoreTiming": 6.539999999999991,
+      "timed2": 4.017999999999994,
+      "timed3": 3.9814937499999936,
+      "ignoreReports": 10
+    },
+    "timingGap": 2.5601880418749974,
+    "twoGap": 0.0381880418749998,
+    "threeGap": 0.0016817918749998384,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 3.9798119581249933,
+      "ignoreTiming": 5.539999999999995,
+      "timed2": 4.0179999999999945,
+      "timed3": 3.981493749999993,
+      "ignoreReports": 9.999999999999993
+    },
+    "timingGap": 1.5601880418750014,
+    "twoGap": 0.03818804187500113,
+    "threeGap": 0.0016817918749998384,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.210976270000003,
+      "ignoreTiming": 6.960000000000004,
+      "timed2": 5.288000000000006,
+      "timed3": 5.222900000000005,
+      "ignoreReports": 9.999999999999979
+    },
+    "timingGap": 1.749023730000001,
+    "twoGap": 0.07702373000000229,
+    "threeGap": 0.01192373000000213,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.210976270000004,
+      "ignoreTiming": 6.1600000000000055,
+      "timed2": 5.288000000000005,
+      "timed3": 5.222900000000005,
+      "ignoreReports": 9.999999999999995
+    },
+    "timingGap": 0.9490237300000013,
+    "twoGap": 0.07702373000000051,
+    "threeGap": 0.011923730000001243,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 10,
+      "ignoreTiming": 10,
+      "timed2": 10,
+      "timed3": 10,
+      "ignoreReports": 10
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.901300000000026,
+      "ignoreTiming": 9.999999999999929,
+      "timed2": 5.000000000000009,
+      "timed3": 4.901300000000026,
+      "ignoreReports": 9.999999999999929
+    },
+    "timingGap": 5.098699999999903,
+    "twoGap": 0.09869999999998313,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.901300000000026,
+      "ignoreTiming": 10.00000000000006,
+      "timed2": 5.000000000000009,
+      "timed3": 4.901300000000026,
+      "ignoreReports": 10.00000000000006
+    },
+    "timingGap": 5.098700000000035,
+    "twoGap": 0.09869999999998313,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.888639999999997,
+      "ignoreTiming": 10.000000000000016,
+      "timed2": 5.999999999999998,
+      "timed3": 5.888639999999997,
+      "ignoreReports": 10.000000000000016
+    },
+    "timingGap": 4.111360000000019,
+    "twoGap": 0.11136000000000124,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.888639999999997,
+      "ignoreTiming": 10.000000000000044,
+      "timed2": 5.999999999999998,
+      "timed3": 5.888639999999997,
+      "ignoreReports": 10.000000000000044
+    },
+    "timingGap": 4.111360000000047,
+    "twoGap": 0.11136000000000124,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 3.6800000000000113,
+      "ignoreTiming": 3.6800000000000113,
+      "timed2": 3.6800000000000113,
+      "timed3": 3.6800000000000113,
+      "ignoreReports": 10.000000000000055
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.700000000000002,
+      "ignoreTiming": 5.188000000000013,
+      "timed2": 2.700000000000002,
+      "timed3": 2.700000000000002,
+      "ignoreReports": 9.999999999999998
+    },
+    "timingGap": 2.488000000000011,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.7,
+      "ignoreTiming": 4.188000000000004,
+      "timed2": 2.7,
+      "timed3": 2.7,
+      "ignoreReports": 9.999999999999979
+    },
+    "timingGap": 1.488000000000004,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.800000000000015,
+      "ignoreTiming": 6.43200000000001,
+      "timed2": 4.800000000000015,
+      "timed3": 4.800000000000015,
+      "ignoreReports": 10.00000000000001
+    },
+    "timingGap": 1.6319999999999952,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.800000000000003,
+      "ignoreTiming": 5.632000000000006,
+      "timed2": 4.800000000000003,
+      "timed3": 4.800000000000003,
+      "ignoreReports": 9.999999999999995
+    },
+    "timingGap": 0.8320000000000025,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 6.050000000000065,
+      "ignoreTiming": 6.050000000000065,
+      "timed2": 6.050000000000065,
+      "timed3": 6.050000000000065,
+      "ignoreReports": 9.999999999999956
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.436000000000007,
+      "ignoreTiming": 7.1800000000000015,
+      "timed2": 4.436000000000007,
+      "timed3": 4.436000000000007,
+      "ignoreReports": 9.999999999999982
+    },
+    "timingGap": 2.7439999999999944,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.436000000000004,
+      "ignoreTiming": 6.1800000000000015,
+      "timed2": 4.436000000000004,
+      "timed3": 4.436000000000004,
+      "ignoreReports": 9.999999999999995
+    },
+    "timingGap": 1.743999999999997,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.877245189999994,
+      "ignoreTiming": 7.919999999999999,
+      "timed2": 5.879999999999993,
+      "timed3": 5.877299999999994,
+      "ignoreReports": 10.000000000000014
+    },
+    "timingGap": 2.0427548100000053,
+    "twoGap": 0.0027548099999989972,
+    "threeGap": 0.000054809999999960723,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.877245189999995,
+      "ignoreTiming": 7.119999999999999,
+      "timed2": 5.879999999999997,
+      "timed3": 5.8772999999999955,
+      "ignoreReports": 9.999999999999963
+    },
+    "timingGap": 1.2427548100000045,
+    "twoGap": 0.00275481000000255,
+    "threeGap": 0.0000548100000008489,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 10,
+      "ignoreTiming": 10,
+      "timed2": 10,
+      "timed3": 10,
+      "ignoreReports": 10
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.9999999999999725,
+      "ignoreTiming": 10.000000000000187,
+      "timed2": 4.9999999999999725,
+      "timed3": 4.9999999999999725,
+      "ignoreReports": 10.000000000000187
+    },
+    "timingGap": 5.000000000000214,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.9999999999999725,
+      "ignoreTiming": 9.999999999999899,
+      "timed2": 4.9999999999999725,
+      "timed3": 4.9999999999999725,
+      "ignoreReports": 9.999999999999899
+    },
+    "timingGap": 4.999999999999926,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.999999999999975,
+      "ignoreTiming": 10.000000000000046,
+      "timed2": 5.999999999999975,
+      "timed3": 5.999999999999975,
+      "ignoreReports": 10.000000000000046
+    },
+    "timingGap": 4.000000000000071,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.999999999999975,
+      "ignoreTiming": 9.999999999999963,
+      "timed2": 5.999999999999975,
+      "timed3": 5.999999999999975,
+      "ignoreReports": 9.999999999999963
+    },
+    "timingGap": 3.9999999999999876,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 2.024971699999997,
+      "ignoreTiming": 2.024971699999997,
+      "timed2": 2.32862000000001,
+      "timed3": 2.091385999999999,
+      "ignoreReports": 6.723920000000037
+    },
+    "timingGap": 0,
+    "twoGap": 0.3036483000000132,
+    "threeGap": 0.06641430000000215,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 1.4871849253947491,
+      "ignoreTiming": 1.9055069599999983,
+      "timed2": 1.6826451600000005,
+      "timed3": 1.5172415819999998,
+      "ignoreReports": 6.723919999999999
+    },
+    "timingGap": 0.4183220346052492,
+    "twoGap": 0.19546023460525142,
+    "threeGap": 0.030056656605250698,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 1.8956615023338739,
+      "ignoreTiming": 2.62083512,
+      "timed2": 2.0805948399999976,
+      "timed3": 1.9211276219999982,
+      "ignoreReports": 6.72392
+    },
+    "timingGap": 0.7251736176661263,
+    "twoGap": 0.18493333766612374,
+    "threeGap": 0.02546611966612433,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 1.9929811981122543,
+      "ignoreTiming": 2.2946388959999937,
+      "timed2": 2.424823935999998,
+      "timed3": 2.0441993011199977,
+      "ignoreReports": 6.7239200000000015
+    },
+    "timingGap": 0.30165769788773944,
+    "twoGap": 0.43184273788774363,
+    "threeGap": 0.05121810300774343,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 2.5657788709350395,
+      "ignoreTiming": 2.8669014240000004,
+      "timed2": 2.803747200000002,
+      "timed3": 2.623755092480002,
+      "ignoreReports": 6.723919999999989
+    },
+    "timingGap": 0.30112255306496083,
+    "twoGap": 0.23796832906496235,
+    "threeGap": 0.0579762215449624,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 4.173954687499989,
+      "ignoreTiming": 4.173954687499989,
+      "timed2": 4.629394999999978,
+      "timed3": 4.322089999999981,
+      "ignoreReports": 6.723919999999955
+    },
+    "timingGap": 0,
+    "twoGap": 0.45544031249998973,
+    "threeGap": 0.148135312499992,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.676084602622657,
+      "ignoreTiming": 3.9859427187500063,
+      "timed2": 3.041831050000002,
+      "timed3": 2.7671945131250024,
+      "ignoreReports": 6.723919999999987
+    },
+    "timingGap": 1.3098581161273493,
+    "twoGap": 0.3657464473773451,
+    "threeGap": 0.0911099105023454,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.9050585019908213,
+      "ignoreTiming": 4.66007178125,
+      "timed2": 3.3360832500000006,
+      "timed3": 3.0318102146875026,
+      "ignoreReports": 6.723919999999997
+    },
+    "timingGap": 1.7550132792591788,
+    "twoGap": 0.43102474800917934,
+    "threeGap": 0.12675171269668128,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 3.242011347500007,
+      "ignoreTiming": 4.252092375000009,
+      "timed2": 3.710394000000007,
+      "timed3": 3.372986200000006,
+      "ignoreReports": 6.723920000000001
+    },
+    "timingGap": 1.0100810275000018,
+    "twoGap": 0.4683826524999999,
+    "threeGap": 0.13097485249999874,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 3.806213424849999,
+      "ignoreTiming": 4.791395625000002,
+      "timed2": 4.4350764000000025,
+      "timed3": 3.9637604600000014,
+      "ignoreReports": 6.72392
+    },
+    "timingGap": 0.9851822001500028,
+    "twoGap": 0.6288629751500037,
+    "threeGap": 0.15754703515000257,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 6.723920000000039,
+      "ignoreTiming": 6.723920000000039,
+      "timed2": 6.723920000000039,
+      "timed3": 6.723920000000039,
+      "ignoreReports": 6.723920000000039
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.048581622699994,
+      "ignoreTiming": 6.723919999999959,
+      "timed2": 4.250597600000003,
+      "timed3": 4.250123600000003,
+      "ignoreReports": 6.723919999999959
+    },
+    "timingGap": 2.6753383772999646,
+    "twoGap": 0.2020159773000092,
+    "threeGap": 0.20154197730000867,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 3.666060371800015,
+      "ignoreTiming": 6.72392000000002,
+      "timed2": 4.33918400000002,
+      "timed3": 3.7574603200000145,
+      "ignoreReports": 6.72392000000002
+    },
+    "timingGap": 3.057859628200005,
+    "twoGap": 0.6731236282000048,
+    "threeGap": 0.09139994819999941,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.566825497599975,
+      "ignoreTiming": 6.723920000000033,
+      "timed2": 5.144361600000021,
+      "timed3": 4.634606719999999,
+      "ignoreReports": 6.723920000000033
+    },
+    "timingGap": 2.1570945024000583,
+    "twoGap": 0.577536102400046,
+    "threeGap": 0.06778122240002382,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.827120307199949,
+      "ignoreTiming": 6.723919999999948,
+      "timed2": 5.078793599999933,
+      "timed3": 5.016485759999926,
+      "ignoreReports": 6.723919999999948
+    },
+    "timingGap": 1.8967996927999993,
+    "twoGap": 0.2516732927999845,
+    "threeGap": 0.18936545279997752,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 2.840000000000005,
+      "ignoreTiming": 2.840000000000005,
+      "timed2": 2.840000000000005,
+      "timed3": 2.840000000000005,
+      "ignoreReports": 8.15552000000001
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.327731515927499,
+      "ignoreTiming": 2.8647359999999975,
+      "timed2": 2.331103999999999,
+      "timed3": 2.3278467479999985,
+      "ignoreReports": 8.15552000000002
+    },
+    "timingGap": 0.5370044840724986,
+    "twoGap": 0.003372484072500015,
+    "threeGap": 0.00011523207249952705,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 3.0603782239000035,
+      "ignoreTiming": 3.8232640000000053,
+      "timed2": 3.0680560000000026,
+      "timed3": 3.0606845520000037,
+      "ignoreReports": 8.15552000000001
+    },
+    "timingGap": 0.7628857761000019,
+    "twoGap": 0.00767777609999909,
+    "threeGap": 0.00030632810000019717,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 3.404550360788982,
+      "ignoreTiming": 3.6325887999999944,
+      "timed2": 3.5339816959999917,
+      "timed3": 3.4064624742399925,
+      "ignoreReports": 8.155520000000008
+    },
+    "timingGap": 0.2280384392110122,
+    "twoGap": 0.12943133521100947,
+    "threeGap": 0.0019121134510102777,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 4.271399102971908,
+      "ignoreTiming": 4.399411200000004,
+      "timed2": 4.352815104000005,
+      "timed3": 4.275929415680003,
+      "ignoreReports": 8.155520000000008
+    },
+    "timingGap": 0.1280120970280958,
+    "twoGap": 0.08141600102809665,
+    "threeGap": 0.004530312708094897,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 5.449999999999992,
+      "ignoreTiming": 5.449999999999992,
+      "timed2": 5.449999999999992,
+      "timed3": 5.449999999999992,
+      "ignoreReports": 8.155520000000012
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 3.6496047482390632,
+      "ignoreTiming": 5.232959999999992,
+      "timed2": 3.6666784000000012,
+      "timed3": 3.65248205,
+      "ignoreReports": 8.155520000000003
+    },
+    "timingGap": 1.583355251760929,
+    "twoGap": 0.017073651760938002,
+    "threeGap": 0.0028773017609369234,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.007557188981255,
+      "ignoreTiming": 6.207040000000003,
+      "timed2": 4.067821600000004,
+      "timed3": 4.008243700000004,
+      "ignoreReports": 8.155520000000005
+    },
+    "timingGap": 2.199482811018748,
+    "twoGap": 0.06026441101874891,
+    "threeGap": 0.0006865110187490586,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.601813405999996,
+      "ignoreTiming": 5.690368000000014,
+      "timed2": 4.6749120000000035,
+      "timed3": 4.6140608,
+      "ignoreReports": 8.155520000000019
+    },
+    "timingGap": 1.0885545940000174,
+    "twoGap": 0.07309859400000729,
+    "threeGap": 0.01224739400000363,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.364114287600015,
+      "ignoreTiming": 6.469632000000007,
+      "timed2": 5.432486400000014,
+      "timed3": 5.370004960000016,
+      "ignoreReports": 8.155520000000008
+    },
+    "timingGap": 1.1055177123999922,
+    "twoGap": 0.06837211239999963,
+    "threeGap": 0.005890672400001407,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 8.155519999999854,
+      "ignoreTiming": 8.155519999999854,
+      "timed2": 8.155519999999854,
+      "timed3": 8.155519999999854,
+      "ignoreReports": 8.155519999999854
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 5.1262958399999325,
+      "ignoreTiming": 8.155519999999937,
+      "timed2": 5.233311999999963,
+      "timed3": 5.1262958399999325,
+      "ignoreReports": 8.155519999999937
+    },
+    "timingGap": 3.0292241600000045,
+    "twoGap": 0.10701616000003078,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.58590415999996,
+      "ignoreTiming": 8.155519999999962,
+      "timed2": 4.631103999999986,
+      "timed3": 4.58590415999996,
+      "ignoreReports": 8.155519999999962
+    },
+    "timingGap": 3.5696158400000018,
+    "twoGap": 0.04519984000002619,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.592744960000005,
+      "ignoreTiming": 8.15552000000001,
+      "timed2": 5.631104000000014,
+      "timed3": 5.592744960000005,
+      "ignoreReports": 8.15552000000001
+    },
+    "timingGap": 2.5627750400000044,
+    "twoGap": 0.03835904000000845,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.8884929535999575,
+      "ignoreTiming": 8.155519999999976,
+      "timed2": 5.974809599999952,
+      "timed3": 5.889879039999968,
+      "ignoreReports": 8.155519999999976
+    },
+    "timingGap": 2.2670270464000186,
+    "twoGap": 0.08631664639999492,
+    "threeGap": 0.0013860864000108108,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 3.4799999999999978,
+      "ignoreTiming": 3.4799999999999978,
+      "timed2": 3.4799999999999978,
+      "timed3": 3.4799999999999978,
+      "ignoreReports": 9.000320000000006
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 2.500063999999999,
+      "ignoreTiming": 3.868256000000001,
+      "timed2": 2.500063999999999,
+      "timed3": 2.500063999999999,
+      "ignoreReports": 9.000320000000023
+    },
+    "timingGap": 1.3681920000000019,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 2.8999360000000016,
+      "ignoreTiming": 4.867744000000005,
+      "timed2": 2.8999360000000016,
+      "timed3": 2.8999360000000016,
+      "ignoreReports": 9.000319999999988
+    },
+    "timingGap": 1.9678080000000038,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 4.360140800000005,
+      "ignoreTiming": 5.152204800000004,
+      "timed2": 4.360140800000005,
+      "timed3": 4.360140800000005,
+      "ignoreReports": 9.00032
+    },
+    "timingGap": 0.792063999999999,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.079859200000028,
+      "ignoreTiming": 5.9517952000000305,
+      "timed2": 5.079859200000028,
+      "timed3": 5.079859200000028,
+      "ignoreReports": 9.000319999999997
+    },
+    "timingGap": 0.8719360000000025,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 5.849999999999986,
+      "ignoreTiming": 5.849999999999986,
+      "timed2": 5.849999999999986,
+      "timed3": 5.849999999999986,
+      "ignoreReports": 9.000319999999995
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 4.181192399999997,
+      "ignoreTiming": 5.860160000000019,
+      "timed2": 4.181192399999997,
+      "timed3": 4.181192399999997,
+      "ignoreReports": 9.000320000000004
+    },
+    "timingGap": 1.6789676000000222,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.410257599999987,
+      "ignoreTiming": 6.859839999999991,
+      "timed2": 4.410257599999987,
+      "timed3": 4.410257599999987,
+      "ignoreReports": 9.000320000000016
+    },
+    "timingGap": 2.449582400000004,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.40209099600001,
+      "ignoreTiming": 6.640128,
+      "timed2": 5.404112000000007,
+      "timed3": 5.402124800000009,
+      "ignoreReports": 9.000320000000006
+    },
+    "timingGap": 1.23803700399999,
+    "twoGap": 0.0020210039999968288,
+    "threeGap": 0.00003380399999919348,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 5.938791147600001,
+      "ignoreTiming": 7.439871999999997,
+      "timed2": 5.940902399999999,
+      "timed3": 5.938827360000001,
+      "ignoreReports": 9.000319999999997
+    },
+    "timingGap": 1.501080852399996,
+    "twoGap": 0.002111252399997987,
+    "threeGap": 0.0000362124000004016,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "risk": {
+      "exact": 9.00032,
+      "ignoreTiming": 9.00032,
+      "timed2": 9.00032,
+      "timed3": 9.00032,
+      "ignoreReports": 9.00032
+    },
+    "timingGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "risk": {
+      "exact": 5.199936000000094,
+      "ignoreTiming": 9.000319999999979,
+      "timed2": 5.199936000000094,
+      "timed3": 5.199936000000094,
+      "ignoreReports": 9.000319999999979
+    },
+    "timingGap": 3.8003839999998847,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "risk": {
+      "exact": 4.800063999999984,
+      "ignoreTiming": 9.000319999999947,
+      "timed2": 4.800063999999984,
+      "timed3": 4.800063999999984,
+      "ignoreReports": 9.000319999999947
+    },
+    "timingGap": 4.200255999999963,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "risk": {
+      "exact": 5.800063999999973,
+      "ignoreTiming": 9.000320000000013,
+      "timed2": 5.800063999999973,
+      "timed3": 5.800063999999973,
+      "ignoreReports": 9.000320000000013
+    },
+    "timingGap": 3.2002560000000395,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "risk": {
+      "exact": 6.039936000000016,
+      "ignoreTiming": 9.000319999999956,
+      "timed2": 6.039936000000016,
+      "timed3": 6.039936000000016,
+      "ignoreReports": 9.000319999999956
+    },
+    "timingGap": 2.96038399999994,
+    "twoGap": 0,
+    "threeGap": 0,
+    "detectedHistories": 1023,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  }
+]

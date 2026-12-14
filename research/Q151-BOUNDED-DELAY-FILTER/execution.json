@@ -1,0 +1,19 @@
+{
+  "experiment": "Q151-E01",
+  "scheduledUTC": "2026-12-14T00:10:07Z",
+  "parent": "9aa7c5fd72972f71811e596adb53658b3893d841",
+  "observedMain": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "b2ed0b70a797e074d7ea73c5de3cd953bdd86bf8",
+    "research/Q150-TIMESTAMPED-OBSERVATION/REPORT.md": "d37ffe56d7590624d9fc8b0bdfe1c4c1717a4334",
+    "research/Q150-TIMESTAMPED-OBSERVATION/results.json": "0f064af9ad46ae3f51ce21dbc1034a734722de8d",
+    "research/Q150-TIMESTAMPED-OBSERVATION/summary.json": "ca9df8de9ff06d22781b95e3055de39f9fba70ad",
+    "research/Q150-TIMESTAMPED-OBSERVATION/study.mjs": "1668e8d0c16194ea4d7131d6fe26f7a0a11567a4",
+    "research/Q150-TIMESTAMPED-OBSERVATION/execution.json": "f7b77f6c93a424a4c0cb00d0c1f45032451367f7"
+  },
+  "actual": "Hosted V8 twice: new Function('x',code+'\\nreturn run(x)') with Q150 results",
+  "errors": [],
+  "nodeExecuted": false,
+  "training": 0,
+  "formal": 0
+}

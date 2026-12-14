@@ -1,0 +1,20 @@
+{
+  "fixtures": 216,
+  "delayCost": {
+    "max": 0.981,
+    "at1": 0,
+    "ties": 164
+  },
+  "rollingGap": {
+    "max": 0.208,
+    "at1": 0,
+    "ties": 211
+  },
+  "remainingFeedbackValue": {
+    "max": 1.024,
+    "at1": 1,
+    "ties": 174
+  },
+  "training": 0,
+  "formal": 0
+}

@@ -1,0 +1,64 @@
+{
+  "head": "79606c2645162a05b360dffd393758df6355f685",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "utc": "2026-12-13T14:15:22.665Z",
+  "inputs": [
+    {
+      "path": "research/PHASE2_STATE.md",
+      "blob": "16b64b0257ca37f00943f0ba4dfab7035832f7a8"
+    },
+    {
+      "path": "research/Q139-BACKLOG-CUMULATIVE-RISK/study.mjs",
+      "blob": "044b43e98863d1a9d09b293a98efa121096c76df"
+    },
+    {
+      "path": "research/Q139-BACKLOG-CUMULATIVE-RISK/REPORT.md",
+      "blob": "c168fb7e74298219f5bc8077a62601c32aa13798"
+    },
+    {
+      "path": "research/Q139-BACKLOG-CUMULATIVE-RISK/results.json",
+      "blob": "6cee7b2805be915174d7ffddbe4cf65c7a3cccc8"
+    },
+    {
+      "path": "research/Q139-BACKLOG-CUMULATIVE-RISK/summary.json",
+      "blob": "d220e290d8f248ecd8a5598c6d5301701e2edd81"
+    },
+    {
+      "path": "research/Q139-BACKLOG-CUMULATIVE-RISK/execution.json",
+      "blob": "91ddc5b2c170f73e8b4765b8a25b1fda78c6d83b"
+    },
+    {
+      "path": "research/Q140-DEADLINE-BACKLOG/study.mjs",
+      "blob": "41ce6448d154e6ac7f1dbe01c2cddc40017c4608"
+    },
+    {
+      "path": "research/Q140-DEADLINE-BACKLOG/REPORT.md",
+      "blob": "f5d55a28459a81377916b83453e90fade358ffe6"
+    },
+    {
+      "path": "research/Q140-DEADLINE-BACKLOG/results.json",
+      "blob": "a42df6245bea0aded208353dafd062ee238e6a81"
+    },
+    {
+      "path": "research/Q140-DEADLINE-BACKLOG/summary.json",
+      "blob": "0c882d16b05c61ba06dafa381f72f6fcdbfc259f"
+    },
+    {
+      "path": "research/Q140-DEADLINE-BACKLOG/execution.json",
+      "blob": "925211f3530f2ac2915cba94cbc0dd79637e5f2b"
+    }
+  ],
+  "actual": "Hosted V8 audit twice identical; re-ran inspected Q140 kernel with a distinct burst output key and recovered all 96 omitted input values, all other raw fields exactly unchanged",
+  "portable": "node research/Q141-BACKLOG-FIXTURE-AUDIT/audit.mjs /tmp/q141.json",
+  "portableExecuted": false,
+  "errors": [
+    {
+      "error": "one-tick deadline closed form",
+      "cause": "Q140 result literal reused key b for both burst parameter and baseline arrays",
+      "resolution": "preserve original archive; add index-keyed manifest; confirm with unmodified numerical kernel and unique output key"
+    }
+  ],
+  "training": 0,
+  "formal": 0,
+  "status": "complete"
+}

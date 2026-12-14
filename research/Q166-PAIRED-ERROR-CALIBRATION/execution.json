@@ -1,0 +1,19 @@
+{
+  "id": "Q166-E01",
+  "scheduledUTC": "2026-12-14T15:10:07Z",
+  "parent": "4a1ffcd1b5ddce17ea0723ddb74f058763675984",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "42f0a626711631953c1890a16112950204ee8757",
+    "research/Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/REPORT.md": "9dc753cc66cbc79bb478fcdfb5069b85f7cd60ce",
+    "research/Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/study.mjs": "9ad0fd17b2f32902547d6ffdb3331899fb52efef",
+    "research/Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/summary.json": "d09d49d1990b85ab596f9397f0c95c0c4974b874",
+    "research/Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/execution.json": "37b6961ad6aabe7b0e34e53555dc51b9d8f00727",
+    "research/Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/results.json": "aa190ed5fdf3f03a3cee0e5fd733c1299f09107e"
+  },
+  "actual": "Hosted V8 twice, exact BigInt multinomial enumeration, identical serialized output",
+  "nodeExecuted": false,
+  "errors": [],
+  "formal": 0,
+  "training": 0
+}

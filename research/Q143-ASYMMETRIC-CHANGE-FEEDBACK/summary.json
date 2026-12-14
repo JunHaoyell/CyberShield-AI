@@ -1,0 +1,61 @@
+{
+  "total": 224,
+  "asym": 128,
+  "sym": 96,
+  "results": {
+    "gapGreedy": {
+      "max": 0.22906249999999417,
+      "at1": 0
+    },
+    "gapShort": {
+      "max": 0.2228124999999963,
+      "at1": 0
+    },
+    "gapTail": {
+      "max": 0.2228124999999963,
+      "at1": 0
+    },
+    "gapTwo": {
+      "max": 0,
+      "at1": 0
+    },
+    "gapAll": {
+      "max": 0,
+      "at1": 0
+    }
+  },
+  "bestJoint": {
+    "h": 0,
+    "g": 0.15,
+    "noise": [
+      0,
+      0.5
+    ],
+    "pen": 0,
+    "w": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "risk": {
+      "calendar": 7.000000000000002,
+      "greedy": 7.000000000000002,
+      "short": 7.000000000000002,
+      "tail": 7.000000000000002,
+      "two": 7.000000000000002,
+      "exact": 7.000000000000002
+    },
+    "gapGreedy": 0,
+    "gapShort": 0,
+    "gapTail": 0,
+    "gapTwo": 0,
+    "gapAll": 0,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  "violations": 0,
+  "training": 0,
+  "formal": 0
+}

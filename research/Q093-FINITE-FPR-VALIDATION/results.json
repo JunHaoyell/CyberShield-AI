@@ -1,0 +1,6722 @@
+[
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.8185668046884278
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.6057704364907283
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.3660323412732295
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.1326195558947532
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.016870319358849646
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.9636628392835767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.8286386738857441
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.5603514257242892
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.1991381134154641
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.016453132088660175
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0.002,
+    "pass": 0.9992422474341417
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0.005,
+    "pass": 0.9813186606051071
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0.01,
+    "pass": 0.858034034444744
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0.02,
+    "pass": 0.4314949731615045
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 3,
+    "f": 0.04,
+    "pass": 0.039529337897988626
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0.002,
+    "pass": 0.9999968950159008
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0.005,
+    "pass": 0.9991132777730838
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0.01,
+    "pass": 0.9672490535972212
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0.02,
+    "pass": 0.6063082456422734
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 6,
+    "f": 0.04,
+    "pass": 0.04277229410575616
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0.002,
+    "pass": 0.9999999999997587
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0.005,
+    "pass": 0.9999998914445575
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0.01,
+    "pass": 0.9995300283140881
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0.02,
+    "pass": 0.8466161056626195
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 15,
+    "f": 0.04,
+    "pass": 0.03179203612741285
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0.002,
+    "pass": 0.9999999999999994
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0.005,
+    "pass": 0.9999999999999792
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0.01,
+    "pass": 0.9999997940011145
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0.02,
+    "pass": 0.9793034813267635
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 29,
+    "f": 0.04,
+    "pass": 0.040187883927230564
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.8185668046884278
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.6057704364907283
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.3660323412732295
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.1326195558947532
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.016870319358849646
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.9636628392835767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.8286386738857441
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.5603514257242892
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.1991381134154641
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.016453132088660175
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0.002,
+    "pass": 0.9921594693866651
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0.005,
+    "pass": 0.9201605680470226
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0.01,
+    "pass": 0.676678694535657
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0.02,
+    "pass": 0.23514813577270638
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 2,
+    "f": 0.04,
+    "pass": 0.012489138194642072
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0.002,
+    "pass": 0.9999626887632207
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0.005,
+    "pass": 0.9956669851350403
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0.01,
+    "pass": 0.9170964367157394
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0.02,
+    "pass": 0.4440552908015831
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 5,
+    "f": 0.04,
+    "pass": 0.0185815710992784
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0.002,
+    "pass": 0.9999999999575897
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0.005,
+    "pass": 0.9999969054266121
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0.01,
+    "pass": 0.9965513801998916
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0.02,
+    "pass": 0.6826110278352535
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 13,
+    "f": 0.04,
+    "pass": 0.009573645578738247
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0.002,
+    "pass": 0.9999999999999994
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0.005,
+    "pass": 0.9999999999753947
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0.01,
+    "pass": 0.9999844133494702
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0.02,
+    "pass": 0.890066889825717
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 25,
+    "f": 0.04,
+    "pass": 0.0066673489043427014
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.8185668046884278
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.6057704364907283
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.3660323412732295
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.1326195558947532
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.016870319358849646
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.9386093747549862
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.7357596526067376
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.40464568467202644
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.08937548377193204
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.0026563383025160537
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0.002,
+    "pass": 0.9966892561500358
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0.005,
+    "pass": 0.9348298164213129
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0.01,
+    "pass": 0.6472337746425401
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0.02,
+    "pass": 0.14851038151125867
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 3,
+    "f": 0.04,
+    "pass": 0.0019860480692733174
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0.002,
+    "pass": 0.9999999421560516
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0.005,
+    "pass": 0.9997216244904553
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0.01,
+    "pass": 0.9582068417052562
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0.02,
+    "pass": 0.3451078555562229
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 10,
+    "f": 0.04,
+    "pass": 0.0009101455024072853
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0.002,
+    "pass": 0.9999999999999943
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0.005,
+    "pass": 0.9999999283200501
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0.01,
+    "pass": 0.9985035184522904
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0.02,
+    "pass": 0.5590956057638894
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 20,
+    "f": 0.04,
+    "pass": 0.0002968949598143336
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.6700516137378227
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.36695782172616737
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.13397967485796192
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.017587946605721567
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.00028460767526957716
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.878230710898841
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.5574060689474014
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.1976496639842733
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.0166131526145928
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.00006481920204599683
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.002,
+    "pass": 0.9997548408343945
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.005,
+    "pass": 0.9668699000276186
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.01,
+    "pass": 0.6063041344505082
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.02,
+    "pass": 0.04429524540043443
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.04,
+    "pass": 0.000009907573847364933
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.002,
+    "pass": 0.9999998039686178
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.005,
+    "pass": 0.9980407882674983
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.01,
+    "pass": 0.7925116019097246
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.02,
+    "pass": 0.03760481039718496
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.04,
+    "pass": 1.391383074772739e-7
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0.002,
+    "pass": 0.9921594693866651
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0.005,
+    "pass": 0.9201605680470226
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0.01,
+    "pass": 0.676678694535657
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0.02,
+    "pass": 0.23514813577270638
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 200,
+    "k": 2,
+    "f": 0.04,
+    "pass": 0.012489138194642072
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0.002,
+    "pass": 0.9996155242868672
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0.005,
+    "pass": 0.9817182617119083
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0.01,
+    "pass": 0.816111167469637
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0.02,
+    "pass": 0.2823523459773021
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 300,
+    "k": 4,
+    "f": 0.04,
+    "pass": 0.006773218174082475
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0.002,
+    "pass": 0.9999999999575897
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0.005,
+    "pass": 0.9999969054266121
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0.01,
+    "pass": 0.9965513801998916
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0.02,
+    "pass": 0.6826110278352535
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 600,
+    "k": 13,
+    "f": 0.04,
+    "pass": 0.009573645578738247
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0.002,
+    "pass": 0.9999999999999994
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0.005,
+    "pass": 0.9999999999955747
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0.01,
+    "pass": 0.999994429469894
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0.02,
+    "pass": 0.9241859933152191
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.04,
+    "n": 1000,
+    "k": 26,
+    "f": 0.04,
+    "pass": 0.011010058161516264
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.9386093747549862
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.7357596526067376
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.40464568467202644
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.08937548377193204
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 200,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.0026563383025160537
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0.002,
+    "pass": 0.9966892561500358
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0.005,
+    "pass": 0.9348298164213129
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0.01,
+    "pass": 0.6472337746425401
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0.02,
+    "pass": 0.14851038151125867
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 300,
+    "k": 3,
+    "f": 0.04,
+    "pass": 0.0019860480692733174
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0.002,
+    "pass": 0.9999999943574579
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0.005,
+    "pass": 0.9999329383780143
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0.01,
+    "pass": 0.9804703217609742
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0.02,
+    "pass": 0.460440425134698
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 600,
+    "k": 11,
+    "f": 0.04,
+    "pass": 0.002165827297339175
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0.002,
+    "pass": 0.9999999999999994
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0.005,
+    "pass": 0.999999996654012
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0.01,
+    "pass": 0.9997278436518267
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0.02,
+    "pass": 0.7221746335410141
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.035,
+    "n": 1000,
+    "k": 22,
+    "f": 0.04,
+    "pass": 0.0011720819724966762
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.6700516137378227
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.36695782172616737
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.13397967485796192
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.017587946605721567
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 200,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.00028460767526957716
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0.002,
+    "pass": 0.9770231578297817
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0.005,
+    "pass": 0.8091624681003904
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0.01,
+    "pass": 0.42206391753974426
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0.02,
+    "pass": 0.06018369789057006
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 300,
+    "k": 2,
+    "f": 0.04,
+    "pass": 0.00043867995458752944
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0.002,
+    "pass": 0.9999953560091236
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0.005,
+    "pass": 0.9962977147030917
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0.01,
+    "pass": 0.8482775808051723
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0.02,
+    "pass": 0.15238779000222152
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 600,
+    "k": 8,
+    "f": 0.04,
+    "pass": 0.00012011282323857482
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0.002,
+    "pass": 0.9999999999994351
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0.005,
+    "pass": 0.9999987240130045
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0.01,
+    "pass": 0.9930950052324188
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0.02,
+    "pass": 0.37971294226892965
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.03,
+    "n": 1000,
+    "k": 18,
+    "f": 0.04,
+    "pass": 0.00006203596171659298
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.5484820084336942
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.22229219984074727
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.049040894071285854
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.0023325056679514245
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.0000048014223737775416
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.002,
+    "pass": 0.9923270048022945
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.005,
+    "pass": 0.8156852563290519
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.01,
+    "pass": 0.28371124034584216
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.02,
+    "pass": 0.007181221123099716
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.04,
+    "pass": 4.3900888678423884e-7
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.002,
+    "pass": 0.9999919931552671
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.005,
+    "pass": 0.9865309906710683
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.01,
+    "pass": 0.5830408033010979
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.02,
+    "pass": 0.010236548159763466
+  },
+  {
+    "fee": 0.5,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.04,
+    "pass": 1.0140647178418747e-8
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.7420798716088036
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.47384797730822725
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.22368867397864767
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.049281654330089596
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.002282515434264995
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.6700516137378227
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.36695782172616737
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.13397967485796192
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.017587946605721567
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.00028460767526957716
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.878230710898841
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.5574060689474014
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.1976496639842733
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.0166131526145928
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 1,
+    "f": 0.04,
+    "pass": 0.00006481920204599683
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.002,
+    "pass": 0.9997548408343945
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.005,
+    "pass": 0.9668699000276186
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.01,
+    "pass": 0.6063041344505082
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.02,
+    "pass": 0.04429524540043443
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 6,
+    "f": 0.04,
+    "pass": 0.000009907573847364933
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.002,
+    "pass": 0.9999998039686178
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.005,
+    "pass": 0.9980407882674983
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.01,
+    "pass": 0.7925116019097246
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.02,
+    "pass": 0.03760481039718496
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 12,
+    "f": 0.04,
+    "pass": 1.391383074772739e-7
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.6700516137378227
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.36695782172616737
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.13397967485796192
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.017587946605721567
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.00028460767526957716
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.5484820084336942
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.22229219984074727
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.049040894071285854
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.0023325056679514245
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.0000048014223737775416
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0.002,
+    "pass": 0.9663873055745706
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0.005,
+    "pass": 0.6472323578806589
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0.01,
+    "pass": 0.14986125551058643
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0.02,
+    "pass": 0.0021357300564906405
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 3,
+    "f": 0.04,
+    "pass": 6.752737603864045e-8
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0.002,
+    "pass": 0.9997676734050399
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0.005,
+    "pass": 0.9323970257945646
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0.01,
+    "pass": 0.3316872631991637
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0.02,
+    "pass": 0.0019336859643194503
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 8,
+    "f": 0.04,
+    "pass": 5.037648831947758e-10
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.5484820084336942
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.22229219984074727
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.049040894071285854
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.0023325056679514245
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.0000048014223737775416
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0.002,
+    "pass": 0.6625549747884356
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0.005,
+    "pass": 0.19840022043176353
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0.01,
+    "pass": 0.0169808231780449
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0.02,
+    "pass": 0.00007205996258113396
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 1,
+    "f": 0.04,
+    "pass": 5.993950770967007e-10
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0.002,
+    "pass": 0.9475276102074771
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0.005,
+    "pass": 0.44005340580644015
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0.01,
+    "pass": 0.028686399999004696
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0.02,
+    "pass": 0.000014854420906811568
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 4,
+    "f": 0.04,
+    "pass": 2.57259128946027e-13
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 1,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.5484820084336942
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.22229219984074727
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.049040894071285854
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.0023325056679514245
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 300,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.0000048014223737775416
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.002,
+    "pass": 0.9923270048022945
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.005,
+    "pass": 0.8156852563290519
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.01,
+    "pass": 0.28371124034584216
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.02,
+    "pass": 0.007181221123099716
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 600,
+    "k": 4,
+    "f": 0.04,
+    "pass": 4.3900888678423884e-7
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.002,
+    "pass": 0.9999919931552671
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.005,
+    "pass": 0.9865309906710683
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.01,
+    "pass": 0.5830408033010979
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.02,
+    "pass": 0.010236548159763466
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0,
+    "threshold": 0.02,
+    "n": 1000,
+    "k": 10,
+    "f": 0.04,
+    "pass": 1.0140647178418747e-8
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.5484820084336942
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.22229219984074727
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.049040894071285854
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.0023325056679514245
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 300,
+    "k": 0,
+    "f": 0.04,
+    "pass": 0.0000048014223737775416
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0.002,
+    "pass": 0.8796609409874065
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0.005,
+    "pass": 0.4226284932828016
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0.01,
+    "pass": 0.06107634094649722
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0.02,
+    "pass": 0.00047925392741965395
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 600,
+    "k": 2,
+    "f": 0.04,
+    "pass": 7.791655717740206e-9
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0.002,
+    "pass": 0.995514221240408
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0.005,
+    "pass": 0.7625507025764672
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0.01,
+    "pass": 0.1288766261698882
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0.02,
+    "pass": 0.0002303657769041493
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.005,
+    "threshold": 0.015,
+    "n": 1000,
+    "k": 6,
+    "f": 0.04,
+    "pass": 1.5561343215068522e-11
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 300,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0.002,
+    "pass": 0.300832513575459
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0.005,
+    "pass": 0.049413822110038724
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0.01,
+    "pass": 0.00240500929131108
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0.02,
+    "pass": 0.000005440582691025522
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 600,
+    "k": 0,
+    "f": 0.04,
+    "pass": 2.3053656811411562e-11
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0,
+    "pass": 1
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0.002,
+    "pass": 0.8573042389046863
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0.005,
+    "pass": 0.2643224034591363
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0.01,
+    "pass": 0.01007265477201437
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0.02,
+    "pass": 0.0000027631676295533995
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.01,
+    "threshold": 0.01,
+    "n": 1000,
+    "k": 3,
+    "f": 0.04,
+    "pass": 2.414531018706081e-14
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 64,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 100,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 149,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 200,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 300,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 600,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.002,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.005,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.01,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.02,
+    "pass": 0
+  },
+  {
+    "fee": 1,
+    "endpoints": 4,
+    "drift": 0.02,
+    "threshold": 0,
+    "n": 1000,
+    "k": -1,
+    "f": 0.04,
+    "pass": 0
+  }
+]

@@ -1,0 +1,2162 @@
+[
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.0249716999999934,
+    "duplicateTimingRisk": 2.0249716999999934,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 9.43689570931383e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 1.8956615023338748,
+    "duplicateTimingRisk": 1.9283535788785002,
+    "duplicateTimingGap": 0.03269207654462547,
+    "strictlyWorseDecisions": 78
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 1.4871849253947511,
+    "duplicateTimingRisk": 1.5143233174056256,
+    "duplicateTimingGap": 0.027138392010874535,
+    "strictlyWorseDecisions": 63
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 9.43689570931383e-16,
+    "maxHistoryMassError": 4.163336342344337e-17,
+    "risk": 2.565778870935038,
+    "duplicateTimingRisk": 2.5973288477619176,
+    "duplicateTimingGap": 0.03154997682687943,
+    "strictlyWorseDecisions": 49
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 1.9929811981122552,
+    "duplicateTimingRisk": 2.0107094028646384,
+    "duplicateTimingGap": 0.017728204752383236,
+    "strictlyWorseDecisions": 42
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.173954687499993,
+    "duplicateTimingRisk": 4.173954687499993,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.881784197001252e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.905058501990823,
+    "duplicateTimingRisk": 3.1471994941676784,
+    "duplicateTimingGap": 0.24214099217685536,
+    "strictlyWorseDecisions": 176
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 5.551115123125783e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.676084602622655,
+    "duplicateTimingRisk": 2.8596806760120126,
+    "duplicateTimingGap": 0.1835960733893578,
+    "strictlyWorseDecisions": 142
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.8062134248499966,
+    "duplicateTimingRisk": 4.1662872912249975,
+    "duplicateTimingGap": 0.36007386637500094,
+    "strictlyWorseDecisions": 148
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 5.551115123125783e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.2420113475000036,
+    "duplicateTimingRisk": 3.351633407750004,
+    "duplicateTimingGap": 0.10962206025000043,
+    "strictlyWorseDecisions": 112
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 6.723920000000034,
+    "duplicateTimingRisk": 6.723920000000034,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 5.551115123125783e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 3.6660603717999978,
+    "duplicateTimingRisk": 4.196780912299994,
+    "duplicateTimingGap": 0.5307205404999964,
+    "strictlyWorseDecisions": 188
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.048581622699995,
+    "duplicateTimingRisk": 4.186015821799992,
+    "duplicateTimingGap": 0.13743419909999677,
+    "strictlyWorseDecisions": 64
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.827120307200011,
+    "duplicateTimingRisk": 5.336821119999997,
+    "duplicateTimingGap": 0.509700812799986,
+    "strictlyWorseDecisions": 216
+  },
+  {
+    "p": 0.3,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.566825497599993,
+    "duplicateTimingRisk": 4.735135667199995,
+    "duplicateTimingGap": 0.16831016960000245,
+    "strictlyWorseDecisions": 200
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 2.8400000000000007,
+    "duplicateTimingRisk": 2.8400000000000007,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.0603782239000066,
+    "duplicateTimingRisk": 3.060765852000007,
+    "duplicateTimingGap": 0.00038762810000037007,
+    "strictlyWorseDecisions": 9
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.327731515927499,
+    "duplicateTimingRisk": 2.327846747999999,
+    "duplicateTimingGap": 0.00011523207249997114,
+    "strictlyWorseDecisions": 6
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.271399102971902,
+    "duplicateTimingRisk": 4.2910138324992,
+    "duplicateTimingGap": 0.019614729527297925,
+    "strictlyWorseDecisions": 57
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.40455036078899,
+    "duplicateTimingRisk": 3.4290242530918382,
+    "duplicateTimingGap": 0.02447389230284802,
+    "strictlyWorseDecisions": 51
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.450000000000006,
+    "duplicateTimingRisk": 5.450000000000006,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 8.326672684688674e-17,
+    "risk": 4.007557188981252,
+    "duplicateTimingRisk": 4.030185674065627,
+    "duplicateTimingGap": 0.02262848508437454,
+    "strictlyWorseDecisions": 20
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.7755575615628914e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.6496047482390632,
+    "duplicateTimingRisk": 3.654480162840625,
+    "duplicateTimingGap": 0.004875414601561712,
+    "strictlyWorseDecisions": 17
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.364114287600002,
+    "duplicateTimingRisk": 5.421311753600003,
+    "duplicateTimingGap": 0.05719746600000075,
+    "strictlyWorseDecisions": 63
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.601813406000001,
+    "duplicateTimingRisk": 4.621802860000001,
+    "duplicateTimingGap": 0.019989454000000073,
+    "strictlyWorseDecisions": 55
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 8.155519999999896,
+    "duplicateTimingRisk": 8.155519999999896,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.585904159999995,
+    "duplicateTimingRisk": 5.074854399999988,
+    "duplicateTimingGap": 0.4889502399999932,
+    "strictlyWorseDecisions": 172
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.1262958399999725,
+    "duplicateTimingRisk": 5.245145599999971,
+    "duplicateTimingGap": 0.11884975999999892,
+    "strictlyWorseDecisions": 168
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.888492953599959,
+    "duplicateTimingRisk": 5.929053183999946,
+    "duplicateTimingGap": 0.04056023039998635,
+    "strictlyWorseDecisions": 72
+  },
+  {
+    "p": 0.3,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.5927449599999965,
+    "duplicateTimingRisk": 5.779506176000004,
+    "duplicateTimingGap": 0.18676121600000783,
+    "strictlyWorseDecisions": 80
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 3.4800000000000018,
+    "duplicateTimingRisk": 3.4800000000000018,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 2.899935999999999,
+    "duplicateTimingRisk": 2.899935999999999,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.5000639999999996,
+    "duplicateTimingRisk": 2.5000639999999996,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.07985920000001,
+    "duplicateTimingRisk": 5.07985920000001,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.360140799999996,
+    "duplicateTimingRisk": 4.360140799999996,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.849999999999989,
+    "duplicateTimingRisk": 5.849999999999989,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 8.326672684688674e-17,
+    "risk": 4.410257599999997,
+    "duplicateTimingRisk": 4.410257599999997,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.181192400000007,
+    "duplicateTimingRisk": 4.181192400000007,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.9387911475999955,
+    "duplicateTimingRisk": 5.950577625599995,
+    "duplicateTimingGap": 0.011786477999999434,
+    "strictlyWorseDecisions": 81
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.402090995999997,
+    "duplicateTimingRisk": 5.412176515999996,
+    "duplicateTimingGap": 0.010085519999998738,
+    "strictlyWorseDecisions": 84
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 9.000319999999995,
+    "duplicateTimingRisk": 9.000319999999995,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.800063999999989,
+    "duplicateTimingRisk": 4.800063999999989,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.199936000000025,
+    "duplicateTimingRisk": 5.199936000000025,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 6.039935999999982,
+    "duplicateTimingRisk": 6.039935999999982,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.3,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.800063999999991,
+    "duplicateTimingRisk": 5.800063999999991,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.326672684688674e-16,
+    "maxHistoryMassError": 6.938893903907228e-17,
+    "risk": 2.25122259999999,
+    "duplicateTimingRisk": 2.25122259999999,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.2490009027033011e-15,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 1.6986608321806262,
+    "duplicateTimingRisk": 1.7389775717947502,
+    "duplicateTimingGap": 0.040316739614123964,
+    "strictlyWorseDecisions": 72
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 1.698660832180626,
+    "duplicateTimingRisk": 1.7389775717947498,
+    "duplicateTimingGap": 0.04031673961412374,
+    "strictlyWorseDecisions": 72
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 1.3877787807814457e-16,
+    "risk": 2.386067890741761,
+    "duplicateTimingRisk": 2.422814342031363,
+    "duplicateTimingGap": 0.03674645128960208,
+    "strictlyWorseDecisions": 50
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 2.3860678907417596,
+    "duplicateTimingRisk": 2.422814342031359,
+    "duplicateTimingGap": 0.03674645128959941,
+    "strictlyWorseDecisions": 50
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 5.551115123125783e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.637420312500012,
+    "duplicateTimingRisk": 4.637420312500012,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.881784197001252e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 3.0460781209104018,
+    "duplicateTimingRisk": 3.1920720076967783,
+    "duplicateTimingGap": 0.1459938867863766,
+    "strictlyWorseDecisions": 148
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 4.440892098500626e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 3.046078120910399,
+    "duplicateTimingRisk": 3.192072007696775,
+    "duplicateTimingGap": 0.1459938867863757,
+    "strictlyWorseDecisions": 148
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.90183685787501,
+    "duplicateTimingRisk": 4.053392008750013,
+    "duplicateTimingGap": 0.15155515087500282,
+    "strictlyWorseDecisions": 134
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.90183685787501,
+    "duplicateTimingRisk": 4.053392008750009,
+    "duplicateTimingGap": 0.15155515087499927,
+    "strictlyWorseDecisions": 134
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 0,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 10,
+    "duplicateTimingRisk": 10,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 4.996003610813204e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.021716599999985,
+    "duplicateTimingRisk": 4.398975344999989,
+    "duplicateTimingGap": 0.37725874500000334,
+    "strictlyWorseDecisions": 160
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.021716599999985,
+    "duplicateTimingRisk": 4.398975344999989,
+    "duplicateTimingGap": 0.37725874500000334,
+    "strictlyWorseDecisions": 160
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.09057407999999,
+    "duplicateTimingRisk": 5.559494912000009,
+    "duplicateTimingGap": 0.4689208320000189,
+    "strictlyWorseDecisions": 212
+  },
+  {
+    "p": 0.5,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 4.440892098500626e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.09057407999999,
+    "duplicateTimingRisk": 5.559494912000009,
+    "duplicateTimingGap": 0.4689208320000189,
+    "strictlyWorseDecisions": 212
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.7755575615628914e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 3.04,
+    "duplicateTimingRisk": 3.04,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 2.6945202854234984,
+    "duplicateTimingRisk": 2.6947262999999984,
+    "duplicateTimingGap": 0.0002060145764999355,
+    "strictlyWorseDecisions": 6
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.6945202854235006,
+    "duplicateTimingRisk": 2.6947263,
+    "duplicateTimingGap": 0.0002060145764994914,
+    "strictlyWorseDecisions": 6
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.947140337704954,
+    "duplicateTimingRisk": 3.9882191630335955,
+    "duplicateTimingGap": 0.0410788253286416,
+    "strictlyWorseDecisions": 54
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.947140337704954,
+    "duplicateTimingRisk": 3.9882191630335946,
+    "duplicateTimingGap": 0.04107882532864071,
+    "strictlyWorseDecisions": 54
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.6499999999999595,
+    "duplicateTimingRisk": 5.6499999999999595,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 3.979811958124996,
+    "duplicateTimingRisk": 3.9906713553867164,
+    "duplicateTimingGap": 0.01085939726172036,
+    "strictlyWorseDecisions": 17
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 3.979811958124997,
+    "duplicateTimingRisk": 3.9906713553867155,
+    "duplicateTimingGap": 0.010859397261718584,
+    "strictlyWorseDecisions": 17
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.210976270000003,
+    "duplicateTimingRisk": 5.277839222000002,
+    "duplicateTimingGap": 0.06686295199999837,
+    "strictlyWorseDecisions": 71
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.210976269999996,
+    "duplicateTimingRisk": 5.277839221999997,
+    "duplicateTimingGap": 0.06686295200000103,
+    "strictlyWorseDecisions": 71
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 0,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 10,
+    "duplicateTimingRisk": 10,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.901300000000006,
+    "duplicateTimingRisk": 5.160000000000012,
+    "duplicateTimingGap": 0.2587000000000055,
+    "strictlyWorseDecisions": 172
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.901300000000006,
+    "duplicateTimingRisk": 5.160000000000012,
+    "duplicateTimingGap": 0.2587000000000055,
+    "strictlyWorseDecisions": 172
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.888640000000014,
+    "duplicateTimingRisk": 5.991367680000001,
+    "duplicateTimingGap": 0.10272767999998678,
+    "strictlyWorseDecisions": 64
+  },
+  {
+    "p": 0.5,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.888640000000014,
+    "duplicateTimingRisk": 5.991367680000001,
+    "duplicateTimingGap": 0.10272767999998678,
+    "strictlyWorseDecisions": 64
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 3.6800000000000104,
+    "duplicateTimingRisk": 3.6800000000000104,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.6999999999999993,
+    "duplicateTimingRisk": 2.6999999999999993,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 2.6999999999999993,
+    "duplicateTimingRisk": 2.6999999999999993,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.800000000000002,
+    "duplicateTimingRisk": 4.800000000000002,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.8000000000000025,
+    "duplicateTimingRisk": 4.8000000000000025,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 6.050000000000039,
+    "duplicateTimingRisk": 6.050000000000039,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.436000000000001,
+    "duplicateTimingRisk": 4.436000000000001,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.436000000000005,
+    "duplicateTimingRisk": 4.436000000000005,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.8772451899999965,
+    "duplicateTimingRisk": 5.893531721999997,
+    "duplicateTimingGap": 0.01628653200000052,
+    "strictlyWorseDecisions": 85
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.87724519,
+    "duplicateTimingRisk": 5.8935317220000005,
+    "duplicateTimingGap": 0.01628653200000052,
+    "strictlyWorseDecisions": 85
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 0,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 10,
+    "duplicateTimingRisk": 10,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.999999999999982,
+    "duplicateTimingRisk": 4.999999999999982,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.999999999999982,
+    "duplicateTimingRisk": 4.999999999999982,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 6.000000000000002,
+    "duplicateTimingRisk": 6.000000000000002,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.5,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 6.000000000000002,
+    "duplicateTimingRisk": 6.000000000000002,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.881784197001252e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.024971699999993,
+    "duplicateTimingRisk": 2.024971699999993,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 9.43689570931383e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 1.4871849253947516,
+    "duplicateTimingRisk": 1.5143233174056263,
+    "duplicateTimingGap": 0.027138392010874757,
+    "strictlyWorseDecisions": 63
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.771561172376096e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 1.895661502333875,
+    "duplicateTimingRisk": 1.9283535788784996,
+    "duplicateTimingGap": 0.03269207654462458,
+    "strictlyWorseDecisions": 78
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 7.216449660063518e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 1.9929811981122556,
+    "duplicateTimingRisk": 2.0107094028646393,
+    "duplicateTimingGap": 0.01772820475238368,
+    "strictlyWorseDecisions": 42
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.881784197001252e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 2.5657788709350404,
+    "duplicateTimingRisk": 2.597328847761921,
+    "duplicateTimingGap": 0.031549976826880766,
+    "strictlyWorseDecisions": 49
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 5.551115123125783e-16,
+    "maxHistoryMassError": 1.3877787807814457e-17,
+    "risk": 4.173954687500006,
+    "duplicateTimingRisk": 4.173954687500006,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.2212453270876722e-15,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.676084602622654,
+    "duplicateTimingRisk": 2.859680676012012,
+    "duplicateTimingGap": 0.18359607338935824,
+    "strictlyWorseDecisions": 142
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.9050585019908204,
+    "duplicateTimingRisk": 3.1471994941676757,
+    "duplicateTimingGap": 0.24214099217685536,
+    "strictlyWorseDecisions": 176
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 8.881784197001252e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.2420113475000023,
+    "duplicateTimingRisk": 3.3516334077500045,
+    "duplicateTimingGap": 0.1096220602500022,
+    "strictlyWorseDecisions": 112
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 9.992007221626409e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.8062134248499966,
+    "duplicateTimingRisk": 4.166287291224995,
+    "duplicateTimingGap": 0.3600738663749983,
+    "strictlyWorseDecisions": 148
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 6.723920000000034,
+    "duplicateTimingRisk": 6.723920000000034,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 6.661338147750939e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.048581622699995,
+    "duplicateTimingRisk": 4.186015821799992,
+    "duplicateTimingGap": 0.13743419909999677,
+    "strictlyWorseDecisions": 64
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 4.440892098500626e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.6660603717999978,
+    "duplicateTimingRisk": 4.196780912299994,
+    "duplicateTimingGap": 0.5307205404999964,
+    "strictlyWorseDecisions": 188
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.566825497599993,
+    "duplicateTimingRisk": 4.735135667199995,
+    "duplicateTimingGap": 0.16831016960000245,
+    "strictlyWorseDecisions": 200
+  },
+  {
+    "p": 0.7,
+    "f": 0.05,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.827120307200011,
+    "duplicateTimingRisk": 5.336821119999997,
+    "duplicateTimingGap": 0.509700812799986,
+    "strictlyWorseDecisions": 216
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.84,
+    "duplicateTimingRisk": 2.84,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.3277315159274963,
+    "duplicateTimingRisk": 2.3278467479999962,
+    "duplicateTimingGap": 0.00011523207249997114,
+    "strictlyWorseDecisions": 6
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.060378223900004,
+    "duplicateTimingRisk": 3.0607658520000043,
+    "duplicateTimingGap": 0.00038762810000037007,
+    "strictlyWorseDecisions": 9
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 3.404550360788986,
+    "duplicateTimingRisk": 3.4290242530918333,
+    "duplicateTimingGap": 0.024473892302847133,
+    "strictlyWorseDecisions": 51
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 4.271399102971905,
+    "duplicateTimingRisk": 4.2910138324992015,
+    "duplicateTimingGap": 0.01961472952729615,
+    "strictlyWorseDecisions": 57
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.450000000000004,
+    "duplicateTimingRisk": 5.450000000000004,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.6496047482390677,
+    "duplicateTimingRisk": 3.654480162840631,
+    "duplicateTimingGap": 0.004875414601563488,
+    "strictlyWorseDecisions": 17
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 8.326672684688674e-17,
+    "risk": 4.007557188981257,
+    "duplicateTimingRisk": 4.030185674065632,
+    "duplicateTimingGap": 0.022628485084375427,
+    "strictlyWorseDecisions": 20
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.601813405999992,
+    "duplicateTimingRisk": 4.621802859999991,
+    "duplicateTimingGap": 0.019989453999999185,
+    "strictlyWorseDecisions": 55
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 3.3306690738754696e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.364114287600008,
+    "duplicateTimingRisk": 5.421311753600008,
+    "duplicateTimingGap": 0.05719746600000075,
+    "strictlyWorseDecisions": 63
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 8.155519999999896,
+    "duplicateTimingRisk": 8.155519999999896,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.1262958399999725,
+    "duplicateTimingRisk": 5.245145599999971,
+    "duplicateTimingGap": 0.11884975999999892,
+    "strictlyWorseDecisions": 168
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.585904159999995,
+    "duplicateTimingRisk": 5.074854399999988,
+    "duplicateTimingGap": 0.4889502399999932,
+    "strictlyWorseDecisions": 172
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.6653345369377348e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.5927449599999965,
+    "duplicateTimingRisk": 5.779506176000004,
+    "duplicateTimingGap": 0.18676121600000783,
+    "strictlyWorseDecisions": 80
+  },
+  {
+    "p": 0.7,
+    "f": 0.2,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.888492953599959,
+    "duplicateTimingRisk": 5.929053183999946,
+    "duplicateTimingGap": 0.04056023039998635,
+    "strictlyWorseDecisions": 72
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 3.4799999999999978,
+    "duplicateTimingRisk": 3.4799999999999978,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 2.500064,
+    "duplicateTimingRisk": 2.500064,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 2.899935999999999,
+    "duplicateTimingRisk": 2.899935999999999,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 4.3601407999999955,
+    "duplicateTimingRisk": 4.3601407999999955,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.1,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.079859200000005,
+    "duplicateTimingRisk": 5.079859200000005,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 5.849999999999995,
+    "duplicateTimingRisk": 5.849999999999995,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.181192399999996,
+    "duplicateTimingRisk": 4.181192399999996,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 8.326672684688674e-17,
+    "risk": 4.410257599999999,
+    "duplicateTimingRisk": 4.410257599999999,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.402090996000003,
+    "duplicateTimingRisk": 5.412176516000001,
+    "duplicateTimingGap": 0.01008551999999785,
+    "strictlyWorseDecisions": 84
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.25,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.938791147600006,
+    "duplicateTimingRisk": 5.950577625600006,
+    "duplicateTimingGap": 0.011786477999999434,
+    "strictlyWorseDecisions": 81
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.25,
+      0.25
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 8.673617379884035e-19,
+    "risk": 9.000319999999995,
+    "duplicateTimingRisk": 9.000319999999995,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.15,
+      0.65
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 5.199936000000025,
+    "duplicateTimingRisk": 5.199936000000025,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.65,
+      0.15
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 5.551115123125783e-17,
+    "risk": 4.800063999999989,
+    "duplicateTimingRisk": 4.800063999999989,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.4,
+      0.8
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 1.1102230246251565e-16,
+    "maxHistoryMassError": 1.1102230246251565e-16,
+    "risk": 5.800063999999991,
+    "duplicateTimingRisk": 5.800063999999991,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  },
+  {
+    "p": 0.7,
+    "f": 0.4,
+    "e": 0.5,
+    "d": [
+      0.8,
+      0.4
+    ],
+    "histories": 1023,
+    "maxPosteriorError": 2.220446049250313e-16,
+    "maxHistoryMassError": 2.7755575615628914e-17,
+    "risk": 6.039935999999982,
+    "duplicateTimingRisk": 6.039935999999982,
+    "duplicateTimingGap": 0,
+    "strictlyWorseDecisions": 0
+  }
+]

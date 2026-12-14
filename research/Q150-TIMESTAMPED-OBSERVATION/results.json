@@ -1,0 +1,2810 @@
+[
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.6279727999999876,
+      "latest2": 1.9581599999999846,
+      "latest3": 1.654399999999992,
+      "arrival": 1.6279727999999876,
+      "calendar": 6.72392
+    },
+    "calendarGap": 5.095947200000012,
+    "arrivalGap": 0,
+    "twoGap": 0.330187199999997,
+    "threeGap": 0.026427200000004536,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 2.8152968000000045,
+      "latest2": 2.938400000000005,
+      "latest3": 2.8312000000000053,
+      "arrival": 2.948769600000002,
+      "calendar": 6.72392
+    },
+    "calendarGap": 3.908623199999995,
+    "arrivalGap": 0.13347279999999762,
+    "twoGap": 0.12310320000000052,
+    "threeGap": 0.015903200000000783,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 2.726816799999988,
+      "latest2": 2.9341599999999852,
+      "latest3": 2.742719999999989,
+      "arrival": 2.7301775999999873,
+      "calendar": 6.72392
+    },
+    "calendarGap": 3.9971032000000117,
+    "arrivalGap": 0.0033607999999993865,
+    "twoGap": 0.20734319999999729,
+    "threeGap": 0.015903200000001227,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 3.0235200000000004,
+      "latest2": 3.1077600000000003,
+      "latest3": 3.0235200000000004,
+      "arrival": 3.118874000000001,
+      "calendar": 6.72392
+    },
+    "calendarGap": 3.7003999999999992,
+    "arrivalGap": 0.09535400000000038,
+    "twoGap": 0.08423999999999987,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 3.9255337499999126,
+      "latest2": 4.30585999999988,
+      "latest3": 4.062499999999991,
+      "arrival": 3.9255337499999126,
+      "calendar": 6.723919999999992
+    },
+    "calendarGap": 2.798386250000079,
+    "arrivalGap": 0,
+    "twoGap": 0.38032624999996756,
+    "threeGap": 0.13696625000007856,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.623158749999893,
+      "latest2": 4.864859999999882,
+      "latest3": 4.698699999999892,
+      "arrival": 4.650771562499922,
+      "calendar": 6.723919999999992
+    },
+    "calendarGap": 2.1007612500000983,
+    "arrivalGap": 0.02761281250002856,
+    "twoGap": 0.24170124999998865,
+    "threeGap": 0.07554124999999878,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.5797087499998925,
+      "latest2": 4.810859999999879,
+      "latest3": 4.65524999999992,
+      "arrival": 4.5822590624999195,
+      "calendar": 6.723919999999992
+    },
+    "calendarGap": 2.144211250000099,
+    "arrivalGap": 0.002550312500027019,
+    "twoGap": 0.2311512499999866,
+    "threeGap": 0.0755412500000272,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 4.842829999999928,
+      "latest2": 5.018959999999883,
+      "latest3": 4.892079999999928,
+      "arrival": 4.877254999999931,
+      "calendar": 6.723919999999992
+    },
+    "calendarGap": 1.8810900000000634,
+    "arrivalGap": 0.03442500000000237,
+    "twoGap": 0.17612999999995438,
+    "threeGap": 0.049249999999999794,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.723919999999984,
+      "latest2": 6.723919999999984,
+      "latest3": 6.723919999999984,
+      "arrival": 6.723919999999984,
+      "calendar": 6.723919999999984
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.723919999999984,
+      "latest2": 6.723919999999984,
+      "latest3": 6.723919999999984,
+      "arrival": 6.723919999999984,
+      "calendar": 6.723919999999984
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 6.723919999999984,
+      "latest2": 6.723919999999984,
+      "latest3": 6.723919999999984,
+      "arrival": 6.723919999999984,
+      "calendar": 6.723919999999984
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.723919999999984,
+      "latest2": 6.723919999999984,
+      "latest3": 6.723919999999984,
+      "arrival": 6.723919999999984,
+      "calendar": 6.723919999999984
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 2.0000000000000084,
+      "latest2": 2.0000000000000084,
+      "latest3": 2.0000000000000084,
+      "arrival": 2.0000000000000084,
+      "calendar": 8.155519999999997
+    },
+    "calendarGap": 6.155519999999989,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 3.4400000000000133,
+      "latest2": 3.4400000000000133,
+      "latest3": 3.4400000000000133,
+      "arrival": 4.163200000000023,
+      "calendar": 8.155519999999997
+    },
+    "calendarGap": 4.715519999999984,
+    "arrivalGap": 0.7232000000000096,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 3.4400000000000146,
+      "latest2": 3.4400000000000146,
+      "latest3": 3.4400000000000146,
+      "arrival": 4.381312000000027,
+      "calendar": 8.155519999999997
+    },
+    "calendarGap": 4.715519999999983,
+    "arrivalGap": 0.9413120000000124,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 4.0800000000000205,
+      "latest2": 4.0800000000000205,
+      "latest3": 4.0800000000000205,
+      "arrival": 4.4640000000000315,
+      "calendar": 8.155519999999997
+    },
+    "calendarGap": 4.075519999999977,
+    "arrivalGap": 0.384000000000011,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.999999999999976,
+      "latest2": 4.999999999999976,
+      "latest3": 4.999999999999976,
+      "arrival": 4.999999999999976,
+      "calendar": 8.155519999999955
+    },
+    "calendarGap": 3.155519999999979,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.599999999999988,
+      "latest2": 5.599999999999988,
+      "latest3": 5.599999999999988,
+      "arrival": 5.935000000000019,
+      "calendar": 8.155519999999955
+    },
+    "calendarGap": 2.5555199999999667,
+    "arrivalGap": 0.33500000000003105,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 5.599999999999978,
+      "latest2": 5.599999999999978,
+      "latest3": 5.599999999999978,
+      "arrival": 6.146200000000035,
+      "calendar": 8.155519999999955
+    },
+    "calendarGap": 2.5555199999999765,
+    "arrivalGap": 0.5462000000000566,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.00000000000005,
+      "latest2": 6.00000000000005,
+      "latest3": 6.00000000000005,
+      "arrival": 6.240000000000051,
+      "calendar": 8.155519999999955
+    },
+    "calendarGap": 2.155519999999905,
+    "arrivalGap": 0.2400000000000011,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 8.155520000000152,
+      "latest2": 8.155520000000152,
+      "latest3": 8.155520000000152,
+      "arrival": 8.155520000000152,
+      "calendar": 8.155520000000152
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 8.155520000000152,
+      "latest2": 8.155520000000152,
+      "latest3": 8.155520000000152,
+      "arrival": 8.155520000000152,
+      "calendar": 8.155520000000152
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 8.155520000000152,
+      "latest2": 8.155520000000152,
+      "latest3": 8.155520000000152,
+      "arrival": 8.155520000000152,
+      "calendar": 8.155520000000152
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 8.155520000000152,
+      "latest2": 8.155520000000152,
+      "latest3": 8.155520000000152,
+      "arrival": 8.155520000000152,
+      "calendar": 8.155520000000152
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 2.0000000000000107,
+      "latest2": 2.0000000000000107,
+      "latest3": 2.0000000000000107,
+      "arrival": 2.0000000000000107,
+      "calendar": 9.000319999999915
+    },
+    "calendarGap": 7.000319999999904,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.080000000000052,
+      "latest2": 4.080000000000052,
+      "latest3": 4.080000000000052,
+      "arrival": 5.0463999999999976,
+      "calendar": 9.000319999999915
+    },
+    "calendarGap": 4.9203199999998635,
+    "arrivalGap": 0.966399999999946,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.080000000000047,
+      "latest2": 4.080000000000047,
+      "latest3": 4.080000000000047,
+      "arrival": 5.030016000000001,
+      "calendar": 9.000319999999915
+    },
+    "calendarGap": 4.920319999999868,
+    "arrivalGap": 0.9500159999999536,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 5.359999999999982,
+      "latest2": 5.359999999999982,
+      "latest3": 5.359999999999982,
+      "arrival": 5.6159999999999854,
+      "calendar": 9.000319999999915
+    },
+    "calendarGap": 3.6403199999999334,
+    "arrivalGap": 0.2560000000000038,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.000000000000095,
+      "latest2": 5.000000000000095,
+      "latest3": 5.000000000000095,
+      "arrival": 5.000000000000095,
+      "calendar": 9.000320000000123
+    },
+    "calendarGap": 4.000320000000028,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.000000000000149,
+      "latest2": 6.000000000000149,
+      "latest3": 6.000000000000149,
+      "arrival": 6.565000000000175,
+      "calendar": 9.000320000000123
+    },
+    "calendarGap": 3.0003199999999737,
+    "arrivalGap": 0.5650000000000261,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 6.000000000000157,
+      "latest2": 6.000000000000157,
+      "latest3": 6.000000000000157,
+      "arrival": 6.592200000000156,
+      "calendar": 9.000320000000123
+    },
+    "calendarGap": 3.0003199999999657,
+    "arrivalGap": 0.5921999999999992,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.800000000000185,
+      "latest2": 6.800000000000185,
+      "latest3": 6.800000000000185,
+      "arrival": 6.9600000000001785,
+      "calendar": 9.000320000000123
+    },
+    "calendarGap": 2.2003199999999383,
+    "arrivalGap": 0.15999999999999392,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999991,
+      "latest2": 9.000319999999991,
+      "latest3": 9.000319999999991,
+      "arrival": 9.000319999999991,
+      "calendar": 9.000319999999991
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999991,
+      "latest2": 9.000319999999991,
+      "latest3": 9.000319999999991,
+      "arrival": 9.000319999999991,
+      "calendar": 9.000319999999991
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999991,
+      "latest2": 9.000319999999991,
+      "latest3": 9.000319999999991,
+      "arrival": 9.000319999999991,
+      "calendar": 9.000319999999991
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.3,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999991,
+      "latest2": 9.000319999999991,
+      "latest3": 9.000319999999991,
+      "arrival": 9.000319999999991,
+      "calendar": 9.000319999999991
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.65489680000001,
+      "latest2": 2.000000000000018,
+      "latest3": 1.6784000000000088,
+      "arrival": 1.65489680000001,
+      "calendar": 10.000000000000025
+    },
+    "calendarGap": 8.345103200000015,
+    "arrivalGap": 0,
+    "twoGap": 0.34510320000000827,
+    "threeGap": 0.023503199999998836,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 3.636896800000021,
+      "latest2": 3.7600000000000264,
+      "latest3": 3.652800000000022,
+      "arrival": 3.9143696000000254,
+      "calendar": 10.000000000000025
+    },
+    "calendarGap": 6.363103200000004,
+    "arrivalGap": 0.2774728000000044,
+    "twoGap": 0.12310320000000541,
+    "threeGap": 0.015903200000000783,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 3.540416800000017,
+      "latest2": 3.760000000000026,
+      "latest3": 3.5563200000000172,
+      "arrival": 3.543777600000017,
+      "calendar": 10.000000000000025
+    },
+    "calendarGap": 6.459583200000008,
+    "arrivalGap": 0.0033608000000002747,
+    "twoGap": 0.21958320000000908,
+    "threeGap": 0.01590320000000034,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 3.8235200000000273,
+      "latest2": 3.92000000000003,
+      "latest3": 3.8235200000000273,
+      "arrival": 3.827016000000026,
+      "calendar": 10.000000000000025
+    },
+    "calendarGap": 6.176479999999998,
+    "arrivalGap": 0.0034959999999988334,
+    "twoGap": 0.09648000000000279,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.196818749999961,
+      "latest2": 5.000000000000012,
+      "latest3": 4.272499999999969,
+      "arrival": 4.196818749999961,
+      "calendar": 9.999999999999945
+    },
+    "calendarGap": 5.803181249999984,
+    "arrivalGap": 0,
+    "twoGap": 0.8031812500000513,
+    "threeGap": 0.0756812500000077,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.629568749999942,
+      "latest2": 6.099999999999998,
+      "latest3": 5.700499999999943,
+      "arrival": 5.757818749999975,
+      "calendar": 9.999999999999945
+    },
+    "calendarGap": 4.370431250000003,
+    "arrivalGap": 0.12825000000003328,
+    "twoGap": 0.4704312500000558,
+    "threeGap": 0.070931250000001,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 5.568318749999943,
+      "latest2": 6.099999999999985,
+      "latest3": 5.639249999999944,
+      "arrival": 5.568318749999943,
+      "calendar": 9.999999999999945
+    },
+    "calendarGap": 4.431681250000002,
+    "arrivalGap": 0,
+    "twoGap": 0.5316812500000427,
+    "threeGap": 0.070931250000001,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 5.8005374999999795,
+      "latest2": 6.19999999999999,
+      "latest3": 5.82474999999998,
+      "arrival": 5.8005374999999795,
+      "calendar": 9.999999999999945
+    },
+    "calendarGap": 4.1994624999999655,
+    "arrivalGap": 0,
+    "twoGap": 0.39946250000001093,
+    "threeGap": 0.02421250000000086,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999893,
+      "latest2": 9.999999999999893,
+      "latest3": 9.999999999999893,
+      "arrival": 9.999999999999893,
+      "calendar": 9.999999999999893
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999893,
+      "latest2": 9.999999999999893,
+      "latest3": 9.999999999999893,
+      "arrival": 9.999999999999893,
+      "calendar": 9.999999999999893
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999893,
+      "latest2": 9.999999999999893,
+      "latest3": 9.999999999999893,
+      "arrival": 9.999999999999893,
+      "calendar": 9.999999999999893
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999893,
+      "latest2": 9.999999999999893,
+      "latest3": 9.999999999999893,
+      "arrival": 9.999999999999893,
+      "calendar": 9.999999999999893
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 2.0000000000000004,
+      "latest2": 2.0000000000000004,
+      "latest3": 2.0000000000000004,
+      "arrival": 2.0000000000000004,
+      "calendar": 9.999999999999998
+    },
+    "calendarGap": 7.999999999999998,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.23999999999996,
+      "latest2": 4.23999999999996,
+      "latest3": 4.23999999999996,
+      "arrival": 4.963199999999969,
+      "calendar": 9.999999999999998
+    },
+    "calendarGap": 5.760000000000038,
+    "arrivalGap": 0.7232000000000092,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.23999999999996,
+      "latest2": 4.23999999999996,
+      "latest3": 4.23999999999996,
+      "arrival": 5.181311999999979,
+      "calendar": 9.999999999999998
+    },
+    "calendarGap": 5.760000000000038,
+    "arrivalGap": 0.9413120000000186,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 4.879999999999974,
+      "latest2": 4.879999999999974,
+      "latest3": 4.879999999999974,
+      "arrival": 5.263999999999957,
+      "calendar": 9.999999999999998
+    },
+    "calendarGap": 5.120000000000024,
+    "arrivalGap": 0.3839999999999826,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.99999999999996,
+      "latest2": 4.99999999999996,
+      "latest3": 4.99999999999996,
+      "arrival": 4.99999999999996,
+      "calendar": 10.000000000000048
+    },
+    "calendarGap": 5.000000000000088,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.400000000000009,
+      "latest2": 6.400000000000009,
+      "latest3": 6.400000000000009,
+      "arrival": 6.735000000000036,
+      "calendar": 10.000000000000048
+    },
+    "calendarGap": 3.6000000000000387,
+    "arrivalGap": 0.3350000000000266,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 6.400000000000016,
+      "latest2": 6.400000000000016,
+      "latest3": 6.400000000000016,
+      "arrival": 6.946200000000032,
+      "calendar": 10.000000000000048
+    },
+    "calendarGap": 3.6000000000000316,
+    "arrivalGap": 0.5462000000000158,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.800000000000022,
+      "latest2": 6.800000000000022,
+      "latest3": 6.800000000000022,
+      "arrival": 7.040000000000038,
+      "calendar": 10.000000000000048
+    },
+    "calendarGap": 3.200000000000026,
+    "arrivalGap": 0.2400000000000162,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 10.00000000000001,
+      "latest2": 10.00000000000001,
+      "latest3": 10.00000000000001,
+      "arrival": 10.00000000000001,
+      "calendar": 10.00000000000001
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 10.00000000000001,
+      "latest2": 10.00000000000001,
+      "latest3": 10.00000000000001,
+      "arrival": 10.00000000000001,
+      "calendar": 10.00000000000001
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 10.00000000000001,
+      "latest2": 10.00000000000001,
+      "latest3": 10.00000000000001,
+      "arrival": 10.00000000000001,
+      "calendar": 10.00000000000001
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 10.00000000000001,
+      "latest2": 10.00000000000001,
+      "latest3": 10.00000000000001,
+      "arrival": 10.00000000000001,
+      "calendar": 10.00000000000001
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.999999999999998,
+      "latest2": 1.999999999999998,
+      "latest3": 1.999999999999998,
+      "arrival": 1.999999999999998,
+      "calendar": 9.99999999999997
+    },
+    "calendarGap": 7.999999999999972,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.8799999999999795,
+      "latest2": 4.8799999999999795,
+      "latest3": 4.8799999999999795,
+      "arrival": 5.84639999999999,
+      "calendar": 9.99999999999997
+    },
+    "calendarGap": 5.11999999999999,
+    "arrivalGap": 0.9664000000000108,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.879999999999986,
+      "latest2": 4.879999999999986,
+      "latest3": 4.879999999999986,
+      "arrival": 5.830015999999992,
+      "calendar": 9.99999999999997
+    },
+    "calendarGap": 5.119999999999984,
+    "arrivalGap": 0.950016000000006,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.160000000000007,
+      "latest2": 6.160000000000007,
+      "latest3": 6.160000000000007,
+      "arrival": 6.416000000000006,
+      "calendar": 9.99999999999997
+    },
+    "calendarGap": 3.8399999999999626,
+    "arrivalGap": 0.25599999999999845,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.999999999999991,
+      "latest2": 4.999999999999991,
+      "latest3": 4.999999999999991,
+      "arrival": 4.999999999999991,
+      "calendar": 9.99999999999992
+    },
+    "calendarGap": 4.999999999999929,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.799999999999928,
+      "latest2": 6.799999999999928,
+      "latest3": 6.799999999999928,
+      "arrival": 7.364999999999891,
+      "calendar": 9.99999999999992
+    },
+    "calendarGap": 3.199999999999992,
+    "arrivalGap": 0.5649999999999631,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 6.799999999999931,
+      "latest2": 6.799999999999931,
+      "latest3": 6.799999999999931,
+      "arrival": 7.3921999999998995,
+      "calendar": 9.99999999999992
+    },
+    "calendarGap": 3.1999999999999886,
+    "arrivalGap": 0.5921999999999681,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 7.5999999999998815,
+      "latest2": 7.5999999999998815,
+      "latest3": 7.5999999999998815,
+      "arrival": 7.759999999999881,
+      "calendar": 9.99999999999992
+    },
+    "calendarGap": 2.4000000000000385,
+    "arrivalGap": 0.15999999999999925,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999744,
+      "latest2": 9.999999999999744,
+      "latest3": 9.999999999999744,
+      "arrival": 9.999999999999744,
+      "calendar": 9.999999999999744
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999744,
+      "latest2": 9.999999999999744,
+      "latest3": 9.999999999999744,
+      "arrival": 9.999999999999744,
+      "calendar": 9.999999999999744
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999744,
+      "latest2": 9.999999999999744,
+      "latest3": 9.999999999999744,
+      "arrival": 9.999999999999744,
+      "calendar": 9.999999999999744
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.5,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 9.999999999999744,
+      "latest2": 9.999999999999744,
+      "latest3": 9.999999999999744,
+      "arrival": 9.999999999999744,
+      "calendar": 9.999999999999744
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.6279727999999816,
+      "latest2": 1.9581600000000052,
+      "latest3": 1.6543999999999814,
+      "arrival": 1.6279727999999816,
+      "calendar": 6.723920000000049
+    },
+    "calendarGap": 5.095947200000068,
+    "arrivalGap": 0,
+    "twoGap": 0.33018720000002366,
+    "threeGap": 0.026427199999999873,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 2.8152967999999956,
+      "latest2": 2.9384000000000143,
+      "latest3": 2.8311999999999933,
+      "arrival": 2.9487695999999883,
+      "calendar": 6.723920000000049
+    },
+    "calendarGap": 3.908623200000054,
+    "arrivalGap": 0.13347279999999273,
+    "twoGap": 0.12310320000001873,
+    "threeGap": 0.015903199999997675,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 2.726816799999993,
+      "latest2": 2.934159999999965,
+      "latest3": 2.742719999999993,
+      "arrival": 2.730177599999991,
+      "calendar": 6.723920000000049
+    },
+    "calendarGap": 3.9971032000000566,
+    "arrivalGap": 0.0033607999999980542,
+    "twoGap": 0.20734319999997197,
+    "threeGap": 0.01590320000000034,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 3.0235200000000106,
+      "latest2": 3.1077599999999883,
+      "latest3": 3.0235200000000106,
+      "arrival": 3.1188739999999546,
+      "calendar": 6.723920000000049
+    },
+    "calendarGap": 3.7004000000000388,
+    "arrivalGap": 0.09535399999994398,
+    "twoGap": 0.08423999999997767,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 3.925533750000032,
+      "latest2": 4.30586000000005,
+      "latest3": 4.0624999999999645,
+      "arrival": 3.925533750000032,
+      "calendar": 6.723919999999898
+    },
+    "calendarGap": 2.7983862499998664,
+    "arrivalGap": 0,
+    "twoGap": 0.38032625000001774,
+    "threeGap": 0.13696624999993245,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.623158750000061,
+      "latest2": 4.864860000000043,
+      "latest3": 4.698700000000064,
+      "arrival": 4.650771562500063,
+      "calendar": 6.723919999999898
+    },
+    "calendarGap": 2.100761249999837,
+    "arrivalGap": 0.027612812500001915,
+    "twoGap": 0.24170124999998155,
+    "threeGap": 0.07554125000000234,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.579708750000062,
+      "latest2": 4.810860000000042,
+      "latest3": 4.655250000000064,
+      "arrival": 4.582259062500064,
+      "calendar": 6.723919999999898
+    },
+    "calendarGap": 2.1442112499998363,
+    "arrivalGap": 0.00255031250000215,
+    "twoGap": 0.2311512499999795,
+    "threeGap": 0.07554125000000145,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 4.84283000000006,
+      "latest2": 5.018960000000041,
+      "latest3": 4.8920800000000595,
+      "arrival": 4.877255000000061,
+      "calendar": 6.723919999999898
+    },
+    "calendarGap": 1.8810899999998387,
+    "arrivalGap": 0.03442500000000148,
+    "twoGap": 0.17612999999998102,
+    "threeGap": 0.049249999999999794,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.723920000000647,
+      "latest2": 6.723920000000647,
+      "latest3": 6.723920000000647,
+      "arrival": 6.723920000000647,
+      "calendar": 6.723920000000647
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 6.723920000000647,
+      "latest2": 6.723920000000647,
+      "latest3": 6.723920000000647,
+      "arrival": 6.723920000000647,
+      "calendar": 6.723920000000647
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 6.723920000000647,
+      "latest2": 6.723920000000647,
+      "latest3": 6.723920000000647,
+      "arrival": 6.723920000000647,
+      "calendar": 6.723920000000647
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.05,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.723920000000647,
+      "latest2": 6.723920000000647,
+      "latest3": 6.723920000000647,
+      "arrival": 6.723920000000647,
+      "calendar": 6.723920000000647
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.9999999999999925,
+      "latest2": 1.9999999999999925,
+      "latest3": 1.9999999999999925,
+      "arrival": 1.9999999999999925,
+      "calendar": 8.155520000000022
+    },
+    "calendarGap": 6.155520000000029,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 3.44000000000003,
+      "latest2": 3.44000000000003,
+      "latest3": 3.44000000000003,
+      "arrival": 4.163200000000048,
+      "calendar": 8.155520000000022
+    },
+    "calendarGap": 4.715519999999993,
+    "arrivalGap": 0.7232000000000176,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 3.4400000000000337,
+      "latest2": 3.4400000000000337,
+      "latest3": 3.4400000000000337,
+      "arrival": 4.381312000000026,
+      "calendar": 8.155520000000022
+    },
+    "calendarGap": 4.715519999999989,
+    "arrivalGap": 0.9413119999999924,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 4.080000000000046,
+      "latest2": 4.080000000000046,
+      "latest3": 4.080000000000046,
+      "arrival": 4.464000000000037,
+      "calendar": 8.155520000000022
+    },
+    "calendarGap": 4.075519999999976,
+    "arrivalGap": 0.38399999999999057,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.000000000000045,
+      "latest2": 5.000000000000045,
+      "latest3": 5.000000000000045,
+      "arrival": 5.000000000000045,
+      "calendar": 8.155520000000223
+    },
+    "calendarGap": 3.1555200000001777,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.600000000000013,
+      "latest2": 5.600000000000013,
+      "latest3": 5.600000000000013,
+      "arrival": 5.935000000000025,
+      "calendar": 8.155520000000223
+    },
+    "calendarGap": 2.55552000000021,
+    "arrivalGap": 0.3350000000000124,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 5.6000000000000085,
+      "latest2": 5.6000000000000085,
+      "latest3": 5.6000000000000085,
+      "arrival": 6.146200000000018,
+      "calendar": 8.155520000000223
+    },
+    "calendarGap": 2.5555200000002145,
+    "arrivalGap": 0.5462000000000096,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.000000000000023,
+      "latest2": 6.000000000000023,
+      "latest3": 6.000000000000023,
+      "arrival": 6.240000000000018,
+      "calendar": 8.155520000000223
+    },
+    "calendarGap": 2.1555200000002,
+    "arrivalGap": 0.23999999999999488,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 8.15552000000005,
+      "latest2": 8.15552000000005,
+      "latest3": 8.15552000000005,
+      "arrival": 8.15552000000005,
+      "calendar": 8.15552000000005
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 8.15552000000005,
+      "latest2": 8.15552000000005,
+      "latest3": 8.15552000000005,
+      "arrival": 8.15552000000005,
+      "calendar": 8.15552000000005
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 8.15552000000005,
+      "latest2": 8.15552000000005,
+      "latest3": 8.15552000000005,
+      "arrival": 8.15552000000005,
+      "calendar": 8.15552000000005
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.2,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 8.15552000000005,
+      "latest2": 8.15552000000005,
+      "latest3": 8.15552000000005,
+      "arrival": 8.15552000000005,
+      "calendar": 8.15552000000005
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 1.9999999999999964,
+      "latest2": 1.9999999999999964,
+      "latest3": 1.9999999999999964,
+      "arrival": 1.9999999999999964,
+      "calendar": 9.000319999999974
+    },
+    "calendarGap": 7.000319999999977,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 4.079999999999988,
+      "latest2": 4.079999999999988,
+      "latest3": 4.079999999999988,
+      "arrival": 5.046400000000038,
+      "calendar": 9.000319999999974
+    },
+    "calendarGap": 4.920319999999986,
+    "arrivalGap": 0.9664000000000508,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 4.07999999999998,
+      "latest2": 4.07999999999998,
+      "latest3": 4.07999999999998,
+      "arrival": 5.030016000000042,
+      "calendar": 9.000319999999974
+    },
+    "calendarGap": 4.920319999999994,
+    "arrivalGap": 0.9500160000000619,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.1,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 5.360000000000049,
+      "latest2": 5.360000000000049,
+      "latest3": 5.360000000000049,
+      "arrival": 5.616000000000075,
+      "calendar": 9.000319999999974
+    },
+    "calendarGap": 3.6403199999999245,
+    "arrivalGap": 0.256000000000026,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.000000000000054,
+      "latest2": 5.000000000000054,
+      "latest3": 5.000000000000054,
+      "arrival": 5.000000000000054,
+      "calendar": 9.000320000000077
+    },
+    "calendarGap": 4.0003200000000225,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 5.999999999999988,
+      "latest2": 5.999999999999988,
+      "latest3": 5.999999999999988,
+      "arrival": 6.564999999999957,
+      "calendar": 9.000320000000077
+    },
+    "calendarGap": 3.000320000000089,
+    "arrivalGap": 0.5649999999999693,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 5.999999999999998,
+      "latest2": 5.999999999999998,
+      "latest3": 5.999999999999998,
+      "arrival": 6.592199999999938,
+      "calendar": 9.000320000000077
+    },
+    "calendarGap": 3.0003200000000785,
+    "arrivalGap": 0.5921999999999397,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.25,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 6.799999999999941,
+      "latest2": 6.799999999999941,
+      "latest3": 6.799999999999941,
+      "arrival": 6.959999999999935,
+      "calendar": 9.000320000000077
+    },
+    "calendarGap": 2.2003200000001355,
+    "arrivalGap": 0.15999999999999392,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999704,
+      "latest2": 9.000319999999704,
+      "latest3": 9.000319999999704,
+      "arrival": 9.000319999999704,
+      "calendar": 9.000319999999704
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999704,
+      "latest2": 9.000319999999704,
+      "latest3": 9.000319999999704,
+      "arrival": 9.000319999999704,
+      "calendar": 9.000319999999704
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999704,
+      "latest2": 9.000319999999704,
+      "latest3": 9.000319999999704,
+      "arrival": 9.000319999999704,
+      "calendar": 9.000319999999704
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  },
+  {
+    "init": 0.7,
+    "flip": 0.4,
+    "err": 0.5,
+    "lag": [
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "risk": {
+      "exact": 9.000319999999704,
+      "latest2": 9.000319999999704,
+      "latest3": 9.000319999999704,
+      "arrival": 9.000319999999704,
+      "calendar": 9.000319999999704
+    },
+    "calendarGap": 0,
+    "arrivalGap": 0,
+    "twoGap": 0,
+    "threeGap": 0,
+    "postChecks": 160,
+    "clockTicks": 100,
+    "downtimeTicks": 5
+  }
+]

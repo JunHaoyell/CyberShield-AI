@@ -1,0 +1,132 @@
+{
+  "archives": 144,
+  "binding": 26,
+  "matchedMax": 0.28800000000000026,
+  "admissionSchedulesScanned": 20067,
+  "single": [
+    {
+      "H": 7,
+      "delays": [
+        0
+      ],
+      "rows": [
+        1,
+        7,
+        21,
+        35,
+        35,
+        21,
+        7,
+        1
+      ],
+      "maxStarts": 7,
+      "fivePossible": true,
+      "morePossible": true
+    },
+    {
+      "H": 7,
+      "delays": [
+        1
+      ],
+      "rows": [
+        1,
+        6,
+        10,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxStarts": 3,
+      "fivePossible": false,
+      "morePossible": false
+    },
+    {
+      "H": 7,
+      "delays": [
+        2
+      ],
+      "rows": [
+        1,
+        5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxStarts": 2,
+      "fivePossible": false,
+      "morePossible": false
+    }
+  ],
+  "pair": [
+    {
+      "H": 8,
+      "delays": [
+        1,
+        1
+      ],
+      "rows": [
+        1,
+        14,
+        72,
+        170,
+        192,
+        102,
+        24,
+        2,
+        0
+      ],
+      "maxStarts": 7,
+      "fivePossible": true,
+      "morePossible": true
+    },
+    {
+      "H": 8,
+      "delays": [
+        1,
+        2
+      ],
+      "rows": [
+        1,
+        13,
+        57,
+        105,
+        82,
+        23,
+        1,
+        0,
+        0
+      ],
+      "maxStarts": 6,
+      "fivePossible": true,
+      "morePossible": true
+    },
+    {
+      "H": 8,
+      "delays": [
+        2,
+        2
+      ],
+      "rows": [
+        1,
+        12,
+        42,
+        48,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxStarts": 4,
+      "fivePossible": false,
+      "morePossible": false
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

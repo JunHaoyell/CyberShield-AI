@@ -1,0 +1,21 @@
+{
+  "n": 72,
+  "by": [
+    {
+      "k": 0,
+      "matches": 72,
+      "practical": 0,
+      "largest": 0.28800000000000026
+    },
+    {
+      "k": 1,
+      "matches": 72,
+      "practical": 0,
+      "largest": 0.28800000000000026
+    }
+  ],
+  "binding": 26,
+  "maxRelax": 7,
+  "training": 0,
+  "formal": 0
+}

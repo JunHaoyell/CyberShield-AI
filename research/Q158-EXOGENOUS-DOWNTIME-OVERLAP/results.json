@@ -1,0 +1,2882 @@
+[
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.686279296875,
+    "roll": 3.686279296875,
+    "approx": 3.686279296875,
+    "noOverlap": 3.686279296875,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.686279296875,
+    "roll": 3.686279296875,
+    "approx": 3.686279296875,
+    "noOverlap": 3.686279296875,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.915039062500001,
+    "roll": 5.915039062500001,
+    "approx": 5.915039062500001,
+    "noOverlap": 5.915039062500001,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.915039062500001,
+    "roll": 5.915039062500001,
+    "approx": 5.915039062500001,
+    "noOverlap": 5.915039062500001,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.538423168526786,
+    "roll": 3.538423168526786,
+    "approx": 3.538423168526786,
+    "noOverlap": 3.538423168526786,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.538423168526786,
+    "roll": 3.538423168526786,
+    "approx": 3.538423168526786,
+    "noOverlap": 3.538423168526786,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.717897558035713,
+    "roll": 5.717897558035713,
+    "approx": 5.717897558035713,
+    "noOverlap": 5.717897558035713,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.717897558035713,
+    "roll": 5.717897558035713,
+    "approx": 5.717897558035713,
+    "noOverlap": 5.717897558035713,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.1144026026785716,
+    "roll": 3.1144026026785716,
+    "approx": 3.1144026026785716,
+    "noOverlap": 3.1144026026785716,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.1144026026785716,
+    "roll": 3.1144026026785716,
+    "approx": 3.1144026026785716,
+    "noOverlap": 3.1144026026785716,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.152536803571428,
+    "roll": 5.152536803571428,
+    "approx": 5.152536803571428,
+    "noOverlap": 5.152536803571428,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.152536803571428,
+    "roll": 5.152536803571428,
+    "approx": 5.152536803571428,
+    "noOverlap": 5.152536803571428,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 5.663615999999998,
+    "roll": 5.663615999999998,
+    "approx": 5.663615999999998,
+    "noOverlap": 5.663615999999998,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.663615999999998,
+    "roll": 5.663615999999998,
+    "approx": 5.663615999999998,
+    "noOverlap": 5.663615999999998,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 8.551487999999999,
+    "roll": 8.551487999999999,
+    "approx": 8.551487999999999,
+    "noOverlap": 8.551487999999999,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.551487999999999,
+    "roll": 8.551487999999999,
+    "approx": 8.551487999999999,
+    "noOverlap": 8.551487999999999,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 5.4084017040822845,
+    "roll": 5.4084017040822845,
+    "approx": 5.4084017040822845,
+    "noOverlap": 5.4084017040822845,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.4084017040822845,
+    "roll": 5.4084017040822845,
+    "approx": 5.4084017040822845,
+    "noOverlap": 5.4084017040822845,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 8.211202272109718,
+    "roll": 8.211202272109718,
+    "approx": 8.211202272109718,
+    "noOverlap": 8.211202272109718,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.211202272109718,
+    "roll": 8.211202272109718,
+    "approx": 8.211202272109718,
+    "noOverlap": 8.211202272109718,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.82907145245257,
+    "roll": 4.82907145245257,
+    "approx": 4.82907145245257,
+    "noOverlap": 4.82907145245257,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.82907145245257,
+    "roll": 4.82907145245257,
+    "approx": 4.82907145245257,
+    "noOverlap": 4.82907145245257,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 7.438761936603429,
+    "roll": 7.438761936603429,
+    "approx": 7.438761936603429,
+    "noOverlap": 7.438761936603429,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.438761936603429,
+    "roll": 7.438761936603429,
+    "approx": 7.438761936603429,
+    "noOverlap": 7.438761936603429,
+    "rollGap": 0,
+    "overlapGap": 0,
+    "states": 616,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.264404296875002,
+    "roll": 4.264404296875002,
+    "approx": 4.264404296875002,
+    "noOverlap": 3.686279296875,
+    "rollGap": 0,
+    "overlapGap": 0.5781250000000018,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.842529296875001,
+    "roll": 4.842529296875001,
+    "approx": 4.842529296875001,
+    "noOverlap": 3.686279296875,
+    "rollGap": 0,
+    "overlapGap": 1.1562500000000009,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.852539062499998,
+    "roll": 6.852539062499998,
+    "approx": 6.852539062499998,
+    "noOverlap": 5.915039062500001,
+    "rollGap": 0,
+    "overlapGap": 0.9374999999999973,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.790039062499998,
+    "roll": 7.790039062499998,
+    "approx": 7.790039062499998,
+    "noOverlap": 5.915039062500001,
+    "rollGap": 0,
+    "overlapGap": 1.8749999999999973,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.0953391542410715,
+    "roll": 4.0953391542410715,
+    "approx": 4.0953391542410715,
+    "noOverlap": 3.538423168526786,
+    "rollGap": 0,
+    "overlapGap": 0.5569159857142854,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.652255139955356,
+    "roll": 4.652255139955356,
+    "approx": 4.652255139955356,
+    "noOverlap": 3.538423168526786,
+    "rollGap": 0,
+    "overlapGap": 1.1138319714285698,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.627118872321428,
+    "roll": 6.627118872321428,
+    "approx": 6.627118872321428,
+    "noOverlap": 5.717897558035713,
+    "rollGap": 0,
+    "overlapGap": 0.9092213142857144,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.536340186607141,
+    "roll": 7.536340186607141,
+    "approx": 7.536340186607141,
+    "noOverlap": 5.717897558035713,
+    "rollGap": 0,
+    "overlapGap": 1.818442628571428,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.615407631250001,
+    "roll": 3.615407631250001,
+    "approx": 3.615407631250001,
+    "noOverlap": 3.1144026026785716,
+    "rollGap": 0,
+    "overlapGap": 0.5010050285714294,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.11641265982143,
+    "roll": 4.11641265982143,
+    "approx": 4.11641265982143,
+    "noOverlap": 3.1144026026785716,
+    "rollGap": 0,
+    "overlapGap": 1.0020100571428583,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.987210175,
+    "roll": 5.987210175,
+    "approx": 5.987210175,
+    "noOverlap": 5.152536803571428,
+    "rollGap": 0,
+    "overlapGap": 0.8346733714285728,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.8218835464285705,
+    "roll": 6.8218835464285705,
+    "approx": 6.8218835464285705,
+    "noOverlap": 5.152536803571428,
+    "rollGap": 0,
+    "overlapGap": 1.669346742857143,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 6.543615999999997,
+    "roll": 6.543615999999997,
+    "approx": 6.543615999999997,
+    "noOverlap": 5.663615999999998,
+    "rollGap": 0,
+    "overlapGap": 0.879999999999999,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 7.423615999999999,
+    "roll": 7.423615999999999,
+    "approx": 7.423615999999999,
+    "noOverlap": 5.663615999999998,
+    "rollGap": 0,
+    "overlapGap": 1.7600000000000007,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 9.891487999999992,
+    "roll": 9.891487999999992,
+    "approx": 9.891487999999992,
+    "noOverlap": 8.551487999999999,
+    "rollGap": 0,
+    "overlapGap": 1.3399999999999928,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 11.23148799999999,
+    "roll": 11.23148799999999,
+    "approx": 11.23148799999999,
+    "noOverlap": 8.551487999999999,
+    "rollGap": 0,
+    "overlapGap": 2.679999999999991,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 6.2612541657965695,
+    "roll": 6.2612541657965695,
+    "approx": 6.2612541657965695,
+    "noOverlap": 5.4084017040822845,
+    "rollGap": 0,
+    "overlapGap": 0.852852461714285,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 7.114106627510854,
+    "roll": 7.114106627510854,
+    "approx": 7.114106627510854,
+    "noOverlap": 5.4084017040822845,
+    "rollGap": 0,
+    "overlapGap": 1.70570492342857,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 9.51500555439543,
+    "roll": 9.51500555439543,
+    "approx": 9.51500555439543,
+    "noOverlap": 8.211202272109718,
+    "rollGap": 0,
+    "overlapGap": 1.3038032822857115,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 10.818808836681141,
+    "roll": 10.818808836681141,
+    "approx": 10.818808836681141,
+    "noOverlap": 8.211202272109718,
+    "rollGap": 0,
+    "overlapGap": 2.607606564571423,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 5.610357889024003,
+    "roll": 5.610357889024003,
+    "approx": 5.610357889024003,
+    "noOverlap": 4.82907145245257,
+    "rollGap": 0,
+    "overlapGap": 0.7812864365714329,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.39164432559543,
+    "roll": 6.39164432559543,
+    "approx": 6.39164432559543,
+    "noOverlap": 4.82907145245257,
+    "rollGap": 0,
+    "overlapGap": 1.5625728731428596,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 8.647143852032002,
+    "roll": 8.647143852032002,
+    "approx": 8.647143852032002,
+    "noOverlap": 7.438761936603429,
+    "rollGap": 0,
+    "overlapGap": 1.208381915428573,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 2,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 9.855525767460575,
+    "roll": 9.855525767460575,
+    "approx": 9.855525767460575,
+    "noOverlap": 7.438761936603429,
+    "rollGap": 0,
+    "overlapGap": 2.416763830857146,
+    "states": 802,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.37841796875,
+    "roll": 3.37841796875,
+    "approx": 3.37841796875,
+    "noOverlap": 2.6948242187499996,
+    "rollGap": 0,
+    "overlapGap": 0.6835937500000004,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.06201171875,
+    "roll": 4.06201171875,
+    "approx": 4.06201171875,
+    "noOverlap": 2.6948242187499996,
+    "rollGap": 0,
+    "overlapGap": 1.3671875000000004,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.337890625000001,
+    "roll": 5.337890625000001,
+    "approx": 5.337890625000001,
+    "noOverlap": 4.259765625000001,
+    "rollGap": 0,
+    "overlapGap": 1.078125,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.416015624999997,
+    "roll": 6.416015624999997,
+    "approx": 6.416015624999997,
+    "noOverlap": 4.259765625000001,
+    "rollGap": 0,
+    "overlapGap": 2.1562499999999964,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.16611003392857,
+    "roll": 3.16611003392857,
+    "approx": 3.16611003392857,
+    "noOverlap": 2.5276238660714285,
+    "rollGap": 0,
+    "overlapGap": 0.6384861678571414,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.8045962017857144,
+    "roll": 3.8045962017857144,
+    "approx": 3.8045962017857144,
+    "noOverlap": 2.5276238660714285,
+    "rollGap": 0,
+    "overlapGap": 1.276972335714286,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.054813378571428,
+    "roll": 5.054813378571428,
+    "approx": 5.054813378571428,
+    "noOverlap": 4.036831821428571,
+    "rollGap": 0,
+    "overlapGap": 1.017981557142857,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.072794935714285,
+    "roll": 6.072794935714285,
+    "approx": 6.072794935714285,
+    "noOverlap": 4.036831821428571,
+    "rollGap": 0,
+    "overlapGap": 2.035963114285714,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.6811246955357144,
+    "roll": 2.6811246955357144,
+    "approx": 2.6811246955357144,
+    "noOverlap": 2.1438209955357137,
+    "rollGap": 0,
+    "overlapGap": 0.5373037000000007,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.218428395535714,
+    "roll": 3.218428395535714,
+    "approx": 3.218428395535714,
+    "noOverlap": 2.1438209955357137,
+    "rollGap": 0,
+    "overlapGap": 1.0746074,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.408166260714283,
+    "roll": 4.408166260714283,
+    "approx": 4.408166260714283,
+    "noOverlap": 3.5250946607142857,
+    "rollGap": 0,
+    "overlapGap": 0.883071599999997,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.2912378607142845,
+    "roll": 5.2912378607142845,
+    "approx": 5.2912378607142845,
+    "noOverlap": 3.5250946607142857,
+    "rollGap": 0,
+    "overlapGap": 1.7661431999999988,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.8060800000000015,
+    "roll": 4.8060800000000015,
+    "approx": 4.8060800000000015,
+    "noOverlap": 3.854080000000001,
+    "rollGap": 0,
+    "overlapGap": 0.9520000000000004,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.7580800000000005,
+    "roll": 5.7580800000000005,
+    "approx": 5.7580800000000005,
+    "noOverlap": 3.854080000000001,
+    "rollGap": 0,
+    "overlapGap": 1.9039999999999995,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 7.24144,
+    "roll": 7.24144,
+    "approx": 7.24144,
+    "noOverlap": 5.80544,
+    "rollGap": 0,
+    "overlapGap": 1.436,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.677440000000002,
+    "roll": 8.677440000000002,
+    "approx": 8.677440000000002,
+    "noOverlap": 5.80544,
+    "rollGap": 0,
+    "overlapGap": 2.8720000000000026,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.615218456868571,
+    "roll": 4.615218456868571,
+    "approx": 4.615218456868571,
+    "noOverlap": 3.6971332052114283,
+    "rollGap": 0,
+    "overlapGap": 0.9180852516571427,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.533303708525713,
+    "roll": 5.533303708525713,
+    "approx": 5.533303708525713,
+    "noOverlap": 3.6971332052114283,
+    "rollGap": 0,
+    "overlapGap": 1.8361705033142846,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.986957942491429,
+    "roll": 6.986957942491429,
+    "approx": 6.986957942491429,
+    "noOverlap": 5.596177606948569,
+    "rollGap": 0,
+    "overlapGap": 1.3907803355428605,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.37773827803429,
+    "roll": 8.37773827803429,
+    "approx": 8.37773827803429,
+    "noOverlap": 5.596177606948569,
+    "rollGap": 0,
+    "overlapGap": 2.781560671085721,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.1016199402057145,
+    "roll": 4.1016199402057145,
+    "approx": 4.1016199402057145,
+    "noOverlap": 3.2820179178057143,
+    "rollGap": 0,
+    "overlapGap": 0.8196020224000002,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.9212219626057125,
+    "roll": 4.9212219626057125,
+    "approx": 4.9212219626057125,
+    "noOverlap": 3.2820179178057143,
+    "rollGap": 0,
+    "overlapGap": 1.6392040447999983,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.302159920274287,
+    "roll": 6.302159920274287,
+    "approx": 6.302159920274287,
+    "noOverlap": 5.042690557074286,
+    "rollGap": 0,
+    "overlapGap": 1.259469363200001,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.561629283474282,
+    "roll": 7.561629283474282,
+    "approx": 7.561629283474282,
+    "noOverlap": 5.042690557074286,
+    "rollGap": 0,
+    "overlapGap": 2.5189387263999965,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.7456054687499996,
+    "roll": 3.7456054687499996,
+    "approx": 3.7456054687499996,
+    "noOverlap": 2.6948242187499996,
+    "rollGap": 0,
+    "overlapGap": 1.05078125,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.796386718749999,
+    "roll": 4.796386718749999,
+    "approx": 4.796386718749999,
+    "noOverlap": 2.6948242187499996,
+    "rollGap": 0,
+    "overlapGap": 2.1015624999999996,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.994140624999999,
+    "roll": 5.994140624999999,
+    "approx": 5.994140624999999,
+    "noOverlap": 4.259765625000001,
+    "rollGap": 0,
+    "overlapGap": 1.7343749999999982,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.728515625000003,
+    "roll": 7.728515625000003,
+    "approx": 7.728515625000003,
+    "noOverlap": 4.259765625000001,
+    "rollGap": 0,
+    "overlapGap": 3.4687500000000018,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.559885655357142,
+    "roll": 3.559885655357142,
+    "approx": 3.559885655357142,
+    "noOverlap": 2.5276238660714285,
+    "rollGap": 0,
+    "overlapGap": 1.0322617892857133,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.592147444642855,
+    "roll": 4.592147444642855,
+    "approx": 4.592147444642855,
+    "noOverlap": 2.5276238660714285,
+    "rollGap": 0,
+    "overlapGap": 2.064523578571426,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.746514207142855,
+    "roll": 5.746514207142855,
+    "approx": 5.746514207142855,
+    "noOverlap": 4.036831821428571,
+    "rollGap": 0,
+    "overlapGap": 1.7096823857142844,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.456196592857143,
+    "roll": 7.456196592857143,
+    "approx": 7.456196592857143,
+    "noOverlap": 4.036831821428571,
+    "rollGap": 0,
+    "overlapGap": 3.4193647714285724,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.1095323812499993,
+    "roll": 3.1095323812499993,
+    "approx": 3.1095323812499993,
+    "noOverlap": 2.1438209955357137,
+    "rollGap": 0,
+    "overlapGap": 0.9657113857142856,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.075243766964284,
+    "roll": 4.075243766964284,
+    "approx": 4.075243766964284,
+    "noOverlap": 2.1438209955357137,
+    "rollGap": 0,
+    "overlapGap": 1.9314227714285699,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.146043174999997,
+    "roll": 5.146043174999997,
+    "approx": 5.146043174999997,
+    "noOverlap": 3.5250946607142857,
+    "rollGap": 0,
+    "overlapGap": 1.6209485142857116,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.766991689285709,
+    "roll": 6.766991689285709,
+    "approx": 6.766991689285709,
+    "noOverlap": 3.5250946607142857,
+    "rollGap": 0,
+    "overlapGap": 3.2418970285714237,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 5.542080000000001,
+    "roll": 5.542080000000001,
+    "approx": 5.542080000000001,
+    "noOverlap": 3.854080000000001,
+    "rollGap": 0,
+    "overlapGap": 1.6880000000000002,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 7.230080000000001,
+    "roll": 7.230080000000001,
+    "approx": 7.230080000000001,
+    "noOverlap": 3.854080000000001,
+    "rollGap": 0,
+    "overlapGap": 3.376,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 8.389440000000002,
+    "roll": 8.389440000000002,
+    "approx": 8.389440000000002,
+    "noOverlap": 5.80544,
+    "rollGap": 0,
+    "overlapGap": 2.5840000000000023,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 10.973439999999998,
+    "roll": 10.973439999999998,
+    "approx": 10.973439999999998,
+    "noOverlap": 5.80544,
+    "rollGap": 0,
+    "overlapGap": 5.167999999999998,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 5.337605338697142,
+    "roll": 5.337605338697142,
+    "approx": 5.337605338697142,
+    "noOverlap": 3.6971332052114283,
+    "rollGap": 0,
+    "overlapGap": 1.640472133485714,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.978077472182856,
+    "roll": 6.978077472182856,
+    "approx": 6.978077472182856,
+    "noOverlap": 3.6971332052114283,
+    "rollGap": 0,
+    "overlapGap": 3.280944266971428,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 8.116807118262857,
+    "roll": 8.116807118262857,
+    "approx": 8.116807118262857,
+    "noOverlap": 5.596177606948569,
+    "rollGap": 0,
+    "overlapGap": 2.5206295113142883,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 10.637436629577149,
+    "roll": 10.637436629577149,
+    "approx": 10.637436629577149,
+    "noOverlap": 5.596177606948569,
+    "rollGap": 0,
+    "overlapGap": 5.04125902262858,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.806275205119998,
+    "roll": 4.806275205119998,
+    "approx": 4.806275205119998,
+    "noOverlap": 3.2820179178057143,
+    "rollGap": 0,
+    "overlapGap": 1.5242572873142834,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.330532492434287,
+    "roll": 6.330532492434287,
+    "approx": 6.330532492434287,
+    "noOverlap": 3.2820179178057143,
+    "rollGap": 0,
+    "overlapGap": 3.0485145746285727,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 7.4083669401600005,
+    "roll": 7.4083669401600005,
+    "approx": 7.4083669401600005,
+    "noOverlap": 5.042690557074286,
+    "rollGap": 0,
+    "overlapGap": 2.365676383085715,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 3,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 9.774043323245715,
+    "roll": 9.774043323245715,
+    "approx": 9.774043323245715,
+    "noOverlap": 5.042690557074286,
+    "rollGap": 0,
+    "overlapGap": 4.73135276617143,
+    "states": 916,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.734374999999999,
+    "roll": 2.734374999999999,
+    "approx": 2.734374999999999,
+    "noOverlap": 1.5253906249999998,
+    "rollGap": 0,
+    "overlapGap": 1.2089843749999993,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.943359375,
+    "roll": 3.943359375,
+    "approx": 3.943359375,
+    "noOverlap": 1.5253906249999998,
+    "rollGap": 0,
+    "overlapGap": 2.41796875,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.312499999999998,
+    "roll": 4.312499999999998,
+    "approx": 4.312499999999998,
+    "noOverlap": 2.3671874999999996,
+    "rollGap": 0,
+    "overlapGap": 1.9453124999999987,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.257812499999998,
+    "roll": 6.257812499999998,
+    "approx": 6.257812499999998,
+    "noOverlap": 2.3671874999999996,
+    "rollGap": 0,
+    "overlapGap": 3.8906249999999987,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.5539446714285705,
+    "roll": 2.5539446714285705,
+    "approx": 2.5539446714285705,
+    "noOverlap": 1.3937564,
+    "rollGap": 0,
+    "overlapGap": 1.1601882714285705,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.7141329428571423,
+    "roll": 3.7141329428571423,
+    "approx": 3.7141329428571423,
+    "noOverlap": 1.3937564,
+    "rollGap": 0,
+    "overlapGap": 2.3203765428571423,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.071926228571428,
+    "roll": 4.071926228571428,
+    "approx": 4.071926228571428,
+    "noOverlap": 2.1916752000000006,
+    "rollGap": 0,
+    "overlapGap": 1.8802510285714273,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.952177257142858,
+    "roll": 5.952177257142858,
+    "approx": 5.952177257142858,
+    "noOverlap": 2.1916752000000006,
+    "rollGap": 0,
+    "overlapGap": 3.7605020571428573,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.1492147999999993,
+    "roll": 2.1492147999999993,
+    "approx": 2.1492147999999993,
+    "noOverlap": 1.1219005035714285,
+    "rollGap": 0,
+    "overlapGap": 1.0273142964285709,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.1765290964285695,
+    "roll": 3.1765290964285695,
+    "approx": 3.1765290964285695,
+    "noOverlap": 1.1219005035714285,
+    "rollGap": 0,
+    "overlapGap": 2.0546285928571413,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 3.5322864000000007,
+    "roll": 3.5322864000000007,
+    "approx": 3.5322864000000007,
+    "noOverlap": 1.8292006714285707,
+    "rollGap": 0,
+    "overlapGap": 1.70308572857143,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 5.235372128571431,
+    "roll": 5.235372128571431,
+    "approx": 5.235372128571431,
+    "noOverlap": 1.8292006714285707,
+    "rollGap": 0,
+    "overlapGap": 3.40617145714286,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.8080000000000007,
+    "roll": 3.8080000000000007,
+    "approx": 3.8080000000000007,
+    "noOverlap": 1.9616,
+    "rollGap": 0,
+    "overlapGap": 1.8464000000000007,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.654400000000001,
+    "roll": 5.654400000000001,
+    "approx": 5.654400000000001,
+    "noOverlap": 1.9616,
+    "rollGap": 0,
+    "overlapGap": 3.692800000000001,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.743999999999995,
+    "roll": 5.743999999999995,
+    "approx": 5.743999999999995,
+    "noOverlap": 2.9488,
+    "rollGap": 0,
+    "overlapGap": 2.7951999999999955,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.539199999999996,
+    "roll": 8.539199999999996,
+    "approx": 8.539199999999996,
+    "noOverlap": 2.9488,
+    "rollGap": 0,
+    "overlapGap": 5.590399999999995,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.6723410066285713,
+    "roll": 3.6723410066285713,
+    "approx": 3.6723410066285713,
+    "noOverlap": 1.89971935232,
+    "rollGap": 0,
+    "overlapGap": 1.7726216543085713,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 5.444962660937142,
+    "roll": 5.444962660937142,
+    "approx": 5.444962660937142,
+    "noOverlap": 1.89971935232,
+    "rollGap": 0,
+    "overlapGap": 3.5452433086171418,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.563121342171429,
+    "roll": 5.563121342171429,
+    "approx": 5.563121342171429,
+    "noOverlap": 2.8662924697599994,
+    "rollGap": 0,
+    "overlapGap": 2.6968288724114293,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 8.259950214582856,
+    "roll": 8.259950214582856,
+    "approx": 8.259950214582856,
+    "noOverlap": 2.8662924697599994,
+    "rollGap": 0,
+    "overlapGap": 5.393657744822857,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.278408089600001,
+    "roll": 3.278408089600001,
+    "approx": 3.278408089600001,
+    "noOverlap": 1.6829201671314293,
+    "rollGap": 0,
+    "overlapGap": 1.5954879224685716,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.8738960120685695,
+    "roll": 4.8738960120685695,
+    "approx": 4.8738960120685695,
+    "noOverlap": 1.6829201671314293,
+    "rollGap": 0,
+    "overlapGap": 3.19097584493714,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 5.037877452799999,
+    "roll": 5.037877452799999,
+    "approx": 5.037877452799999,
+    "noOverlap": 2.5772268895085713,
+    "rollGap": 0,
+    "overlapGap": 2.460650563291428,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 3,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.498528016091432,
+    "roll": 7.498528016091432,
+    "approx": 7.498528016091432,
+    "noOverlap": 2.5772268895085713,
+    "rollGap": 0,
+    "overlapGap": 4.92130112658286,
+    "states": 896,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.0224609375,
+    "roll": 3.0224609375,
+    "approx": 3.0224609375,
+    "noOverlap": 1.5253906249999998,
+    "rollGap": 0,
+    "overlapGap": 1.4970703125000002,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.51953125,
+    "roll": 4.51953125,
+    "approx": 4.51953125,
+    "noOverlap": 1.5253906249999998,
+    "rollGap": 0,
+    "overlapGap": 2.994140625,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.863281250000002,
+    "roll": 4.863281250000002,
+    "approx": 4.863281250000002,
+    "noOverlap": 2.3671874999999996,
+    "rollGap": 0,
+    "overlapGap": 2.496093750000002,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.359375,
+    "roll": 7.359375,
+    "approx": 7.359375,
+    "noOverlap": 2.3671874999999996,
+    "rollGap": 0,
+    "overlapGap": 4.9921875,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.8781858428571434,
+    "roll": 2.8781858428571434,
+    "approx": 2.8781858428571434,
+    "noOverlap": 1.3937564,
+    "rollGap": 0,
+    "overlapGap": 1.4844294428571434,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 4.362615285714286,
+    "roll": 4.362615285714286,
+    "approx": 4.362615285714286,
+    "noOverlap": 1.3937564,
+    "rollGap": 0,
+    "overlapGap": 2.968858885714286,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.670914457142856,
+    "roll": 4.670914457142856,
+    "approx": 4.670914457142856,
+    "noOverlap": 2.1916752000000006,
+    "rollGap": 0,
+    "overlapGap": 2.479239257142855,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 7.150153714285716,
+    "roll": 7.150153714285716,
+    "approx": 7.150153714285716,
+    "noOverlap": 2.1916752000000006,
+    "rollGap": 0,
+    "overlapGap": 4.958478514285716,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 2.539666126785714,
+    "roll": 2.539666126785714,
+    "approx": 2.539666126785714,
+    "noOverlap": 1.1219005035714285,
+    "rollGap": 0,
+    "overlapGap": 1.4177656232142855,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 3.9574317500000005,
+    "roll": 3.9574317500000005,
+    "approx": 3.9574317500000005,
+    "noOverlap": 1.1219005035714285,
+    "rollGap": 0,
+    "overlapGap": 2.8355312464285722,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 4.219554835714285,
+    "roll": 4.219554835714285,
+    "approx": 4.219554835714285,
+    "noOverlap": 1.8292006714285707,
+    "rollGap": 0,
+    "overlapGap": 2.3903541642857142,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.25,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 6.609908999999998,
+    "roll": 6.609908999999998,
+    "approx": 6.609908999999998,
+    "noOverlap": 1.8292006714285707,
+    "rollGap": 0,
+    "overlapGap": 4.780708328571428,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.4144,
+    "roll": 4.4144,
+    "approx": 4.4144,
+    "noOverlap": 1.9616,
+    "rollGap": 0,
+    "overlapGap": 2.4528,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.8671999999999995,
+    "roll": 6.8671999999999995,
+    "approx": 6.8671999999999995,
+    "noOverlap": 1.9616,
+    "rollGap": 0,
+    "overlapGap": 4.9056,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.719199999999998,
+    "roll": 6.719199999999998,
+    "approx": 6.719199999999998,
+    "noOverlap": 2.9488,
+    "rollGap": 0,
+    "overlapGap": 3.770399999999998,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 10.489600000000001,
+    "roll": 10.489600000000001,
+    "approx": 10.489600000000001,
+    "noOverlap": 2.9488,
+    "rollGap": 0,
+    "overlapGap": 7.540800000000001,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 4.2943527921371425,
+    "roll": 4.2943527921371425,
+    "approx": 4.2943527921371425,
+    "noOverlap": 1.89971935232,
+    "rollGap": 0,
+    "overlapGap": 2.3946334398171425,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.688986231954288,
+    "roll": 6.688986231954288,
+    "approx": 6.688986231954288,
+    "noOverlap": 1.89971935232,
+    "rollGap": 0,
+    "overlapGap": 4.789266879634288,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.559137056182857,
+    "roll": 6.559137056182857,
+    "approx": 6.559137056182857,
+    "noOverlap": 2.8662924697599994,
+    "rollGap": 0,
+    "overlapGap": 3.692844586422858,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.4,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 10.251981642605712,
+    "roll": 10.251981642605712,
+    "approx": 10.251981642605712,
+    "noOverlap": 2.8662924697599994,
+    "rollGap": 0,
+    "overlapGap": 7.385689172845712,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 0.5,
+    "exact": 3.9336907805257155,
+    "roll": 3.9336907805257155,
+    "approx": 3.9336907805257155,
+    "noOverlap": 1.6829201671314293,
+    "rollGap": 0,
+    "overlapGap": 2.250770613394286,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      0.5,
+      2
+    ],
+    "eff": 1,
+    "exact": 6.184461393919999,
+    "roll": 6.184461393919999,
+    "approx": 6.184461393919999,
+    "noOverlap": 1.6829201671314293,
+    "rollGap": 0,
+    "overlapGap": 4.50154122678857,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 0.5,
+    "exact": 6.078254374034284,
+    "roll": 6.078254374034284,
+    "approx": 6.078254374034284,
+    "noOverlap": 2.5772268895085713,
+    "rollGap": 0,
+    "overlapGap": 3.5010274845257126,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  },
+  {
+    "K": 4,
+    "M": 4,
+    "p": 0.6,
+    "rho": 0.8,
+    "gain": [
+      1,
+      3
+    ],
+    "eff": 1,
+    "exact": 9.579281858559996,
+    "roll": 9.579281858559996,
+    "approx": 9.579281858559996,
+    "noOverlap": 2.5772268895085713,
+    "rollGap": 0,
+    "overlapGap": 7.002054969051425,
+    "states": 806,
+    "downtimeTicks": 5,
+    "clockTicks": 100
+  }
+]

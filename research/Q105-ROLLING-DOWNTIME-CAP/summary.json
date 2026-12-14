@@ -1,0 +1,159 @@
+{
+  "n": 216,
+  "matched": 213,
+  "matchAt1": 0,
+  "at1": 0,
+  "maxRoll": {
+    "times": [
+      0,
+      4,
+      8,
+      14,
+      43,
+      48,
+      53,
+      84
+    ],
+    "p": 0.75,
+    "s": 0,
+    "spread": 5,
+    "order": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "local": 1,
+    "ex": {
+      "gain": 18.921875,
+      "spent": 3,
+      "viol": 0
+    },
+    "rolling": {
+      "gain": 18.04296875,
+      "spent": 3,
+      "viol": 0
+    },
+    "first": {
+      "gain": 15.25,
+      "spent": 3,
+      "viol": 0
+    },
+    "total": {
+      "gain": 31.790985107421875,
+      "spent": 5,
+      "viol": 1
+    },
+    "rollGap": 0.87890625,
+    "firstGap": 3.671875,
+    "availabilityCost": 12.869110107421875,
+    "matched": true
+  },
+  "maxMatched": {
+    "times": [
+      0,
+      4,
+      8,
+      14,
+      43,
+      48,
+      53,
+      84
+    ],
+    "p": 0.75,
+    "s": 0,
+    "spread": 5,
+    "order": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "local": 1,
+    "ex": {
+      "gain": 18.921875,
+      "spent": 3,
+      "viol": 0
+    },
+    "rolling": {
+      "gain": 18.04296875,
+      "spent": 3,
+      "viol": 0
+    },
+    "first": {
+      "gain": 15.25,
+      "spent": 3,
+      "viol": 0
+    },
+    "total": {
+      "gain": 31.790985107421875,
+      "spent": 5,
+      "viol": 1
+    },
+    "rollGap": 0.87890625,
+    "firstGap": 3.671875,
+    "availabilityCost": 12.869110107421875,
+    "matched": true
+  },
+  "maxCost": {
+    "times": [
+      0,
+      4,
+      8,
+      14,
+      43,
+      48,
+      53,
+      84
+    ],
+    "p": 0.75,
+    "s": 0,
+    "spread": 9,
+    "order": [
+      2,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "local": 1,
+    "ex": {
+      "gain": 29.32421875,
+      "spent": 3,
+      "viol": 0
+    },
+    "rolling": {
+      "gain": 29.32421875,
+      "spent": 3,
+      "viol": 0
+    },
+    "first": {
+      "gain": 25.25,
+      "spent": 3,
+      "viol": 0
+    },
+    "total": {
+      "gain": 51.398590087890625,
+      "spent": 5,
+      "viol": 1
+    },
+    "rollGap": 0,
+    "firstGap": 4.07421875,
+    "availabilityCost": 22.074371337890625,
+    "matched": true
+  },
+  "violModels": 216,
+  "training": 0,
+  "formal": 0
+}

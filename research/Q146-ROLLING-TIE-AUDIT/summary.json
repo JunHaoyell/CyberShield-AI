@@ -1,0 +1,27 @@
+{
+  "n": 120,
+  "traces": 153600,
+  "originalAt1": 8,
+  "originalAt1WithTiedDelay": 8,
+  "deterministicPriorityMax": 0,
+  "gaps": {
+    "gapOriginal": {
+      "max": 5,
+      "ge1": 8
+    },
+    "gapShort": {
+      "max": 0.903456,
+      "ge1": 0
+    },
+    "gapPriority": {
+      "max": 0.66796875,
+      "ge1": 0
+    },
+    "gapRollout": {
+      "max": 0.37890625,
+      "ge1": 0
+    }
+  },
+  "training": 0,
+  "formal": 0
+}

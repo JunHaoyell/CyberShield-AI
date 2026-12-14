@@ -1,0 +1,39 @@
+{
+  "n": 405,
+  "distinctModels": 135,
+  "prefixEvaluations": 414315,
+  "groups": [
+    {
+      "t": 0.35,
+      "maxShared": 2.7110399999998958,
+      "sharedAt1": 2,
+      "worseVsAligned": 41,
+      "betterVsAligned": 39,
+      "maxExtraVsAligned": 2.7110399999998958,
+      "maxUniform": 1.4062999999999457,
+      "maxAligned": 0.8140790579199848
+    },
+    {
+      "t": 0.5,
+      "maxShared": 0.8415185917101264,
+      "sharedAt1": 0,
+      "worseVsAligned": 73,
+      "betterVsAligned": 12,
+      "maxExtraVsAligned": 0.8253337457706273,
+      "maxUniform": 0.4286268577000074,
+      "maxAligned": 0.4286268577000074
+    },
+    {
+      "t": 0.65,
+      "maxShared": 2.7110399999998993,
+      "sharedAt1": 2,
+      "worseVsAligned": 41,
+      "betterVsAligned": 39,
+      "maxExtraVsAligned": 2.7110399999998993,
+      "maxUniform": 1.4062999999999466,
+      "maxAligned": 0.8140790579199857
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

@@ -1,0 +1,33 @@
+{
+  "archived": 1008,
+  "dominated": 256,
+  "checked": 576,
+  "by": [
+    {
+      "price": 1,
+      "n": 192,
+      "dominated": 48,
+      "advantageWithoutCertificate": 144,
+      "at1": 4,
+      "largest": 1.2670686193775325
+    },
+    {
+      "price": 2,
+      "n": 192,
+      "dominated": 80,
+      "advantageWithoutCertificate": 76,
+      "at1": 0,
+      "largest": 0.5464280954842267
+    },
+    {
+      "price": 3,
+      "n": 192,
+      "dominated": 128,
+      "advantageWithoutCertificate": 32,
+      "at1": 0,
+      "largest": 0.29642809548422666
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

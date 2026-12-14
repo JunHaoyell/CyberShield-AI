@@ -1,0 +1,70 @@
+[
+  {
+    "times": [
+      0,
+      8,
+      17,
+      24,
+      30,
+      37,
+      65,
+      86
+    ],
+    "cap": 2,
+    "feasible": 364,
+    "recentGroups": 64,
+    "extensions": 1092,
+    "ordered": 533
+  },
+  {
+    "times": [
+      0,
+      8,
+      17,
+      24,
+      30,
+      37,
+      65,
+      86
+    ],
+    "cap": 3,
+    "feasible": 805,
+    "recentGroups": 102,
+    "extensions": 2415,
+    "ordered": 1068
+  },
+  {
+    "times": [
+      0,
+      4,
+      8,
+      14,
+      43,
+      48,
+      53,
+      84
+    ],
+    "cap": 2,
+    "feasible": 320,
+    "recentGroups": 55,
+    "extensions": 960,
+    "ordered": 459
+  },
+  {
+    "times": [
+      0,
+      4,
+      8,
+      14,
+      43,
+      48,
+      53,
+      84
+    ],
+    "cap": 3,
+    "feasible": 784,
+    "recentGroups": 81,
+    "extensions": 2352,
+    "ordered": 1045
+  }
+]

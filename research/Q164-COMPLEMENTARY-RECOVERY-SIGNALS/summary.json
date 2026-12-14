@@ -1,0 +1,76 @@
+{
+  "fixtures": 243,
+  "overall": {
+    "fixed": {
+      "max": 0.2268,
+      "at1": 0,
+      "ties": 145
+    },
+    "rolling2": {
+      "max": 0.44,
+      "at1": 0,
+      "ties": 149
+    },
+    "greedy": {
+      "max": 1.736,
+      "at1": 9,
+      "ties": 135
+    }
+  },
+  "byMode": [
+    {
+      "fixed": {
+        "max": 0.22,
+        "at1": 0,
+        "ties": 49
+      },
+      "rolling2": {
+        "max": 0.132,
+        "at1": 0,
+        "ties": 67
+      },
+      "greedy": {
+        "max": 1.736,
+        "at1": 9,
+        "ties": 46
+      }
+    },
+    {
+      "fixed": {
+        "max": 0.2268,
+        "at1": 0,
+        "ties": 49
+      },
+      "rolling2": {
+        "max": 0.1628,
+        "at1": 0,
+        "ties": 55
+      },
+      "greedy": {
+        "max": 0.7536,
+        "at1": 0,
+        "ties": 48
+      }
+    },
+    {
+      "fixed": {
+        "max": 0.168,
+        "at1": 0,
+        "ties": 47
+      },
+      "rolling2": {
+        "max": 0.44,
+        "at1": 0,
+        "ties": 27
+      },
+      "greedy": {
+        "max": 0.2688,
+        "at1": 0,
+        "ties": 41
+      }
+    }
+  ],
+  "replayPerPolicyPerFixture": 256,
+  "formal": 0,
+  "training": 0
+}

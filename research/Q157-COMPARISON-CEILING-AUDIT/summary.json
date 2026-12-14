@@ -1,0 +1,37 @@
+{
+  "archivedRows": 996,
+  "sideBySideCases": 471,
+  "precisionRowsExcluded": 405,
+  "tab": {
+    "repair": {
+      "n": 120,
+      "hMax": 10,
+      "hAt1": 30,
+      "strongMax": 0.37890625,
+      "strongAt1": 0
+    },
+    "budget": {
+      "n": 108,
+      "hMax": 2.076445312499999,
+      "hAt1": 10,
+      "strongMax": 0.8067883354246455,
+      "strongAt1": 0
+    },
+    "timestamp": {
+      "n": 108,
+      "hMax": 8.345103200000015,
+      "hAt1": 72,
+      "strongMax": 0.13696625000007856,
+      "strongAt1": 0
+    },
+    "timing": {
+      "n": 135,
+      "hMax": 5.9782834000000085,
+      "hAt1": 78,
+      "strongMax": 0.2558334000000144,
+      "strongAt1": 0
+    }
+  },
+  "formal": 0,
+  "training": 0
+}

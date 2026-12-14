@@ -1,0 +1,29 @@
+{
+  "experiment": "Q157-E01",
+  "scheduledUTC": "2026-12-14T06:10:07Z",
+  "parent": "91fb7e802d20d427fb1f27b62d6b9fee1a0be8a2",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "2c17738d0ec3229e7aa95253ca0c60d890da5f0b",
+    "research/Q145-COMPLEMENTARY-RECOVERY/REPORT.md": "abfccd59ede02f8256ca01be36e9405bdafd826d",
+    "research/Q145-COMPLEMENTARY-RECOVERY/results.json": "241657a7026f17286c8263728ccad3115b77f9bd",
+    "research/Q146-ROLLING-TIE-AUDIT/REPORT.md": "223f24b65a4bc17160b7acae70c6be75a6fd3b8d",
+    "research/Q146-ROLLING-TIE-AUDIT/results.json": "e8fff6834ee8a1b77ed17bd5502f744fc0b92e8c",
+    "research/Q147-EXPECTED-VS-PATHWISE-BUDGET/REPORT.md": "96047e50042f7585077847bcccd01c31aa88ab54",
+    "research/Q147-EXPECTED-VS-PATHWISE-BUDGET/results.json": "56da6ec84f8642451591afcb10c0208b65fe98ab",
+    "research/Q150-TIMESTAMPED-OBSERVATION/REPORT.md": "d37ffe56d7590624d9fc8b0bdfe1c4c1717a4334",
+    "research/Q150-TIMESTAMPED-OBSERVATION/results.json": "0f064af9ad46ae3f51ce21dbc1034a734722de8d",
+    "research/Q152-INFORMATIVE-REPORT-TIMING/REPORT.md": "d56222ee5071fa4c04f2d450391d2f7380e82076",
+    "research/Q152-INFORMATIVE-REPORT-TIMING/results.json": "4508901f36b549d323e99624ac04520d042df33a",
+    "research/Q156-SHARED-PRECISION-THRESHOLDS/REPORT.md": "324787d31edeff82be2a3afa32bc3e8456f7249a",
+    "research/Q156-SHARED-PRECISION-THRESHOLDS/results.json": "990cac3215d3a1a79bda58277863cc177ddaa40a",
+    "research/Q156-SHARED-PRECISION-THRESHOLDS/execution.json": "86bc2b5b27365f409bf05c7f53ef898f3f9a2267",
+    "research/Q156-SHARED-PRECISION-THRESHOLDS/audit.mjs": "a233a1e45e4498b4ffb889350ebd54c777a08c16",
+    "research/Q156-SHARED-PRECISION-THRESHOLDS/summary.json": "229bfcbe2ab73a27706eeffedc5e72a775160e7b"
+  },
+  "actual": "Hosted V8 new Function on six selected archives twice, identical serialization",
+  "errors": [],
+  "nodeExecuted": false,
+  "formal": 0,
+  "training": 0
+}

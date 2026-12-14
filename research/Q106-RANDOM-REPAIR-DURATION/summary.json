@@ -1,0 +1,34 @@
+{
+  "n": 240,
+  "slices": [
+    {
+      "h": 0,
+      "n": 48,
+      "matched": 48,
+      "at1": 0,
+      "matchedAt1": 0,
+      "maxGap": 0.71484375,
+      "maxMatched": 0.71484375
+    },
+    {
+      "h": 0.25,
+      "n": 96,
+      "matched": 92,
+      "at1": 23,
+      "matchedAt1": 26,
+      "maxGap": 2.2296562499999997,
+      "maxMatched": 2.23736572265625
+    },
+    {
+      "h": 0.75,
+      "n": 96,
+      "matched": 94,
+      "at1": 0,
+      "matchedAt1": 0,
+      "maxGap": 0.97271728515625,
+      "maxMatched": 0.97271728515625
+    }
+  ],
+  "training": 0,
+  "formal": 0
+}

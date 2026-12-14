@@ -1,0 +1,2270 @@
+[
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 8.47906975,
+    "expectationOptimum": 9,
+    "minimumOverflow": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 16.023125,
+    "expectationOptimum": 17,
+    "minimumOverflow": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 17.236595,
+    "expectationOptimum": 18,
+    "minimumOverflow": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 18.2811272,
+    "expectationOptimum": 19,
+    "minimumOverflow": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 12.414375,
+    "expectationOptimum": 13,
+    "minimumOverflow": 0.20056382978723405,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 6.8778755,
+    "expectationOptimum": 7.4,
+    "minimumOverflow": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 11.48731688,
+    "expectationOptimum": 12.2,
+    "minimumOverflow": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 14.17999555,
+    "expectationOptimum": 14.8,
+    "minimumOverflow": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 16.58413755,
+    "expectationOptimum": 17.4,
+    "minimumOverflow": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 9.410777165,
+    "expectationOptimum": 9.799999999999999,
+    "minimumOverflow": 0.20095865055555556,
+    "oldLower": 0.01129221,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "hardExact": 5.3498125,
+    "expectationOptimum": 5.6,
+    "minimumOverflow": 0.14453125,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "hardExact": 8.46308,
+    "expectationOptimum": 8.8,
+    "minimumOverflow": 0.14453125,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "hardExact": 11.89994375,
+    "expectationOptimum": 12.2,
+    "minimumOverflow": 0.14453125,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "hardExact": 14.16125,
+    "expectationOptimum": 14.6,
+    "minimumOverflow": 0.14453125,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "hardExact": 7.5175575,
+    "expectationOptimum": 7.700000000000001,
+    "minimumOverflow": 0.14453125,
+    "oldLower": 0.14453125,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 6.45750988,
+    "expectationOptimum": 6.6000000000000005,
+    "minimumOverflow": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 9.578752,
+    "expectationOptimum": 9.8,
+    "minimumOverflow": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 13.01568976,
+    "expectationOptimum": 13.200000000000001,
+    "minimumOverflow": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 16.3672374,
+    "expectationOptimum": 16.6,
+    "minimumOverflow": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 8.08385152,
+    "expectationOptimum": 8.200000000000001,
+    "minimumOverflow": 0.06019141416068813,
+    "oldLower": 0.00123136,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "hardExact": 4.71242752,
+    "expectationOptimum": 4.800000000000001,
+    "minimumOverflow": 0.04980736,
+    "oldLower": 0.04980736,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "hardExact": 7.8682112,
+    "expectationOptimum": 8,
+    "minimumOverflow": 0.04980736,
+    "oldLower": 0.04980736,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "hardExact": 11.28953088,
+    "expectationOptimum": 11.4,
+    "minimumOverflow": 0.04980736,
+    "oldLower": 0.04980736,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "hardExact": 12.852544,
+    "expectationOptimum": 13,
+    "minimumOverflow": 0.04980736,
+    "oldLower": 0.04980736,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "hardExact": 7.22713216,
+    "expectationOptimum": 7.300000000000001,
+    "minimumOverflow": 0.04980736,
+    "oldLower": 0.04980736,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 9.0927616,
+    "expectationOptimum": 9.8,
+    "minimumOverflow": 0.31539456,
+    "oldLower": 0.31539456,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 17.77527808,
+    "expectationOptimum": 19.4,
+    "minimumOverflow": 0.31539456,
+    "oldLower": 0.31539456,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 18.4246272,
+    "expectationOptimum": 19.6,
+    "minimumOverflow": 0.31539456,
+    "oldLower": 0.31539456,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 18.91135488,
+    "expectationOptimum": 19.8,
+    "minimumOverflow": 0.31539456,
+    "oldLower": 0.31539456,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 8,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 13.56562688,
+    "expectationOptimum": 14.599999999999998,
+    "minimumOverflow": 0.31539456,
+    "oldLower": 0.31539456,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "hardExact": 9.1939886875,
+    "expectationOptimum": 10,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "hardExact": 17.9235546875,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "hardExact": 18.55221125,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.0726558625,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "hardExact": 13.6522265625,
+    "expectationOptimum": 15,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 7.51906805,
+    "expectationOptimum": 8,
+    "minimumOverflow": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 13.2417829568,
+    "expectationOptimum": 14,
+    "minimumOverflow": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 15.374788465,
+    "expectationOptimum": 16,
+    "minimumOverflow": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 17.374788465,
+    "expectationOptimum": 18,
+    "minimumOverflow": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 10.5695252177,
+    "expectationOptimum": 10.999999999999998,
+    "minimumOverflow": 0.16266976179889964,
+    "oldLower": 0.0473489874,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 6.1939886875,
+    "expectationOptimum": 7,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 9.9837017,
+    "expectationOptimum": 11,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 13.0726558625,
+    "expectationOptimum": 14,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 15.55221125,
+    "expectationOptimum": 17,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 8.459423175,
+    "expectationOptimum": 9.000000000000002,
+    "minimumOverflow": 0.376953125,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": true,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 6.8554849024,
+    "expectationOptimum": 7,
+    "minimumOverflow": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 10.769152,
+    "expectationOptimum": 11,
+    "minimumOverflow": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 13.8099934208,
+    "expectationOptimum": 14,
+    "minimumOverflow": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 16.766527152,
+    "expectationOptimum": 17,
+    "minimumOverflow": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 8.876617216,
+    "expectationOptimum": 9.000000000000002,
+    "minimumOverflow": 0.04901909858474337,
+    "oldLower": 0.0063693824,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "hardExact": 5.660494848,
+    "expectationOptimum": 6.000000000000001,
+    "minimumOverflow": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "hardExact": 9.520575488,
+    "expectationOptimum": 10,
+    "minimumOverflow": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "hardExact": 12.5855863808,
+    "expectationOptimum": 13,
+    "minimumOverflow": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "hardExact": 14.416754176,
+    "expectationOptimum": 15,
+    "minimumOverflow": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "hardExact": 8.2373896704,
+    "expectationOptimum": 8.5,
+    "minimumOverflow": 0.1662386176,
+    "oldLower": 0.1662386176,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "hardExact": 9.660494848,
+    "expectationOptimum": 10,
+    "minimumOverflow": 0.07395858285714285,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.1791550464,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.07395858285714285,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.416754176,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.07395858285714285,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.5855863808,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.07395858285714285,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 10,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "hardExact": 14.4714595328,
+    "expectationOptimum": 15,
+    "minimumOverflow": 0.07395858285714285,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "hardExact": 9.615609125,
+    "expectationOptimum": 10,
+    "minimumOverflow": 0.08349609375,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.020244140625,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.08349609375,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.3151075,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.08349609375,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.551546153125,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.08349609375,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "hardExact": 14.364716796875,
+    "expectationOptimum": 15,
+    "minimumOverflow": 0.08349609375,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 8.07935173634,
+    "expectationOptimum": 8.6,
+    "minimumOverflow": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 14.825482237712,
+    "expectationOptimum": 15.8,
+    "minimumOverflow": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 16.449119626498,
+    "expectationOptimum": 17.2,
+    "minimumOverflow": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 17.954887670418,
+    "expectationOptimum": 18.6,
+    "minimumOverflow": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 11.612102772887,
+    "expectationOptimum": 12.2,
+    "minimumOverflow": 0.16267288872179103,
+    "oldLower": 0.117848738862,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5.000000000000001,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 6.776905935875,
+    "expectationOptimum": 7.4,
+    "minimumOverflow": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 11.25723299764,
+    "expectationOptimum": 12.200000000000003,
+    "minimumOverflow": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 13.99010963945,
+    "expectationOptimum": 14.8,
+    "minimumOverflow": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 16.42239785,
+    "expectationOptimum": 17.400000000000002,
+    "minimumOverflow": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 9.280013948144,
+    "expectationOptimum": 9.8,
+    "minimumOverflow": 0.20687688420942243,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 1,
+    "hardExact": 7.245428383744,
+    "expectationOptimum": 7.4,
+    "minimumOverflow": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 1,
+    "hardExact": 11.9317057536,
+    "expectationOptimum": 12.2,
+    "minimumOverflow": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 2,
+    "hardExact": 14.58645147648,
+    "expectationOptimum": 14.8,
+    "minimumOverflow": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 3,
+    "hardExact": 17.15877235712,
+    "expectationOptimum": 17.400000000000002,
+    "minimumOverflow": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 1,
+    "hardExact": 9.650244939776,
+    "expectationOptimum": 9.8,
+    "minimumOverflow": 0.04459975065857102,
+    "oldLower": 0.019405279232,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 0,
+    "hardExact": 6.403685924864,
+    "expectationOptimum": 7.200000000000001,
+    "minimumOverflow": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 0,
+    "hardExact": 10.9323954176,
+    "expectationOptimum": 12,
+    "minimumOverflow": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": true
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 1,
+    "hardExact": 13.65507663872,
+    "expectationOptimum": 14.600000000000001,
+    "minimumOverflow": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 1,
+    "hardExact": 15.6061139968,
+    "expectationOptimum": 17,
+    "minimumOverflow": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 0.5,
+    "hardExact": 9.12240018432,
+    "expectationOptimum": 9.700000000000001,
+    "minimumOverflow": 0.334791442432,
+    "oldLower": 0.334791442432,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      1,
+      1
+    ],
+    "price": 1,
+    "hardExact": 5,
+    "expectationOptimum": 5,
+    "minimumOverflow": 0,
+    "oldLower": 0,
+    "hardEqualsSoft": true,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      2
+    ],
+    "price": 2,
+    "hardExact": 9.889523212288,
+    "expectationOptimum": 10,
+    "minimumOverflow": 0.01646150344347826,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0,
+      1,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.73532368896,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.01646150344347826,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      2,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.8115774464,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.01646150344347826,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      1,
+      3,
+      4
+    ],
+    "price": 4,
+    "hardExact": 19.863491395584,
+    "expectationOptimum": 20,
+    "minimumOverflow": 0.01646150344347826,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  },
+  {
+    "H": 12,
+    "P": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "g": [
+      0.5,
+      1,
+      3
+    ],
+    "price": 3,
+    "hardExact": 14.829684912128,
+    "expectationOptimum": 15,
+    "minimumOverflow": 0.01646150344347826,
+    "oldLower": 0,
+    "hardEqualsSoft": false,
+    "forcedAllAtOrAbove": false,
+    "minimumByStrictlyAbove": false
+  }
+]

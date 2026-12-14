@@ -1,0 +1,19 @@
+{
+  "experiment": "Q158-E01",
+  "scheduledUTC": "2026-12-14T07:10:07Z",
+  "parent": "04cae08e8a12d43b4814666db43aecb2498f61e9",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "3c5d1f75be6364f15eff02dbdce1b921b59b149f",
+    "research/Q157-COMPARISON-CEILING-AUDIT/REPORT.md": "7940e446a4eecbc476b806228a9dda68df0d897c",
+    "research/Q157-COMPARISON-CEILING-AUDIT/audit.mjs": "0f52742847ae8299089e25e83e19dfb97701758a",
+    "research/Q157-COMPARISON-CEILING-AUDIT/execution.json": "35d0f8ba36fceeb4b01c10b502d519dace3794f3",
+    "research/Q157-COMPARISON-CEILING-AUDIT/results.json": "7ed4170bfeceb016b99eacbfee4bf4e57c719609",
+    "research/Q157-COMPARISON-CEILING-AUDIT/summary.json": "bb553e68c85f1a187b0190d1b180bcb2e9ff9147"
+  },
+  "actual": "Hosted V8 new Function run(Q157 summary) twice, identical serialization",
+  "nodeExecuted": false,
+  "errors": [],
+  "training": 0,
+  "formal": 0
+}

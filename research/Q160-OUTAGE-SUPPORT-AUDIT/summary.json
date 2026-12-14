@@ -1,0 +1,11 @@
+{
+  "archiveRows": 288,
+  "distinctSupportAndCrewDesigns": 24,
+  "infeasibleDesigns": 6,
+  "prefixActionChecks": 6315,
+  "safe": 3975,
+  "unsafeMeanPermissions": 288,
+  "conservativeStaticRejections": 2055,
+  "formal": 0,
+  "training": 0
+}
