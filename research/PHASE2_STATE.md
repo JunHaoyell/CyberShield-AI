@@ -252,3 +252,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q155](Q155-THRESHOLD-ALIGNED-QUANTIZATION/REPORT.md) independently reproduces centered Q154 and diagnoses 270 asymmetric threshold combinations at fixed 5/100. At four levels, maximum loss 1.4063 uniform vs .814079 aligned in recursive storage; aligned readout-only exactly preserves all values. No formal/training; close known-threshold precision family.
 
 [Q156](Q156-SHARED-PRECISION-THRESHOLDS/REPORT.md) independently reproduces Q154/Q155 and tests one shared 4-cell codebook with boundaries .35/.5/.65. Readout-only preserves all tested thresholds, but recursive worst loss 2.711 vs .814 at each edge threshold with dedicated alignment. Equal memory, no formal/training. Close precision family.
+
+[Q157](Q157-COMPARISON-CEILING-AUDIT/REPORT.md) audited 996 archived rows; 471 reported conditional heads across four selected families after joins and precision exclusion. Exact-model ceiling vs nominated equal-rights comparator never reaches 1, while 190 restricted/relaxed headline comparisons do. No formal/training; excludes arbitrary generalization. English evidence note saved.
