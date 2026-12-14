@@ -276,3 +276,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q167](Q167-CALIBRATION-POSTERIOR-DECISIONS/REPORT.md) links paired calibration to matched 5/100 recovery risk. 243 fixtures × 3 calibration sizes; after eight pairs posterior decision averaging improves up to .137289 vs hard-model choice, .33 vs same-rights posterior rolling2, .166769 vs prior-only exact. No training/formal; close this known-candidate calibration family.
 
 [Q168](Q168-TAIL-RISK-RECOVERY-ALLOCATION/REPORT.md) starts a new tail-risk family at matched 5/100. 216 fixtures; exact precommitment CVaR improves over optimally fixed CVaR up to 1.327, but same-feedback rolling max .252. Different objective vs mean baseline max 3.79 tail improvement, can increase mean by 3.24. No training/formal.
+
+[Q169](Q169-DELAYED-TAIL-RISK-FEEDBACK/REPORT.md) adds a one-decision delay to Q168 under same 5/100; 216 fixtures, CVaR delay cost max .981, exact vs same-information rolling max .208 (211 ties), vs fixed max 1.024 from different information. No training/formal.
