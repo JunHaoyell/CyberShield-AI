@@ -1,0 +1,19 @@
+{
+  "experiment": "Q155-E01",
+  "scheduledUTC": "2026-12-14T04:10:07Z",
+  "parent": "8fcd2874c8b9e8e0cbdedc832dbb218592d9848b",
+  "main": "355f08fa063394160a6ff12d2ebddd727af6d9af",
+  "inputs": {
+    "research/PHASE2_STATE.md": "9b19ee8634c09a343055b1ec32805b245b7d7992",
+    "research/Q154-BELIEF-PRECISION-BOUNDARY/REPORT.md": "dd3919374f1206354671aa502cce68f73f78e22b",
+    "research/Q154-BELIEF-PRECISION-BOUNDARY/audit.mjs": "229d145e0541294b2ed4e16139fb10e6da530b70",
+    "research/Q154-BELIEF-PRECISION-BOUNDARY/execution.json": "3c8763876db10929613edf4cf0498f30993f215b",
+    "research/Q154-BELIEF-PRECISION-BOUNDARY/results.json": "41676790bee966bb896e99461e746ee3b74e1ffb",
+    "research/Q154-BELIEF-PRECISION-BOUNDARY/summary.json": "3b7736ffb57f4af941aec24fba5adbbca7eede53"
+  },
+  "actual": "Hosted V8 new Function with Q154 rows twice, identical serialization",
+  "errors": [],
+  "nodeExecuted": false,
+  "formal": 0,
+  "training": 0
+}
