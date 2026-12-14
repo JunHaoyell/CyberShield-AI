@@ -1,0 +1,13 @@
+{
+  "n": 144,
+  "infeasible": 36,
+  "matched": 108,
+  "staticMatched": 3,
+  "rollMax": 0,
+  "rollAt1": 0,
+  "staticMax": 0.35020244114285326,
+  "staticAllMax": 4.800000000002476,
+  "forwardBranches": 12715056,
+  "formal": 0,
+  "training": 0
+}
