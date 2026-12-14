@@ -1,0 +1,16 @@
+{
+  "n": 144,
+  "states": 118848,
+  "stats": {
+    "rollGap": {
+      "max": 0,
+      "n1": 0
+    },
+    "overlapGap": {
+      "max": 7.540800000000001,
+      "n1": 103
+    }
+  },
+  "training": 0,
+  "formal": 0
+}
