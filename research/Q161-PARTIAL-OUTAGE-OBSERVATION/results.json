@@ -1,0 +1,622 @@
+[
+  {
+    "T": [
+      2
+    ],
+    "cert": 0,
+    "M": 2,
+    "n": 36,
+    "safe": 36,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 0,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 0,
+    "M": 3,
+    "n": 92,
+    "safe": 92,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 0,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 85,
+    "M": 2,
+    "n": 276,
+    "safe": 276,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 2,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 85,
+    "M": 3,
+    "n": 800,
+    "safe": 800,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 2,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 170,
+    "M": 2,
+    "n": 226,
+    "safe": 226,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 0,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 170,
+    "M": 3,
+    "n": 670,
+    "safe": 670,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 0,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 255,
+    "M": 2,
+    "n": 707,
+    "safe": 707,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 707,
+    "witness": null
+  },
+  {
+    "T": [
+      2
+    ],
+    "cert": 255,
+    "M": 3,
+    "n": 2071,
+    "safe": 2071,
+    "extra": 0,
+    "falseNoisy": 0,
+    "fullyRevealed": 2071,
+    "witness": null
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 0,
+    "M": 2,
+    "n": 36,
+    "safe": 8,
+    "extra": 0,
+    "falseNoisy": 28,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 0,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 0,
+    "M": 3,
+    "n": 36,
+    "safe": 8,
+    "extra": 0,
+    "falseNoisy": 28,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 0,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 85,
+    "M": 2,
+    "n": 362,
+    "safe": 218,
+    "extra": 158,
+    "falseNoisy": 135,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 0,
+      "a": 1,
+      "display": 2,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 85,
+    "M": 3,
+    "n": 764,
+    "safe": 368,
+    "extra": 308,
+    "falseNoisy": 367,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 0,
+      "a": 1,
+      "display": 2,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 170,
+    "M": 2,
+    "n": 279,
+    "safe": 169,
+    "extra": 124,
+    "falseNoisy": 106,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 2,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 170,
+    "M": 3,
+    "n": 559,
+    "safe": 281,
+    "extra": 236,
+    "falseNoisy": 268,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 2,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 255,
+    "M": 2,
+    "n": 1765,
+    "safe": 1470,
+    "extra": 1196,
+    "falseNoisy": 0,
+    "fullyRevealed": 1765,
+    "witness": null
+  },
+  {
+    "T": [
+      1,
+      4
+    ],
+    "cert": 255,
+    "M": 3,
+    "n": 4679,
+    "safe": 3462,
+    "extra": 3188,
+    "falseNoisy": 0,
+    "fullyRevealed": 4679,
+    "witness": null
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 0,
+    "M": 2,
+    "n": 36,
+    "safe": 8,
+    "extra": 0,
+    "falseNoisy": 28,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 0,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 0,
+    "M": 3,
+    "n": 36,
+    "safe": 8,
+    "extra": 0,
+    "falseNoisy": 28,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 0,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 85,
+    "M": 2,
+    "n": 362,
+    "safe": 218,
+    "extra": 158,
+    "falseNoisy": 138,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 0,
+      "a": 1,
+      "display": 2,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 85,
+    "M": 3,
+    "n": 764,
+    "safe": 368,
+    "extra": 308,
+    "falseNoisy": 376,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 0,
+      "a": 1,
+      "display": 2,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 170,
+    "M": 2,
+    "n": 279,
+    "safe": 169,
+    "extra": 124,
+    "falseNoisy": 109,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 2,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 170,
+    "M": 3,
+    "n": 559,
+    "safe": 281,
+    "extra": 236,
+    "falseNoisy": 277,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 1,
+      "seen": 2,
+      "z": 0,
+      "a": 1,
+      "display": 1,
+      "repair": 3,
+      "possibleTrue": 60,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 255,
+    "M": 2,
+    "n": 2065,
+    "safe": 1770,
+    "extra": 1456,
+    "falseNoisy": 0,
+    "fullyRevealed": 2065,
+    "witness": null
+  },
+  {
+    "T": [
+      2,
+      4
+    ],
+    "cert": 255,
+    "M": 3,
+    "n": 5699,
+    "safe": 4482,
+    "extra": 4168,
+    "falseNoisy": 0,
+    "fullyRevealed": 5699,
+    "witness": null
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 0,
+    "M": 2,
+    "n": 8,
+    "safe": 0,
+    "extra": 0,
+    "falseNoisy": 8,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 0,
+      "seen": 0,
+      "z": 0,
+      "a": 0,
+      "display": 1,
+      "repair": 1,
+      "possibleTrue": 62,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 0,
+    "M": 3,
+    "n": 8,
+    "safe": 0,
+    "extra": 0,
+    "falseNoisy": 8,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 0,
+      "seen": 0,
+      "z": 0,
+      "a": 0,
+      "display": 1,
+      "repair": 1,
+      "possibleTrue": 62,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 85,
+    "M": 2,
+    "n": 184,
+    "safe": 73,
+    "extra": 73,
+    "falseNoisy": 100,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 1,
+      "a": 0,
+      "display": 3,
+      "repair": 2,
+      "possibleTrue": 61,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 85,
+    "M": 3,
+    "n": 312,
+    "safe": 144,
+    "extra": 144,
+    "falseNoisy": 153,
+    "fullyRevealed": 2,
+    "witness": {
+      "t": 1,
+      "seen": 1,
+      "z": 1,
+      "a": 0,
+      "display": 3,
+      "repair": 2,
+      "possibleTrue": 61,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 170,
+    "M": 2,
+    "n": 125,
+    "safe": 48,
+    "extra": 48,
+    "falseNoisy": 70,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 0,
+      "seen": 0,
+      "z": 0,
+      "a": 0,
+      "display": 1,
+      "repair": 1,
+      "possibleTrue": 62,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 170,
+    "M": 3,
+    "n": 209,
+    "safe": 85,
+    "extra": 85,
+    "falseNoisy": 114,
+    "fullyRevealed": 0,
+    "witness": {
+      "t": 0,
+      "seen": 0,
+      "z": 0,
+      "a": 0,
+      "display": 1,
+      "repair": 1,
+      "possibleTrue": 62,
+      "actual": 6,
+      "pretend": 5
+    }
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 255,
+    "M": 2,
+    "n": 1468,
+    "safe": 1090,
+    "extra": 1090,
+    "falseNoisy": 0,
+    "fullyRevealed": 1468,
+    "witness": null
+  },
+  {
+    "T": [
+      2,
+      5
+    ],
+    "cert": 255,
+    "M": 3,
+    "n": 3657,
+    "safe": 2818,
+    "extra": 2818,
+    "falseNoisy": 0,
+    "fullyRevealed": 3657,
+    "witness": null
+  }
+]
