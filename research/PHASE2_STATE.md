@@ -280,3 +280,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q169](Q169-DELAYED-TAIL-RISK-FEEDBACK/REPORT.md) adds a one-decision delay to Q168 under same 5/100; 216 fixtures, CVaR delay cost max .981, exact vs same-information rolling max .208 (211 ties), vs fixed max 1.024 from different information. No training/formal.
 
 [Q170](Q170-TAIL-RISK-COMMITMENT/REPORT.md) separates static precommitment, repeated conditional CVaR, and nested CVaR under 5/100. Reoptimizing fixed confidence increases ex-ante tail risk by up to 2.2374 (16/216 ≥1); nested uses a different objective. Prior Q168/Q169 values reproduced, no training/formal.
+
+[Q171](Q171-TAIL-RISK-STATE-COMPRESSION/REPORT.md) proves and verifies an exact saturated shortfall state for fixed-threshold nonnegative CVaR under 5/100; 870,672 state/action equalities, 216 archived objectives matched, 68.93% fewer memo entries (not measured speed). No formal/training.

@@ -1,0 +1,10 @@
+{
+  "fixtures": 216,
+  "stateChecks": 870672,
+  "fullMemoEntries": 870672,
+  "compactMemoEntries": 270540,
+  "reduction": 0.6892744914273113,
+  "allExact": 216,
+  "training": 0,
+  "formal": 0
+}
