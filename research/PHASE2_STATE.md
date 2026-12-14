@@ -278,3 +278,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q168](Q168-TAIL-RISK-RECOVERY-ALLOCATION/REPORT.md) starts a new tail-risk family at matched 5/100. 216 fixtures; exact precommitment CVaR improves over optimally fixed CVaR up to 1.327, but same-feedback rolling max .252. Different objective vs mean baseline max 3.79 tail improvement, can increase mean by 3.24. No training/formal.
 
 [Q169](Q169-DELAYED-TAIL-RISK-FEEDBACK/REPORT.md) adds a one-decision delay to Q168 under same 5/100; 216 fixtures, CVaR delay cost max .981, exact vs same-information rolling max .208 (211 ties), vs fixed max 1.024 from different information. No training/formal.
+
+[Q170](Q170-TAIL-RISK-COMMITMENT/REPORT.md) separates static precommitment, repeated conditional CVaR, and nested CVaR under 5/100. Reoptimizing fixed confidence increases ex-ante tail risk by up to 2.2374 (16/216 ≥1); nested uses a different objective. Prior Q168/Q169 values reproduced, no training/formal.
