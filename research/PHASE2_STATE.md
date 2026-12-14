@@ -270,3 +270,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q164](Q164-COMPLEMENTARY-RECOVERY-SIGNALS/REPORT.md) evaluates complementary synthetic recovery signals under exact matched 5/100, 243 fixtures. Three-step exact beats greedy by max 1.736 (nine ≥1) but best fixed and same-rights rolling2 by max .2268/.44. No formal/training.
 
 [Q165](Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/REPORT.md) keeps each signal's marginal error fixed while changing joint dependence. 243 independent rows reproduced exactly; 972 dependent rows, independent-model misspecification loses up to 3.57 (201 ≥1), matched true-model rolling2 loses at most .434. Fixed 5/100, no formal/training.
+
+[Q166](Q166-PAIRED-ERROR-CALIBRATION/REPORT.md) distinguishes equal-read-budget paired vs independent singleton calibration. Under known marginals and equal priors for λ=0/.5, singleton error .5, best fixed pair at n=24 ranges .100593–.185531 across nine profiles; coflip-only summary loses up to .135752. No operation/holdout/training.
