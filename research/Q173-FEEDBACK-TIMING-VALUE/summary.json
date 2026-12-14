@@ -1,0 +1,22 @@
+{
+  "fixtures": 360,
+  "leaves": 633600,
+  "comparators": {
+    "fixedGap": {
+      "max": 3.2,
+      "ge1": 102,
+      "tie": 202
+    },
+    "reactGap": {
+      "max": 2.5,
+      "ge1": 55,
+      "tie": 230
+    },
+    "flexGap": {
+      "max": 2,
+      "ge1": 12,
+      "tie": 321
+    }
+  },
+  "exactVsSuffixRule": 0
+}
