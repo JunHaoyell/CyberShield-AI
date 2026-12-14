@@ -272,3 +272,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q165](Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/REPORT.md) keeps each signal's marginal error fixed while changing joint dependence. 243 independent rows reproduced exactly; 972 dependent rows, independent-model misspecification loses up to 3.57 (201 ≥1), matched true-model rolling2 loses at most .434. Fixed 5/100, no formal/training.
 
 [Q166](Q166-PAIRED-ERROR-CALIBRATION/REPORT.md) distinguishes equal-read-budget paired vs independent singleton calibration. Under known marginals and equal priors for λ=0/.5, singleton error .5, best fixed pair at n=24 ranges .100593–.185531 across nine profiles; coflip-only summary loses up to .135752. No operation/holdout/training.
+
+[Q167](Q167-CALIBRATION-POSTERIOR-DECISIONS/REPORT.md) links paired calibration to matched 5/100 recovery risk. 243 fixtures × 3 calibration sizes; after eight pairs posterior decision averaging improves up to .137289 vs hard-model choice, .33 vs same-rights posterior rolling2, .166769 vs prior-only exact. No training/formal; close this known-candidate calibration family.
