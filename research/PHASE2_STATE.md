@@ -266,3 +266,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q162](Q162-COSTED-OUTAGE-CERTIFICATION/REPORT.md) priced a perfect two-query pre-decision diagnostic. 135 feasible fixtures all mean-down matched for adaptive and best-fixed query; max gap .278788. vs no-query (different paid information), net ≥1 in 2 and net negative in 78. Hard 5/100; no formal/training. Seeking or certifying perfect advance information is a toy assumption, not a deployed capability.
 
 [Q163](Q163-NOISY-DIAGNOSTIC-SUPPORT/REPORT.md) verifies no hard-budget permission or state-invariant gain from full-support noisy diagnosis at equal fee (1,620 units / 34,830 histories), checks one-sided channels and a safe state-dependent-value counterexample. No formal/training; close outage support and diagnostic family.
+
+[Q164](Q164-COMPLEMENTARY-RECOVERY-SIGNALS/REPORT.md) evaluates complementary synthetic recovery signals under exact matched 5/100, 243 fixtures. Three-step exact beats greedy by max 1.736 (nine ≥1) but best fixed and same-rights rolling2 by max .2268/.44. No formal/training.
