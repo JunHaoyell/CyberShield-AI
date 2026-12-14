@@ -1,0 +1,23 @@
+{
+  "fixtures": 216,
+  "comp": {
+    "roll": {
+      "max": 0.252,
+      "at1": 0,
+      "ties": 211
+    },
+    "stat": {
+      "max": 1.327,
+      "at1": 2,
+      "ties": 149
+    },
+    "mean": {
+      "max": 3.79,
+      "at1": 26,
+      "ties": 127
+    }
+  },
+  "maxMeanPenalty": 3.24,
+  "formal": 0,
+  "training": 0
+}
