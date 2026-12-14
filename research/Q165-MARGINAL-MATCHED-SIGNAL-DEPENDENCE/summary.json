@@ -1,0 +1,145 @@
+{
+  "fixtures": 243,
+  "total": 1215,
+  "dependent": {
+    "rolling": {
+      "max": 0.434,
+      "at1": 0,
+      "ties": 595
+    },
+    "miss": {
+      "max": 3.57,
+      "at1": 201,
+      "ties": 220
+    },
+    "trueQueries": {
+      "max": 3.57,
+      "at1": 91,
+      "ties": 638
+    },
+    "trueDecode": {
+      "max": 3,
+      "at1": 153,
+      "ties": 230
+    }
+  },
+  "byLambda": [
+    {
+      "lambda": 0,
+      "rolling": {
+        "max": 0.44,
+        "at1": 0,
+        "ties": 149
+      },
+      "miss": {
+        "max": 0,
+        "at1": 0,
+        "ties": 243
+      },
+      "trueQueries": {
+        "max": 0,
+        "at1": 0,
+        "ties": 243
+      },
+      "trueDecode": {
+        "max": 0,
+        "at1": 0,
+        "ties": 243
+      }
+    },
+    {
+      "lambda": 2,
+      "rolling": {
+        "max": 0.352,
+        "at1": 0,
+        "ties": 153
+      },
+      "miss": {
+        "max": 0.3204,
+        "at1": 0,
+        "ties": 124
+      },
+      "trueQueries": {
+        "max": 0.21,
+        "at1": 0,
+        "ties": 230
+      },
+      "trueDecode": {
+        "max": 0.3204,
+        "at1": 0,
+        "ties": 128
+      }
+    },
+    {
+      "lambda": 5,
+      "rolling": {
+        "max": 0.388,
+        "at1": 0,
+        "ties": 141
+      },
+      "miss": {
+        "max": 1.4448,
+        "at1": 12,
+        "ties": 46
+      },
+      "trueQueries": {
+        "max": 1.488,
+        "at1": 4,
+        "ties": 171
+      },
+      "trueDecode": {
+        "max": 1.2,
+        "at1": 6,
+        "ties": 52
+      }
+    },
+    {
+      "lambda": 8,
+      "rolling": {
+        "max": 0.434,
+        "at1": 0,
+        "ties": 136
+      },
+      "miss": {
+        "max": 2.71992,
+        "at1": 70,
+        "ties": 25
+      },
+      "trueQueries": {
+        "max": 2.72504,
+        "at1": 36,
+        "ties": 130
+      },
+      "trueDecode": {
+        "max": 2.28,
+        "at1": 48,
+        "ties": 25
+      }
+    },
+    {
+      "lambda": 10,
+      "rolling": {
+        "max": 0.42,
+        "at1": 0,
+        "ties": 165
+      },
+      "miss": {
+        "max": 3.57,
+        "at1": 119,
+        "ties": 25
+      },
+      "trueQueries": {
+        "max": 3.57,
+        "at1": 51,
+        "ties": 107
+      },
+      "trueDecode": {
+        "max": 3,
+        "at1": 99,
+        "ties": 25
+      }
+    }
+  ],
+  "formal": 0,
+  "training": 0
+}

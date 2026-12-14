@@ -268,3 +268,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q163](Q163-NOISY-DIAGNOSTIC-SUPPORT/REPORT.md) verifies no hard-budget permission or state-invariant gain from full-support noisy diagnosis at equal fee (1,620 units / 34,830 histories), checks one-sided channels and a safe state-dependent-value counterexample. No formal/training; close outage support and diagnostic family.
 
 [Q164](Q164-COMPLEMENTARY-RECOVERY-SIGNALS/REPORT.md) evaluates complementary synthetic recovery signals under exact matched 5/100, 243 fixtures. Three-step exact beats greedy by max 1.736 (nine ≥1) but best fixed and same-rights rolling2 by max .2268/.44. No formal/training.
+
+[Q165](Q165-MARGINAL-MATCHED-SIGNAL-DEPENDENCE/REPORT.md) keeps each signal's marginal error fixed while changing joint dependence. 243 independent rows reproduced exactly; 972 dependent rows, independent-model misspecification loses up to 3.57 (201 ≥1), matched true-model rolling2 loses at most .434. Fixed 5/100, no formal/training.
