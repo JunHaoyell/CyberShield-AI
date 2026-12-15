@@ -310,3 +310,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q184-E01**：[认证进度解锁的链式恢复](Q184-CERTIFIED-RESTORATION-CHAIN/REPORT.md)。972 个开发配置，同权最优相对事后最强对照最多降低 0.404261 风险单位；565 个贪心大差距未转化为公平的实质差距。全部路径固定 5/100；未训练、未触碰正式集。
 
 - **Q185-E01**：[延迟认证与恢复上界](Q185-DELAYED-RESTORATION-CERTIFICATE/REPORT.md)。2,916 个格点；一／两窗口延迟的同权策略空间仅 0.18414／0.18120 风险单位，而两窗口可使三段链无法恢复。关闭该开发机制，未晋级。
+
+- **Q186-E01**：[老化风险与预知需求](Q186-AGE-ESCALATION/REPORT.md)。972 组固定 5/100、相同信息的配置，最优规划相对最强对照最多低 0.298843 风险单位。关闭该两服务、可观测、五窗家族；未触碰确认性测试。
