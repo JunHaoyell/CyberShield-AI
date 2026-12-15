@@ -1,0 +1,24 @@
+{
+  "fixtures": 576,
+  "nodes": 48384,
+  "fullReach": 48384,
+  "countReach": 34560,
+  "terminalPaths": 27648,
+  "damaged": 24,
+  "ge1": 0,
+  "firstActionDiff": 2,
+  "worst": {
+    "profile": 1,
+    "p": 5,
+    "family": 1,
+    "c": [
+      5,
+      5
+    ],
+    "full": 12.2,
+    "freshReevaluated": 11.88,
+    "gap": 0.32,
+    "exactFirst": -1,
+    "freshFirst": -1
+  }
+}
