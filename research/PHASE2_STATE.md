@@ -326,3 +326,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q192-E01**：[连续停机前沿](Q192-CONTIGUOUS-OUTAGE-FRONTIER/REPORT.md)。864 组合、52,056 个满足总额的排班实例；同为 5/100，总额可行 684 而双刻连续上限仅 504。区分服务约束和算法比较；正式测试未触碰。
 
 - **Q193-E01**：[未知外生停机下的连续约束](Q193-UNCERTAIN-OUTAGE-STREAK/REPORT.md)。112 个可行开发配置，单约束策略在 92 个中至少一分支违连续上限；相对同权固定计划＋在线安全门及滚动组合，精确规划最大优势恰为 1（4 格），未验证学习收益。
+
+- **Q194-E01**：[实际停机匹配与分支后调度](Q194-MATCHED-OUTAGE-RECOURSE/REPORT.md)。Q193 的四个临界格点确为同实际 5/100，相对最佳固定计划仍差 1；但同观察权限的分支后改排班重现全部 768 个实际停机分层最优档位。没有独立学习改进，关闭两分支已知支持集题例。
