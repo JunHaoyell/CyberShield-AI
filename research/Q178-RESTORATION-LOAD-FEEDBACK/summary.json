@@ -1,0 +1,36 @@
+{
+  "fixtures": 540,
+  "checked": 540,
+  "paths": 276480,
+  "comparators": {
+    "passive2Gap": {
+      "max": 4.55504,
+      "ge1": 263
+    },
+    "rollout1Gap": {
+      "max": 0.26545,
+      "ge1": 0
+    },
+    "rollout2Gap": {
+      "max": 0.08375,
+      "ge1": 0
+    }
+  },
+  "worstStrong": {
+    "profile": 3,
+    "persist": 5,
+    "base": 5,
+    "delta": -2,
+    "repair": 5,
+    "exact": 12.1975,
+    "passive2Gap": 2.82875,
+    "rollout1Gap": 0.08375,
+    "rollout2Gap": 0.08375,
+    "exactActive": 2,
+    "rollout2Active": 2,
+    "rollout2First": 0,
+    "exactFirst": 0
+  },
+  "fixed5": true,
+  "meanActiveMatch": 539
+}
