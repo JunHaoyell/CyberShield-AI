@@ -292,3 +292,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q175](Q175-SHARED-TWO-FEEDBACK-POSTERIOR/REPORT.md) extends to two actionable feedbacks and three recovery actions at hard 5/100. Count-based sufficient state exactly matches order-aware values/actions in 48,384 nodes and uses 28.57% fewer entries. Redrawing the unknown channel incorrectly loses at most 0.32 in 24/576 configurations. No training/formal; close static unknown feedback family.
 
 [Q176](Q176-TRIAD-RECOVERY-IDENTIFIABILITY/REPORT.md) starts a distinct triad-identification mechanism: pair data are identical across hidden triads, minimax regret γ(1−1/M), perfect targeted offline queries reduce it to γ(1−min(1,(q+1)/M)). 756 rows; runtime hard 5/100; offline info difference, not an equal-rights gain. No training/formal.
+
+[Q177](Q177-BOUNDED-GROUP-CALIBRATION/REPORT.md) derives noiseless bounded-pool F(q)=min(M,F(q−1)+min(K,2^(q−1))). 192 configurations; exact noisy pooled calibration improves max .192 risk vs same-rights posterior balancing, max 1.6 only vs single-item observation. Hard runtime 5/100, no formal/training. Close hidden-triad query family.
