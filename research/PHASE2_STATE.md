@@ -318,3 +318,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q188-E01**：[按已知场景切换对照](Q188-CONDITIONAL-BASELINE-SELECTION/REPORT.md)。一窗认证开发网格按概率组合留一，二层树相对常量选择缩小最大差距，但按最坏差距拟合仍有 70/972 格差≥1（最大 1.508286）。下一轮审核按已知模型先验评估少数候选的计算和同权边界，未确认算法收益。
 
 - **Q189-E01**：[已知模型下事前评分的基线](Q189-MODEL-SCORED-BASELINE/REPORT.md)。一窗延迟 972 格，三条预设优先规则事前选优与六条同值，最大余量 0.18414，相比精确规划少 61.95% 转移项。关闭该已知模型机制；不晋级。
+
+- **Q190-E01**：[持久恢复成功率依赖](Q190-PERSISTENT-REPAIR-DEPENDENCE/REPORT.md)。432 行，324 个不同配置；学到隐含工况的五步规划相对同信息强对照最大余量 0.563264，不晋级。正式测试与主分支不变。
