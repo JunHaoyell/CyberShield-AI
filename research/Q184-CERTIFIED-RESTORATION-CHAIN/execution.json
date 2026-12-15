@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-15T09:07:24.957Z",
+  "end": "2026-12-15T09:07:26.510Z",
+  "engine": "Hosted JavaScript/V8",
+  "actualInvocation": "study() twice; compare serialized output",
+  "identical": true,
+  "inputCommit": "1a9a036fc92d625b6158bb836cd2ddcdd2e6c3de",
+  "mainBefore": "4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa",
+  "independentValidation": "forward path propagation vs Bellman",
+  "cliRun": false
+}
