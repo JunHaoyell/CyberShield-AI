@@ -1,0 +1,20 @@
+{
+  "rows": 756,
+  "distinctStrata": 84,
+  "capacityChecks": 736128,
+  "mobiusChecks": 221184,
+  "schedules": 414828,
+  "nodes": 4114,
+  "blindGe1": 12,
+  "example": {
+    "n": 6,
+    "gamma": 4,
+    "base": 0,
+    "pair": 0,
+    "q": 4,
+    "triads": 20,
+    "pairOnlyUnavoidableRegret": 3.8,
+    "perfectTriadQueryRegret": 3,
+    "winChance": 0.25
+  }
+}
