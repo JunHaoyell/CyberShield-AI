@@ -296,3 +296,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q177](Q177-BOUNDED-GROUP-CALIBRATION/REPORT.md) derives noiseless bounded-pool F(q)=min(M,F(q−1)+min(K,2^(q−1))). 192 configurations; exact noisy pooled calibration improves max .192 risk vs same-rights posterior balancing, max 1.6 only vs single-item observation. Hard runtime 5/100, no formal/training. Close hidden-triad query family.
 
 [Q178](Q178-RESTORATION-LOAD-FEEDBACK/REPORT.md) screens action-dependent synthetic future pressure. 540 configs under exactly 5/100 reserved downtime. Exact advantage 4.55504 vs passive-tail rolling, only .26545 vs one-step and .08375 vs two-step with conditional optimized fixed suffixes; none ≥1 vs strong rules. No training/formal.
+
+[Q179](Q179-RESTORATION-TRANSITION-OVERLAP/REPORT.md) audits no-overlap action-dependent synthetic transitions: deterministic logs leave equal priors unchanged and up to 1.8 Bayes regret. Matched extra offline data remove most regret; exact adaptive acquisition beats optimized fixed allocation by at most .00336 and one-step allocation by .108. Runtime hard 5/100, no training/formal.
