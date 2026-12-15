@@ -308,3 +308,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q183](Q183-ESTIMATED-STRATUM-WEIGHTS/REPORT.md) adds independent estimation of target weights to Q182: the variance quadratic can peak inside the interval (constructed .065 vs .02596 endpoints), although no such endpoint understatement appeared in the tested allocations. 216 designs, 321,840 integers, 55,560 binomial checks. No training/formal; close weight design line.
 
 - **Q184-E01**：[认证进度解锁的链式恢复](Q184-CERTIFIED-RESTORATION-CHAIN/REPORT.md)。972 个开发配置，同权最优相对事后最强对照最多降低 0.404261 风险单位；565 个贪心大差距未转化为公平的实质差距。全部路径固定 5/100；未训练、未触碰正式集。
+
+- **Q185-E01**：[延迟认证与恢复上界](Q185-DELAYED-RESTORATION-CERTIFICATE/REPORT.md)。2,916 个格点；一／两窗口延迟的同权策略空间仅 0.18414／0.18120 风险单位，而两窗口可使三段链无法恢复。关闭该开发机制，未晋级。
