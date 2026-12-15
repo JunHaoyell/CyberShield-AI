@@ -322,3 +322,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q190-E01**：[持久恢复成功率依赖](Q190-PERSISTENT-REPAIR-DEPENDENCE/REPORT.md)。432 行，324 个不同配置；学到隐含工况的五步规划相对同信息强对照最大余量 0.563264，不晋级。正式测试与主分支不变。
 
 - **Q191-E01**：[不可识别耦合的最坏遗憾](Q191-UNIDENTIFIABLE-COUPLING-REGRET/REPORT.md)。单动作类型日志无法识别恢复成功率耦合符号，但 108 个有限题例的最坏遗憾上界最多 0.058856，远低于 1；关闭此题例族，不晋级。
+
+- **Q192-E01**：[连续停机前沿](Q192-CONTIGUOUS-OUTAGE-FRONTIER/REPORT.md)。864 组合、52,056 个满足总额的排班实例；同为 5/100，总额可行 684 而双刻连续上限仅 504。区分服务约束和算法比较；正式测试未触碰。
