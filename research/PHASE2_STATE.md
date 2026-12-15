@@ -334,3 +334,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q196-E01**：[精确后缀支持图](Q196-EXACT-SUFFIX-SAFETY-DAG/REPORT.md)。同后缀支持合并保留全部已核验安全判断与观测转移；六刻穷举图节点少 25.06%。无权图不保留期望风险，关闭支持图小题，不晋级。
 
 - **Q197-E01**：[备件补货时滞](Q197-SPARE-PARTS-LEAD-TIME/REPORT.md)。144 个固定 5/100 合成格点，同权规划最大余量 0.090314；供货时滞本身最多增加 4.016706，但非算法改进。无需训练或正式评估该机制。
+
+- **Q198-E01**：[随机交期与 ETA 的价值](Q198-DELIVERY-ETA-VALUE/REPORT.md)。384 格；ETA 最大信息价值 0.149704，唯一短前瞻 ≥1 场景被同权四步规则消除。关闭五窗备件族，不晋级。
