@@ -330,3 +330,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q194-E01**：[实际停机匹配与分支后调度](Q194-MATCHED-OUTAGE-RECOURSE/REPORT.md)。Q193 的四个临界格点确为同实际 5/100，相对最佳固定计划仍差 1；但同观察权限的分支后改排班重现全部 768 个实际停机分层最优档位。没有独立学习改进，关闭两分支已知支持集题例。
 
 - **Q195-E01**：[安全摘要并非马尔可夫状态](Q195-SAFETY-SUMMARY-NONMARKOV/REPORT.md)。12,383 个支持集、544,852 个入门检查，三个最坏统计量可精确判当前可行；不能由三元组和新观测更新下一摘要。风险优化不在本轮验证范围。
+
+- **Q196-E01**：[精确后缀支持图](Q196-EXACT-SUFFIX-SAFETY-DAG/REPORT.md)。同后缀支持合并保留全部已核验安全判断与观测转移；六刻穷举图节点少 25.06%。无权图不保留期望风险，关闭支持图小题，不晋级。
