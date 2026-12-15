@@ -324,3 +324,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q191-E01**：[不可识别耦合的最坏遗憾](Q191-UNIDENTIFIABLE-COUPLING-REGRET/REPORT.md)。单动作类型日志无法识别恢复成功率耦合符号，但 108 个有限题例的最坏遗憾上界最多 0.058856，远低于 1；关闭此题例族，不晋级。
 
 - **Q192-E01**：[连续停机前沿](Q192-CONTIGUOUS-OUTAGE-FRONTIER/REPORT.md)。864 组合、52,056 个满足总额的排班实例；同为 5/100，总额可行 684 而双刻连续上限仅 504。区分服务约束和算法比较；正式测试未触碰。
+
+- **Q193-E01**：[未知外生停机下的连续约束](Q193-UNCERTAIN-OUTAGE-STREAK/REPORT.md)。112 个可行开发配置，单约束策略在 92 个中至少一分支违连续上限；相对同权固定计划＋在线安全门及滚动组合，精确规划最大优势恰为 1（4 格），未验证学习收益。
