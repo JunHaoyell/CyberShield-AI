@@ -332,3 +332,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q195-E01**：[安全摘要并非马尔可夫状态](Q195-SAFETY-SUMMARY-NONMARKOV/REPORT.md)。12,383 个支持集、544,852 个入门检查，三个最坏统计量可精确判当前可行；不能由三元组和新观测更新下一摘要。风险优化不在本轮验证范围。
 
 - **Q196-E01**：[精确后缀支持图](Q196-EXACT-SUFFIX-SAFETY-DAG/REPORT.md)。同后缀支持合并保留全部已核验安全判断与观测转移；六刻穷举图节点少 25.06%。无权图不保留期望风险，关闭支持图小题，不晋级。
+
+- **Q197-E01**：[备件补货时滞](Q197-SPARE-PARTS-LEAD-TIME/REPORT.md)。144 个固定 5/100 合成格点，同权规划最大余量 0.090314；供货时滞本身最多增加 4.016706，但非算法改进。无需训练或正式评估该机制。

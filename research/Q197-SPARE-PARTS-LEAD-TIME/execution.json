@@ -1,0 +1,1 @@
+{"start":"2026-12-15T22:06:30.564Z","end":"2026-12-15T22:06:36.746Z","actual":"study() twice in hosted V8, exact JSON equality; then pair matched lead-time rows","sourceCommit":"cf32fe72ba4627d305094494155c81788e9b0013","mainBefore":"4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa","cliRun":false}
