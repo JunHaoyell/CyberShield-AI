@@ -1,0 +1,55 @@
+{
+  "exactExample": {
+    "s0": 0.004,
+    "s1": 0.004,
+    "D": 1,
+    "m": 4,
+    "lo": 0.1,
+    "hi": 0.9,
+    "center": 0.065,
+    "endpoint": 0.025960000000000004
+  },
+  "sourceFixtures": 72,
+  "designs": 216,
+  "choices": 321840,
+  "enumerated": 55560,
+  "interior": 0,
+  "endpointErrors": 0,
+  "max": {
+    "profile": 0,
+    "wA": 1,
+    "wB": 1,
+    "cost": 0.25,
+    "lo": 0.02,
+    "hi": 0.4,
+    "optimal": {
+      "m": 16,
+      "n0": 24,
+      "n1": 12,
+      "nominal": 0.008712500000000005,
+      "worst": 0.010116031250000001,
+      "peak": 0.02,
+      "endpoint": 0.010116031250000001
+    },
+    "nominal": {
+      "m": 16,
+      "n0": 27,
+      "n1": 9,
+      "nominal": 0.008474074074074077,
+      "worst": 0.01126666666666667,
+      "peak": 0.4,
+      "endpoint": 0.01126666666666667
+    },
+    "endpoint": {
+      "m": 16,
+      "n0": 24,
+      "n1": 12,
+      "nominal": 0.008712500000000005,
+      "worst": 0.010116031250000001,
+      "peak": 0.02,
+      "endpoint": 0.010116031250000001
+    },
+    "endpointUnderstated": 0
+  },
+  "maxWorstVsNominal": 0.1568439743688721
+}
