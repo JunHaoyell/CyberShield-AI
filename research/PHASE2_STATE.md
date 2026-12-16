@@ -342,3 +342,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q200-E01**：[100 刻稀缺维护分配](Q200-LONG-HORIZON-ALLOCATION/REPORT.md)。162 个同实际 5/100 的长时域开发格点，相同观测的固定阈值最大落后 0.705401，粗时钟阈值组合落后最多 0.197978。不能外推到动作影响未来状态的情形。
 
 - **Q201-E01**：[长时域持久维护效果](Q201-PERSISTENT-PROTECTION/REPORT.md)。270 个固定 5/100 配置；54 个瞬时对照重现 Q200。静态规则有 88 格落后 ≥1，但加入同信息粗时钟阈值后最大仅 0.559283。未达标。
+
+- **Q202-E01**：[保护失效状态的观测价值](Q202-PROTECTION-LIVENESS-INFORMATION/REPORT.md)。96 个固定 5/100 的百刻开发格点，完整状态信息最多降低 1.161389，但强同权时间阈值差距最多仅 0.090293。信息价值不是学习收益。
