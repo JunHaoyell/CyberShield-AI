@@ -356,3 +356,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q207-E01**：[区间维护的占用概率核对](Q207-BAND-REACHABILITY-AUDIT/REPORT.md)。234 个局部组并不等同于全期损失；972 个整程起点最大 0.001966，概率加权单步损失与全期风险差一致。反例集中在重置到 1 的版本，优先检查恰好/至多预算区别，不晋级。
 
 - **Q208-E01**：[恰好 5% 与至多 5%](Q208-CAP-VERSUS-QUOTA/REPORT.md)。54 格、18 个历史局部反例正向复核；停机仅设路径上限时原区间缺口消失，固定额度放宽最多减风险 0.233304，实际停机并未匹配，不算学习收益。关闭该机制，不改变正式协议。
+
+- **Q209-E01**：[R008 重跑及 CI 审计](Q209-R008-CI-REPLAY/REPORT.md)。main 既有流程 F824 停在 lint，pytest 未运行。临时副本中做窄范围规则对照、7 项历史 pytest 通过，60 行 pilot SHA 与 R008 原日志相同，90/9/6 行模型失配结果逐列相同。工作流和历史源不改，候选配置未应用。
