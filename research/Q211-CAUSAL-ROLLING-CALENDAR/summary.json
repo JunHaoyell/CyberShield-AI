@@ -1,0 +1,110 @@
+{
+  "n": 192,
+  "checks": 5920,
+  "small": 32,
+  "maxInfo": {
+    "phase": 0,
+    "peak": 20,
+    "decay": 3,
+    "d": 75,
+    "mode": "all/edge",
+    "oracle": 91.5,
+    "causal": 87,
+    "gap": 4.5,
+    "strong": 0,
+    "rules": [
+      79,
+      79,
+      79,
+      87,
+      84.5,
+      34
+    ],
+    "proxyRules": [
+      87,
+      85.5,
+      87,
+      87,
+      85.5
+    ],
+    "trace": [
+      {
+        "out": [
+          0,
+          24,
+          57,
+          78,
+          98
+        ],
+        "gain": 98
+      },
+      {
+        "out": [
+          0,
+          24,
+          57,
+          98
+        ],
+        "gain": 76
+      }
+    ],
+    "caps": [
+      5,
+      5
+    ]
+  },
+  "maxSameInfo": {
+    "phase": 0,
+    "peak": 20,
+    "decay": 3,
+    "d": 35,
+    "mode": "sparse/all",
+    "oracle": 90,
+    "causal": 87,
+    "gap": 3,
+    "strong": 1,
+    "rules": [
+      86,
+      86,
+      86,
+      86,
+      86,
+      67
+    ],
+    "proxyRules": [
+      86,
+      86,
+      82,
+      86,
+      82
+    ],
+    "trace": [
+      {
+        "out": [
+          0,
+          37,
+          57,
+          83
+        ],
+        "gain": 61
+      },
+      {
+        "out": [
+          0,
+          39,
+          59,
+          79,
+          99
+        ],
+        "gain": 113
+      }
+    ],
+    "caps": [
+      5,
+      5
+    ]
+  },
+  "infoAtLeastOne": 57,
+  "strongAtLeastOne": 1,
+  "bothFeasible": 104
+}
