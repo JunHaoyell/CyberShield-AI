@@ -336,3 +336,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q197-E01**：[备件补货时滞](Q197-SPARE-PARTS-LEAD-TIME/REPORT.md)。144 个固定 5/100 合成格点，同权规划最大余量 0.090314；供货时滞本身最多增加 4.016706，但非算法改进。无需训练或正式评估该机制。
 
 - **Q198-E01**：[随机交期与 ETA 的价值](Q198-DELIVERY-ETA-VALUE/REPORT.md)。384 格；ETA 最大信息价值 0.149704，唯一短前瞻 ≥1 场景被同权四步规则消除。关闭五窗备件族，不晋级。
+
+- **Q199-E01**：[近期候选筛选审计](Q199-RECENT-SCREENING-AUDIT/REPORT.md)。四组共 856 行，弱对照有 184 行达到 1，补足权限、预算和反馈的已核对强对照无一达到。下一轮使用不同机制，正式集未触碰。
