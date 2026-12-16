@@ -1,0 +1,9 @@
+Wed Dec 16 19:10:11 UTC 2026
+v24.24.0
+Prior: hosted V8 two exact replays matched; each 1,285,565 checks.
++ node study.mjs > results.json
+
+real	0m17.931s
+user	0m18.629s
+sys	0m1.598s
+{"total":324,"controls":81,"tests":1285565,"matched":324,"over":2,"max":{"phase":0,"period":5,"peak":18,"low":0.05,"high":0.95,"prior":0.5,"strong":{"name":"marginal","value":109.0975,"down":5,"n":6},"matched":{"name":"marginal","value":109.0975,"down":5,"n":6},"gap":3.2628687499999955,"matchedGap":3.2628687499999955,"bayes":{"value":112.36036874999999,"down":5}},"maxMatched":{"phase":0,"period":5,"peak":18,"low":0.05,"high":0.95,"prior":0.5,"strong":{"name":"marginal","value":109.0975,"down":5,"n":6},"matched":{"name":"marginal","value":109.0975,"down":5,"n":6},"gap":3.2628687499999955,"matchedGap":3.2628687499999955,"bayes":{"value":112.36036874999999,"down":5}}}
