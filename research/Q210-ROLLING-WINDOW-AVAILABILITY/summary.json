@@ -1,0 +1,84 @@
+{
+  "n": 144,
+  "small": 96,
+  "checks": 4672,
+  "anchoredFeasible": 144,
+  "rollingFeasible": 96,
+  "capacityHistogram": [
+    0,
+    0,
+    0,
+    48,
+    0,
+    96
+  ],
+  "anchoredViolations": 136,
+  "maxPenalty": {
+    "atMost": {
+      "value": 82,
+      "out": [
+        10,
+        37,
+        57,
+        77
+      ]
+    },
+    "capacity": 5,
+    "phase": 3,
+    "peak": 20,
+    "decay": 6,
+    "calendar": "sparse",
+    "total": {
+      "value": 112,
+      "out": [
+        37,
+        38,
+        57,
+        58,
+        77
+      ]
+    },
+    "anchored": {
+      "value": 109,
+      "out": [
+        18,
+        37,
+        57,
+        77,
+        96
+      ]
+    },
+    "rolling": {
+      "value": 69,
+      "out": [
+        9,
+        29,
+        56,
+        76,
+        96
+      ]
+    },
+    "maxWindow": 2,
+    "riskPenalty": 40
+  },
+  "byCalendar": [
+    {
+      "calendar": "all",
+      "rolling": 48,
+      "anchored": 48,
+      "violating": 40
+    },
+    {
+      "calendar": "sparse",
+      "rolling": 48,
+      "anchored": 48,
+      "violating": 48
+    },
+    {
+      "calendar": "alternating-edge",
+      "rolling": 0,
+      "anchored": 48,
+      "violating": 48
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-16T11:06:45.402Z",
+  "end": "2026-12-16T11:06:45.597Z",
+  "command": "Hosted V8: new Function(source + ';return study')()() twice",
+  "repeatIdentical": true,
+  "preliminary": "Before adding at-most and greedy cardinality cross-check, an earlier version also ran twice.",
+  "parent": "079005053d10bae93a237ef01229380d97bd8051",
+  "initialMain": "3a5a8e7b0302d838d530b3adf12f0ae984f94d9e",
+  "priorArtifactBlobs": [
+    "c45016f51fc115fa2aadb30a024786473df796f2",
+    "18966339d7fbbf2d3a1944971da5d506c0fe4180",
+    "9314bf6eafd22f2d5997ea94fac628b46fd59939",
+    "253987256cf200259eb359997952a07a2ef6af88"
+  ]
+}
