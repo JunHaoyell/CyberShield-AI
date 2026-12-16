@@ -1,0 +1,27 @@
+R008 audit, 2026-12-16 UTC
+Source ref d49d16a346bb9946d5d88bdf6a91ab9b680f2184; main 4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa; job 151915162175.
+Environment and actual linter stdout:
+Python 3.12.16
+Linux x86_64
+2.3.5 2.2.3 1.17.0
+pytest 9.2.0
+5689c26cc58a095b8c1a569b4d4980364b3ffca33df4e56f9d2a50d488b824f9  research/R008-cloud-replay-20261205/historical/cybershield_phase01.py
+4cd19e263820db484210c8b404c4cb55b8d6220fdaaeeaa1247409cf1502e4e9  research/R008-cloud-replay-20261205/historical/cybershield_phase01_results.csv
+./research/R008-cloud-replay-20261205/historical/cybershield_phase01.py:29:13: F824 `nonlocal last` is unused: name is never assigned in scope
+            nonlocal last
+            ^
+1     F824 `nonlocal last` is unused: name is never assigned in scope
+1
+./lint_negative_control.py:29:13: F824 `nonlocal last` is unused: name is never assigned in scope
+            nonlocal last
+            ^
+1     F824 `nonlocal last` is unused: name is never assigned in scope
+1
+
+Executed the original hard gate (exit 1), scoped candidate above (exit 0) and unrelated-path negative control (exit 1).
+Executed: python historical/cybershield_phase01.py; python mismatch.py
+Pilot SHA-256 matched R008; GitHub CSV differs by CRLF/LF only; 60 rows.
+seed_results.csv = 90; summary.csv = 9; paired_contrasts.csv = 6. Exact after pandas parsing; NumPy array_equal for numeric columns.
+Executed: python -m pytest -q research/R008-cloud-replay-20261205/historical/test_belief.py research/R008-cloud-replay-20261205/test_mismatch.py
+PYTHONPATH included pinned temporary Flake8/Pytest install and the two archive import directories.
+Actual pytest summary: 7 passed, 1 warning in 2.14s.

@@ -1,0 +1,1 @@
+{"start":"2026-12-15T23:14:02.089Z","end":"2026-12-15T23:14:22.224Z","actual":"run(prior) twice in hosted V8; exact JSON equality; then targeted four-step and eight conditional priority rules","sourceCommit":"75b6edcf1f3a79249098da8f45138a6079561fad","mainBefore":"4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa","cliRun":false}

@@ -1,0 +1,38 @@
+{
+  "fixtures": 216,
+  "cellChecks": 43200,
+  "larger": 27,
+  "lower": 189,
+  "tie": 0,
+  "worst": {
+    "profile": 1,
+    "p": 5,
+    "wA": 1,
+    "wB": 1,
+    "effect": 0,
+    "variance": {
+      "sharedWorld": 0.7,
+      "independent": 0.495,
+      "sharedSeverityOnly": 0.74,
+      "antitheticTape": 0.9,
+      "exactStrata": 0.25
+    },
+    "ratio": 1.4141414141414141
+  },
+  "best": {
+    "profile": 6,
+    "p": 2,
+    "wA": 1,
+    "wB": 1,
+    "effect": 0,
+    "variance": {
+      "sharedWorld": 0,
+      "independent": 0.48,
+      "sharedSeverityOnly": 0.48,
+      "antitheticTape": 0.8,
+      "exactStrata": 0.48
+    },
+    "ratio": 0
+  },
+  "exactStrataVsShared": 72
+}

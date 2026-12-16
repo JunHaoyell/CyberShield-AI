@@ -1,0 +1,7 @@
+{
+  "start": "2026-12-16T09:12:47.230Z",
+  "end": "2026-12-16T09:12:55.045Z",
+  "execution": "Hosted V8: new Function(source + ';return study')()(Q207 archived rows) twice; compared JSON bytes",
+  "repeatIdentical": true,
+  "inputBlob": "1ea1bee3378b8ac6333c190b1b0535761f3827b8"
+}

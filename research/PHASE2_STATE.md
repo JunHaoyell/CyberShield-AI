@@ -278,3 +278,83 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 [Q168](Q168-TAIL-RISK-RECOVERY-ALLOCATION/REPORT.md) starts a new tail-risk family at matched 5/100. 216 fixtures; exact precommitment CVaR improves over optimally fixed CVaR up to 1.327, but same-feedback rolling max .252. Different objective vs mean baseline max 3.79 tail improvement, can increase mean by 3.24. No training/formal.
 
 [Q169](Q169-DELAYED-TAIL-RISK-FEEDBACK/REPORT.md) adds a one-decision delay to Q168 under same 5/100; 216 fixtures, CVaR delay cost max .981, exact vs same-information rolling max .208 (211 ties), vs fixed max 1.024 from different information. No training/formal.
+
+[Q170](Q170-TAIL-RISK-COMMITMENT/REPORT.md) separates static precommitment, repeated conditional CVaR, and nested CVaR under 5/100. Reoptimizing fixed confidence increases ex-ante tail risk by up to 2.2374 (16/216 ≥1); nested uses a different objective. Prior Q168/Q169 values reproduced, no training/formal.
+
+[Q171](Q171-TAIL-RISK-STATE-COMPRESSION/REPORT.md) proves and verifies an exact saturated shortfall state for fixed-threshold nonnegative CVaR under 5/100; 870,672 state/action equalities, 216 archived objectives matched, 68.93% fewer memo entries (not measured speed). No formal/training.
+
+[Q172](Q172-SIGNED-TAIL-RISK-BOUNDARY/REPORT.md) closes tail-state compression: naïve clipping can reverse decisions with signed increments; support-bound linear/zero pruning matches all 91,968 values/actions. Across 81 fixtures max fixed-threshold hinge gap 1.8828125 at unequal downtime and .75 under equal mean downtime; hard 5/100, no training/holdouts, not CVaR optimization or primary risk. Next: a distinct mechanism for primary risk.
+
+[Q173](Q173-FEEDBACK-TIMING-VALUE/REPORT.md) changes to primary cumulative risk: same-feedback fixed time gap max 2.5, first action fixed and flexible suffix max 2, but joint first-decision enumeration plus two best posterior suffixes matches exact in all 360. Hard 5/100, no training/formal. Known-parameter two-action family shows no headroom vs strong rule.
+
+[Q174](Q174-SINGLE-FEEDBACK-MARGINALIZATION/REPORT.md) establishes conditional marginalization equivalence when a shared unknown kernel parameter affects only one actionable feedback. 1,800 configurations / 792,000 candidate policies; incorrect unconditional averaging loses up to 0.6 in 39 correlated cases. Hard 5/100, no training/formal. A two-feedback counterexample invalidates treating the same shared parameter as fresh draws.
+
+[Q175](Q175-SHARED-TWO-FEEDBACK-POSTERIOR/REPORT.md) extends to two actionable feedbacks and three recovery actions at hard 5/100. Count-based sufficient state exactly matches order-aware values/actions in 48,384 nodes and uses 28.57% fewer entries. Redrawing the unknown channel incorrectly loses at most 0.32 in 24/576 configurations. No training/formal; close static unknown feedback family.
+
+[Q176](Q176-TRIAD-RECOVERY-IDENTIFIABILITY/REPORT.md) starts a distinct triad-identification mechanism: pair data are identical across hidden triads, minimax regret γ(1−1/M), perfect targeted offline queries reduce it to γ(1−min(1,(q+1)/M)). 756 rows; runtime hard 5/100; offline info difference, not an equal-rights gain. No training/formal.
+
+[Q177](Q177-BOUNDED-GROUP-CALIBRATION/REPORT.md) derives noiseless bounded-pool F(q)=min(M,F(q−1)+min(K,2^(q−1))). 192 configurations; exact noisy pooled calibration improves max .192 risk vs same-rights posterior balancing, max 1.6 only vs single-item observation. Hard runtime 5/100, no formal/training. Close hidden-triad query family.
+
+[Q178](Q178-RESTORATION-LOAD-FEEDBACK/REPORT.md) screens action-dependent synthetic future pressure. 540 configs under exactly 5/100 reserved downtime. Exact advantage 4.55504 vs passive-tail rolling, only .26545 vs one-step and .08375 vs two-step with conditional optimized fixed suffixes; none ≥1 vs strong rules. No training/formal.
+
+[Q179](Q179-RESTORATION-TRANSITION-OVERLAP/REPORT.md) audits no-overlap action-dependent synthetic transitions: deterministic logs leave equal priors unchanged and up to 1.8 Bayes regret. Matched extra offline data remove most regret; exact adaptive acquisition beats optimized fixed allocation by at most .00336 and one-step allocation by .108. Runtime hard 5/100, no training/formal.
+
+[Q180](Q180-PROMOTION-EVIDENCE-AUDIT/REPORT.md) rescored 3,960 archived policies and audited 4,584 rows across Q173–Q179. Five rounds show ≥1 against restricted or unequal-access comparisons; no round passes the same-rights strong comparison (max .192 across six comparable rounds; Q176 identification theorem N/A). Retrospective only; no new training/formal. Keep negatives and screen a distinct structure.
+
+[Q181](Q181-PAIRED-VARIANCE-SIGN/REPORT.md) verifies a statistical-design boundary under fixed 5/100: common-world pairing leaves marginal effects invariant but increases estimator variance in 27/216 exact synthetic fixtures, max 41.41%; stratification helps in 72/216 vs shared world. No training/formal; do not change pairing after observing held-out results.
+
+[Q182](Q182-PREVALENCE-ROBUST-STRATIFICATION/REPORT.md) restores all 216 Q181 moments and computes 1,296 stratified designs. Under assumed prevalence interval, minimax integer allocation reduces worst variance vs nominal allocation by up to 12.07% and raises nominal-case variance up to 2.73%. Wrong target weights bias estimates by up to 2.24, not a policy effect. No formal/training; separate statistical design from candidate search.
+
+[Q183](Q183-ESTIMATED-STRATUM-WEIGHTS/REPORT.md) adds independent estimation of target weights to Q182: the variance quadratic can peak inside the interval (constructed .065 vs .02596 endpoints), although no such endpoint understatement appeared in the tested allocations. 216 designs, 321,840 integers, 55,560 binomial checks. No training/formal; close weight design line.
+
+- **Q184-E01**：[认证进度解锁的链式恢复](Q184-CERTIFIED-RESTORATION-CHAIN/REPORT.md)。972 个开发配置，同权最优相对事后最强对照最多降低 0.404261 风险单位；565 个贪心大差距未转化为公平的实质差距。全部路径固定 5/100；未训练、未触碰正式集。
+
+- **Q185-E01**：[延迟认证与恢复上界](Q185-DELAYED-RESTORATION-CERTIFICATE/REPORT.md)。2,916 个格点；一／两窗口延迟的同权策略空间仅 0.18414／0.18120 风险单位，而两窗口可使三段链无法恢复。关闭该开发机制，未晋级。
+
+- **Q186-E01**：[老化风险与预知需求](Q186-AGE-ESCALATION/REPORT.md)。972 组固定 5/100、相同信息的配置，最优规划相对最强对照最多低 0.298843 风险单位。关闭该两服务、可观测、五窗家族；未触碰确认性测试。
+
+- **Q187-E01**：[对照选择审计](Q187-BASELINE-SELECTION-AUDIT/REPORT.md)。逐格事后最强对照不能代替事先确定的规则；Q185 一窗延迟留出概率组合后，单一选择规则仍可有 2.877918–3.789108 的最大差距。尚无优于同权组合对照的证据；下一轮用开发格点审查可执行的条件选择规则。正式测试未触碰。
+
+- **Q188-E01**：[按已知场景切换对照](Q188-CONDITIONAL-BASELINE-SELECTION/REPORT.md)。一窗认证开发网格按概率组合留一，二层树相对常量选择缩小最大差距，但按最坏差距拟合仍有 70/972 格差≥1（最大 1.508286）。下一轮审核按已知模型先验评估少数候选的计算和同权边界，未确认算法收益。
+
+- **Q189-E01**：[已知模型下事前评分的基线](Q189-MODEL-SCORED-BASELINE/REPORT.md)。一窗延迟 972 格，三条预设优先规则事前选优与六条同值，最大余量 0.18414，相比精确规划少 61.95% 转移项。关闭该已知模型机制；不晋级。
+
+- **Q190-E01**：[持久恢复成功率依赖](Q190-PERSISTENT-REPAIR-DEPENDENCE/REPORT.md)。432 行，324 个不同配置；学到隐含工况的五步规划相对同信息强对照最大余量 0.563264，不晋级。正式测试与主分支不变。
+
+- **Q191-E01**：[不可识别耦合的最坏遗憾](Q191-UNIDENTIFIABLE-COUPLING-REGRET/REPORT.md)。单动作类型日志无法识别恢复成功率耦合符号，但 108 个有限题例的最坏遗憾上界最多 0.058856，远低于 1；关闭此题例族，不晋级。
+
+- **Q192-E01**：[连续停机前沿](Q192-CONTIGUOUS-OUTAGE-FRONTIER/REPORT.md)。864 组合、52,056 个满足总额的排班实例；同为 5/100，总额可行 684 而双刻连续上限仅 504。区分服务约束和算法比较；正式测试未触碰。
+
+- **Q193-E01**：[未知外生停机下的连续约束](Q193-UNCERTAIN-OUTAGE-STREAK/REPORT.md)。112 个可行开发配置，单约束策略在 92 个中至少一分支违连续上限；相对同权固定计划＋在线安全门及滚动组合，精确规划最大优势恰为 1（4 格），未验证学习收益。
+
+- **Q194-E01**：[实际停机匹配与分支后调度](Q194-MATCHED-OUTAGE-RECOURSE/REPORT.md)。Q193 的四个临界格点确为同实际 5/100，相对最佳固定计划仍差 1；但同观察权限的分支后改排班重现全部 768 个实际停机分层最优档位。没有独立学习改进，关闭两分支已知支持集题例。
+
+- **Q195-E01**：[安全摘要并非马尔可夫状态](Q195-SAFETY-SUMMARY-NONMARKOV/REPORT.md)。12,383 个支持集、544,852 个入门检查，三个最坏统计量可精确判当前可行；不能由三元组和新观测更新下一摘要。风险优化不在本轮验证范围。
+
+- **Q196-E01**：[精确后缀支持图](Q196-EXACT-SUFFIX-SAFETY-DAG/REPORT.md)。同后缀支持合并保留全部已核验安全判断与观测转移；六刻穷举图节点少 25.06%。无权图不保留期望风险，关闭支持图小题，不晋级。
+
+- **Q197-E01**：[备件补货时滞](Q197-SPARE-PARTS-LEAD-TIME/REPORT.md)。144 个固定 5/100 合成格点，同权规划最大余量 0.090314；供货时滞本身最多增加 4.016706，但非算法改进。无需训练或正式评估该机制。
+
+- **Q198-E01**：[随机交期与 ETA 的价值](Q198-DELIVERY-ETA-VALUE/REPORT.md)。384 格；ETA 最大信息价值 0.149704，唯一短前瞻 ≥1 场景被同权四步规则消除。关闭五窗备件族，不晋级。
+
+- **Q199-E01**：[近期候选筛选审计](Q199-RECENT-SCREENING-AUDIT/REPORT.md)。四组共 856 行，弱对照有 184 行达到 1，补足权限、预算和反馈的已核对强对照无一达到。下一轮使用不同机制，正式集未触碰。
+
+- **Q200-E01**：[100 刻稀缺维护分配](Q200-LONG-HORIZON-ALLOCATION/REPORT.md)。162 个同实际 5/100 的长时域开发格点，相同观测的固定阈值最大落后 0.705401，粗时钟阈值组合落后最多 0.197978。不能外推到动作影响未来状态的情形。
+
+- **Q201-E01**：[长时域持久维护效果](Q201-PERSISTENT-PROTECTION/REPORT.md)。270 个固定 5/100 配置；54 个瞬时对照重现 Q200。静态规则有 88 格落后 ≥1，但加入同信息粗时钟阈值后最大仅 0.559283。未达标。
+
+- **Q202-E01**：[保护失效状态的观测价值](Q202-PROTECTION-LIVENESS-INFORMATION/REPORT.md)。96 个固定 5/100 的百刻开发格点，完整状态信息最多降低 1.161389，但强同权时间阈值差距最多仅 0.090293。信息价值不是学习收益。
+
+- **Q203-E01**：[有误差的保护状态遥测](Q203-NOISY-PROTECTION-TELEMETRY/REPORT.md)。32 个配对条件用物理生死状态前向核对；同停机 5/100 下，唯一越线情境的免费遥测在 1% 误差时收益 1.013677，而 2.5% 时降到 0.914160。信息而非算法收益；关闭这一遥测作为确认性算法候选。正式集不变。
+
+- **Q204-E01**：[内生劣化与长时维护](Q204-ENDOGENOUS-DETERIORATION/REPORT.md)。固定实际停机 5/100 的 72 个已知模型开发格点，25 组静态阈值加 4 种同权 rollout 后仍有 19 格规划差距 ≥1，最大 12.183573。尚须补时钟/预算阈值和迭代强对照；不是 RL 或确认性收益。正式集未触碰。
+
+- **Q205-E01**：[时钟/预算阈值与策略改进](Q205-BUDGET-TIME-THRESHOLDS/REPORT.md)。Q204 的 72 格均复核；四轮同权策略改进后最坏差距 0.000841，六轮全格初始值与精确规划相同。69,840 组最优决策符合积压阈值，并给出单调性证明。关闭该已知完全观测机制，不晋级；正式集未触碰。
+
+- **Q206-E01**：[有上限的维护与非单阈值反例](Q206-STATE-LIMITED-MAINTENANCE/REPORT.md)。54 格固定实际 5/100；18 个控制复现 Q205。单阈值投影在 24 个有限维护场景差距 ≥1，但共享最优续接值的区间对照从固定起点恢复最优，其他状态仍有 234 组局部缺口。没有确认性学习收益。
+
+- **Q207-E01**：[区间维护的占用概率核对](Q207-BAND-REACHABILITY-AUDIT/REPORT.md)。234 个局部组并不等同于全期损失；972 个整程起点最大 0.001966，概率加权单步损失与全期风险差一致。反例集中在重置到 1 的版本，优先检查恰好/至多预算区别，不晋级。
+
+- **Q208-E01**：[恰好 5% 与至多 5%](Q208-CAP-VERSUS-QUOTA/REPORT.md)。54 格、18 个历史局部反例正向复核；停机仅设路径上限时原区间缺口消失，固定额度放宽最多减风险 0.233304，实际停机并未匹配，不算学习收益。关闭该机制，不改变正式协议。
+
+- **Q209-E01**：[R008 重跑及 CI 审计](Q209-R008-CI-REPLAY/REPORT.md)。main 既有流程 F824 停在 lint，pytest 未运行。临时副本中做窄范围规则对照、7 项历史 pytest 通过，60 行 pilot SHA 与 R008 原日志相同，90/9/6 行模型失配结果逐列相同。工作流和历史源不改，候选配置未应用。

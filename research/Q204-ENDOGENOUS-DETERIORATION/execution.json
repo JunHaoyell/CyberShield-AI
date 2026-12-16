@@ -1,0 +1,15 @@
+{
+  "start": "2026-12-16T05:06:55.621Z",
+  "end": "2026-12-16T05:08:15.903Z",
+  "status": "PASS",
+  "repeatByteExact": true,
+  "actual": "Hosted V8 new Function(source + ';return study')()() twice; compared JSON bytes",
+  "parent": "e85b8bcdac45d4a8e634c5c90bb12960ea0701d9",
+  "priorInputBlobs": [
+    "212e86478a9f4cc596bd63e4c7cd49890fe374df",
+    "bb58b8b9fb1683c338486a2a84cd63e4fe39852b",
+    "d6e18f70d4be015434aefcf598eaea45599d53c9",
+    "f7acacce9f7217ea630b514408fc94e7ade2e12a",
+    "0103f9d6f94a06439d575d379a02e4c8bfa85da3"
+  ]
+}

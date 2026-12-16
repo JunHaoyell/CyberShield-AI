@@ -1,0 +1,1 @@
+{"id":"Q180-A01","start":"2026-12-15T05:09:20.355Z","end":"2026-12-15T05:09:20.414Z","engine":"Hosted V8: audit(D) executed twice on immutable fetched artifacts; equal JSON serialization","parent":"f1a6cdf5beb40ba0ee14329c5d857fe190ae0ceb","main":"4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa","training":false,"formal":false}

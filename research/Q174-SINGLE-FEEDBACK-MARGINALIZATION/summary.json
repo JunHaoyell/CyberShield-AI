@@ -1,0 +1,35 @@
+{
+  "fixtures": 1800,
+  "enumerated": 792000,
+  "branches": 6364800,
+  "independent": 360,
+  "correlated": 1440,
+  "damaged": 39,
+  "ge1": 0,
+  "worst": {
+    "profile": 1,
+    "p": 5,
+    "family": 0,
+    "c0": 2,
+    "c1": 10,
+    "gap": 0.6,
+    "conditional": 10.6,
+    "plain": 10,
+    "optimalPolicy": [
+      2,
+      0,
+      5,
+      0,
+      3,
+      1
+    ],
+    "unconditionalPolicy": [
+      1,
+      0,
+      2,
+      0,
+      3,
+      1
+    ]
+  }
+}

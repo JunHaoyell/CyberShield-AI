@@ -1,0 +1,8 @@
+{
+  "start": "2026-12-16T07:13:47.152Z",
+  "end": "2026-12-16T07:13:58.181Z",
+  "actual": "Hosted V8 new Function(source + ';return study')()(Q205 archived rows), twice",
+  "byteExact": true,
+  "firstAttempt": "Removed module import before hosted eval (does not affect standalone CLI source).",
+  "inputBlob": "2fb5b882718dee6db49837c9940fabbc8a009180"
+}

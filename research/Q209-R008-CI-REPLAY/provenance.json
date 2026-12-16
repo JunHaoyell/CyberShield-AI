@@ -1,0 +1,60 @@
+{
+  "researchParent": "d49d16a346bb9946d5d88bdf6a91ab9b680f2184",
+  "main": "4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa",
+  "githubRunId": 49363061179,
+  "githubJobId": 151915162175,
+  "sources": [
+    {
+      "filename": "python-app.yml",
+      "blob": "1168bd9ad833dbe8e52ca13af9c2dcc9eeeebbe1"
+    },
+    {
+      "filename": "cybershield_phase01.py",
+      "blob": "44dea93d2290dbadda7c4701c5d013fe7796d5ff"
+    },
+    {
+      "filename": "cybershield_phase01_results.csv",
+      "blob": "64e47652bbb1e6ad3432a0857c2a9d2c797a4b6b"
+    },
+    {
+      "filename": "run.log",
+      "blob": "ef6633fb70d793deb0c3963fb64157b74b3598a8"
+    },
+    {
+      "filename": "mismatch.py",
+      "blob": "9d950cdc1fab05f3a09ed110fa1378f5bb64b3f5"
+    },
+    {
+      "filename": "belief.py",
+      "blob": "82e139c523dfa5560b36f64155cec533c76ff32b"
+    },
+    {
+      "filename": "test_belief.py",
+      "blob": "402bfa1cb9a2d8a5ba041410e658a9d27d11ee92"
+    },
+    {
+      "filename": "test_mismatch.py",
+      "blob": "ed942e84a09ec6b68c03940f03d016da738ea199"
+    },
+    {
+      "filename": "requirements.txt",
+      "blob": "ec7f48f3dfd0b097ea951ac9531302251f3d3356"
+    },
+    {
+      "filename": "seed_results.csv",
+      "blob": "6399ba867a56684adc1645c2b5852fd78c2a19d9"
+    },
+    {
+      "filename": "summary.csv",
+      "blob": "76079472ed5a552ff31723c6c601918358d63e7c"
+    },
+    {
+      "filename": "paired_contrasts.csv",
+      "blob": "f678eaea7eb7f21909f47710b82ecb7d3dc23d2c"
+    }
+  ],
+  "python": "3.12.16",
+  "actualPytest": 7,
+  "workflowChanged": false,
+  "pilotRawSha256": "4cd19e263820db484210c8b404c4cb55b8d6220fdaaeeaa1247409cf1502e4e9"
+}

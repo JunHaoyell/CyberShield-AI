@@ -1,0 +1,25 @@
+{
+  "rows": 216,
+  "freshVsCommit": {
+    "max": 2.2374,
+    "at1": 16,
+    "ties": 145
+  },
+  "nestedVsCommit": {
+    "max": 4.51008,
+    "at1": 57,
+    "ties": 100
+  },
+  "freshVsFixed": {
+    "max": 2.2374,
+    "at1": 11,
+    "ties": 182
+  },
+  "nestedVsFixed": {
+    "max": 4.51008,
+    "at1": 51,
+    "ties": 137
+  },
+  "training": 0,
+  "formal": 0
+}

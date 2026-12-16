@@ -1,0 +1,20 @@
+{
+  "id": "Q170-E01",
+  "scheduledUTC": "2026-12-14T19:10:07Z",
+  "parent": "dfcfb60b550a8cf98a2df771440b3af61bd70e9f",
+  "mainAtStart": "4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa",
+  "inputs": {
+    "research/PHASE2_STATE.md": "50126e04b454e1ba0b34ff4ff10f68969117d274",
+    "research/Q169-DELAYED-TAIL-RISK-FEEDBACK/REPORT.md": "fcdf9c376febb62f537fcbfa2adbd2d840a77fee",
+    "research/Q169-DELAYED-TAIL-RISK-FEEDBACK/study.mjs": "68219bd61b846e69e13974bfd71b4955be1d1062",
+    "research/Q169-DELAYED-TAIL-RISK-FEEDBACK/summary.json": "722a4a3081587f87359b284c2758fff2fd247561",
+    "research/Q169-DELAYED-TAIL-RISK-FEEDBACK/execution.json": "bad3a8b4f1f7b8d0f87762b59ce8863b9c6b2c58",
+    "research/Q169-DELAYED-TAIL-RISK-FEEDBACK/results.json": "e92d219760264c895721da74eae91ea6cb7409fb",
+    "research/Q168-TAIL-RISK-RECOVERY-ALLOCATION/results.json": "7265bd6e7b2d4650df15baa66641a2c16f7b57e6"
+  },
+  "actual": "Hosted V8 twice; integer threshold DP and complete forward replay; deterministic serialization",
+  "nodeExecuted": false,
+  "errors": [],
+  "formal": 0,
+  "training": 0
+}

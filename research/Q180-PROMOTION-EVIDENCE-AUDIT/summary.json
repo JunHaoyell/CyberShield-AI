@@ -1,0 +1,82 @@
+{
+  "audit": [
+    {
+      "run": 173,
+      "restricted": {
+        "n": 360,
+        "max": 2.5,
+        "ge1": 55
+      },
+      "gated": 0,
+      "why": "equal-feedback suffix exactly matches full; fixed timing constrains policy"
+    },
+    {
+      "run": 174,
+      "restricted": {
+        "n": 1800,
+        "max": 0.6,
+        "ge1": 0
+      },
+      "gated": 0,
+      "why": "proper marginalization exactly matches; unconditional kernel misspecified"
+    },
+    {
+      "run": 175,
+      "restricted": {
+        "n": 576,
+        "max": 0.32,
+        "ge1": 0
+      },
+      "gated": 0,
+      "why": "ordered and count-based correct rules match; alternative redraws persistent kernel"
+    },
+    {
+      "run": 176,
+      "restricted": {
+        "n": 756,
+        "max": 7.314285714285714,
+        "ge1": 207
+      },
+      "gated": null,
+      "why": "offline information differs; equal-information no-headroom theorem, no candidate comparison"
+    },
+    {
+      "run": 177,
+      "restricted": {
+        "n": 192,
+        "max": 1.6,
+        "ge1": 6
+      },
+      "gated": 0.192,
+      "why": "same pool rights comparison; singleton group has lower access"
+    },
+    {
+      "run": 178,
+      "restricted": {
+        "n": 540,
+        "max": 4.55504,
+        "ge1": 263
+      },
+      "gated": 0.08375,
+      "why": "rolling with optimized continuation is stronger; 539 activity-matched, all fixed reserved downtime"
+    },
+    {
+      "run": 179,
+      "restricted": {
+        "n": 360,
+        "max": 1.7926272,
+        "ge1": 34
+      },
+      "gated": 0.00336,
+      "why": "take best same-budget comparator per configuration as conservative retrospective screen, not trainable rule"
+    }
+  ],
+  "totals": {
+    "rounds": 7,
+    "rows": 4584,
+    "maxGated": 0.192,
+    "roundsWithRestrictedAtLeast1": 5,
+    "roundsPromoted": 0,
+    "exactPolicyRescores": 3960
+  }
+}

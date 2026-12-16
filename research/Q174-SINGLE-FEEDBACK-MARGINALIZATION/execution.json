@@ -1,0 +1,10 @@
+{
+  "id": "Q174-E01",
+  "from": "2026-12-14T23:11:49.942Z",
+  "to": "2026-12-14T23:11:57.018Z",
+  "method": "Hosted V8: run(table) twice; serialized outputs identical",
+  "parent": "946392ed26aa4f03287c7dd93c2cc03c1842501c",
+  "main": "4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa",
+  "training": false,
+  "formal": false
+}

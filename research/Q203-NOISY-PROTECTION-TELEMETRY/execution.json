@@ -1,0 +1,10 @@
+{
+  "start": "2026-12-16T04:13:42.725Z",
+  "end": "2026-12-16T04:14:03.957Z",
+  "actual": "Hosted V8: new Function(source + ';return study')()(Q202_rows_sorted_descending_by_value.slice(0,4)); twice",
+  "byteIdentical": true,
+  "status": "PASS",
+  "firstAttempt": "Input incorrectly read as .out, repaired to top-level array.",
+  "fullRun": "Stopped without adopted output once safe upper bound made remaining grid calculations unnecessary.",
+  "inputBlob": "e5d4f00236277dff9384b1d60b1b73031ba2faf8"
+}

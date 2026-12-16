@@ -1,0 +1,20 @@
+{
+  "id": "Q171-E01",
+  "scheduledUTC": "2026-12-14T20:10:07Z",
+  "parent": "c862966844228d19df408e7fcb42422265d87e4d",
+  "mainAtStart": "4c9d63d71a8cdcce2ce3515a2b0610525ec3d2fa",
+  "inputs": {
+    "research/PHASE2_STATE.md": "0d7572bc26df892a5b20a04ef61bd3e98f6c9414",
+    "research/Q170-TAIL-RISK-COMMITMENT/REPORT.md": "393cdb5edcc6599bfbc0aebab9dff6dfe5ec818e",
+    "research/Q170-TAIL-RISK-COMMITMENT/study.mjs": "18dc1ae12848bab2fde5f28734ebddb6b6380d91",
+    "research/Q170-TAIL-RISK-COMMITMENT/summary.json": "c4a4e1f4f4809e730469b0a4cddd1a86e13c79cd",
+    "research/Q170-TAIL-RISK-COMMITMENT/execution.json": "986f47284f2d6ce662f080f525390e9c200bde82",
+    "research/Q170-TAIL-RISK-COMMITMENT/results.json": "f7b05a57a9f285425d2d7d2abc1d11ed30de11c2",
+    "research/Q168-TAIL-RISK-RECOVERY-ALLOCATION/results.json": "7265bd6e7b2d4650df15baa66641a2c16f7b57e6"
+  },
+  "actual": "Hosted V8 twice; integer state equivalence and archived scalar audit; identical serialization",
+  "nodeExecuted": false,
+  "errors": [],
+  "formal": 0,
+  "training": 0
+}

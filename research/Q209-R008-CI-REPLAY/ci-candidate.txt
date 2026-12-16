@@ -1,0 +1,10 @@
+Proposed change only; not applied. Original source is preserved.
+
+Original hard gate:
+    flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+
+Locally verified on the R008 material only:
+    flake8 . --count --select=E9,F63,F7,F82 --per-file-ignores="research/R008-cloud-replay-20261205/historical/cybershield_phase01.py:F824" --show-source --statistics
+
+Negative control: the same diagnostic is still rejected at a different path.
+Do not infer repository-wide lint/test or CI success from this proof.

@@ -1,0 +1,5834 @@
+[
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21328000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 12328000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 25173760,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14523520,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 24009600,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 14207680,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 18688000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10568000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 29799040,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16557440,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 15,
+    "cvNumerator": 33485440,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 18437120,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 18088000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10768000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 24792320,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 14161920,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 25055040,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 14229120,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 20688000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 11560000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 27782720,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 15448000,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 28768960,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16547840,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 17312000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 9312000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 23270400,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 12937600,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 20291200,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 11124800,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 5,
+    "cvNumerator": 17032000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 9384000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 23033920,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 12880000,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 22367680,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      2,
+      2,
+      4,
+      6,
+      8
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 12908800,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 18688000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10568000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 29799040,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16557440,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 15,
+    "cvNumerator": 33485440,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 18437120,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21488000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 12472000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 25615360,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14372480,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 24297600,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 14544000,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 5,
+    "cvNumerator": 16416000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 9168000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 25928000,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14467200,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29086080,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16251520,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 7,
+    "cvNumerator": 17344000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 9896000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 25326400,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14019200,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 26561600,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14974400,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 17312000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 9312000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 23270400,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 12937600,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 20291200,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 11124800,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 3,
+    "cvNumerator": 9840000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 4,
+    "cvNumerator": 5904000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 23650240,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 12913600,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 29521600,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      8,
+      6,
+      4,
+      2,
+      2,
+      1
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 15863040,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 7,
+    "cvNumerator": 19320000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 11120000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 26668000,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 14766400,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 28227200,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 15969600,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 19296000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10488000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 29109600,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16096000,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 30984800,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 17381600,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21376000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 12376000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 25028800,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14316800,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 23956000,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 13912000,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 7,
+    "cvNumerator": 17800000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 9880000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 28612000,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 15963200,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 14,
+    "cvNumerator": 32361600,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 17865600,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 17600000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 9600000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 23920000,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13144000,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 20760000,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 11372000,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 15020000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 7,
+    "cvNumerator": 8700000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 24633600,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 13920800,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29104000,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      2,
+      6,
+      1,
+      8,
+      2,
+      5
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16292800,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21144000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 11764000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 30432600,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 16516400,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 32395600,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 18005800,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 7,
+    "cvNumerator": 19695000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 11120000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 27659000,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 15271200,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 30233000,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 16786400,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 19576000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10832000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29934000,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 16467600,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 14,
+    "cvNumerator": 33209600,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 17,
+    "cvNumerator": 18292400,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 20560000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 11560000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 26081400,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14768200,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 27355400,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 15532800,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 19136000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 11136000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 25354000,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13958400,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 22245000,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 12547200,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 15208000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 8272000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 24785800,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13457200,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29534600,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      5,
+      3,
+      7,
+      1,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16296000,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 23568000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13152000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 30961280,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 17160640,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 14,
+    "cvNumerator": 33754880,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 18723840,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 23568000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13152000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 30961280,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 17160640,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 14,
+    "cvNumerator": 33754880,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 18723840,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21584000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 12152000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29299200,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16222080,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 32184960,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 17822720,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21584000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 12152000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 29299200,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 16222080,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 32184960,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 17822720,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 24192000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13024000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 27891200,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 14,
+    "cvNumerator": 15413120,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 26041600,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 14218560,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 15904000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 8896000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 11,
+    "cvNumerator": 25558400,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14181120,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 12,
+    "cvNumerator": 30405120,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 16812480,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 5,
+    "cvNumerator": 19300000,
+    "cvDenominator": 2000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10943000,
+    "cvDenominator": 1000000,
+    "fullStates": 4216,
+    "shortStates": 812,
+    "checks": 4216,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 23493260,
+    "cvDenominator": 2000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 13588670,
+    "cvDenominator": 1000000,
+    "fullStates": 5704,
+    "shortStates": 1135,
+    "checks": 5704,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 21280730,
+    "cvDenominator": 2000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      8,
+      7,
+      6,
+      4,
+      3,
+      2
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 12174900,
+    "cvDenominator": 1000000,
+    "fullStates": 5456,
+    "shortStates": 1128,
+    "checks": 5456,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 18336000,
+    "cvDenominator": 2000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10176000,
+    "cvDenominator": 1000000,
+    "fullStates": 3906,
+    "shortStates": 1748,
+    "checks": 3906,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 13,
+    "cvNumerator": 29439590,
+    "cvDenominator": 2000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 15,
+    "cvNumerator": 16292620,
+    "cvDenominator": 1000000,
+    "fullStates": 4526,
+    "shortStates": 2089,
+    "checks": 4526,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 15,
+    "cvNumerator": 33236940,
+    "cvDenominator": 2000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 16,
+    "cvNumerator": 18223620,
+    "cvDenominator": 1000000,
+    "fullStates": 4092,
+    "shortStates": 1830,
+    "checks": 4092,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 16076000,
+    "cvDenominator": 2000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 7,
+    "cvNumerator": 9986000,
+    "cvDenominator": 1000000,
+    "fullStates": 3780,
+    "shortStates": 1106,
+    "checks": 3780,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 22835300,
+    "cvDenominator": 2000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 13150320,
+    "cvDenominator": 1000000,
+    "fullStates": 5190,
+    "shortStates": 1542,
+    "checks": 5190,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 22480540,
+    "cvDenominator": 2000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      7,
+      3,
+      8,
+      2,
+      5,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 13093550,
+    "cvDenominator": 1000000,
+    "fullStates": 4470,
+    "shortStates": 1319,
+    "checks": 4470,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 18056000,
+    "cvDenominator": 2000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 10382000,
+    "cvDenominator": 1000000,
+    "fullStates": 3990,
+    "shortStates": 1275,
+    "checks": 3990,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 25563820,
+    "cvDenominator": 2000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 14664820,
+    "cvDenominator": 1000000,
+    "fullStates": 5220,
+    "shortStates": 1766,
+    "checks": 5220,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 10,
+    "cvNumerator": 27272460,
+    "cvDenominator": 2000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      3,
+      8,
+      2,
+      7,
+      4,
+      5
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 13,
+    "cvNumerator": 15944060,
+    "cvDenominator": 1000000,
+    "fullStates": 4440,
+    "shortStates": 1427,
+    "checks": 4440,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 4,
+    "cvNumerator": 16748000,
+    "cvDenominator": 2000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 8,
+    "cvNumerator": 8824000,
+    "cvDenominator": 1000000,
+    "fullStates": 1150,
+    "shortStates": 537,
+    "checks": 1150,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 8,
+    "cvNumerator": 22370800,
+    "cvDenominator": 2000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 12,
+    "cvNumerator": 12585200,
+    "cvDenominator": 1000000,
+    "fullStates": 1875,
+    "shortStates": 794,
+    "checks": 1875,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 6,
+    "cvNumerator": 19559400,
+    "cvDenominator": 2000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 10704600,
+    "cvDenominator": 1000000,
+    "fullStates": 2025,
+    "shortStates": 815,
+    "checks": 2025,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 8,
+    "eta": 5,
+    "cvNumerator": 16741000,
+    "cvDenominator": 2000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 0,
+    "a": 9,
+    "eta": 9,
+    "cvNumerator": 9343000,
+    "cvDenominator": 1000000,
+    "fullStates": 3472,
+    "shortStates": 887,
+    "checks": 3472,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 8,
+    "eta": 9,
+    "cvNumerator": 21454820,
+    "cvDenominator": 2000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 1,
+    "a": 9,
+    "eta": 10,
+    "cvNumerator": 12155300,
+    "cvDenominator": 1000000,
+    "fullStates": 4536,
+    "shortStates": 1163,
+    "checks": 4536,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 8,
+    "eta": 7,
+    "cvNumerator": 21167200,
+    "cvDenominator": 2000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  },
+  {
+    "p": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7
+    ],
+    "h": [
+      9,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "repair": 2,
+    "a": 9,
+    "eta": 11,
+    "cvNumerator": 12354870,
+    "cvDenominator": 1000000,
+    "fullStates": 4508,
+    "shortStates": 1172,
+    "checks": 4508,
+    "downtime": 5
+  }
+]
