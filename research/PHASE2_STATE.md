@@ -366,3 +366,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q212-E01**：[日历揭示的分支停机匹配](Q212-BRANCH-MATCHED-CALENDAR/REPORT.md)。192 格可匹配实际分支次数；唯一临界格 4%/5% 确认匹配，但其差距被同权前后缀排班消除。关闭此已知模型，正式集不变。main 已在本轮前经 PR #10 合入。
 
 - **Q213-E01**：[日历分支概率不确定与最坏遗憾](Q213-PRIOR-ROBUST-CALENDAR/REPORT.md)。384 组、随机混合较最强确定性规则最多降低 2.496008 遗憾单位，18 格 ≥1；最大格分支实际停机不匹配，不是确认性风险收益。下一轮匹配停机。
+
+- **Q214-E01**：[匹配逐分支停机的概率鲁棒性](Q214-MATCHED-MINIMAX-REGRET/REPORT.md)。384 个原确定性次数对仅 3 格有 ≥1 遗憾改善，最大 1.219048（分支 4%/5%），不是固定概率主风险收益。10,160 个次数对的探索性扫描另外记录。正式集不变。
