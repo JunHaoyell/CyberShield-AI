@@ -364,3 +364,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q211-E01**：[滚动预算下的日历揭示](Q211-CAUSAL-ROLLING-CALENDAR/REPORT.md)。192 格，提前信息最大 4.5；同揭示时点增强基线后仅一格差 1，实际停机匹配待复核。最大次数贪心可行性不能替代收益分析，正式集未触碰。
 
 - **Q212-E01**：[日历揭示的分支停机匹配](Q212-BRANCH-MATCHED-CALENDAR/REPORT.md)。192 格可匹配实际分支次数；唯一临界格 4%/5% 确认匹配，但其差距被同权前后缀排班消除。关闭此已知模型，正式集不变。main 已在本轮前经 PR #10 合入。
+
+- **Q213-E01**：[日历分支概率不确定与最坏遗憾](Q213-PRIOR-ROBUST-CALENDAR/REPORT.md)。384 组、随机混合较最强确定性规则最多降低 2.496008 遗憾单位，18 格 ≥1；最大格分支实际停机不匹配，不是确认性风险收益。下一轮匹配停机。
