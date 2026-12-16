@@ -344,3 +344,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q201-E01**：[长时域持久维护效果](Q201-PERSISTENT-PROTECTION/REPORT.md)。270 个固定 5/100 配置；54 个瞬时对照重现 Q200。静态规则有 88 格落后 ≥1，但加入同信息粗时钟阈值后最大仅 0.559283。未达标。
 
 - **Q202-E01**：[保护失效状态的观测价值](Q202-PROTECTION-LIVENESS-INFORMATION/REPORT.md)。96 个固定 5/100 的百刻开发格点，完整状态信息最多降低 1.161389，但强同权时间阈值差距最多仅 0.090293。信息价值不是学习收益。
+
+- **Q203-E01**：[有误差的保护状态遥测](Q203-NOISY-PROTECTION-TELEMETRY/REPORT.md)。32 个配对条件用物理生死状态前向核对；同停机 5/100 下，唯一越线情境的免费遥测在 1% 误差时收益 1.013677，而 2.5% 时降到 0.914160。信息而非算法收益；关闭这一遥测作为确认性算法候选。正式集不变。
