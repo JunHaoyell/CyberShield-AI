@@ -372,3 +372,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q215-E01**：[逐分支匹配后对概率区间的敏感性](Q215-PRIOR-WIDTH-SENSITIVITY/REPORT.md)。三条入选开发案例全部重核；126 个区间点，宽度≤0.5 时最大遗憾改善 0.806667，原概率中点混合收益反而降低。保留方法性负面边界，关闭主风险确认候选。
 
 - **Q216-E01**：[可变维护时长与滚动停机](Q216-VARIABLE-DURATION-ROLLING/REPORT.md)。81 个百刻格，360 个小题枚举验证。用最新两个停机刻精确核查每 20 刻最多 2；混合时长下保守开始间隔在同总停机最多少 24 收益，不是算法提升。正式集未触碰。
+
+- **Q217-E01**：[实际维护时长不确定时的滚动安全](Q217-UNCERTAIN-DURATION-SAFE-RECOURSE/REPORT.md)。81 个新合成格，最坏时长对照最大差 21.714844；加同权近似先验后最大仅 0.375，全部平均停机差在 0.20 百分点内。关闭独立时长机制，不晋级。

@@ -1,0 +1,18 @@
+{
+  "start": "2026-12-16T18:12:41.698Z",
+  "end": "2026-12-16T18:12:46.852Z",
+  "command": "Hosted V8 new Function(source + ';return study')()(Q216 archived rows), twice",
+  "identical": true,
+  "preliminary": "Two worst-case baselines were run once as a comparison family before adding coarse-probability baselines and rerunning.",
+  "inputBlobs": [
+    "d2c7a79436efe48549bfb9d3a663c6485c011f74",
+    "3e83b719021a3e8f68a9a4c037f3ef017915333e",
+    "7001298815777d6d2ac9f5967d72db20800cc045",
+    "c9e36b2ad46e5df953d4089f7d9254b2a1eb7cd2",
+    "5322bb695d07c62bfb565a2f0ceebe7696ba305f",
+    "9262898b699e290839b4ee45897f128c8325134f",
+    "fdd1250c304b02e13a586f91a204cbffd35a3209",
+    "1adde5a09dce99b8e86a4a33c6c2a1b6ce68a3d5",
+    "61cabec4f7bc6b27e8deacd00fd28e215c80d629"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "n": 81,
+  "checks": 73134,
+  "controls": 27,
+  "maxFixed": {
+    "phase": 0,
+    "period": 5,
+    "peak": 18,
+    "prob": 0.75,
+    "value": 21.71484375,
+    "strongGap": 0,
+    "downtimeGap": 0,
+    "opt": 117.71484375,
+    "roll": 96,
+    "fixed": 96,
+    "actual": [
+      5,
+      5,
+      5
+    ],
+    "strongP": 0.8,
+    "strongV": 117.71484375,
+    "strongDown": 5
+  },
+  "maxStrong": {
+    "phase": 0,
+    "period": 5,
+    "peak": 0,
+    "prob": 0.75,
+    "value": 0.75,
+    "strongGap": 0.375,
+    "downtimeGap": 0,
+    "opt": 69.75,
+    "roll": 69,
+    "fixed": 69,
+    "actual": [
+      5,
+      5,
+      5
+    ],
+    "strongP": 0.8,
+    "strongV": 69.375,
+    "strongDown": 5
+  },
+  "over": 0,
+  "matched": 81,
+  "matchedOver": 0
+}
