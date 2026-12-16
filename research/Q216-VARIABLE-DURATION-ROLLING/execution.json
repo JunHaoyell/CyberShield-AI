@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-16T17:09:51.894Z",
+  "end": "2026-12-16T17:09:54.129Z",
+  "command": "Hosted V8 new Function(source + ';return study')()() twice",
+  "identical": true,
+  "priorBlobs": [
+    "463721485139f9665ac1b16ce85c6f9041773f35",
+    "a0d9cac8b52fc516951cc238c5c9b3ac25eaad79",
+    "547df39022dfdf1899c97eeca54bea2fe1e6386f",
+    "926bd87536c20a5dd04c31c31f6886f7c88c3828",
+    "abbfca129ec46b5cd9b68c8f0db829a84b192890"
+  ]
+}

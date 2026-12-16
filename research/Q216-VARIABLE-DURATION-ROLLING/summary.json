@@ -1,0 +1,87 @@
+{
+  "n": 81,
+  "checks": 76181,
+  "bruteCases": 360,
+  "unmatched": 0,
+  "over": 52,
+  "best": {
+    "phase": 4,
+    "period": 7,
+    "peak": 18,
+    "mix": "short",
+    "k": 5,
+    "gap": 37,
+    "exact": {
+      "v": 130,
+      "path": [
+        {
+          "t": 17,
+          "d": 1,
+          "g": 28
+        },
+        {
+          "t": 38,
+          "d": 1,
+          "g": 27
+        },
+        {
+          "t": 59,
+          "d": 1,
+          "g": 26
+        },
+        {
+          "t": 80,
+          "d": 1,
+          "g": 25
+        },
+        {
+          "t": 94,
+          "d": 1,
+          "g": 24
+        }
+      ],
+      "states": 982
+    },
+    "conservative": {
+      "v": 93,
+      "path": [
+        {
+          "t": 4,
+          "d": 1,
+          "g": 15
+        },
+        {
+          "t": 31,
+          "d": 1,
+          "g": 15
+        },
+        {
+          "t": 52,
+          "d": 1,
+          "g": 18
+        },
+        {
+          "t": 73,
+          "d": 1,
+          "g": 21
+        },
+        {
+          "t": 94,
+          "d": 1,
+          "g": 24
+        }
+      ],
+      "states": 80
+    }
+  },
+  "twoJobCompatibilityCounterexample": {
+    "ticks": [
+      0,
+      1,
+      2
+    ],
+    "W": 5,
+    "eachPairValid": true,
+    "jointValid": false
+  }
+}
