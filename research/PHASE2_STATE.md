@@ -346,3 +346,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q202-E01**：[保护失效状态的观测价值](Q202-PROTECTION-LIVENESS-INFORMATION/REPORT.md)。96 个固定 5/100 的百刻开发格点，完整状态信息最多降低 1.161389，但强同权时间阈值差距最多仅 0.090293。信息价值不是学习收益。
 
 - **Q203-E01**：[有误差的保护状态遥测](Q203-NOISY-PROTECTION-TELEMETRY/REPORT.md)。32 个配对条件用物理生死状态前向核对；同停机 5/100 下，唯一越线情境的免费遥测在 1% 误差时收益 1.013677，而 2.5% 时降到 0.914160。信息而非算法收益；关闭这一遥测作为确认性算法候选。正式集不变。
+
+- **Q204-E01**：[内生劣化与长时维护](Q204-ENDOGENOUS-DETERIORATION/REPORT.md)。固定实际停机 5/100 的 72 个已知模型开发格点，25 组静态阈值加 4 种同权 rollout 后仍有 19 格规划差距 ≥1，最大 12.183573。尚须补时钟/预算阈值和迭代强对照；不是 RL 或确认性收益。正式集未触碰。
