@@ -340,3 +340,5 @@ Exploratory only; no confirmed RL superiority. [Phase II scope](Q001-HISTORY-CEI
 - **Q199-E01**：[近期候选筛选审计](Q199-RECENT-SCREENING-AUDIT/REPORT.md)。四组共 856 行，弱对照有 184 行达到 1，补足权限、预算和反馈的已核对强对照无一达到。下一轮使用不同机制，正式集未触碰。
 
 - **Q200-E01**：[100 刻稀缺维护分配](Q200-LONG-HORIZON-ALLOCATION/REPORT.md)。162 个同实际 5/100 的长时域开发格点，相同观测的固定阈值最大落后 0.705401，粗时钟阈值组合落后最多 0.197978。不能外推到动作影响未来状态的情形。
+
+- **Q201-E01**：[长时域持久维护效果](Q201-PERSISTENT-PROTECTION/REPORT.md)。270 个固定 5/100 配置；54 个瞬时对照重现 Q200。静态规则有 88 格落后 ≥1，但加入同信息粗时钟阈值后最大仅 0.559283。未达标。
