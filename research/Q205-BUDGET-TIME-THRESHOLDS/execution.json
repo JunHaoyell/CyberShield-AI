@@ -1,0 +1,9 @@
+{
+  "start": "2026-12-16T06:11:33.970Z",
+  "end": "2026-12-16T06:12:34.510Z",
+  "actual": "Hosted V8 new Function(source + ';return study')()(Q204 archived rows), twice; byte comparison",
+  "repeat": true,
+  "cdfChecks": 10368,
+  "cdfActual": "Hosted V8 monotonicity(Q204 archived rows)",
+  "priorDataBlob": "cb76981eda18a5c7ed543e0ebf37523323703228"
+}
