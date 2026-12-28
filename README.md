@@ -12,6 +12,10 @@ CyberShield AI is an offline research project about a practical trade-off: **whe
 
 Phase II's internal scientific deliverable passed its applicable G01–G20 audit; the preregistered algorithmic superiority objective did **not** pass. The primary adaptive risk gain versus the strong rule reference was −0.233029, with unadjusted 95% interval [−0.431713, −0.089402]. All hard 5% downtime constraints were satisfied by the shared safety gate, not learned by the algorithm. The frozen scope has been closed without changing the test protocol to seek a positive finding. Historical reporting-process deficits remain disclosed. No third-party validation or actual-network claim.
 
+### Historical data recovery and coverage
+
+[Historical Q361–Q476 and R008 archive](research/Historical-Q361-Q476/README.md) retains 117 accessible independently archived checkpoints, 7,434 file records, raw results, source, configuration, tests and failures. The historical archive is deduplicated by SHA-256 and contains an explicit map restoring each round's original member tree; download/reconstruct with its included scripts. Combined with the Q477 package, every accessible identified historical ZIP was accounted for. The prior public research branch [research/dot-v3](https://github.com/JunHaoyell/CyberShield-AI/tree/research/dot-v3/research) retains Q212–Q218. Independent Q219–Q360 checkpoint files were not located in the accessible inventory; no assertion is made that those rounds are completely recovered. All retained results are synthetic only.
+
 ## What the simulator models
 
 - **Hidden state and observations.** The true synthetic risk state is not directly available to a policy. A policy sees noisy signals and the public outcomes allowed by the model. False alarms and missed alarms are generated within the simulator.
