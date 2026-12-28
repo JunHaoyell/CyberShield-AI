@@ -1,0 +1,28 @@
+[
+  {
+    "split": "ID",
+    "method": "ADAPTIVE",
+    "criteria": [
+      "gain_lower99>1",
+      "candidate_D_upper99<=.5",
+      "rule_D_upper99<=.5",
+      "Ddiff_lower99>=-.08",
+      "Ddiff_upper99<=.08"
+    ],
+    "observed": [
+      -0.47826960075524855,
+      0.19553277390211532,
+      0.19632881925987727,
+      -0.002839757144950773,
+      0.0009399400594989059
+    ],
+    "pass": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "joint": false
+  }
+]

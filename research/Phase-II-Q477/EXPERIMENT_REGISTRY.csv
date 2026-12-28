@@ -1,0 +1,9 @@
+id,classification,status,description,evidence
+Q470-F01,confirmatory_training,executed,24 seeds 288 fits,evidence/CyberShield-Q471.zip
+Q471,validation_calibration,executed,120 byte-identical shards and 360 frozen mixtures,evidence/CyberShield-Q471.zip
+Q472,confirmatory_heldout,executed,2048 independent calendars and 147456 paired rows,evidence/CyberShield-Q475.zip
+Q473,reproduction_paper,executed,13 files byte-identical and draft,evidence/CyberShield-Q475.zip
+Q474-T01,quality,executed,45 tests and 3888 extreme cases,evidence/CyberShield-Q475.zip
+Q474-E01,exploratory,executed,44800 exact targeted outcomes,evidence/CyberShield-Q475.zip
+Q475-E01,exploratory,executed,74880 exact outcomes and 1584 paired rows,evidence/CyberShield-Q475.zip
+Q476,delivery,executed,clean runtime dependency validation and packaging,logs/

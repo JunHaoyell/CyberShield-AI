@@ -1,0 +1,66 @@
+[
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/restored/Q473/logs/figures.log",
+    "original_sha256": "6a4281af0e4cab3d3c85812b5cc12ec49c339e5f66a65ee97511153cae6c2e6d",
+    "public_sha256": "6f951765a2332e0b0aaf8cc8b57b099c2359b6ce235b00b53a7c8d320c9310c2"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/restored/Q473/logs/latex1.log",
+    "original_sha256": "13b4e196819e65056fbcfd159fd8cf218e1c1b9d79c4354bfc209e6e444bae14",
+    "public_sha256": "0a9e1fefda8bdfcf705dfc810113f05c8047164dda2720895145e5f928cd96e0"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/restored/Q473/logs/latex-retry3.log",
+    "original_sha256": "13b4e196819e65056fbcfd159fd8cf218e1c1b9d79c4354bfc209e6e444bae14",
+    "public_sha256": "0a9e1fefda8bdfcf705dfc810113f05c8047164dda2720895145e5f928cd96e0"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/logs/extremes-attempt1-fail.log",
+    "original_sha256": "8c10607cd3dfa35659c3fe991c6ab50079674b6ca310852ccf4b830e63aa15c2",
+    "public_sha256": "2470aa780e79b66b45f49b3037cffd8c5412bed2b35cf946e5f622b09d7a2007"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/restored/Q473/checksums.sha256",
+    "original_sha256": "e54d6f888ef098dedd79283d86bc2e9becbff9c2de9fb1efc0c105200fbabd75",
+    "public_sha256": "3bbcb05bcad3615c2358695e9e92f79ce2360ffaa29aa4a74ba1366c16fea093",
+    "reason": "checksum row for masked runtime path"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/restored/Q474/checksums.sha256",
+    "original_sha256": "856afe1be10dd70b0bd4766da14d66d19fc3c9d3f08a79696cee72bfaae57c71",
+    "public_sha256": "328ed16178a43d3e9dd7cd1b8a597dc1fc842be398a73d20b8b1486babcdd8a9",
+    "reason": "checksum row for masked runtime path"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip::Q475/checksums.sha256",
+    "original_sha256": "9d8c3b821c53c015ab44053ead2faec371e414575c7bfe545730fbfa85915e66",
+    "public_sha256": "442903e8c4b543c4c13f81dd9aa8b9b968358c0e93cca906ae7e25a804d063e3",
+    "reason": "checksum row for masked runtime path"
+  },
+  {
+    "path": "evidence/CyberShield-Q475.zip",
+    "original_sha256": "46b3c32704b84eabeae13cd493ee2660409856ac8f4441ac93f3c4aacb2501c7",
+    "public_sha256": "3403b0c1d895143a038ed4c185629972afab45a1ae34d68685fcb573c1caea4b",
+    "reason": "repack with masked log prefixes and repaired public manifests; scientific members exact"
+  },
+  {
+    "path": "logs/offline-install.log",
+    "original_sha256": "8fa076c3c573dc0bc117736c0980b2d06dea05c5c41bc8b5141450c5dc89be10",
+    "public_sha256": "fa9d8196ef04acbafad91bfe2788dab850512e58ad5c4b638da0ae2b583fb166"
+  },
+  {
+    "path": "audit/Q477/logs/decision-timing-attempt1-fail.log",
+    "original_sha256": "bd8dd59355bdcb798d7927bab2ec439d37b41e2b0cccc72e4a7fa93ad6337f4a",
+    "public_sha256": "350ca7289a8af35a0a94764c96390d562394223d76e64e14e99e1fe2c076ec39"
+  },
+  {
+    "path": "audit/Q477/logs/pip-check.log",
+    "original_sha256": "35bb3d1e4d1d0091788acae77c6d707f1dfb81d2384e34fd54a205f9497ce313",
+    "public_sha256": "5a5df5f7ecf3b7ee3a2604c1d5b6463bfcc34bff1542bdfeb8118611f9867ec2"
+  },
+  {
+    "path": "audit/Q477/logs/clean-install.log",
+    "original_sha256": "6fef957cfba8825749e2af6c1b525c8f3b06285e49774ea97b8963fe25e7c278",
+    "public_sha256": "708c0d0a985979992f6b98ade37de739b94fb1697293dcf3635e31fdb6dd751d"
+  }
+]

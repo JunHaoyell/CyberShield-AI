@@ -6,6 +6,12 @@ CyberShield AI is an offline research project about a practical trade-off: **whe
 
 中文简介：本项目用完全离线的合成环境研究，在告警可能误报或漏报、服务停机有硬上限时，安全强化学习能否比强规则基线更有效地降低累计风险。已完成的正式实验未证实预注册的实质优势；后续探索研究说明了哪些信息和资源条件会限制决策效果。
 
+## Latest frozen deliverable — Phase II Q477 (2026-12-27)
+
+**The final research data and reproducibility evidence are now available in [research/Phase-II-Q477](research/Phase-II-Q477/README.md).** This is the complete public archival copy, including raw independent-seed training and held-out evaluations, all configurations, logs, code, negative results, exact analysis, figures, the English manuscript, and pinned dependencies. The archive is split into numbered parts with SHA-256 verification and an executable reconstruction guide. See the [final scientific conclusion](research/Phase-II-Q477/FINAL_SCIENTIFIC_CONCLUSION.md) and [internal quality audit](research/Phase-II-Q477/FINAL_QUALITY_AUDIT.md).
+
+Phase II's internal scientific deliverable passed its applicable G01–G20 audit; the preregistered algorithmic superiority objective did **not** pass. The primary adaptive risk gain versus the strong rule reference was −0.233029, with unadjusted 95% interval [−0.431713, −0.089402]. All hard 5% downtime constraints were satisfied by the shared safety gate, not learned by the algorithm. The frozen scope has been closed without changing the test protocol to seek a positive finding. Historical reporting-process deficits remain disclosed. No third-party validation or actual-network claim.
+
 ## What the simulator models
 
 - **Hidden state and observations.** The true synthetic risk state is not directly available to a policy. A policy sees noisy signals and the public outcomes allowed by the model. False alarms and missed alarms are generated within the simulator.
@@ -25,7 +31,7 @@ CyberShield AI is an offline research project about a practical trade-off: **whe
 | [Q082 identifiability study](research/Q082-PRIOR-CHANNEL-IDENTIFIABILITY/REPORT.md) | Of 288 distinct synthetic model pairs with identical unlabeled alert distributions, 65 had at least one unit of unavoidable worst-case regret, even with optimal randomized allocation under the model. | A bound relative to knowing the true model; it is not an advantage of a trained policy. |
 | [Q084 sequential-label study](research/Q084-INCREMENTAL-ANCHOR-STOPPING/REPORT.md) | In selected synthetic cases, paid target labels reduced worst-case regret by up to 2.321 units versus no labels. Adaptive selection added at most 0.014 versus a strong same-information stopping rule. | The main improvement came from access to extra labels, not from learning or a superior stopping algorithm. |
 
-**Research status.** Phase I frozen evidence passed the project's internal G01–G20 scientific gates. The full historical process did **not** meet V3.0 end to end: eight earlier Chinese reports were supplied after their rounds rather than contemporaneously (§18). Phase II is exploratory and has not passed final acceptance or established a reproducible RL advantage. There is no third-party validation or deployment claim. See the [process audit](research/P025-STRICT-CLOSEOUT-20261207T0810Z/PROTOCOL_AUDIT.md) and [Phase II research log](research/PHASE2_STATE.md).
+**Research status.** Phase I frozen evidence passed the project's internal G01–G20 scientific gates. The full historical process did **not** meet V3.0 end to end: eight earlier Chinese reports were supplied after their rounds rather than contemporaneously (§18). The earlier Phase II exploratory record is preserved; the later Q477 final internal scientific acceptance is detailed above. It did not establish a reproducible RL advantage. There is no third-party validation or deployment claim. See the [process audit](research/P025-STRICT-CLOSEOUT-20261207T0810Z/PROTOCOL_AUDIT.md) and [Phase II research log](research/PHASE2_STATE.md).
 
 ## Start here
 
